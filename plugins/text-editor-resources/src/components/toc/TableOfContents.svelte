@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { getPopupPositionElement, showPopup } from '@hcengineering/ui'
+  import { getPopupPositionElement, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import TableofContentsPopup from './TableOfContentsPopup.svelte'
-  import { Heading } from '@hcengineering/text-editor'
+  import { Heading } from '@velcode/text-editor'
 
   export let items: Heading[] = []
   export let selected: Heading | undefined = undefined

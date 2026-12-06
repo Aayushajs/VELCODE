@@ -12,9 +12,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { Card } from '@hcengineering/card'
-import { MessageExtra } from '@hcengineering/communication-types'
-import { OperationDomain, PersonId, PersonUuid, Ref, Space, WorkspaceUuid } from '@hcengineering/core'
+import { Card } from '@velcode/card'
+import { MessageExtra } from '@velcode/communication-types'
+import { OperationDomain, PersonId, PersonUuid, Ref, Space, WorkspaceUuid } from '@velcode/core'
 
 //
 export interface Attachment {
@@ -90,9 +90,9 @@ export interface MailRecipients {
 
 export const COMMUNICATION_DOMAIN = 'communication' as OperationDomain
 
-export const HulyMailHeader = 'Huly-Sent'
-export const HulyMessageIdHeader = 'Huly-Message-Id'
-export const HulyMessageTypeHeader = 'Huly-Message-Type'
+export const VelcodeMailHeader = 'Velcode-Sent'
+export const VelcodeMessageIdHeader = 'Velcode-Message-Id'
+export const VelcodeMessageTypeHeader = 'Velcode-Message-Type'
 
 export enum MailHeader {
   Id = 'Message-ID',
@@ -100,6 +100,6 @@ export enum MailHeader {
   Subject = 'Subject',
   From = 'From',
   To = 'To',
-  HulySent = 'Huly-Sent',
-  HulyMessageType = 'Huly-Message-Type'
+  VelcodeSent = 'Velcode-Sent',
+  VelcodeMessageType = 'Velcode-Message-Type'
 }

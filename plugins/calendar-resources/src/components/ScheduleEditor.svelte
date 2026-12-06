@@ -15,17 +15,17 @@
 //
 -->
 <script lang="ts">
-  import type { Schedule, ScheduleAvailability } from '@hcengineering/calendar'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import core, { Data, generateId, Space } from '@hcengineering/core'
+  import type { Schedule, ScheduleAvailability } from '@velcode/calendar'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import core, { Data, generateId, Space } from '@velcode/core'
   import {
     ComponentExtensions,
     createQuery,
     DocCreateExtComponent,
     DocCreateExtensionManager,
     getClient
-  } from '@hcengineering/presentation'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
+  } from '@velcode/presentation'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
   import ui, {
     Button,
     ButtonIcon,
@@ -49,13 +49,13 @@
     showPopup,
     themeStore,
     TimeInputBox
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import calendar from '../plugin'
   import CalendarSelector from './CalendarSelector.svelte'
   import TimeZoneSelector from './TimeZoneSelector.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let schedule: Schedule | undefined
 

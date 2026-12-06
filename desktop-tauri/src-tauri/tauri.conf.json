@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Velcode",
+  "version": "0.1.0",
+  "identifier": "com.velcode.desktop",
+  "build": {
+    "frontendDist": "../dist/ui",
+    "beforeDevCommand": "npm run prepare:app",
+    "beforeBuildCommand": "npm run prepare:app"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [],
+    "security": {
+      "capabilities": [
+        "main"
+      ],
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self' 'wasm-unsafe-eval'",
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data: blob: https: http://velcode.local:* http://localhost:*",
+        "font-src": "'self' data:",
+        "media-src": "'self' blob: mediastream: https: http://velcode.local:* http://localhost:*",
+        "connect-src": "'self' ipc: http://ipc.localhost https: wss: http://velcode.local:* ws://velcode.local:* http://localhost:* ws://localhost:*",
+        "frame-src": "'self' https:",
+        "worker-src": "'self' blob:",
+        "object-src": "'none'",
+        "base-uri": "'self'",
+        "form-action": "'self'"
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "msi",
+      "nsis"
+    ],
+    "publisher": "Velcode",
+    "category": "Productivity",
+    "shortDescription": "Velcode desktop client",
+    "longDescription": "Velcode desktop client: chat, tasks, documents and meetings in one workspace.",
+    "copyright": "Velcode contributors. Contains EPL-2.0 licensed components; see SOURCES_AND_LICENSES.md.",
+    "license": "EPL-2.0",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "createUpdaterArtifacts": false,
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  },
+  "plugins": {
+    "deep-link": {
+      "desktop": {
+        "schemes": [
+          "velcode"
+        ]
+      }
+    }
+  }
+}

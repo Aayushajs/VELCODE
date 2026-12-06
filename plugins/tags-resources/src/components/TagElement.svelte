@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { TagElement } from '@hcengineering/tags'
-  import { getPlatformColorDef, themeStore } from '@hcengineering/ui'
+  import { TagElement } from '@velcode/tags'
+  import { getPlatformColorDef, themeStore } from '@velcode/ui'
 
   export let element: TagElement
 

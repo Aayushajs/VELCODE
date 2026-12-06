@@ -3,10 +3,10 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Ref } from '@hcengineering/core'
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
+import type { Ref } from '@velcode/core'
+import type { Issue, IssueRelation } from '@velcode/tracker'
 import { buildGanttExportSvg } from '../export-renderer'
-import { createTimeScale } from '@hcengineering/gantt'
+import { createTimeScale } from '@velcode/gantt'
 import type { LayoutRow } from '../types'
 
 const DAY = 86_400_000

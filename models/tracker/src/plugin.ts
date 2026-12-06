@@ -13,17 +13,17 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { type DocUpdateMessageViewlet } from '@hcengineering/activity'
-import { type ChatMessageViewlet } from '@hcengineering/chunter'
-import { type Doc, type DocManager, type Ref, type StatusCategory } from '@hcengineering/core'
-import { type NotificationGroup, type NotificationType } from '@hcengineering/notification'
-import { mergeIds, type IntlString, type Resource } from '@hcengineering/platform'
-import { type ProjectType } from '@hcengineering/task'
-import { trackerId } from '@hcengineering/tracker'
-import tracker from '@hcengineering/tracker-resources/src/plugin'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action, type ViewAction, type Viewlet, type ViewletViewAction } from '@hcengineering/view'
-import { type Application } from '@hcengineering/workbench'
+import { type DocUpdateMessageViewlet } from '@velcode/activity'
+import { type ChatMessageViewlet } from '@velcode/chunter'
+import { type Doc, type DocManager, type Ref, type StatusCategory } from '@velcode/core'
+import { type NotificationGroup, type NotificationType } from '@velcode/notification'
+import { mergeIds, type IntlString, type Resource } from '@velcode/platform'
+import { type ProjectType } from '@velcode/task'
+import { trackerId } from '@velcode/tracker'
+import tracker from '@velcode/tracker-resources/src/plugin'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import { type Action, type ViewAction, type Viewlet, type ViewletViewAction } from '@velcode/view'
+import { type Application } from '@velcode/workbench'
 
 export default mergeIds(trackerId, tracker, {
   string: {

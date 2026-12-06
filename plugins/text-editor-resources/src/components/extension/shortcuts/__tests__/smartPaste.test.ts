@@ -17,7 +17,7 @@ import { EditorState, NodeSelection, TextSelection } from '@tiptap/pm/state'
 
 import { PasteTextAsMarkdownPlugin } from '../smartPaste'
 
-jest.mock('@hcengineering/text', () => ({
+jest.mock('@velcode/text', () => ({
   __esModule: true,
   MarkupNodeType: {
     doc: 'doc',
@@ -42,7 +42,7 @@ jest.mock('@hcengineering/text', () => ({
   }
 }))
 
-jest.mock('@hcengineering/text-markdown', () => ({
+jest.mock('@velcode/text-markdown', () => ({
   __esModule: true,
   markdownToMarkup: (markdown: string) => ({
     type: 'doc',

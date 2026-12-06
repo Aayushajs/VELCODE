@@ -2,8 +2,8 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { Class, Doc, Ref } from '@hcengineering/core'
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
+import type { Class, Doc, Ref } from '@velcode/core'
+import type { Issue, IssueRelation } from '@velcode/tracker'
 import {
   isBrokenRelationDum,
   patchFromTxes,

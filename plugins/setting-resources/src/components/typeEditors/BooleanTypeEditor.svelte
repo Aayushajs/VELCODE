@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AnyAttribute, Type } from '@hcengineering/core'
-  import { TypeBoolean } from '@hcengineering/model'
-  import { Label, Toggle } from '@hcengineering/ui'
-  import { BooleanEditor } from '@hcengineering/view-resources'
+  import core, { AnyAttribute, Type } from '@velcode/core'
+  import { TypeBoolean } from '@velcode/model'
+  import { Label, Toggle } from '@velcode/ui'
+  import { BooleanEditor } from '@velcode/view-resources'
   import { createEventDispatcher, onMount } from 'svelte'
   import setting from '../../plugin'
 

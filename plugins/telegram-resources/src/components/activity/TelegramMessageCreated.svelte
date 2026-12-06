@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { createQuery, getClient, HTMLViewer } from '@hcengineering/presentation'
-  import { TelegramMessage } from '@hcengineering/telegram'
-  import { Ref } from '@hcengineering/core'
-  import { buildRemovedDoc, checkIsObjectRemoved } from '@hcengineering/view-resources'
+  import { createQuery, getClient, HTMLViewer } from '@velcode/presentation'
+  import { TelegramMessage } from '@velcode/telegram'
+  import { Ref } from '@velcode/core'
+  import { buildRemovedDoc, checkIsObjectRemoved } from '@velcode/view-resources'
 
   import telegram from '../../plugin'
 

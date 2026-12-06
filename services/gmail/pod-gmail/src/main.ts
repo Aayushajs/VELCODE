@@ -15,15 +15,15 @@
 // limitations under the License.
 //
 
-import { isWorkspaceLoginInfo } from '@hcengineering/account-client'
-import { createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { newMetrics, PersonId } from '@hcengineering/core'
-import { closeQueue, initQueue } from '@hcengineering/mail-common'
-import { setMetadata } from '@hcengineering/platform'
-import serverClient, { getAccountClient } from '@hcengineering/server-client'
-import { initStatisticsContext, type StorageConfiguration } from '@hcengineering/server-core'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken, { decodeToken } from '@hcengineering/server-token'
+import { isWorkspaceLoginInfo } from '@velcode/account-client'
+import { createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { newMetrics, PersonId } from '@velcode/core'
+import { closeQueue, initQueue } from '@velcode/mail-common'
+import { setMetadata } from '@velcode/platform'
+import serverClient, { getAccountClient } from '@velcode/server-client'
+import { initStatisticsContext, type StorageConfiguration } from '@velcode/server-core'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken, { decodeToken } from '@velcode/server-token'
 import { type IncomingHttpHeaders } from 'http'
 import { join } from 'path'
 

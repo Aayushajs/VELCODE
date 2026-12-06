@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Association, Class, Data, Doc, Ref, Relation, SortingOrder } from '@hcengineering/core'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { Dropdown, ListItem } from '@hcengineering/ui'
+  import core, { Association, Class, Data, Doc, Ref, Relation, SortingOrder } from '@velcode/core'
+  import { Card, getClient } from '@velcode/presentation'
+  import { Dropdown, ListItem } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import ObjectBox from '../ObjectBox.svelte'
 

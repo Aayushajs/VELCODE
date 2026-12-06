@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Integration as AccountIntegration } from '@hcengineering/account-client'
+  import type { Integration as AccountIntegration } from '@velcode/account-client'
   import Connect from './Connect.svelte'
 
   export let integration: AccountIntegration | undefined

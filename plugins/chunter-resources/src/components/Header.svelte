@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Asset, IntlString } from '@hcengineering/platform'
+  import type { Asset, IntlString } from '@velcode/platform'
   import {
     AnySvelteComponent,
     Breadcrumbs,
@@ -25,15 +25,15 @@
     HeaderAdaptive,
     IconSettings,
     IconToDetails
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import view from '@hcengineering/view'
-  import { openDoc } from '@hcengineering/view-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { Doc, Ref } from '@hcengineering/core'
-  import { ActivityMessagesFilter } from '@hcengineering/activity'
-  import workbench from '@hcengineering/workbench'
-  import { PresenceAvatars } from '@hcengineering/presence-resources'
+  import view from '@velcode/view'
+  import { openDoc } from '@velcode/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { Doc, Ref } from '@velcode/core'
+  import { ActivityMessagesFilter } from '@velcode/activity'
+  import workbench from '@velcode/workbench'
+  import { PresenceAvatars } from '@velcode/presence-resources'
 
   import { userSearch } from '../index'
   import chunter from '../plugin'
@@ -98,7 +98,7 @@
       currentOnly
     />
   {:else}
-    <div class="hulyHeader-titleGroup">
+    <div class="velcodeHeader-titleGroup">
       {#if icon}
         <div class="content-color mr-2 pl-2">
           <Icon {icon} size={'small'} {iconProps} />

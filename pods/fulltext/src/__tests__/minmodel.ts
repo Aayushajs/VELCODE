@@ -32,11 +32,11 @@ import core, {
   type Tx,
   type TxCreateDoc,
   TxFactory
-} from '@hcengineering/core'
-import type { IntlString, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
+} from '@velcode/core'
+import type { IntlString, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
 
-import buildModel from '@hcengineering/model-all'
+import buildModel from '@velcode/model-all'
 
 const txFactory = new TxFactory(core.account.System)
 

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AvatarType } from '@hcengineering/contact'
-  import { EditableAvatar, getAccountClient } from '@hcengineering/contact-resources'
-  import core, { Configuration, WorkspaceAccountPermission } from '@hcengineering/core'
-  import { loginId } from '@hcengineering/login'
-  import { translateCB } from '@hcengineering/platform'
-  import { createQuery, getClient, MessageBox } from '@hcengineering/presentation'
-  import { WorkspaceSetting } from '@hcengineering/setting'
+  import { AvatarType } from '@velcode/contact'
+  import { EditableAvatar, getAccountClient } from '@velcode/contact-resources'
+  import core, { Configuration, WorkspaceAccountPermission } from '@velcode/core'
+  import { loginId } from '@velcode/login'
+  import { translateCB } from '@velcode/platform'
+  import { createQuery, getClient, MessageBox } from '@velcode/presentation'
+  import { WorkspaceSetting } from '@velcode/setting'
   import {
     Breadcrumb,
     Button,
@@ -41,7 +41,7 @@
     showPopup,
     themeStore,
     Toggle
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import settingsRes from '../plugin'
   import WorkspacePermissionEditor from './WorkspacePermissionEditor.svelte'
   import WorkspaceIdentityColor from './WorkspaceIdentityColor.svelte'
@@ -208,18 +208,18 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={settingsRes.icon.Setting} label={settingsRes.string.WorkspaceSettings} size={'large'} isCurrent />
   </Header>
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     {#if loading}
       <div class="w-full h-full flex-col-center justify-center">
         <Loading />
       </div>
     {:else}
       <Scroller align={'center'} padding={'var(--spacing-3)'} bottomPadding={'var(--spacing-3)'}>
-        <div class="hulyComponent-content flex-col flex-gap-4">
+        <div class="velcodeComponent-content flex-col flex-gap-4">
           <div class="title"><Label label={settingsRes.string.Workspace} /></div>
           <div class="ws">
             <EditableAvatar

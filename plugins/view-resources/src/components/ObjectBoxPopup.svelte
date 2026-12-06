@@ -13,18 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import {
-    getObjectValue,
-    type Class,
-    type Doc,
-    type DocumentQuery,
-    type FindOptions,
-    type Ref
-  } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import presentation, { getClient, ObjectCreate, ObjectPopup } from '@hcengineering/presentation'
-  import { Component } from '@hcengineering/ui'
+  import { Person } from '@velcode/contact'
+  import { getObjectValue, type Class, type Doc, type DocumentQuery, type FindOptions, type Ref } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import presentation, { getClient, ObjectCreate, ObjectPopup } from '@velcode/presentation'
+  import { Component } from '@velcode/ui'
   import { findAttributePresenter } from '../utils'
   import ObjectPresenter from './ObjectPresenter.svelte'
 

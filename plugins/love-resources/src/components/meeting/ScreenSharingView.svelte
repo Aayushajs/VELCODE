@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { formatName, Person } from '@hcengineering/contact'
-  import { getPersonByPersonRefStore } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
-  import { Label } from '@hcengineering/ui'
+  import { formatName, Person } from '@velcode/contact'
+  import { getPersonByPersonRefStore } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
+  import { Label } from '@velcode/ui'
   import { onDestroy, onMount } from 'svelte'
   import love from '../../plugin'
   import { liveKitClient, lk } from '../../utils'

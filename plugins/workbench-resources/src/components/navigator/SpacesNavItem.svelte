@@ -14,19 +14,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Ref, Space } from '@hcengineering/core'
-  import core from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Action, IconEdit } from '@hcengineering/ui'
+  import type { Ref, Space } from '@velcode/core'
+  import core from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Action, IconEdit } from '@velcode/ui'
   import {
     NavLink,
     TreeItem,
     getActions as getContributedActions,
     getSpacePresenter,
     classIcon
-  } from '@hcengineering/view-resources'
-  import { SpacesNavModel } from '@hcengineering/workbench'
+  } from '@velcode/view-resources'
+  import { SpacesNavModel } from '@velcode/workbench'
   import { getSpaceName } from '../../utils'
 
   export let model: SpacesNavModel

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Label, tooltip } from '@hcengineering/ui'
-  import { Employee } from '@hcengineering/contact'
-  import { EmployeeBox } from '@hcengineering/contact-resources'
+  import { Ref } from '@velcode/core'
+  import { Label, tooltip } from '@velcode/ui'
+  import { Employee } from '@velcode/contact'
+  import { EmployeeBox } from '@velcode/contact-resources'
 
-  import testManagement from '@hcengineering/test-management'
+  import testManagement from '@velcode/test-management'
 
   export let defaultAssignee: Ref<Employee> | undefined = undefined
 </script>

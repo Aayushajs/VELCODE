@@ -3,14 +3,14 @@
 -->
 
 <script lang="ts">
-  import { Icon, Label, navigate } from '@hcengineering/ui'
-  import { Table } from '@hcengineering/view-resources'
-  import { type Training } from '@hcengineering/training'
-  import { Attachments, AttachmentStyleBoxEditor } from '@hcengineering/attachment-resources'
-  import { AttributeBarEditor, getClient } from '@hcengineering/presentation'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import core from '@hcengineering/core'
-  import documents from '@hcengineering/controlled-documents'
+  import { Icon, Label, navigate } from '@velcode/ui'
+  import { Table } from '@velcode/view-resources'
+  import { type Training } from '@velcode/training'
+  import { Attachments, AttachmentStyleBoxEditor } from '@velcode/attachment-resources'
+  import { AttributeBarEditor, getClient } from '@velcode/presentation'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import core from '@velcode/core'
+  import documents from '@velcode/controlled-documents'
   import { trainingRoute, TrainingRouteTab } from '../routing/routes/trainingRoute'
   import { canViewTrainingOverview } from '../utils'
   import DocumentPresenter from './DocumentPresenter.svelte'

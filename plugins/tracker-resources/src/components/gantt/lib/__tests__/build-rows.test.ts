@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Issue } from '@hcengineering/tracker'
+import type { Issue } from '@velcode/tracker'
 import { GROUP_HEADER_HEIGHT, buildGroupedRows, groupRowsToLayoutRows, type GanttGroupRow } from '../build-rows'
 
 const ROW_HEIGHT = 32

@@ -22,12 +22,12 @@ import {
   type Ref,
   type RelatedDocument,
   type WithLookup
-} from '@hcengineering/core'
-import { type Document, type Teamspace } from '@hcengineering/document'
-import { type Resources } from '@hcengineering/platform'
-import { getClient, type ObjectSearchResult } from '@hcengineering/presentation'
-import { showPopup } from '@hcengineering/ui'
-import { openDoc } from '@hcengineering/view-resources'
+} from '@velcode/core'
+import { type Document, type Teamspace } from '@velcode/document'
+import { type Resources } from '@velcode/platform'
+import { getClient, type ObjectSearchResult } from '@velcode/presentation'
+import { showPopup } from '@velcode/ui'
+import { openDoc } from '@velcode/view-resources'
 
 import CreateDocument from './components/CreateDocument.svelte'
 import DocumentIcon from './components/DocumentIcon.svelte'

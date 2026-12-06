@@ -4,19 +4,19 @@
 <script lang="ts">
   import { createEventDispatcher, getContext, onDestroy } from 'svelte'
   import { writable, type Readable, type Writable } from 'svelte/store'
-  import type { Ref } from '@hcengineering/core'
-  import type { Issue, IssueStatus, Milestone } from '@hcengineering/tracker'
-  import type { TimeScale, PointerKind } from '@hcengineering/gantt'
+  import type { Ref } from '@velcode/core'
+  import type { Issue, IssueStatus, Milestone } from '@velcode/tracker'
+  import type { TimeScale, PointerKind } from '@velcode/gantt'
   import type { DragState, DragTarget } from './lib/types'
   import GanttConnectorDot from './GanttConnectorDot.svelte'
-  import { activeDragTargetId, classifyPointer, LONG_PRESS_MS, MOVE_THRESHOLD_PX } from '@hcengineering/gantt'
+  import { activeDragTargetId, classifyPointer, LONG_PRESS_MS, MOVE_THRESHOLD_PX } from '@velcode/gantt'
   import { resolveBarLabel, type BarLabelSlot } from './lib/bar-labels'
   import { resolveBarColors, type BarColorMode, type BarColorContext, GanttBarIssueLike } from './lib/bar-colors'
   import { isPastDue, isBlocked } from './lib/bar-overlays'
   import { progressFraction } from './lib/progress-fraction'
-  import { getPlatformColor, themeStore } from '@hcengineering/ui'
+  import { getPlatformColor, themeStore } from '@velcode/ui'
   // Mobile-Friendly Gantt.
-  import type { LayoutMode } from '@hcengineering/gantt'
+  import type { LayoutMode } from '@velcode/gantt'
 
   // Bar is rendered for both Issues and synthetic milestone summaries.
   // GanttBarIssueLike has all bar-data fields optional. Real Issues and

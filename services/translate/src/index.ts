@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { newMetrics, Tx } from '@hcengineering/core'
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { setMetadata } from '@hcengineering/platform'
-import serverClient from '@hcengineering/server-client'
-import { initStatisticsContext, QueueTopic } from '@hcengineering/server-core'
-import serverToken from '@hcengineering/server-token'
+import { Analytics } from '@velcode/analytics'
+import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { newMetrics, Tx } from '@velcode/core'
+import { getPlatformQueue } from '@velcode/kafka'
+import { setMetadata } from '@velcode/platform'
+import serverClient from '@velcode/server-client'
+import { initStatisticsContext, QueueTopic } from '@velcode/server-core'
+import serverToken from '@velcode/server-token'
 import OpenAI from 'openai'
 import { join } from 'path'
 

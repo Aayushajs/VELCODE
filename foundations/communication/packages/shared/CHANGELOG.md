@@ -1,4 +1,4 @@
-# Change Log - @hcengineering/communication-shared
+# Change Log - @velcode/communication-shared
 
 This log was last generated on Mon, 27 Oct 2025 16:28:25 GMT and should not be manually modified.
 
@@ -18,6 +18,6 @@ Tue, 14 Oct 2025 10:12:38 GMT
 ### Patches
 
 - Fix update patch event apply
-- update hulylake client
+- update velcodelake client
 - update deps
 

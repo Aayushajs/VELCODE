@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { type Document, ExternalSpace, Project } from '@hcengineering/controlled-documents'
-import { Attachment } from '@hcengineering/attachment'
-import { type CollectionSize, type Ref, Markup } from '@hcengineering/core'
-import { IconProps } from '@hcengineering/view'
+import { type Document, ExternalSpace, Project } from '@velcode/controlled-documents'
+import { Attachment } from '@velcode/attachment'
+import { type CollectionSize, type Ref, Markup } from '@velcode/core'
+import { IconProps } from '@velcode/view'
 
 /** @public */
 export enum ProductVersionState {

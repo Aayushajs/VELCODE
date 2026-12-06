@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import core, { type Class, type Doc, type Hierarchy, type Ref } from '@hcengineering/core'
-import { translate, type IntlString } from '@hcengineering/platform'
-import cardPlugin, { type Card, type CardSpace } from '@hcengineering/card'
-import { type AttributeModel } from '@hcengineering/view'
-import { getClient } from '@hcengineering/presentation'
-import { isIntlString } from '@hcengineering/converter-resources'
-import { markupToJSON } from '@hcengineering/text'
-import { markupToMarkdown } from '@hcengineering/text-markdown'
+import core, { type Class, type Doc, type Hierarchy, type Ref } from '@velcode/core'
+import { translate, type IntlString } from '@velcode/platform'
+import cardPlugin, { type Card, type CardSpace } from '@velcode/card'
+import { type AttributeModel } from '@velcode/view'
+import { getClient } from '@velcode/presentation'
+import { isIntlString } from '@velcode/converter-resources'
+import { markupToJSON } from '@velcode/text'
+import { markupToMarkdown } from '@velcode/text-markdown'
 import { getCardIds, getCardVersion } from './cardUtils'
 import { formatCardTagsForMarkdown, isTagsColumn } from './tagFormatter'
 

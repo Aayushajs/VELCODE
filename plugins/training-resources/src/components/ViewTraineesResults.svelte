@@ -3,11 +3,11 @@
 -->
 
 <script lang="ts">
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import { type TrainingAttempt, TrainingAttemptState } from '@hcengineering/training'
-  import { DocumentQuery } from '@hcengineering/core'
-  import { type IModeSelector, navigate, rawLocation } from '@hcengineering/ui'
-  import { SpecialView } from '@hcengineering/workbench-resources'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import { type TrainingAttempt, TrainingAttemptState } from '@velcode/training'
+  import { DocumentQuery } from '@velcode/core'
+  import { type IModeSelector, navigate, rawLocation } from '@velcode/ui'
+  import { SpecialView } from '@velcode/workbench-resources'
   import type { ComponentProps } from 'svelte'
   import training from '../plugin'
   import { traineesResultsRoute, TraineesResultsRouteTab } from '../routing/routes/traineesResultsRoute'

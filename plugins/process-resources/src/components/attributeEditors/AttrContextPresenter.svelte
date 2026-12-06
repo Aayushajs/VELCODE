@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import { Context, Process, SelectedAttribute } from '@hcengineering/process'
-  import { getClient } from '@hcengineering/presentation'
+  import { Label } from '@velcode/ui'
+  import { Context, Process, SelectedAttribute } from '@velcode/process'
+  import { getClient } from '@velcode/presentation'
 
   export let process: Process
   export let contextValue: SelectedAttribute

@@ -13,16 +13,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { CardEvents, MasterTag } from '@hcengineering/card'
-  import core, { Association, Class, Doc, Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
-  import { ButtonIcon, Icon, IconAdd, Label, showPopup } from '@hcengineering/ui'
+  import { CardEvents, MasterTag } from '@velcode/card'
+  import core, { Association, Class, Doc, Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
+  import { ButtonIcon, Icon, IconAdd, Label, showPopup } from '@velcode/ui'
   import { onDestroy } from 'svelte'
   import CreateRelation from './CreateRelation.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let masterTag: MasterTag
 
@@ -73,21 +73,21 @@
   })
 </script>
 
-<div class="hulyTableAttr-header font-medium-12">
+<div class="velcodeTableAttr-header font-medium-12">
   <Icon icon={setting.icon.Relations} size="small" />
   <span><Label label={core.string.Relations} /></span>
   <ButtonIcon kind="primary" icon={IconAdd} size="small" dataId={'btnAdd'} on:click={addRelation} />
 </div>
 {#if filtered.length}
-  <div class="hulyTableAttr-content task">
+  <div class="velcodeTableAttr-content task">
     {#each filtered as association}
       <button
-        class="hulyTableAttr-content__row justify-start"
+        class="velcodeTableAttr-content__row justify-start"
         on:click|stopPropagation={() => {
           handleSelect(association)
         }}
       >
-        <div class="hulyTableAttr-content__row-label font-medium-14 cursor-pointer">
+        <div class="velcodeTableAttr-content__row-label font-medium-14 cursor-pointer">
           {association.nameA} (<Label label={getClassLabel(association.classA)} />) - {association.nameB} (<Label
             label={getClassLabel(association.classB)}
           />)

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { IdMap, Ref, Status } from '@hcengineering/core'
-import type { ProjectType } from '@hcengineering/task'
+import type { IdMap, Ref, Status } from '@velcode/core'
+import type { ProjectType } from '@velcode/task'
 
 /**
  * Resolve the project type used to present a status when no space is known (e.g. All Issues).

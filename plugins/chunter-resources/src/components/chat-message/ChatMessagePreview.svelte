@@ -14,14 +14,14 @@
 -->
 
 <script lang="ts">
-  import { ActivityMessagePreviewType } from '@hcengineering/activity'
-  import { BaseMessagePreview } from '@hcengineering/activity-resources'
-  import attachment, { Attachment } from '@hcengineering/attachment'
-  import { AttachmentsTooltip } from '@hcengineering/attachment-resources'
-  import { ChatMessage } from '@hcengineering/chunter'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Action, Icon, Label, tooltip } from '@hcengineering/ui'
-  import { isEmptyMarkup } from '@hcengineering/text'
+  import { ActivityMessagePreviewType } from '@velcode/activity'
+  import { BaseMessagePreview } from '@velcode/activity-resources'
+  import attachment, { Attachment } from '@velcode/attachment'
+  import { AttachmentsTooltip } from '@velcode/attachment-resources'
+  import { ChatMessage } from '@velcode/chunter'
+  import { createQuery } from '@velcode/presentation'
+  import { Action, Icon, Label, tooltip } from '@velcode/ui'
+  import { isEmptyMarkup } from '@velcode/text'
 
   export let value: ChatMessage
   export let readonly = false

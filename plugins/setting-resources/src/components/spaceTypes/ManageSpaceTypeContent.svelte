@@ -15,16 +15,7 @@
 -->
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte'
-  import core, {
-    Class,
-    Doc,
-    IdMap,
-    Ref,
-    SpaceType,
-    WithLookup,
-    isOwnerOrMaintainer,
-    toIdMap
-  } from '@hcengineering/core'
+  import core, { Class, Doc, IdMap, Ref, SpaceType, WithLookup, isOwnerOrMaintainer, toIdMap } from '@velcode/core'
   import {
     Location,
     resolvedLocationStore,
@@ -35,11 +26,11 @@
     navigate,
     getCurrentResolvedLocation,
     deviceOptionsStore as deviceInfo
-  } from '@hcengineering/ui'
-  import { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { SpaceTypeEditor } from '@hcengineering/setting'
-  import { Asset, getResource } from '@hcengineering/platform'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import setting, { SpaceTypeEditor } from '@velcode/setting'
+  import { Asset, getResource } from '@velcode/platform'
+  import view from '@velcode/view'
 
   import SpaceTypeEditorComponent from './editor/SpaceTypeEditor.svelte'
   import { clearSettingsStore } from '../../store'
@@ -142,7 +133,7 @@
 </script>
 
 <div
-  class="hulyComponent"
+  class="velcodeComponent"
   use:resizeObserver={(element) => {
     visibleSecondNav = element.clientWidth > 720
   }}

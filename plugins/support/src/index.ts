@@ -13,18 +13,18 @@
 // limitations under the License.
 //
 
-import { Class, Ref } from '@hcengineering/core'
-import type { Asset, IntlString, Plugin, Resource } from '@hcengineering/platform'
-import { plugin, Metadata } from '@hcengineering/platform'
+import { Class, Ref } from '@velcode/core'
+import type { Asset, IntlString, Plugin, Resource } from '@velcode/platform'
+import { plugin, Metadata } from '@velcode/platform'
 import { SupportClientFactory, SupportConversation, SupportSystem } from './types'
 
 export * from './types'
 export { deleteSupportConversation, updateSupportConversation } from './utils'
 
-export const supportLink = 'https://link.huly.io/slack'
-export const reportBugLink = 'https://github.com/hcengineering/platform/issues/new'
-export const docsLink = 'http://docs.huly.io/'
-export const privacyPolicyLink = 'https://v1.huly.io/legal/privacy/'
+export const supportLink = 'https://link.velcode.example/slack'
+export const reportBugLink = 'https://github.com/Aayushajs/VELCODE/issues/new'
+export const docsLink = 'http://docs.velcode.example/'
+export const privacyPolicyLink = 'https://v1.velcode.example/legal/privacy/'
 
 /**
  * @public

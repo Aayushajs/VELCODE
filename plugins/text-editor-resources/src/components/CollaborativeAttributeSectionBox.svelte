@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import { IntlString, Asset } from '@hcengineering/platform'
-  import { KeyedAttribute } from '@hcengineering/presentation'
-  import { Label, Icon } from '@hcengineering/ui'
-  import type { AnySvelteComponent } from '@hcengineering/ui'
-  import textEditor, { CollaborationUser } from '@hcengineering/text-editor'
+  import { Doc } from '@velcode/core'
+  import { IntlString, Asset } from '@velcode/platform'
+  import { KeyedAttribute } from '@velcode/presentation'
+  import { Label, Icon } from '@velcode/ui'
+  import type { AnySvelteComponent } from '@velcode/ui'
+  import textEditor, { CollaborationUser } from '@velcode/text-editor'
 
   import CollaborativeAttributeBox from './CollaborativeAttributeBox.svelte'
   import IconDescription from './icons/Description.svelte'

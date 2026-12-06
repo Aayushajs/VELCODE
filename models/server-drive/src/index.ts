@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import core, { type Class, type Doc } from '@hcengineering/core'
-import drive from '@hcengineering/drive'
-import serverCore, { type ObjectDDParticipant } from '@hcengineering/server-core'
-import serverDrive from '@hcengineering/server-drive'
+import core, { type Class, type Doc } from '@velcode/core'
+import drive from '@velcode/drive'
+import serverCore, { type ObjectDDParticipant } from '@velcode/server-core'
+import serverDrive from '@velcode/server-drive'
 
-export { serverDriveId } from '@hcengineering/server-drive'
+export { serverDriveId } from '@velcode/server-drive'
 
 export function createModel (builder: Builder): void {
   builder.createDoc(serverCore.class.Trigger, core.space.Model, {

@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Markup } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { EmptyMarkup } from '@hcengineering/text'
-  import textEditor from '@hcengineering/text-editor'
-  import { ButtonSize, Label } from '@hcengineering/ui'
+  import { Markup } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { EmptyMarkup } from '@velcode/text'
+  import textEditor from '@velcode/text-editor'
+  import { ButtonSize, Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import StyledTextEditor from './StyledTextEditor.svelte'

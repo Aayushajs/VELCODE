@@ -15,11 +15,11 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { Document } from '@hcengineering/document'
-  import { tooltip } from '@hcengineering/ui'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  import { WithLookup } from '@velcode/core'
+  import { Document } from '@velcode/document'
+  import { tooltip } from '@velcode/ui'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
+  import { ObjectPresenterType } from '@velcode/view'
 
   import document from '../plugin'
   import DocumentIcon from './DocumentIcon.svelte'

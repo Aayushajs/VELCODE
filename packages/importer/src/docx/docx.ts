@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { htmlToJSON, type MarkupNode } from '@hcengineering/text'
-import { markupToMarkdown } from '@hcengineering/text-markdown'
+import { htmlToJSON, type MarkupNode } from '@velcode/text'
+import { markupToMarkdown } from '@velcode/text-markdown'
 import { mkdir, readdir, readFile, writeFile } from 'fs/promises'
 import * as yaml from 'js-yaml'
 import { basename, dirname, extname, join, relative } from 'path'
-import { type HulyControlledDocumentHeader, type HulyDocumentTemplateHeader } from '../huly/huly'
+import { type VelcodeControlledDocumentHeader, type VelcodeDocumentTemplateHeader } from '../velcode/velcode'
 
 export interface DocumentConverterOptions {
   outputPath: string
@@ -32,7 +32,7 @@ export interface DocumentState {
   path: string
   root: string
   markup: MarkupNode
-  header?: HulyControlledDocumentHeader | HulyDocumentTemplateHeader
+  header?: VelcodeControlledDocumentHeader | VelcodeDocumentTemplateHeader
 }
 
 export interface DocumentPreprocessorOptions<T> {

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import { DocNotifyContext, InboxNotification } from '@hcengineering/notification'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { TreeNode } from '@hcengineering/view-resources'
-  import { SpacesNavModel } from '@hcengineering/workbench'
+  import type { Class, Doc, Ref, Space } from '@velcode/core'
+  import { DocNotifyContext, InboxNotification } from '@velcode/notification'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { TreeNode } from '@velcode/view-resources'
+  import { SpacesNavModel } from '@velcode/workbench'
   import StarredNavItem from './StarredNavItem.svelte'
 
   export let label: IntlString

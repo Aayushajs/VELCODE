@@ -15,10 +15,10 @@
 
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { translate } from '@hcengineering/platform'
-  import documents, { DocumentTemplate, TEMPLATE_PREFIX } from '@hcengineering/controlled-documents'
-  import presentation, { createQuery, getClient } from '@hcengineering/presentation'
-  import { Button, EditBox, Label } from '@hcengineering/ui'
+  import { translate } from '@velcode/platform'
+  import documents, { DocumentTemplate, TEMPLATE_PREFIX } from '@velcode/controlled-documents'
+  import presentation, { createQuery, getClient } from '@velcode/presentation'
+  import { Button, EditBox, Label } from '@velcode/ui'
 
   import IconWarning from '../../icons/IconWarning.svelte'
   import documentsRes from '../../../plugin'

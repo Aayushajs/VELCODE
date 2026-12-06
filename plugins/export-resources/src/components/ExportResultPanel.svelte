@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { type Class, type Doc, type Ref } from '@hcengineering/core'
-  import exportPlugin, { type ExportResultRecord } from '@hcengineering/export'
-  import notification from '@hcengineering/notification'
-  import { Panel } from '@hcengineering/panel'
-  import { getResource } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Button, IconMoreH, Label } from '@hcengineering/ui'
-  import { DocNavLink, ObjectPresenter, showMenu } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view'
+  import core, { type Class, type Doc, type Ref } from '@velcode/core'
+  import exportPlugin, { type ExportResultRecord } from '@velcode/export'
+  import notification from '@velcode/notification'
+  import { Panel } from '@velcode/panel'
+  import { getResource } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { Button, IconMoreH, Label } from '@velcode/ui'
+  import { DocNavLink, ObjectPresenter, showMenu } from '@velcode/view-resources'
+  import view from '@velcode/view'
   import { createEventDispatcher, onDestroy } from 'svelte'
 
   export let _id: Ref<ExportResultRecord>

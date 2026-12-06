@@ -2,10 +2,10 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import { type Training, trainingPrefix, TrainingState } from '@hcengineering/training'
-import { type Doc, type Ref } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import { navigate } from '@hcengineering/ui'
+import { type Training, trainingPrefix, TrainingState } from '@velcode/training'
+import { type Doc, type Ref } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import { navigate } from '@velcode/ui'
 import training from '../plugin'
 import { trainingRoute } from '../routing/routes/trainingRoute'
 import { canCreateTraining } from './canCreateTraining'

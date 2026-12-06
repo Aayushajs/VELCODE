@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import presentation, { Card } from '@hcengineering/presentation'
-  import { ProcessFunction } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
-  import { NumberEditor } from '@hcengineering/view-resources'
+  import presentation, { Card } from '@velcode/presentation'
+  import { ProcessFunction } from '@velcode/process'
+  import { Label } from '@velcode/ui'
+  import { NumberEditor } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import process from '../../plugin'
 

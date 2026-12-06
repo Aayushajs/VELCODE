@@ -25,9 +25,9 @@ import {
   sfAnchor,
   sfReverseAnchor,
   MAX_WORKING_SPAN_DAYS
-} from '@hcengineering/gantt'
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+} from '@velcode/gantt'
+import type { Issue, IssueRelation } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 import type { DragState, DragTarget, PrimaryEdit } from '../types'
 
 const DAY_MS = 86_400_000

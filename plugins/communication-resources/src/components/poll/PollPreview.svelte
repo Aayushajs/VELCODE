@@ -12,10 +12,10 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Applet } from '@hcengineering/communication'
+  import { Applet } from '@velcode/communication'
   import { createEventDispatcher } from 'svelte'
-  import { Label } from '@hcengineering/ui'
-  import presentation from '@hcengineering/presentation'
+  import { Label } from '@velcode/ui'
+  import presentation from '@velcode/presentation'
 
   import { PollConfig } from '../../poll'
 

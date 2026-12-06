@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { chunterId, DirectMessage } from '@hcengineering/chunter'
-  import { getClient } from '@hcengineering/presentation'
-  import { NavLink } from '@hcengineering/view-resources'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { tooltip } from '@hcengineering/ui'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { chunterId, DirectMessage } from '@velcode/chunter'
+  import { getClient } from '@velcode/presentation'
+  import { NavLink } from '@velcode/view-resources'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { tooltip } from '@velcode/ui'
+  import { getEmbeddedLabel } from '@velcode/platform'
 
   import { getDmName } from '../utils'
   import DirectIcon from './DirectIcon.svelte'

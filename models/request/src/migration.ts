@@ -12,13 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { requestId } from '@hcengineering/request'
-import {
-  tryMigrate,
-  type MigrateOperation,
-  type MigrationClient,
-  type MigrationUpgradeClient
-} from '@hcengineering/model'
+import { requestId } from '@velcode/request'
+import { tryMigrate, type MigrateOperation, type MigrationClient, type MigrationUpgradeClient } from '@velcode/model'
 
 export const requestOperation: MigrateOperation = {
   async migrate (client: MigrationClient, mode): Promise<void> {

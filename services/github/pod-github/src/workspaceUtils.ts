@@ -19,7 +19,7 @@ import {
   type MeasureContext,
   type WorkspaceInfoWithStatus,
   type WorkspaceUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 
 /** Whether this pod should run a GithubWorker for the workspace. */
 export enum GithubWorkerWorkspaceState {

@@ -11,7 +11,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type MeasureContext, type WorkspaceUuid } from '@hcengineering/core'
+import { type MeasureContext, type WorkspaceUuid } from '@velcode/core'
 import {
   AddCollaboratorsEvent,
   AttachmentPatchEvent,
@@ -41,7 +41,7 @@ import {
   UpdateNotificationContextEvent,
   UpdateNotificationEvent,
   UpdatePatchEvent
-} from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-sdk-types'
 import {
   type AccountUuid,
   CardID,
@@ -53,7 +53,7 @@ import {
   MessageType,
   NotificationContext,
   type SocialID
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 
 import { BroadcastMiddleware } from '../../middleware/broadcast'
 import { type CommunicationCallbacks, type Enriched, Middleware, type MiddlewareContext } from '../../types'
@@ -140,7 +140,7 @@ describe('BroadcastMiddleware', () => {
       workspace,
       metadata: {
         accountsUrl: 'http://accounts',
-        hulylakeUrl: 'http://hulylake',
+        velcodelakeUrl: 'http://velcodelake',
         secret: 'secret',
         messagesPerBlob: 100
       },

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { type Markup, MeasureContext } from '@hcengineering/core'
+import { Analytics } from '@velcode/analytics'
+import { type Markup, MeasureContext } from '@velcode/core'
 import {
   Document,
   Extension,

@@ -13,18 +13,18 @@
 // limitations under the License.
 //
 
-import type { Attachment } from '@hcengineering/attachment'
-import attachments from '@hcengineering/model-attachment'
-import questions, { TypePercentage } from '@hcengineering/model-questions'
-import type { Answer, Percentage, Question } from '@hcengineering/questions'
+import type { Attachment } from '@velcode/attachment'
+import attachments from '@velcode/model-attachment'
+import questions, { TypePercentage } from '@velcode/model-questions'
+import type { Answer, Percentage, Question } from '@velcode/questions'
 import {
   type Training,
   type TrainingAttempt,
   TrainingAttemptState,
   type TrainingRequest,
   TrainingState
-} from '@hcengineering/training'
-import contact, { type Employee } from '@hcengineering/contact'
+} from '@velcode/training'
+import contact, { type Employee } from '@velcode/contact'
 import core, {
   type Class,
   type CollectionSize,
@@ -38,7 +38,7 @@ import core, {
   RolesAssignment,
   Role,
   type AccountUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   ArrOf,
   Collection,
@@ -53,10 +53,10 @@ import {
   TypeString,
   TypeTimestamp,
   UX
-} from '@hcengineering/model'
-import { TAttachedDoc, TDoc, TType, TTypedSpace } from '@hcengineering/model-core'
+} from '@velcode/model'
+import { TAttachedDoc, TDoc, TType, TTypedSpace } from '@velcode/model-core'
 import training from './plugin'
-import { getEmbeddedLabel } from '@hcengineering/platform'
+import { getEmbeddedLabel } from '@velcode/platform'
 
 export const DOMAIN_TRAINING = 'training' as Domain
 

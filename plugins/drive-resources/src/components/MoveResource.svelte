@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import type { Drive, Folder, Resource } from '@hcengineering/drive'
-  import presentation, { Card, SpaceSelector } from '@hcengineering/presentation'
-  import view from '@hcengineering/view'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  import { Ref } from '@velcode/core'
+  import type { Drive, Folder, Resource } from '@velcode/drive'
+  import presentation, { Card, SpaceSelector } from '@velcode/presentation'
+  import view from '@velcode/view'
+  import { ObjectBox } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   import drive from '../plugin'

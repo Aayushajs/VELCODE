@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { getClient } from '@hcengineering/account-client'
-import { MeasureContext, Tx, metricsAggregate } from '@hcengineering/core'
-import { PlatformQueue, QueueTopic, getCPUInfo, getMemoryInfo } from '@hcengineering/server-core'
-import { decodeToken, TokenError } from '@hcengineering/server-token'
+import { Analytics } from '@velcode/analytics'
+import { getClient } from '@velcode/account-client'
+import { MeasureContext, Tx, metricsAggregate } from '@velcode/core'
+import { PlatformQueue, QueueTopic, getCPUInfo, getMemoryInfo } from '@velcode/server-core'
+import { decodeToken, TokenError } from '@velcode/server-token'
 
 import cors from 'cors'
 import express, { type Express, type NextFunction, type Response } from 'express'
@@ -356,8 +356,8 @@ export async function createServer (
 
   app.get('/', (_req, res) => {
     res.send(`
-      Huly® Datalake™ <a href="https://huly.io">https://huly.io</a>
-      © 2025 <a href="https://hulylabs.com">Huly Labs</a>
+      Velcode® Datalake™ <a href="https://velcode.example">https://velcode.example</a>
+      © 2025 Velcode
     `)
   })
 

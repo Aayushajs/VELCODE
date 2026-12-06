@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { TzDate } from '@hcengineering/hr'
-  import { DateRangePresenter } from '@hcengineering/ui'
+  import { TzDate } from '@velcode/hr'
+  import { DateRangePresenter } from '@velcode/ui'
 
   export let value: TzDate | null | undefined
   export let noShift: boolean = false

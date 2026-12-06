@@ -4,10 +4,10 @@
 -->
 <script lang="ts">
   import { writable, type Writable } from 'svelte/store'
-  import { translate } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/ui'
+  import { translate } from '@velcode/platform'
+  import { themeStore } from '@velcode/ui'
   import type { DragState } from './lib/types'
-  import type { TimeScale } from '@hcengineering/gantt'
+  import type { TimeScale } from '@velcode/gantt'
   import tracker from '../../plugin'
 
   const idleDrag: DragState = { kind: 'idle' }

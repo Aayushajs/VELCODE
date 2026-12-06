@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Doc, DocumentQuery } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { pluginConfigurationStore } from '@hcengineering/presentation'
-  import tracker, { Issue, trackerId } from '@hcengineering/tracker'
-  import { Icon, Label } from '@hcengineering/ui'
+  import { Doc, DocumentQuery } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { pluginConfigurationStore } from '@velcode/presentation'
+  import tracker, { Issue, trackerId } from '@velcode/tracker'
+  import { Icon, Label } from '@velcode/ui'
   import QueryIssuesList from '../edit/QueryIssuesList.svelte'
 
   export let object: Doc

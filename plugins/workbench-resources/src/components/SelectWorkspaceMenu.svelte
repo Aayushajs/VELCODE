@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { isArchivingMode, systemAccountUuid, WorkspaceInfoWithStatus } from '@hcengineering/core'
-  import login from '@hcengineering/login'
-  import { getMetadata, getResource } from '@hcengineering/platform'
-  import presentation, { createQuery, decodeTokenPayload, hasResource, isAdminUser } from '@hcengineering/presentation'
+  import contact from '@velcode/contact'
+  import { isArchivingMode, systemAccountUuid, WorkspaceInfoWithStatus } from '@velcode/core'
+  import login from '@velcode/login'
+  import { getMetadata, getResource } from '@velcode/platform'
+  import presentation, { createQuery, decodeTokenPayload, hasResource, isAdminUser } from '@velcode/presentation'
   import {
     closePopup,
     Component,
@@ -35,13 +35,13 @@
     resolvedLocationStore,
     SearchEdit,
     ticker
-  } from '@hcengineering/ui'
-  import { workbenchId } from '@hcengineering/workbench'
+  } from '@velcode/ui'
+  import { workbenchId } from '@velcode/workbench'
   import { onDestroy, onMount } from 'svelte'
 
-  import { Analytics } from '@hcengineering/analytics'
-  import type { PersonRating } from '@hcengineering/rating'
-  import ratingPlugin from '@hcengineering/rating'
+  import { Analytics } from '@velcode/analytics'
+  import type { PersonRating } from '@velcode/rating'
+  import ratingPlugin from '@velcode/rating'
   import { workspacesStore } from '../utils'
   // import Drag from './icons/Drag.svelte'
 

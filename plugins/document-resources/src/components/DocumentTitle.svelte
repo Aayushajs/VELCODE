@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { IntlString, translateCB } from '@hcengineering/platform'
-  import { registerFocus, themeStore } from '@hcengineering/ui'
+  import { IntlString, translateCB } from '@velcode/platform'
+  import { registerFocus, themeStore } from '@velcode/ui'
   import { onMount } from 'svelte'
-  import { AccountRole, getCurrentAccount } from '@hcengineering/core'
+  import { AccountRole, getCurrentAccount } from '@velcode/core'
 
   export let value: string | undefined = undefined
   export let placeholder: IntlString | undefined

@@ -3,16 +3,16 @@
 //
 -->
 <script lang="ts">
-  import { DocumentQuery, Ref } from '@hcengineering/core'
+  import { DocumentQuery, Ref } from '@velcode/core'
   import { createEventDispatcher } from 'svelte'
 
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import tracker, { Issue, Project } from '@hcengineering/tracker'
-  import { IModeSelector, resolvedLocationStore } from '@hcengineering/ui'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import tracker, { Issue, Project } from '@velcode/tracker'
+  import { IModeSelector, resolvedLocationStore } from '@velcode/ui'
 
-  import task from '@hcengineering/task'
-  import { GithubProject, GithubPullRequest } from '@hcengineering/github'
+  import task from '@velcode/task'
+  import { GithubProject, GithubPullRequest } from '@velcode/github'
   import PullRequestsView from './PullRequestsView.svelte'
 
   export let currentSpace: Ref<GithubProject> | undefined = undefined

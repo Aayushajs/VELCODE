@@ -21,7 +21,7 @@
  * stub.
  */
 
-import type { Issue } from '@hcengineering/tracker'
+import type { Issue } from '@velcode/tracker'
 
 /** Union of all supported group-by keys. `none` disables grouping. */
 export type GroupByKey = 'none' | 'status' | 'priority' | 'assignee' | 'component' | 'milestone' | 'label'

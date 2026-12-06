@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { desktopDownloadsId } from '@hcengineering/desktop-downloads'
-import desktopDownloads from '@hcengineering/desktop-downloads-resources/src/plugin'
+import { mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { desktopDownloadsId } from '@velcode/desktop-downloads'
+import desktopDownloads from '@velcode/desktop-downloads-resources/src/plugin'
 
 export default mergeIds(desktopDownloadsId, desktopDownloads, {
   component: {

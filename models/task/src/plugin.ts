@@ -14,14 +14,14 @@
 // limitations under the License.
 //
 
-import {} from '@hcengineering/notification'
-import type { Doc, Ref, Space } from '@hcengineering/core'
-import { mergeIds, type IntlString } from '@hcengineering/platform'
-import { type TagCategory } from '@hcengineering/tags'
-import { taskId } from '@hcengineering/task'
-import task from '@hcengineering/task-resources/src/plugin'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import type { Action, ActionCategory, ViewAction, Viewlet } from '@hcengineering/view'
+import {} from '@velcode/notification'
+import type { Doc, Ref, Space } from '@velcode/core'
+import { mergeIds, type IntlString } from '@velcode/platform'
+import { type TagCategory } from '@velcode/tags'
+import { taskId } from '@velcode/task'
+import task from '@velcode/task-resources/src/plugin'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import type { Action, ActionCategory, ViewAction, Viewlet } from '@velcode/view'
 
 export default mergeIds(taskId, task, {
   action: {

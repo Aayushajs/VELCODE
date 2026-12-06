@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachmentStyledBox } from '@hcengineering/attachment-resources'
-  import chunter from '@hcengineering/chunter'
-  import type { Contact, Employee, Person } from '@hcengineering/contact'
-  import contact from '@hcengineering/contact'
-  import { EmployeeBox, ExpandRightDouble, UserBox } from '@hcengineering/contact-resources'
+  import { AttachmentStyledBox } from '@velcode/attachment-resources'
+  import chunter from '@velcode/chunter'
+  import type { Contact, Employee, Person } from '@velcode/contact'
+  import contact from '@velcode/contact'
+  import { EmployeeBox, ExpandRightDouble, UserBox } from '@velcode/contact-resources'
   import core, {
     AccountRole,
     Class,
@@ -33,19 +33,19 @@
     generateId,
     getCurrentAccount,
     hasAccountRole
-  } from '@hcengineering/core'
-  import { OK, Resource, Severity, Status, getResource } from '@hcengineering/platform'
+  } from '@velcode/core'
+  import { OK, Resource, Severity, Status, getResource } from '@velcode/platform'
   import presentation, {
     Card,
     InlineAttributeBar,
     SpaceSelect,
     createQuery,
     getClient
-  } from '@hcengineering/presentation'
-  import { recruitId, type Applicant, type Candidate, type Vacancy, RecruitEvents } from '@hcengineering/recruit'
-  import { TaskType, getStates } from '@hcengineering/task'
-  import { TaskKindSelector, selectedTypeStore, typeStore } from '@hcengineering/task-resources'
-  import { EmptyMarkup, isEmptyMarkup } from '@hcengineering/text'
+  } from '@velcode/presentation'
+  import { recruitId, type Applicant, type Candidate, type Vacancy, RecruitEvents } from '@velcode/recruit'
+  import { TaskType, getStates } from '@velcode/task'
+  import { TaskKindSelector, selectedTypeStore, typeStore } from '@velcode/task-resources'
+  import { EmptyMarkup, isEmptyMarkup } from '@velcode/text'
   import ui, {
     Button,
     ColorPopup,
@@ -58,15 +58,15 @@
     getPlatformColorDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { statusStore } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { statusStore } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import recruit from '../plugin'
   import CandidateCard from './CandidateCard.svelte'
   import VacancyCard from './VacancyCard.svelte'
   import VacancyOrgPresenter from './VacancyOrgPresenter.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
   import { getCandidateIdentifier, getSequenceId } from '../utils'
 
   export let space: Ref<Vacancy>

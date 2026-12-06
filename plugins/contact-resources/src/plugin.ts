@@ -14,17 +14,17 @@
 // limitations under the License.
 //
 
-import contact, { contactId } from '@hcengineering/contact'
-import { type Client, type Doc } from '@hcengineering/core'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { type LabelAndProps, type Location } from '@hcengineering/ui/src/types'
+import contact, { contactId } from '@velcode/contact'
+import { type Client, type Doc } from '@velcode/core'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { type LabelAndProps, type Location } from '@velcode/ui/src/types'
 import {
   type CreateAggregationManagerFunc,
   type GrouppingManagerResource,
   type FilterFunction,
   type SortFunc,
   type ViewActionAvailabilityFunction
-} from '@hcengineering/view'
+} from '@velcode/view'
 
 export default mergeIds(contactId, contact, {
   string: {

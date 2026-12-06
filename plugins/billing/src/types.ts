@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { Doc, Timestamp } from '@hcengineering/core'
-import { IntlString } from '@hcengineering/platform'
+import { Doc, Timestamp } from '@velcode/core'
+import { IntlString } from '@velcode/platform'
 
 /** @public */
 export interface Tier extends Doc {

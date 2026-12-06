@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getName, Person } from '@hcengineering/contact'
-  import { getPersonByPersonIdCb } from '@hcengineering/contact-resources'
-  import { Doc, TxCUD } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Request } from '@hcengineering/request'
-  import { Label, TimeSince } from '@hcengineering/ui'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
+  import { getName, Person } from '@velcode/contact'
+  import { getPersonByPersonIdCb } from '@velcode/contact-resources'
+  import { Doc, TxCUD } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Request } from '@velcode/request'
+  import { Label, TimeSince } from '@velcode/ui'
+  import { ObjectPresenter } from '@velcode/view-resources'
   import request from '../plugin'
   import RequestActions from './RequestActions.svelte'
   import RequestPresenter from './RequestPresenter.svelte'

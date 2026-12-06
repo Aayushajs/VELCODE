@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { SortingOrder, toIdMap, type IdMap, type Ref, type StatusCategory } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import tracker, { type Issue, type Project } from '@hcengineering/tracker'
+  import core, { SortingOrder, toIdMap, type IdMap, type Ref, type StatusCategory } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import tracker, { type Issue, type Project } from '@velcode/tracker'
   import {
     createFocusManager,
     deviceOptionsStore,
@@ -31,8 +31,8 @@
     showPanel,
     Spinner,
     type SelectPopupValueType
-  } from '@hcengineering/ui'
-  import { statusStore } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { statusStore } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import { subIssueListProvider, type IssueRef } from '../../../utils'
   import RelatedIssuePresenter from './RelatedIssuePresenter.svelte'

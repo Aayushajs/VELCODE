@@ -3,10 +3,10 @@
 -->
 
 <script lang="ts">
-  import type { TrainingAttempt, TrainingRequest } from '@hcengineering/training'
-  import type { WithLookup } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import type { TrainingAttempt, TrainingRequest } from '@velcode/training'
+  import type { WithLookup } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { DocNavLink } from '@velcode/view-resources'
   import { queryLatestOwnAttempt } from '../utils'
 
   export let value: WithLookup<TrainingRequest>

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import core, {
   docKey,
   isFullTextAttribute,
@@ -33,9 +33,9 @@ import core, {
   type SearchOptions,
   type SearchQuery,
   type SearchResult
-} from '@hcengineering/core'
-import type { IndexedDoc, Middleware, MiddlewareCreator, PipelineContext } from '@hcengineering/server-core'
-import { BaseMiddleware } from '@hcengineering/server-core'
+} from '@velcode/core'
+import type { IndexedDoc, Middleware, MiddlewareCreator, PipelineContext } from '@velcode/server-core'
+import { BaseMiddleware } from '@velcode/server-core'
 /**
  * @public
  */

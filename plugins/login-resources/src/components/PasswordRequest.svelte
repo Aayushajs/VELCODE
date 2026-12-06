@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { OK, Severity, Status } from '@hcengineering/platform'
-  import { MessageBox } from '@hcengineering/presentation'
+  import { OK, Severity, Status } from '@velcode/platform'
+  import { MessageBox } from '@velcode/presentation'
 
-  import { showPopup } from '@hcengineering/ui'
+  import { showPopup } from '@velcode/ui'
   import login from '../plugin'
   import { goTo, requestPassword } from '../utils'
   import Form from './Form.svelte'

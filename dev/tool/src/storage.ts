@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type Attachment } from '@hcengineering/attachment'
+import { type Attachment } from '@velcode/attachment'
 import {
   type Blob,
   type MeasureContext,
@@ -22,17 +22,17 @@ import {
   RateLimiter,
   type WorkspaceIds,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { type DatalakeClient } from '@hcengineering/datalake'
-import { type UploadObjectParams } from '@hcengineering/datalake/types/client'
-import { DOMAIN_ATTACHMENT } from '@hcengineering/model-attachment'
-import { type S3Config, type S3Service } from '@hcengineering/s3'
+} from '@velcode/core'
+import { type DatalakeClient } from '@velcode/datalake'
+import { type UploadObjectParams } from '@velcode/datalake/types/client'
+import { DOMAIN_ATTACHMENT } from '@velcode/model-attachment'
+import { type S3Config, type S3Service } from '@velcode/s3'
 import {
   type ListBlobResult,
   type StorageAdapter,
   type StorageAdapterEx,
   type UploadedObjectInfo
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import { type Db } from 'mongodb'
 import { PassThrough, type Readable } from 'stream'
 

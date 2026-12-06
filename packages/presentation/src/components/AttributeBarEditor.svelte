@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { type Class, type Doc, type Ref } from '@hcengineering/core'
-  import type { AnySvelteComponent, ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import { Icon, Label, tooltip } from '@hcengineering/ui'
-  import { isEmptyMarkup } from '@hcengineering/text'
-  import view from '@hcengineering/view'
+  import core, { type Class, type Doc, type Ref } from '@velcode/core'
+  import type { AnySvelteComponent, ButtonKind, ButtonSize } from '@velcode/ui'
+  import { Icon, Label, tooltip } from '@velcode/ui'
+  import { isEmptyMarkup } from '@velcode/text'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { getAttribute, KeyedAttribute, updateAttribute } from '../attributes'
   import { getAttributeEditor, getClient } from '../utils'

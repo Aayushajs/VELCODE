@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🌐 Huly Virtual Network
+# 🌐 Velcode Virtual Network
 
 [![License: EPL 2.0](https://img.shields.io/badge/License-EPL%202.0-blue.svg)](https://opensource.org/licenses/EPL-2.0)
-[![npm version](https://img.shields.io/npm/v/@hcengineering/network-core.svg)](https://www.npmjs.com/package/@hcengineering/network-core)
-[![CI](https://github.com/hcengineering/huly.net/workflows/CI/badge.svg)](https://github.com/hcengineering/huly.net/actions)
+[![npm version](https://img.shields.io/npm/v/@velcode/network-core.svg)](https://www.npmjs.com/package/@velcode/network-core)
+[![CI](https://github.com/Aayushajs/VELCODE/workflows/CI/badge.svg)](https://github.com/Aayushajs/VELCODE/actions)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8+-3178c6.svg)](https://www.typescriptlang.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-22+-339933.svg)](https://nodejs.org/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -13,7 +13,7 @@
 
 Build enterprise-grade distributed systems with automatic service discovery, high availability, and zero-configuration deployment.
 
-[Features](#-why-build-your-product-on-huly-network) • [Quick Start](#-getting-started) • [Documentation](#-documentation) • [Examples](#-examples) • [API Reference](#-api-reference) • [Contributing](#-contributing)
+[Features](#-why-build-your-product-on-velcode-network) • [Quick Start](#-getting-started) • [Documentation](#-documentation) • [Examples](#-examples) • [API Reference](#-api-reference) • [Contributing](#-contributing)
 
 ```mermaid
 flowchart TD
@@ -48,7 +48,7 @@ flowchart TD
 
 ## 📋 Table of Contents
 
-- [Why Huly Network?](#-why-build-your-product-on-huly-network)
+- [Why Velcode Network?](#-why-build-your-product-on-velcode-network)
 - [Overview](#-overview)
 - [Architecture](#-architecture)
 - [Packages](#-packages)
@@ -60,7 +60,7 @@ flowchart TD
 - [Contributing](#-contributing)
 - [License](#-license)
 
-## 🌟 Why Build Your Product on Huly Network?
+## 🌟 Why Build Your Product on Velcode Network?
 
 ### Core Benefits
 
@@ -127,7 +127,7 @@ flowchart TD
 
 ## 🚀 Overview
 
-The Huly Virtual Network is a sophisticated distributed system designed to handle enterprise-scale workloads with the following key capabilities:
+The Velcode Virtual Network is a sophisticated distributed system designed to handle enterprise-scale workloads with the following key capabilities:
 
 - **Distributed Load Balancing**: Intelligent routing and round-robin distribution across multiple physical nodes
 - **Multi-Tenant Architecture**: Secure isolation of containers for user sessions, query engines, and transaction processors
@@ -141,14 +141,14 @@ This monorepo contains four main packages and deployment pods:
 
 ### Packages
 
-- **`@hcengineering/network-core`**: Core network implementation, agent management, and container orchestration
-- **`@hcengineering/network-backrpc`**: ZeroMQ-based RPC communication layer with bidirectional messaging
-- **`@hcengineering/network-client`**: Client libraries for connecting to the network and managing containers
-- **`@hcengineering/network-server`**: Network server implementation with multi-client support
+- **`@velcode/network-core`**: Core network implementation, agent management, and container orchestration
+- **`@velcode/network-backrpc`**: ZeroMQ-based RPC communication layer with bidirectional messaging
+- **`@velcode/network-client`**: Client libraries for connecting to the network and managing containers
+- **`@velcode/network-server`**: Network server implementation with multi-client support
 
 ### Deployment Pods
 
-- **`@hcengineering/network-pod`**: Dockerized network server for production deployment
+- **`@velcode/network-pod`**: Dockerized network server for production deployment
 
 ## ⚠️ Important Limitations
 
@@ -173,7 +173,7 @@ Agents and containers will automatically reconnect when the network service rest
 
 ### Core Concepts
 
-The Huly Virtual Network operates on three main concepts:
+The Velcode Virtual Network operates on three main concepts:
 
 1. **Network**: Central coordinator that manages agents and routes container requests
 2. **Agents**: Worker nodes that host and manage containers of specific kinds
@@ -206,7 +206,7 @@ The network maintains references to containers. Referenced containers stay activ
 
 ```mermaid
 flowchart TB
-  subgraph Network["Huly Network"]
+  subgraph Network["Velcode Network"]
     NetworkCore["Network Core"]
     Router["Message Router"]
     Registry["Container Registry"]
@@ -259,8 +259,8 @@ flowchart TB
 
 ```bash
 # Clone the repository
-git clone https://github.com/hcengineering/huly.net.git
-cd huly.net
+git clone https://github.com/Aayushajs/VELCODE.git
+cd velcode.net
 
 # Install dependencies and build
 node common/scripts/install-run-rush.js install
@@ -277,7 +277,7 @@ cd pods/network-pod
 npm run docker:build
 
 # Run the container
-docker run -p 3737:3737 hardcoreeng/network-pod
+docker run -p 3737:3737 velcode/network-pod
 ```
 
 ### Quick Start Example
@@ -285,10 +285,10 @@ docker run -p 3737:3737 hardcoreeng/network-pod
 Here's a complete end-to-end example to get you started:
 
 ```typescript
-import { NetworkImpl, TickManagerImpl } from '@hcengineering/network-core'
-import { NetworkServer } from '@hcengineering/network-server'
-import { createNetworkClient } from '@hcengineering/network-client'
-import type { Container, ContainerUuid, ClientUuid } from '@hcengineering/network-core'
+import { NetworkImpl, TickManagerImpl } from '@velcode/network-core'
+import { NetworkServer } from '@velcode/network-server'
+import { createNetworkClient } from '@velcode/network-client'
+import type { Container, ContainerUuid, ClientUuid } from '@velcode/network-core'
 
 // 1. Create a simple container implementation
 class MyServiceContainer implements Container {
@@ -397,7 +397,7 @@ See the [Examples README](examples/README.md) for detailed explanations and usag
 This example shows a simple container that handles requests and maintains state:
 
 ```typescript
-import type { Container, ContainerUuid, ClientUuid } from '@hcengineering/network-core'
+import type { Container, ContainerUuid, ClientUuid } from '@velcode/network-core'
 
 class DataProcessorContainer implements Container {
   private data: Map<string, any> = new Map()
@@ -461,7 +461,7 @@ await containerRef.close()
 This example demonstrates real-time event broadcasting to multiple connected clients:
 
 ```typescript
-import type { Container, ContainerUuid, ClientUuid } from '@hcengineering/network-core'
+import type { Container, ContainerUuid, ClientUuid } from '@velcode/network-core'
 
 class ChatRoomContainer implements Container {
   private clients = new Map<ClientUuid, (data: any) => Promise<void>>()
@@ -550,9 +550,9 @@ await chatRef.close()
 This example shows how to implement automatic failover for critical services:
 
 ```typescript
-import { TickManagerImpl, AgentImpl } from '@hcengineering/network-core'
-import { createNetworkClient, NetworkAgentServer } from '@hcengineering/network-client'
-import type { Container, ContainerUuid, ClientUuid, ContainerKind } from '@hcengineering/network-core'
+import { TickManagerImpl, AgentImpl } from '@velcode/network-core'
+import { createNetworkClient, NetworkAgentServer } from '@velcode/network-client'
+import type { Container, ContainerUuid, ClientUuid, ContainerKind } from '@velcode/network-core'
 
 class LeaderServiceContainer implements Container {
   private isActive = false
@@ -690,7 +690,7 @@ runHAExample().catch(console.error)
 This example demonstrates managing per-tenant containers with labels:
 
 ```typescript
-import type { Container, ContainerUuid, ClientUuid, GetOptions } from '@hcengineering/network-core'
+import type { Container, ContainerUuid, ClientUuid, GetOptions } from '@velcode/network-core'
 
 class TenantWorkspaceContainer implements Container {
   private users = new Set<string>()
@@ -800,7 +800,7 @@ await tenant2Workspace.close()
 This example shows how to configure timeouts for development vs production:
 
 ```typescript
-import { createNetworkClient } from '@hcengineering/network-client'
+import { createNetworkClient } from '@velcode/network-client'
 
 // Development: Long timeout for debugging (1 hour)
 const devClient = createNetworkClient('localhost:3737', 3600)
@@ -854,8 +854,8 @@ const client = createClientForEnvironment('localhost:3737')
 This example shows using direct connections vs routed connections:
 
 ```typescript
-import type { Container, ContainerUuid, ClientUuid } from '@hcengineering/network-core'
-import { NetworkServer } from '@hcengineering/network-server'
+import type { Container, ContainerUuid, ClientUuid } from '@velcode/network-core'
+import { NetworkServer } from '@velcode/network-server'
 
 class DirectAccessContainer implements Container {
   constructor(readonly uuid: ContainerUuid) {}
@@ -894,7 +894,7 @@ await containerRef.close()
 This example demonstrates monitoring container lifecycle and network events:
 
 ```typescript
-import type { NetworkEvent, NetworkEventKind } from '@hcengineering/network-core'
+import type { NetworkEvent, NetworkEventKind } from '@velcode/network-core'
 
 // Monitor all network events
 const unsubscribe = client.onUpdate(async (event: NetworkEvent) => {
@@ -993,9 +993,9 @@ try {
 This example shows a complete production-ready setup:
 
 ```typescript
-import { NetworkImpl, TickManagerImpl, AgentImpl } from '@hcengineering/network-core'
-import { NetworkServer } from '@hcengineering/network-server'
-import { createNetworkClient, NetworkAgentServer } from '@hcengineering/network-client'
+import { NetworkImpl, TickManagerImpl, AgentImpl } from '@velcode/network-core'
+import { NetworkServer } from '@velcode/network-server'
+import { createNetworkClient, NetworkAgentServer } from '@velcode/network-client'
 
 // Production container with proper lifecycle management
 class ProductionContainer implements Container {
@@ -1153,7 +1153,7 @@ process.on('SIGINT', async () => {
 
 ### NetworkClient Interface
 
-The `NetworkClient` interface is the main entry point for interacting with the Huly Virtual Network:
+The `NetworkClient` interface is the main entry point for interacting with the Velcode Virtual Network:
 
 - `register(agent)`: Register a NetworkAgent to be processed by the network
 - `agents()`: Get all registered agents with their information
@@ -1193,8 +1193,8 @@ serveAgent(
 **Basic Usage Example:**
 
 ```typescript
-import { createNetworkClient, containerOnAgentEndpointRef } from '@hcengineering/network-client'
-import type { Container, ContainerUuid, ClientUuid } from '@hcengineering/network-core'
+import { createNetworkClient, containerOnAgentEndpointRef } from '@velcode/network-client'
+import type { Container, ContainerUuid, ClientUuid } from '@velcode/network-core'
 
 // 1. Create a container implementation
 class MyServiceContainer implements Container {
@@ -1235,8 +1235,8 @@ await containerRef.close()
 **High Availability Example with Stateless Containers:**
 
 ```typescript
-import { createNetworkClient, containerOnAgentEndpointRef } from '@hcengineering/network-client'
-import type { Container, ContainerUuid, ContainerKind } from '@hcengineering/network-core'
+import { createNetworkClient, containerOnAgentEndpointRef } from '@velcode/network-client'
+import type { Container, ContainerUuid, ContainerKind } from '@velcode/network-core'
 
 class LeaderServiceContainer implements Container {
   constructor(readonly uuid: ContainerUuid, readonly instanceName: string) {}
@@ -1444,7 +1444,7 @@ The network includes built-in health monitoring with configurable timeouts:
 - **Container Reference Tracking**: Automatic lifecycle management based on client references
 
 ```typescript
-import { timeouts } from '@hcengineering/network-core'
+import { timeouts } from '@velcode/network-core'
 
 console.log('Alive timeout:', timeouts.aliveTimeout, 'seconds') // 3
 console.log('Ping interval:', timeouts.pingInterval, 'seconds') // 1
@@ -1476,13 +1476,13 @@ node common/scripts/install-run-rush.js build:watch
 
 ## 🤝 Contributing
 
-We love contributions! Huly Virtual Network is open source and we welcome contributions of all kinds:
+We love contributions! Velcode Virtual Network is open source and we welcome contributions of all kinds:
 
-- 🐛 **Bug Reports**: Found a bug? [Open an issue](https://github.com/hcengineering/huly.net/issues/new?template=bug_report.md)
-- ✨ **Feature Requests**: Have an idea? [Request a feature](https://github.com/hcengineering/huly.net/issues/new?template=feature_request.md)
+- 🐛 **Bug Reports**: Found a bug? [Open an issue](https://github.com/Aayushajs/VELCODE/issues/new?template=bug_report.md)
+- ✨ **Feature Requests**: Have an idea? [Request a feature](https://github.com/Aayushajs/VELCODE/issues/new?template=feature_request.md)
 - 📖 **Documentation**: Improve our docs, add examples, or fix typos
 - 💻 **Code**: Submit pull requests with bug fixes or new features
-- ❓ **Questions**: [Ask questions](https://github.com/hcengineering/huly.net/issues/new?template=question.md) to help improve our documentation
+- ❓ **Questions**: [Ask questions](https://github.com/Aayushajs/VELCODE/issues/new?template=question.md) to help improve our documentation
 
 Please read our [Contributing Guide](CONTRIBUTING.md) for details on our development process, coding standards, and how to submit pull requests.
 
@@ -1534,7 +1534,7 @@ Learn more about [EPL-2.0](https://www.eclipse.org/legal/epl-2.0/).
 
 ## 🔒 Security
 
-**Important Security Notice**: Huly Network is currently suited for **private cloud installations** within trusted network environments.
+**Important Security Notice**: Velcode Network is currently suited for **private cloud installations** within trusted network environments.
 
 ### Current Security Model
 
@@ -1550,7 +1550,7 @@ For production deployments, we strongly recommend:
 1. **Network Isolation**: Deploy within a private network or VPC
 2. **Firewall Rules**: Restrict access to network ports (default: 3737) using firewall rules
 3. **VPN/Private Network**: Use VPN or private network infrastructure for remote access
-4. **Network Segmentation**: Isolate the Huly Network from public-facing services
+4. **Network Segmentation**: Isolate the Velcode Network from public-facing services
 
 ### Future Security Enhancements
 
@@ -1561,33 +1561,33 @@ We are considering adding optional security features in future releases:
 - Authorization controls for container access
 - Audit logging for security monitoring
 
-If you have specific security requirements or concerns, please [open an issue](https://github.com/hcengineering/huly.net/issues) to discuss your use case.
+If you have specific security requirements or concerns, please [open an issue](https://github.com/Aayushajs/VELCODE/issues) to discuss your use case.
 
 ## 🙏 Acknowledgments
 
 - Built with [ZeroMQ](https://zeromq.org/) for high-performance messaging
 - Managed with [Rush.js](https://rushjs.io/) for monorepo orchestration
-- Part of the [Huly Platform](https://github.com/hcengineering/platform) ecosystem
+- Part of the [Velcode Platform](https://github.com/Aayushajs/VELCODE) ecosystem
 
 ## 📬 Contact & Support
 
-- **Issues**: [GitHub Issues](https://github.com/hcengineering/huly.net/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/hcengineering/huly.net/discussions)
-- **Website**: [huly.io](https://huly.io)
+- **Issues**: [GitHub Issues](https://github.com/Aayushajs/VELCODE/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Aayushajs/VELCODE/discussions)
+- **Website**: [velcode.example](https://velcode.example)
 
 ## 📊 Project Status
 
-This project is actively maintained and used in production by the Huly Platform. We welcome contributions and feedback!
+This project is actively maintained and used in production by the Velcode Platform. We welcome contributions and feedback!
 
 ## ⭐ Star History
 
 If you find this project useful, please consider giving it a star! It helps others discover the project.
 
-[![Star History Chart](https://api.star-history.com/svg?repos=hcengineering/huly.net&type=Date)](https://star-history.com/#hcengineering/huly.net&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=velcode/velcode.net&type=Date)](https://star-history.com/#velcode/velcode.net&Date)
 
 ## 🔗 Related Projects
 
-- **[Huly Platform](https://github.com/hcengineering/platform)** - The main Huly platform that uses this network
+- **[Velcode Platform](https://github.com/Aayushajs/VELCODE)** - The main Velcode platform that uses this network
 - **[ZeroMQ](https://zeromq.org/)** - High-performance asynchronous messaging library
 - **[Rush.js](https://rushjs.io/)** - Scalable monorepo build orchestrator
 
@@ -1595,8 +1595,8 @@ If you find this project useful, please consider giving it a star! It helps othe
 
 <div align="center">
 
-**Built with ❤️ by the Huly Platform team**
+**Built with ❤️ by the Velcode Platform team**
 
-[⬆ back to top](#-huly-virtual-network)
+[⬆ back to top](#-velcode-virtual-network)
 
 </div>

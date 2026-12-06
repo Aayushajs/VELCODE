@@ -13,22 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import core, { generateId, Ref } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Process, State } from '@hcengineering/process'
-  import { makeRank } from '@hcengineering/rank'
-  import {
-    ButtonIcon,
-    getCurrentLocation,
-    Icon,
-    IconAdd,
-    IconFile,
-    Label,
-    navigate,
-    showPopup
-  } from '@hcengineering/ui'
+  import { MasterTag } from '@velcode/card'
+  import core, { generateId, Ref } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Process, State } from '@velcode/process'
+  import { makeRank } from '@velcode/rank'
+  import { ButtonIcon, getCurrentLocation, Icon, IconAdd, IconFile, Label, navigate, showPopup } from '@velcode/ui'
   import { getRequiredSlots, importProcess } from '../exporter'
   import process from '../plugin'
   import ImportSlotsPopup from './settings/ImportSlotsPopup.svelte'
@@ -117,7 +108,7 @@
   }
 </script>
 
-<div class="hulyTableAttr-header font-medium-12">
+<div class="velcodeTableAttr-header font-medium-12">
   <Icon icon={process.icon.Process} size="small" />
   <span><Label label={process.string.Processes} /></span>
   <div class="flex-row-center flex-gap-1">
@@ -132,15 +123,15 @@
   </div>
 </div>
 {#if processes.length}
-  <div class="hulyTableAttr-content task">
+  <div class="velcodeTableAttr-content task">
     {#each processes as val}
       <button
-        class="hulyTableAttr-content__row justify-start"
+        class="velcodeTableAttr-content__row justify-start"
         on:click|stopPropagation={() => {
           handleSelect(val._id)
         }}
       >
-        <div class="hulyTableAttr-content__row-label px-2 font-medium-14 cursor-pointer">
+        <div class="velcodeTableAttr-content__row-label px-2 font-medium-14 cursor-pointer">
           {val.name}
         </div>
       </button>

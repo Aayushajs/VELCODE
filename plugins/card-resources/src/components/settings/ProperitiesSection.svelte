@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import { ClassPermission, Ref } from '@hcengineering/core'
-  import { getClient, MessageBox } from '@hcengineering/presentation'
-  import { ClassAttributes } from '@hcengineering/setting-resources'
-  import setting from '@hcengineering/setting-resources/src/plugin'
-  import { ButtonIcon, showPopup } from '@hcengineering/ui'
+  import { MasterTag } from '@velcode/card'
+  import { ClassPermission, Ref } from '@velcode/core'
+  import { getClient, MessageBox } from '@velcode/presentation'
+  import { ClassAttributes } from '@velcode/setting-resources'
+  import setting from '@velcode/setting-resources/src/plugin'
+  import { ButtonIcon, showPopup } from '@velcode/ui'
   import card from '../../plugin'
   import { createTypePermissions } from '../../utils'
 

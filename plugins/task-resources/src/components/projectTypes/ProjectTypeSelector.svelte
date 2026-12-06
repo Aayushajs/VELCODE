@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import type { ProjectType, ProjectTypeDescriptor } from '@hcengineering/task'
-  import task from '@hcengineering/task'
-  import type { DropdownTextItem } from '@hcengineering/ui'
-  import { ButtonKind, ButtonSize, DropdownLabels } from '@hcengineering/ui'
+  import type { Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import type { ProjectType, ProjectTypeDescriptor } from '@velcode/task'
+  import task from '@velcode/task'
+  import type { DropdownTextItem } from '@velcode/ui'
+  import { ButtonKind, ButtonSize, DropdownLabels } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
 

@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
 import aiBot from './plugin'
 
-export { aiBotId } from '@hcengineering/ai-bot'
+export { aiBotId } from '@velcode/ai-bot'
 export { aiBotOperation } from './migration'
 export default aiBot
 

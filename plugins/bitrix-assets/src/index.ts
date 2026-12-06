@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import bitrix from '@hcengineering/bitrix'
-import { loadMetadata } from '@hcengineering/platform'
+import bitrix from '@velcode/bitrix'
+import { loadMetadata } from '@velcode/platform'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(bitrix.icon, {

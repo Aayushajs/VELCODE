@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Review } from '@hcengineering/recruit'
-  import recruit from '@hcengineering/recruit'
-  import { Table } from '@hcengineering/view-resources'
+  import type { Review } from '@velcode/recruit'
+  import recruit from '@velcode/recruit'
+  import { Table } from '@velcode/view-resources'
 
   export let value: Review
 </script>

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Tier } from '@hcengineering/billing'
-  import { SortingOrder, type UsageStatus, getCurrentAccount } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import { getClient, getCurrentWorkspaceUuid, MessageBox } from '@hcengineering/presentation'
+  import { Tier } from '@velcode/billing'
+  import { SortingOrder, type UsageStatus, getCurrentAccount } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import { getClient, getCurrentWorkspaceUuid, MessageBox } from '@velcode/presentation'
   import {
     Button,
     Label,
@@ -27,7 +27,7 @@
     humanReadableFileSize,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import filesize from 'filesize'
   import { onMount } from 'svelte'
 
@@ -255,7 +255,7 @@
 </script>
 
 <Scroller align={'center'} padding={'var(--spacing-3)'} bottomPadding={'var(--spacing-3)'}>
-  <div class="hulyComponent-content gapV-4 storage-usage">
+  <div class="velcodeComponent-content gapV-4 storage-usage">
     {#if !canManage}
       <div class="access-denied text-md">
         <Label label={plugin.string.StorageAccessDenied} />

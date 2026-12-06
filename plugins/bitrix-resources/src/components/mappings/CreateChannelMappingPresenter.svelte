@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { BitrixEntityMapping, BitrixFieldMapping, CreateChannelOperation } from '@hcengineering/bitrix'
+  import { BitrixEntityMapping, BitrixFieldMapping, CreateChannelOperation } from '@velcode/bitrix'
 
-  import contact from '@hcengineering/contact'
-  import { Component } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import contact from '@velcode/contact'
+  import { Component } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let mapping: BitrixEntityMapping
   export let value: BitrixFieldMapping

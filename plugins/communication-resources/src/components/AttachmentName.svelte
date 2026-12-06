@@ -12,12 +12,12 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Attachment } from '@hcengineering/communication-types'
-  import { Label } from '@hcengineering/ui'
-  import { isAppletAttachment, isBlobAttachment } from '@hcengineering/communication-shared'
-  import { getResource } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import communication from '@hcengineering/communication'
+  import { Attachment } from '@velcode/communication-types'
+  import { Label } from '@velcode/ui'
+  import { isAppletAttachment, isBlobAttachment } from '@velcode/communication-shared'
+  import { getResource } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import communication from '@velcode/communication'
 
   export let attachment: Attachment
   export let lower: boolean = false

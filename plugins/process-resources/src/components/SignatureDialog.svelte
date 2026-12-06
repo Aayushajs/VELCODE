@@ -15,22 +15,13 @@
 //
 -->
 <script lang="ts">
-  import { getClient as getAccountClient } from '@hcengineering/account-client'
-  import contact, { SocialIdentityRef } from '@hcengineering/contact'
-  import { getCurrentAccount, SocialIdType } from '@hcengineering/core'
-  import login from '@hcengineering/login'
-  import {
-    ERROR,
-    getMetadata,
-    IntlString,
-    OK,
-    PlatformError,
-    Severity,
-    Status,
-    translate
-  } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { EditBox, ModernDialog, StylishEdit, Status as StatusControl } from '@hcengineering/ui'
+  import { getClient as getAccountClient } from '@velcode/account-client'
+  import contact, { SocialIdentityRef } from '@velcode/contact'
+  import { getCurrentAccount, SocialIdType } from '@velcode/core'
+  import login from '@velcode/login'
+  import { ERROR, getMetadata, IntlString, OK, PlatformError, Severity, Status, translate } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { EditBox, ModernDialog, StylishEdit, Status as StatusControl } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import plugin from '../plugin'

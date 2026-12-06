@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { DeleteConfirmationPopup } from '@hcengineering/contact-resources'
-  import { Status } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import task, { TaskType } from '@hcengineering/task'
-  import { ButtonMenu } from '@hcengineering/ui'
+  import { DeleteConfirmationPopup } from '@velcode/contact-resources'
+  import { Status } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import task, { TaskType } from '@velcode/task'
+  import { ButtonMenu } from '@velcode/ui'
 
   export let object: Status
   export let taskType: TaskType

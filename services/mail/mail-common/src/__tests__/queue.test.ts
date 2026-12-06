@@ -1,12 +1,12 @@
 import { Kafka, Producer } from 'kafkajs'
-import { parseQueueConfig } from '@hcengineering/kafka'
-import { MeasureContext } from '@hcengineering/core'
+import { parseQueueConfig } from '@velcode/kafka'
+import { MeasureContext } from '@velcode/core'
 import { initQueue, closeQueue, getProducer, KafkaQueueRegistry } from '../queue'
 import { BaseConfig } from '../types'
 
 // Mock dependencies
 jest.mock('kafkajs')
-jest.mock('@hcengineering/kafka')
+jest.mock('@velcode/kafka')
 
 /* eslint-disable @typescript-eslint/unbound-method */
 describe('Kafka Queue Management', () => {

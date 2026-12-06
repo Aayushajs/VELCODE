@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { Client, Doc, Ref } from '@hcengineering/core'
-import exportPlugin, { type ExportResultRecord } from '@hcengineering/export'
-import { type Resources, translate } from '@hcengineering/platform'
-import { themeStore } from '@hcengineering/ui'
+import type { Client, Doc, Ref } from '@velcode/core'
+import exportPlugin, { type ExportResultRecord } from '@velcode/export'
+import { type Resources, translate } from '@velcode/platform'
+import { themeStore } from '@velcode/ui'
 import { get } from 'svelte/store'
 import ExportButton from './components/ExportButton.svelte'
 import ExportSettings from './components/ExportSettings.svelte'

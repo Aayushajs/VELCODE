@@ -2,14 +2,10 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import {
-  type QuestionInitFunction,
-  type QuestionInitFunctionResult,
-  type OrderingQuestion
-} from '@hcengineering/questions'
-import { type Hierarchy } from '@hcengineering/core'
-import { translate } from '@hcengineering/platform'
-import type { ThemeOptions } from '@hcengineering/theme'
+import { type QuestionInitFunction, type QuestionInitFunctionResult, type OrderingQuestion } from '@velcode/questions'
+import { type Hierarchy } from '@velcode/core'
+import { translate } from '@velcode/platform'
+import type { ThemeOptions } from '@velcode/theme'
 import questions from '../plugin'
 
 export const OrderingQuestionInit: QuestionInitFunction<OrderingQuestion> = async (

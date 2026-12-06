@@ -20,9 +20,9 @@ import {
   type TxOperations,
   generateId,
   makeCollabId
-} from '@hcengineering/core'
-import document, { type Document, type Teamspace, getFirstRank } from '@hcengineering/document'
-import { makeRank } from '@hcengineering/rank'
+} from '@velcode/core'
+import document, { type Document, type Teamspace, getFirstRank } from '@velcode/document'
+import { makeRank } from '@velcode/rank'
 import {
   jsonToMarkup,
   MarkupMarkType,
@@ -30,12 +30,12 @@ import {
   MarkupNodeType,
   traverseNode,
   traverseNodeMarks
-} from '@hcengineering/text'
-import { markdownToMarkup } from '@hcengineering/text-markdown'
+} from '@velcode/text'
+import { markdownToMarkup } from '@velcode/text-markdown'
 
-import { type Attachment } from '@hcengineering/attachment'
-import attachment from '@hcengineering/model-attachment'
-import core from '@hcengineering/model-core'
+import { type Attachment } from '@velcode/attachment'
+import attachment from '@velcode/model-attachment'
+import core from '@velcode/model-core'
 import { type Dirent } from 'fs'
 import { readdir, readFile, stat } from 'fs/promises'
 import { contentType } from 'mime-types'
@@ -497,7 +497,7 @@ function preProcessMarkdown (
             case NOTION_MD_LINK_TYPES.INTERNAL_LINK: {
               const notionId = getFileId('', href)
               const targetMeta = documentMetaMap.get(notionId)
-              console.log('Target HULY page ID:', targetMeta?.id)
+              console.log('Target VELCODE page ID:', targetMeta?.id)
               if (targetMeta !== undefined) {
                 alterInternalLinkNode(node, targetMeta)
               } else {

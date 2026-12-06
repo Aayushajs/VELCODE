@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { MeasureMetricsContext, type WorkspaceDataId, type WorkspaceUuid, generateId } from '@hcengineering/core'
-import { objectsToArray, type StorageConfiguration } from '@hcengineering/server-core'
+import { MeasureMetricsContext, type WorkspaceDataId, type WorkspaceUuid, generateId } from '@velcode/core'
+import { objectsToArray, type StorageConfiguration } from '@velcode/server-core'
 import { MinioService, processConfigFromEnv, type MinioConfig } from '..'
 
 describe('minio operations', () => {

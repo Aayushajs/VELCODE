@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { AttachedDoc, Class, DocumentQuery, getCurrentAccount, Ref } from '@hcengineering/core'
-  import { Lead } from '@hcengineering/lead'
-  import { IntlString, Asset } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import task from '@hcengineering/task'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { AttachedDoc, Class, DocumentQuery, getCurrentAccount, Ref } from '@velcode/core'
+  import { Lead } from '@velcode/lead'
+  import { IntlString, Asset } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import task from '@velcode/task'
   import {
     IModeSelector,
     Breadcrumb,
@@ -27,15 +27,15 @@
     resolvedLocationStore,
     SearchInput,
     Header
-  } from '@hcengineering/ui'
-  import { Viewlet, ViewletPreference, ViewOptions } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { Viewlet, ViewletPreference, ViewOptions } from '@velcode/view'
   import {
     FilterBar,
     FilterButton,
     TableBrowser,
     ViewletSelector,
     ViewletSettingButton
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import lead from '../plugin'
 

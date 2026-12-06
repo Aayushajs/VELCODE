@@ -14,14 +14,14 @@
 -->
 
 <script lang="ts">
-  import { createQuery, getClient, getCommunicationClient } from '@hcengineering/presentation'
-  import cardPlugin, { Card } from '@hcengineering/card'
-  import { getCurrentAccount, Ref } from '@hcengineering/core'
-  import { AttachmentPreview, LinkPreview } from '@hcengineering/attachment-resources'
-  import { AttachmentID, Emoji, Message, MessageType } from '@hcengineering/communication-types'
-  import { getResource } from '@hcengineering/platform'
-  import { isAppletAttachment, isBlobAttachment, isLinkPreviewAttachment } from '@hcengineering/communication-shared'
-  import { Component } from '@hcengineering/ui'
+  import { createQuery, getClient, getCommunicationClient } from '@velcode/presentation'
+  import cardPlugin, { Card } from '@velcode/card'
+  import { getCurrentAccount, Ref } from '@velcode/core'
+  import { AttachmentPreview, LinkPreview } from '@velcode/attachment-resources'
+  import { AttachmentID, Emoji, Message, MessageType } from '@velcode/communication-types'
+  import { getResource } from '@velcode/platform'
+  import { isAppletAttachment, isBlobAttachment, isLinkPreviewAttachment } from '@velcode/communication-shared'
+  import { Component } from '@velcode/ui'
 
   import ReactionsList from '../ReactionsList.svelte'
   import MessageThread from '../thread/Thread.svelte'

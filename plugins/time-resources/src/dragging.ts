@@ -1,5 +1,5 @@
-import type { IntlString } from '@hcengineering/platform'
-import type { ToDo } from '@hcengineering/time'
+import type { IntlString } from '@velcode/platform'
+import type { ToDo } from '@velcode/time'
 import { writable } from 'svelte/store'
 
 interface ToDoDragging {

@@ -14,9 +14,9 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { File } from '@hcengineering/drive'
-  import { Icon } from '@hcengineering/ui'
+  import { WithLookup } from '@velcode/core'
+  import { File } from '@velcode/drive'
+  import { Icon } from '@velcode/ui'
 
   import { getFileTypeIcon } from '../utils'
 

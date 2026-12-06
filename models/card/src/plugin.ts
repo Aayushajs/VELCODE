@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import type { ViewletViewAction, Action, ActionCategory, ViewAction } from '@hcengineering/view'
-import { type Card, cardId } from '@hcengineering/card'
-import card from '@hcengineering/card-resources/src/plugin'
-import type { Client, Doc, DocumentQuery, Ref } from '@hcengineering/core'
-import {} from '@hcengineering/core'
-import { mergeIds, type Resource } from '@hcengineering/platform'
-import { type TagCategory } from '@hcengineering/tags'
-import { type Location, type ResolvedLocation } from '@hcengineering/ui/src/types'
-import { type LocationData } from '@hcengineering/workbench'
-import { type NotificationGroup, type NotificationType } from '@hcengineering/notification'
+import type { ViewletViewAction, Action, ActionCategory, ViewAction } from '@velcode/view'
+import { type Card, cardId } from '@velcode/card'
+import card from '@velcode/card-resources/src/plugin'
+import type { Client, Doc, DocumentQuery, Ref } from '@velcode/core'
+import {} from '@velcode/core'
+import { mergeIds, type Resource } from '@velcode/platform'
+import { type TagCategory } from '@velcode/tags'
+import { type Location, type ResolvedLocation } from '@velcode/ui/src/types'
+import { type LocationData } from '@velcode/workbench'
+import { type NotificationGroup, type NotificationType } from '@velcode/notification'
 
 export default mergeIds(cardId, card, {
   app: {

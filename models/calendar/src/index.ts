@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
+import activity from '@velcode/activity'
 import {
   type AccessLevel,
   calendarId,
@@ -28,8 +28,8 @@ import {
   type Schedule,
   type ScheduleAvailability,
   type Visibility
-} from '@hcengineering/calendar'
-import { type Contact, type Employee } from '@hcengineering/contact'
+} from '@velcode/calendar'
+import { type Contact, type Employee } from '@velcode/contact'
 import {
   DateRangeMode,
   IndexKind,
@@ -41,7 +41,7 @@ import {
   type PersonId,
   type ClassCollaborators,
   AccountRole
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   ArrOf,
   Collection,
@@ -58,23 +58,23 @@ import {
   TypeTimestamp,
   UX,
   type Builder
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import contact from '@hcengineering/model-contact'
-import core, { TAttachedDoc, TClass, TDoc } from '@hcengineering/model-core'
-import view, { createAction } from '@hcengineering/model-view'
-import notification from '@hcengineering/notification'
-import setting from '@hcengineering/setting'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import workbench from '@hcengineering/model-workbench'
-import { WidgetType } from '@hcengineering/workbench'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import { calendarIntegrationKind } from '@hcengineering/calendar'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import contact from '@velcode/model-contact'
+import core, { TAttachedDoc, TClass, TDoc } from '@velcode/model-core'
+import view, { createAction } from '@velcode/model-view'
+import notification from '@velcode/notification'
+import setting from '@velcode/setting'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import workbench from '@velcode/model-workbench'
+import { WidgetType } from '@velcode/workbench'
+import preference, { TPreference } from '@velcode/model-preference'
+import { calendarIntegrationKind } from '@velcode/calendar'
 
 import calendar from './plugin'
 
-export * from '@hcengineering/calendar'
-export { calendarId } from '@hcengineering/calendar'
+export * from '@velcode/calendar'
+export { calendarId } from '@velcode/calendar'
 export { calendarOperation } from './migration'
 
 export const DOMAIN_CALENDAR = 'calendar' as Domain

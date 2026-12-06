@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Calendar } from '@hcengineering/calendar'
-  import { getCurrentAccount } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import type { Integration } from '@hcengineering/account-client'
-  import { BaseIntegrationState, IntegrationStateRow } from '@hcengineering/setting-resources'
-  import { OK } from '@hcengineering/platform'
+  import { Calendar } from '@velcode/calendar'
+  import { getCurrentAccount } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import type { Integration } from '@velcode/account-client'
+  import { BaseIntegrationState, IntegrationStateRow } from '@velcode/setting-resources'
+  import { OK } from '@velcode/platform'
 
   import calendar from '../plugin'
 

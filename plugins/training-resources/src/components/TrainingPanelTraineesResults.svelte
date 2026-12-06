@@ -16,9 +16,9 @@
 -->
 
 <script lang="ts">
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import type { Training } from '@hcengineering/training'
-  import { navigate } from '@hcengineering/ui'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import type { Training } from '@velcode/training'
+  import { navigate } from '@velcode/ui'
   import training from '../plugin'
   import { trainingRoute, TrainingRouteTab } from '../routing/routes/trainingRoute'
   import { canViewTrainingTraineesResults, getCurrentEmployeeRef } from '../utils'

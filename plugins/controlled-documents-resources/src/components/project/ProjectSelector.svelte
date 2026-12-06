@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, Space } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Button, ButtonKind, ButtonSize, Label, showPopup } from '@hcengineering/ui'
-  import { Project } from '@hcengineering/controlled-documents'
+  import { Ref, Space } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { Button, ButtonKind, ButtonSize, Label, showPopup } from '@velcode/ui'
+  import { Project } from '@velcode/controlled-documents'
   import { createEventDispatcher } from 'svelte'
 
   import ProjectSelectorPopup from './ProjectSelectorPopup.svelte'

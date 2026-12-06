@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { Ref, WithLookup } from '@hcengineering/core'
-  import { tooltip } from '@hcengineering/ui'
+  import { Person } from '@velcode/contact'
+  import { Ref, WithLookup } from '@velcode/core'
+  import { tooltip } from '@velcode/ui'
 
   import { getPersonByPersonRefStore } from '../..'
   import { getPreviewPopup } from './utils'

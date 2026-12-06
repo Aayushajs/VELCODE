@@ -13,18 +13,18 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import { AccountRole } from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import chunter from '@hcengineering/model-chunter'
-import view, { createAction, type Viewlet } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import { surveyId } from '@hcengineering/survey'
+import activity from '@velcode/activity'
+import { AccountRole } from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import chunter from '@velcode/model-chunter'
+import view, { createAction, type Viewlet } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import { surveyId } from '@velcode/survey'
 import { TPoll, TSurvey } from './types'
 import survey from './plugin'
 
-export { surveyId } from '@hcengineering/survey'
+export { surveyId } from '@velcode/survey'
 export { surveyOperation } from './migration'
 export default survey
 export * from './types'

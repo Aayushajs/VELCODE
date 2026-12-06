@@ -15,7 +15,7 @@
 //
 -->
 <script lang="ts">
-  import { Modal, ButtonIcon, IconClose, IconMaximize, IconMinimize } from '@hcengineering/ui'
+  import { Modal, ButtonIcon, IconClose, IconMaximize, IconMinimize } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   export let svg: string
@@ -35,7 +35,7 @@
         dispatch('close')
       }}
     />
-    <div class="hulyHeader-divider short no-line no-print" />
+    <div class="velcodeHeader-divider short no-line no-print" />
     <ButtonIcon
       icon={!fullSize ? IconMaximize : IconMinimize}
       kind={'tertiary'}
@@ -46,7 +46,7 @@
         dispatch('fullsize', fullSize)
       }}
     />
-    <div class="hulyHeader-divider short no-print" />
+    <div class="velcodeHeader-divider short no-print" />
   </svelte:fragment>
 
   <div class="mermaid-scroll">

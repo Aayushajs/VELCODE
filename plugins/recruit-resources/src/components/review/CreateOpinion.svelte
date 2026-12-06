@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Person } from '@hcengineering/contact'
-  import core, { Account, generateId, Ref } from '@hcengineering/core'
-  import { OK, Status } from '@hcengineering/platform'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import type { Opinion, Review } from '@hcengineering/recruit'
-  import { Project } from '@hcengineering/task'
-  import { StyledTextArea } from '@hcengineering/text-editor-resources'
-  import { EditBox, Status as StatusControl } from '@hcengineering/ui'
+  import type { Person } from '@velcode/contact'
+  import core, { Account, generateId, Ref } from '@velcode/core'
+  import { OK, Status } from '@velcode/platform'
+  import { Card, getClient } from '@velcode/presentation'
+  import type { Opinion, Review } from '@velcode/recruit'
+  import { Project } from '@velcode/task'
+  import { StyledTextArea } from '@velcode/text-editor-resources'
+  import { EditBox, Status as StatusControl } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import recruit from '../../plugin'
 

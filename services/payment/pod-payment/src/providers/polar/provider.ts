@@ -13,15 +13,10 @@
 // limitations under the License.
 //
 
-import type { MeasureContext, WorkspaceUuid } from '@hcengineering/core'
+import type { MeasureContext, WorkspaceUuid } from '@velcode/core'
 import type { Express, Request, Response } from 'express'
 
-import {
-  AccountClient,
-  SubscriptionType,
-  type Subscription,
-  type SubscriptionData
-} from '@hcengineering/account-client'
+import { AccountClient, SubscriptionType, type Subscription, type SubscriptionData } from '@velcode/account-client'
 import type { PaymentProvider, SubscribeRequest, CheckoutResponse } from '../index'
 import { PolarClient } from './client'
 import { handlePolarWebhook } from './webhook'
@@ -54,7 +49,7 @@ export class PolarProvider implements PaymentProvider {
   readonly providerName = 'polar'
   private readonly polar: PolarClient
   private readonly webhookSecret: string
-  // Map: plan@type (Huly) -> productIds (Polar)
+  // Map: plan@type (Velcode) -> productIds (Polar)
   private readonly subscriptionPlans: Record<string, string[]>
   private readonly frontUrl: string
   private readonly accountClient: AccountClient

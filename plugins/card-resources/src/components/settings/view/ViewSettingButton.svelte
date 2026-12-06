@@ -15,11 +15,11 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
 
-  import { ButtonIcon, closeTooltip, showPopup } from '@hcengineering/ui'
-  import view, { Viewlet } from '@hcengineering/view'
+  import { ButtonIcon, closeTooltip, showPopup } from '@velcode/ui'
+  import view, { Viewlet } from '@velcode/view'
 
-  import { Data } from '@hcengineering/core'
-  import { AttributeConfig, Config } from '@hcengineering/view-resources'
+  import { Data } from '@velcode/core'
+  import { AttributeConfig, Config } from '@velcode/view-resources'
   import ViewOptionsButton from './ViewOptionsButton.svelte'
   import ViewletSetting from './ViewSetting.svelte'
 

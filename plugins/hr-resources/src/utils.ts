@@ -1,9 +1,9 @@
-import { type Employee, getName } from '@hcengineering/contact'
-import { type Ref, type TxOperations } from '@hcengineering/core'
-import { type Department, type Request, type RequestType, type Staff, fromTzDate } from '@hcengineering/hr'
-import { MessageBox } from '@hcengineering/presentation'
-import { type Issue, type TimeSpendReport } from '@hcengineering/tracker'
-import { MILLISECONDS_IN_DAY, areDatesEqual, isWeekend, showPopup } from '@hcengineering/ui'
+import { type Employee, getName } from '@velcode/contact'
+import { type Ref, type TxOperations } from '@velcode/core'
+import { type Department, type Request, type RequestType, type Staff, fromTzDate } from '@velcode/hr'
+import { MessageBox } from '@velcode/presentation'
+import { type Issue, type TimeSpendReport } from '@velcode/tracker'
+import { MILLISECONDS_IN_DAY, areDatesEqual, isWeekend, showPopup } from '@velcode/ui'
 import hr from './plugin'
 
 const todayDate = new Date()

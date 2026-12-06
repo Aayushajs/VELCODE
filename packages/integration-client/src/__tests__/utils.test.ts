@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { Integration } from '@hcengineering/account-client'
-import { IntegrationKind, PersonId, WorkspaceUuid } from '@hcengineering/core'
+import { Integration } from '@velcode/account-client'
+import { IntegrationKind, PersonId, WorkspaceUuid } from '@velcode/core'
 import { isWorkspaceIntegration, isConnection, isSameIntegrationEvent } from '../utils'
 import { IntegrationEventData } from '../types'
 

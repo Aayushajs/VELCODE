@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { Plugin, plugin, Resource } from '@hcengineering/platform'
-import type { TriggerFunc } from '@hcengineering/server-core'
-import { Presenter, TypeMatchFunc } from '@hcengineering/server-notification'
+import { Plugin, plugin, Resource } from '@velcode/platform'
+import type { TriggerFunc } from '@velcode/server-core'
+import { Presenter, TypeMatchFunc } from '@velcode/server-notification'
 
 /**
  * @public

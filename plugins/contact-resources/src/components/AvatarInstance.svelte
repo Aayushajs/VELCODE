@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Asset } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/theme'
-  import { AnySvelteComponent, ColorDefinition, Icon, IconSize, resizeObserver } from '@hcengineering/ui'
+  import { Asset } from '@velcode/platform'
+  import { themeStore } from '@velcode/theme'
+  import { AnySvelteComponent, ColorDefinition, Icon, IconSize, resizeObserver } from '@velcode/ui'
   import AvatarIcon from './icons/Avatar.svelte'
   import { createEventDispatcher } from 'svelte'
 
@@ -73,7 +73,7 @@
   <!-- svelte-ignore a11y-click-events-have-key-events -->
   <div
     bind:this={element}
-    class="hulyAvatar-container hulyAvatarSize-{size} {variant} {style}"
+    class="velcodeAvatar-container velcodeAvatarSize-{size} {variant} {style}"
     class:no-img={!hasImg && color}
     class:bordered={!hasImg && color === undefined}
     class:border={bColor !== undefined}
@@ -98,7 +98,7 @@
   <!-- svelte-ignore a11y-click-events-have-key-events -->
   <div
     bind:this={element}
-    class="hulyAvatar-container hulyAvatarSize-{size} {variant} {style}"
+    class="velcodeAvatar-container velcodeAvatarSize-{size} {variant} {style}"
     class:no-img={!hasImg && color}
     class:bordered={!hasImg && color === undefined}
     class:border={bColor !== undefined}
@@ -110,7 +110,7 @@
   >
     {#if url && !imgError}
       <img
-        class="hulyAvatarSize-{size} ava-image {disabled ? 'disabled' : ''} {style}"
+        class="velcodeAvatarSize-{size} ava-image {disabled ? 'disabled' : ''} {style}"
         src={url}
         {srcset}
         alt={''}

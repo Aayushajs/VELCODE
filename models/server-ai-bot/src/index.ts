@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/core'
-import serverCore from '@hcengineering/server-core'
-import serverAiBot from '@hcengineering/server-ai-bot'
-import chunter from '@hcengineering/chunter'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/core'
+import serverCore from '@velcode/server-core'
+import serverAiBot from '@velcode/server-ai-bot'
+import chunter from '@velcode/chunter'
 
-export { serverAiBotId } from '@hcengineering/server-ai-bot'
+export { serverAiBotId } from '@velcode/server-ai-bot'
 
 export function createModel (builder: Builder): void {
   builder.createDoc(serverCore.class.Trigger, core.space.Model, {

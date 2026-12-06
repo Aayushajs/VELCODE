@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import core, { type Class, type Client, type Doc, type Hierarchy, type Ref } from '@hcengineering/core'
-import type { AttributeModel, BuildModelKey, Viewlet } from '@hcengineering/view'
-import viewPlugin from '@hcengineering/view'
-import { buildModel, buildConfigLookup } from '@hcengineering/view-resources'
+import core, { type Class, type Client, type Doc, type Hierarchy, type Ref } from '@velcode/core'
+import type { AttributeModel, BuildModelKey, Viewlet } from '@velcode/view'
+import viewPlugin from '@velcode/view'
+import { buildModel, buildConfigLookup } from '@velcode/view-resources'
 import { DocumentAttributeKey } from '../formatter/utils'
 
 /**

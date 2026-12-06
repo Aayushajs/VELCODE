@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment, { Attachment } from '@hcengineering/attachment'
-  import { Doc, getCurrentAccount, type WithLookup } from '@hcengineering/core'
-  import { getClient, getFileUrl } from '@hcengineering/presentation'
-  import { Icon, IconMoreV, Menu, showPopup } from '@hcengineering/ui'
+  import attachment, { Attachment } from '@velcode/attachment'
+  import { Doc, getCurrentAccount, type WithLookup } from '@velcode/core'
+  import { getClient, getFileUrl } from '@velcode/presentation'
+  import { Icon, IconMoreV, Menu, showPopup } from '@velcode/ui'
   import { AttachmentGalleryPresenter } from '..'
   import FileDownload from './icons/FileDownload.svelte'
 

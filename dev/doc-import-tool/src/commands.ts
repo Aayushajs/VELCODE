@@ -1,4 +1,4 @@
-import { type MeasureContext } from '@hcengineering/core'
+import { type MeasureContext } from '@velcode/core'
 import docx4js from 'docx4js'
 import { type AnyNode } from 'domhandler'
 

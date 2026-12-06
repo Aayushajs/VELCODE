@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type IntegrationSecret } from '@hcengineering/account-client'
+import { type IntegrationSecret } from '@velcode/account-client'
 import {
   AccessLevel,
   type Calendar,
@@ -21,8 +21,8 @@ import {
   type Event,
   type ExternalCalendar,
   type ReccuringEvent
-} from '@hcengineering/calendar'
-import contact, { type SocialIdentity, type SocialIdentityRef } from '@hcengineering/contact'
+} from '@velcode/calendar'
+import contact, { type SocialIdentity, type SocialIdentityRef } from '@velcode/contact'
 import core, {
   type AccountUuid,
   buildSocialIdString,
@@ -36,7 +36,7 @@ import core, {
   type Space,
   toIdMap,
   type TxUpdateDoc
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   createDefaultSpace,
   type MigrateOperation,
@@ -46,14 +46,14 @@ import {
   type MigrationUpgradeClient,
   tryMigrate,
   tryUpgrade
-} from '@hcengineering/model'
+} from '@velcode/model'
 import {
   DOMAIN_SPACE,
   getAccountUuidBySocialKey,
   getSocialIdFromOldAccount,
   getSocialKeyByOldAccount
-} from '@hcengineering/model-core'
-import setting, { DOMAIN_SETTING, type Integration } from '@hcengineering/setting'
+} from '@velcode/model-core'
+import setting, { DOMAIN_SETTING, type Integration } from '@velcode/setting'
 import { DOMAIN_CALENDAR, DOMAIN_EVENT } from '.'
 import calendar from './plugin'
 
@@ -707,7 +707,7 @@ async function fillCalendarUserAndAccess (client: MigrationClient): Promise<void
         access: getCalendarAccess(_calendar)
       }
       if (_calendar._class === calendar.class.Calendar) {
-        update.name = 'HULY'
+        update.name = 'VELCODE'
       }
 
       await client.update(DOMAIN_CALENDAR, { _id: _calendar._id }, update)

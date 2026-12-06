@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachmentStyledBox } from '@hcengineering/attachment-resources'
-  import contact, { Organization } from '@hcengineering/contact'
-  import { AccountArrayEditor, UserBox } from '@hcengineering/contact-resources'
+  import { AttachmentStyledBox } from '@velcode/attachment-resources'
+  import contact, { Organization } from '@velcode/contact'
+  import { AccountArrayEditor, UserBox } from '@velcode/contact-resources'
   import core, {
     AttachedData,
     Data,
@@ -30,8 +30,8 @@
     getCurrentAccount,
     makeCollabId,
     AccountUuid
-  } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
   import {
     Card,
     InlineAttributeBar,
@@ -39,12 +39,12 @@
     createMarkup,
     createQuery,
     getClient
-  } from '@hcengineering/presentation'
-  import { RecruitEvents, Vacancy, Vacancy as VacancyClass } from '@hcengineering/recruit'
-  import tags, { TagElement, TagReference } from '@hcengineering/tags'
-  import task, { ProjectType } from '@hcengineering/task'
-  import { selectedTypeStore, typeStore } from '@hcengineering/task-resources'
-  import tracker, { Issue, IssueStatus, IssueTemplate, IssueTemplateData, Project } from '@hcengineering/tracker'
+  } from '@velcode/presentation'
+  import { RecruitEvents, Vacancy, Vacancy as VacancyClass } from '@velcode/recruit'
+  import tags, { TagElement, TagReference } from '@velcode/tags'
+  import task, { ProjectType } from '@velcode/task'
+  import { selectedTypeStore, typeStore } from '@velcode/task-resources'
+  import tracker, { Issue, IssueStatus, IssueTemplate, IssueTemplateData, Project } from '@velcode/tracker'
   import {
     Button,
     Component,
@@ -53,14 +53,14 @@
     IconAttachment,
     createFocusManager,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import recruit from '../plugin'
   import Company from './icons/Company.svelte'
   import VacancyIcon from './icons/Vacancy.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
   import { getSequenceId } from '../utils'
-  import { isEmptyMarkup } from '@hcengineering/text'
+  import { isEmptyMarkup } from '@velcode/text'
 
   const dispatch = createEventDispatcher()
 

@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { DependencyKind, Issue, IssueRelation } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+import type { DependencyKind, Issue, IssueRelation } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 
 /**
  * Bar geometry in canvas-pixel coordinates. `top`/`bottom` are the SVG y

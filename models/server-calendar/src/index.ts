@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import calendar from '@hcengineering/calendar'
-import core, { type Class, type Doc } from '@hcengineering/core'
-import serverNotification from '@hcengineering/server-notification'
-import serverCalendar from '@hcengineering/server-calendar'
-import serverCore, { type ObjectDDParticipant } from '@hcengineering/server-core'
-import contact from '@hcengineering/contact'
+import calendar from '@velcode/calendar'
+import core, { type Class, type Doc } from '@velcode/core'
+import serverNotification from '@velcode/server-notification'
+import serverCalendar from '@velcode/server-calendar'
+import serverCore, { type ObjectDDParticipant } from '@velcode/server-core'
+import contact from '@velcode/contact'
 
-export { serverCalendarId } from '@hcengineering/server-calendar'
+export { serverCalendarId } from '@velcode/server-calendar'
 
 export function createModel (builder: Builder): void {
   builder.mixin(calendar.class.Event, core.class.Class, serverNotification.mixin.HTMLPresenter, {

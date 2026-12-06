@@ -12,8 +12,8 @@
 // limitations under the License.
 
 import { get, writable } from 'svelte/store'
-import { getCurrentAccount } from '@hcengineering/core'
-import { location } from '@hcengineering/ui'
+import { getCurrentAccount } from '@velcode/core'
+import { location } from '@velcode/ui'
 
 export interface ViewSetting {
   id: string

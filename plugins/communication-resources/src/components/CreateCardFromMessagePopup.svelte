@@ -14,14 +14,14 @@
 -->
 
 <script lang="ts">
-  import cardPlugin, { Card, MasterTag } from '@hcengineering/card'
-  import { Class, ClassifierKind, Doc, Ref } from '@hcengineering/core'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { DropdownIntlItem, Label, Modal, ModernEditbox, NestedDropdown } from '@hcengineering/ui'
+  import cardPlugin, { Card, MasterTag } from '@velcode/card'
+  import { Class, ClassifierKind, Doc, Ref } from '@velcode/core'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { DropdownIntlItem, Label, Modal, ModernEditbox, NestedDropdown } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import { Message } from '@hcengineering/communication-types'
-  import { markupToText } from '@hcengineering/text'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { Message } from '@velcode/communication-types'
+  import { markupToText } from '@velcode/text'
+  import { getEmbeddedLabel } from '@velcode/platform'
 
   import { toMarkup } from '../utils'
   import { attachCardToMessage } from '../actions'
@@ -121,12 +121,12 @@
   onCancel={() => dispatch('close')}
   on:close
 >
-  <div class="hulyModal-content__titleGroup" style="padding: 0">
+  <div class="velcodeModal-content__titleGroup" style="padding: 0">
     <ModernEditbox bind:value={title} label={getEmbeddedLabel('Title')} size="large" kind="ghost" />
   </div>
 
-  <div class="hulyModal-content__settingsSet">
-    <div class="hulyModal-content__settingsSet-line">
+  <div class="velcodeModal-content__settingsSet">
+    <div class="velcodeModal-content__settingsSet-line">
       <span class="label"><Label label={cardPlugin.string.MasterTag} /></span>
       <NestedDropdown
         items={classes}

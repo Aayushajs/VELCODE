@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { LoginInfo, WorkspaceLoginInfo } from '@hcengineering/login'
-  import { getAccount, getAccountDisplayName, getWorkspaces, navigateToWorkspace } from '@hcengineering/login-resources'
-  import { OK } from '@hcengineering/platform'
+  import { LoginInfo, WorkspaceLoginInfo } from '@velcode/login'
+  import { getAccount, getAccountDisplayName, getWorkspaces, navigateToWorkspace } from '@velcode/login-resources'
+  import { OK } from '@velcode/platform'
   import { onMount } from 'svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   import { OnboardSteps } from '../index'
   import onboard from '../plugin'
@@ -66,10 +66,10 @@
   })
 
   const action = {
-    i18n: onboard.string.StartUsingHuly,
+    i18n: onboard.string.StartUsingVelcode,
     func: async () => {
       if (account != null && isWorkspaceLoginInfo(account)) {
-        Analytics.handleEvent(OnboardEvents.StartHuly)
+        Analytics.handleEvent(OnboardEvents.StartVelcode)
         navigateToWorkspace(account.workspaceUrl, account)
       }
     }

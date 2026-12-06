@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
-  import { Class, Ref } from '@hcengineering/core'
-  import presentation, { Card, createQuery, getClient } from '@hcengineering/presentation'
-  import { DateOrShift, Grid, TimeShiftPicker } from '@hcengineering/ui'
+  import { Event } from '@velcode/calendar'
+  import { Class, Ref } from '@velcode/core'
+  import presentation, { Card, createQuery, getClient } from '@velcode/presentation'
+  import { DateOrShift, Grid, TimeShiftPicker } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import calendar from '../plugin'
 

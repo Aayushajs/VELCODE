@@ -1,0 +1,10 @@
+{
+  "changes": [
+    {
+      "packageName": "@velcode/communication-types",
+      "comment": "update deps",
+      "type": "patch"
+    }
+  ],
+  "packageName": "@velcode/communication-types"
+}

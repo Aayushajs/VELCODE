@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { LabelAndProps, LinkWrapper, tooltip } from '@hcengineering/ui'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { LabelAndProps, LinkWrapper, tooltip } from '@velcode/ui'
 
   export let value: string | string[] | null | undefined
   export let accent: boolean = false

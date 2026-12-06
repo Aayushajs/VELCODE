@@ -14,7 +14,7 @@
 // limitations under the License.
 //
 
-import { type Person as GlobalPerson, type SocialId } from '@hcengineering/account'
+import { type Person as GlobalPerson, type SocialId } from '@velcode/account'
 import core, {
   Doc,
   Domain,
@@ -24,7 +24,7 @@ import core, {
   Ref,
   type Space,
   type Blob
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   createReadStream,
   createWriteStream,
@@ -354,7 +354,7 @@ export async function compactBackup (
 ): Promise<void> {
   console.log('starting backup compaction')
 
-  const tmpRoot = mkdtempSync('huly')
+  const tmpRoot = mkdtempSync('velcode')
 
   try {
     let backupInfo: BackupInfo

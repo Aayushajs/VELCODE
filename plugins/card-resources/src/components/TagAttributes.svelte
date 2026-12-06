@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card, Tag } from '@hcengineering/card'
-  import { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import setting, { settingId } from '@hcengineering/setting'
+  import { Card, Tag } from '@velcode/card'
+  import { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import setting, { settingId } from '@velcode/setting'
   import {
     Button,
     Chevron,
@@ -29,8 +29,8 @@
     showPopup,
     themeStore,
     tooltip
-  } from '@hcengineering/ui'
-  import { permissionsStore } from '@hcengineering/contact-resources'
+  } from '@velcode/ui'
+  import { permissionsStore } from '@velcode/contact-resources'
   import { canLockSection, canUnlockSection } from '../utils'
   import CardAttributes from './CardAttributes.svelte'
   import Lock from './icons/Lock.svelte'

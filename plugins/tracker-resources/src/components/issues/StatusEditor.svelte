@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedData, Ref, WithLookup } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { getTaskTypeStates } from '@hcengineering/task'
-  import { taskTypeStore } from '@hcengineering/task-resources'
-  import { Issue, IssueDraft, IssueStatus, Project, TrackerEvents } from '@hcengineering/tracker'
+  import { AttachedData, Ref, WithLookup } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { getTaskTypeStates } from '@velcode/task'
+  import { taskTypeStore } from '@velcode/task-resources'
+  import { Issue, IssueDraft, IssueStatus, Project, TrackerEvents } from '@velcode/tracker'
   import {
     Button,
     ButtonKind,
@@ -27,9 +27,9 @@
     TooltipAlignment,
     eventToHTMLElement,
     showPopup
-  } from '@hcengineering/ui'
-  import { statusStore } from '@hcengineering/view-resources'
-  import { Analytics } from '@hcengineering/analytics'
+  } from '@velcode/ui'
+  import { statusStore } from '@velcode/view-resources'
+  import { Analytics } from '@velcode/analytics'
   import { createEventDispatcher } from 'svelte'
 
   import tracker from '../../plugin'

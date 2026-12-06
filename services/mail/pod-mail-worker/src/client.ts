@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { systemAccountUuid, WorkspaceUuid } from '@hcengineering/core'
-import { BaseConfig } from '@hcengineering/mail-common'
-import { generateToken } from '@hcengineering/server-token'
-import { getClient } from '@hcengineering/kvs-client'
-import { AccountClient, getClient as getAccountClientRaw } from '@hcengineering/account-client'
+import { systemAccountUuid, WorkspaceUuid } from '@velcode/core'
+import { BaseConfig } from '@velcode/mail-common'
+import { generateToken } from '@velcode/server-token'
+import { getClient } from '@velcode/kvs-client'
+import { AccountClient, getClient as getAccountClientRaw } from '@velcode/account-client'
 
 import config from './config'
 

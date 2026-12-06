@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Candidate } from '@hcengineering/recruit'
-  import { Label } from '@hcengineering/ui'
-  import { DocNavLink, ObjectPresenter, Table } from '@hcengineering/view-resources'
+  import type { Candidate } from '@velcode/recruit'
+  import { Label } from '@velcode/ui'
+  import { DocNavLink, ObjectPresenter, Table } from '@velcode/view-resources'
   import recruit from '../plugin'
 
   export let value: Candidate

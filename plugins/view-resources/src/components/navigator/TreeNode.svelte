@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref } from '@hcengineering/core'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import type { Action, AnySvelteComponent } from '@hcengineering/ui'
+  import { Doc, Ref } from '@velcode/core'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import type { Action, AnySvelteComponent } from '@velcode/ui'
   import TreeElement from './TreeElement.svelte'
 
   export let _id: Ref<Doc> | string | undefined = undefined

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { MarkupNode, MarkupNodeType, MarkupMarkType } from '@hcengineering/text-core'
+import { MarkupNode, MarkupNodeType, MarkupMarkType } from '@velcode/text-core'
 import { markdownToMarkup, markupToMarkdown } from '..'
 import { isMarkdownsEquals, normalizeMarkdown } from '../compare'
 
@@ -1179,7 +1179,7 @@ describe('markdownToMarkup -> markupToMarkdown', () => {
     },
     {
       name: 'Sub',
-      markdown: '<sub>View in Huly <a href="http://localhost:8080/guest/github?token=token">TSK-50</a></sub>'
+      markdown: '<sub>View in Velcode <a href="http://localhost:8080/guest/github?token=token">TSK-50</a></sub>'
     }
     // {
     //   name: 'Malformed',

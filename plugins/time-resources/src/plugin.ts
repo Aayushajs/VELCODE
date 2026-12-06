@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { type Ref } from '@hcengineering/core'
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import { type TagCategory } from '@hcengineering/tags'
-import time, { timeId } from '@hcengineering/time'
+import { type Ref } from '@velcode/core'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import { type TagCategory } from '@velcode/tags'
+import time, { timeId } from '@velcode/time'
 
 export default mergeIds(timeId, time, {
   category: {

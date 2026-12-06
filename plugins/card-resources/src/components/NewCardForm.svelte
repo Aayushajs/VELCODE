@@ -13,35 +13,29 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import {
-    DraftController,
-    draftsStore,
-    getClient,
-    getCommunicationClient,
-    SpaceSelector
-  } from '@hcengineering/presentation'
-  import { ButtonIcon, IconMinimize, IconSend, ModernButton, ModernEditbox } from '@hcengineering/ui'
+  import { DraftController, draftsStore, getClient, getCommunicationClient, SpaceSelector } from '@velcode/presentation'
+  import { ButtonIcon, IconMinimize, IconSend, ModernButton, ModernEditbox } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
-  import { Analytics } from '@hcengineering/analytics'
-  import { AttachmentStyledBox } from '@hcengineering/attachment-resources'
-  import { Card, MasterTag, type CardSpace } from '@hcengineering/card'
-  import chat from '@hcengineering/chat'
-  import { defaultMessageInputActions } from '@hcengineering/communication-resources'
-  import { AttachmentID, BlobParams } from '@hcengineering/communication-types'
-  import core, { Data, generateId, getCurrentAccount, Markup, Ref } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { EmptyMarkup, isEmptyMarkup, markupToJSON, markupToText } from '@hcengineering/text'
-  import textEditor, { type RefAction } from '@hcengineering/text-editor'
-  import { AttachIcon } from '@hcengineering/text-editor-resources'
-  import { markupToMarkdown } from '@hcengineering/text-markdown'
+  import { Analytics } from '@velcode/analytics'
+  import { AttachmentStyledBox } from '@velcode/attachment-resources'
+  import { Card, MasterTag, type CardSpace } from '@velcode/card'
+  import chat from '@velcode/chat'
+  import { defaultMessageInputActions } from '@velcode/communication-resources'
+  import { AttachmentID, BlobParams } from '@velcode/communication-types'
+  import core, { Data, generateId, getCurrentAccount, Markup, Ref } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { EmptyMarkup, isEmptyMarkup, markupToJSON, markupToText } from '@velcode/text'
+  import textEditor, { type RefAction } from '@velcode/text-editor'
+  import { AttachIcon } from '@velcode/text-editor-resources'
+  import { markupToMarkdown } from '@velcode/text-markdown'
   import { getCardDraftKey, getEmptyCardDraft, type CardDraft } from '../draft'
   import { TypeSelector } from '../index'
   import card from '../plugin'
   import { createCard, isBaseTypeWithSubtypes } from '../utils'
 
-  import { permissionsStore } from '@hcengineering/contact-resources'
-  import { canCreateObject } from '@hcengineering/view-resources'
+  import { permissionsStore } from '@velcode/contact-resources'
+  import { canCreateObject } from '@velcode/view-resources'
   import EditorActions from './EditorActions.svelte'
 
   const dispatch = createEventDispatcher()

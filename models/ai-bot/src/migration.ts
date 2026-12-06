@@ -13,13 +13,8 @@
 // limitations under the License.
 //
 
-import {
-  tryMigrate,
-  type MigrateOperation,
-  type MigrationClient,
-  type MigrationUpgradeClient
-} from '@hcengineering/model'
-import { aiBotId } from '@hcengineering/ai-bot'
+import { tryMigrate, type MigrateOperation, type MigrationClient, type MigrationUpgradeClient } from '@velcode/model'
+import { aiBotId } from '@velcode/ai-bot'
 
 export const aiBotOperation: MigrateOperation = {
   async migrate (client: MigrationClient, mode): Promise<void> {

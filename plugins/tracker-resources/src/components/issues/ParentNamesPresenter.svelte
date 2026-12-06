@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { concatLink } from '@hcengineering/core'
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { NavLink } from '@hcengineering/presentation'
-  import { trackerId, type Issue, type IssueParentInfo } from '@hcengineering/tracker'
-  import { getCurrentLocation, locationToUrl } from '@hcengineering/ui'
+  import { concatLink } from '@velcode/core'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { NavLink } from '@velcode/presentation'
+  import { trackerId, type Issue, type IssueParentInfo } from '@velcode/tracker'
+  import { getCurrentLocation, locationToUrl } from '@velcode/ui'
 
   export let value: Issue | undefined
 

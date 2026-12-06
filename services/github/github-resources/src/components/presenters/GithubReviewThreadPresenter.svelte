@@ -3,17 +3,17 @@
 //
 -->
 <script lang="ts">
-  import core, { Ref, WithLookup, getCurrentAccount } from '@hcengineering/core'
-  import { GithubPullRequest, GithubReviewComment, GithubReviewThread } from '@hcengineering/github'
+  import core, { Ref, WithLookup, getCurrentAccount } from '@velcode/core'
+  import { GithubPullRequest, GithubReviewComment, GithubReviewThread } from '@velcode/github'
 
-  import { ActivityMessageHeader, ActivityMessageTemplate } from '@hcengineering/activity-resources'
-  import { Person } from '@hcengineering/contact'
-  import { EmployeePresenter, getPersonByPersonId, getPersonByPersonIdCb } from '@hcengineering/contact-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { ReferenceInput } from '@hcengineering/text-editor-resources'
-  import { Button, Component, Label, PaletteColorIndexes, getPlatformColor, themeStore } from '@hcengineering/ui'
-  import diffview from '@hcengineering/diffview'
+  import { ActivityMessageHeader, ActivityMessageTemplate } from '@velcode/activity-resources'
+  import { Person } from '@velcode/contact'
+  import { EmployeePresenter, getPersonByPersonId, getPersonByPersonIdCb } from '@velcode/contact-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { ReferenceInput } from '@velcode/text-editor-resources'
+  import { Button, Component, Label, PaletteColorIndexes, getPlatformColor, themeStore } from '@velcode/ui'
+  import diffview from '@velcode/diffview'
   import github from '../../plugin'
   import ReviewCommentPresenter from './ReviewCommentPresenter.svelte'
   import { githubConfiguration } from '../../configuration'

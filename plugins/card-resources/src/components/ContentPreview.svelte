@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { WithLookup } from '@hcengineering/core'
-  import { ShowMore } from '@hcengineering/ui'
+  import { Card } from '@velcode/card'
+  import { WithLookup } from '@velcode/core'
+  import { ShowMore } from '@velcode/ui'
 
   import ContentEditor from './ContentEditor.svelte'
 

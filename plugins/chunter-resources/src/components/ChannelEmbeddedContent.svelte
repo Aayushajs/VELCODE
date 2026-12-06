@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref } from '@hcengineering/core'
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { ActivityMessage } from '@hcengineering/activity'
+  import { Doc, Ref } from '@velcode/core'
+  import { DocNotifyContext } from '@velcode/notification'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { ActivityMessage } from '@velcode/activity'
 
   import Channel from './Channel.svelte'
   import { ThreadView } from '../index'

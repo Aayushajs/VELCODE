@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment from '@hcengineering/attachment'
-  import contact, { Channel, getName, Person } from '@hcengineering/contact'
-  import { ChannelsEditor, Avatar } from '@hcengineering/contact-resources'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Component, Label } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import attachment from '@velcode/attachment'
+  import contact, { Channel, getName, Person } from '@velcode/contact'
+  import { ChannelsEditor, Avatar } from '@velcode/contact-resources'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Component, Label } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
   import recruit from '../plugin'
-  import chunter from '@hcengineering/chunter'
+  import chunter from '@velcode/chunter'
 
   export let candidate: Person | undefined
   export let disabled: boolean = false

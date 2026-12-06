@@ -14,8 +14,8 @@
 // limitations under the License.
 //
 
-import { type Client } from '@hcengineering/core'
-import { createClient, getTransactorEndpoint } from '@hcengineering/server-client'
+import { type Client } from '@velcode/core'
+import { createClient, getTransactorEndpoint } from '@velcode/server-client'
 
 export async function getClient (token: string): Promise<Client> {
   const endpoint = await getTransactorEndpoint(token)

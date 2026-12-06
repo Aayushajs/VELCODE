@@ -26,8 +26,8 @@ import {
   TypeRef,
   TypeString,
   UX
-} from '@hcengineering/model'
-import core, { TAttachedDoc, TDoc } from '@hcengineering/model-core'
+} from '@velcode/model'
+import core, { TAttachedDoc, TDoc } from '@velcode/model-core'
 import bitrix from './plugin'
 
 import {
@@ -36,22 +36,15 @@ import {
   type BitrixSyncDoc,
   type Fields,
   bitrixIntegrationKind
-} from '@hcengineering/bitrix'
-import {
-  type AnyAttribute,
-  type Class,
-  type Mixin as CoreMixin,
-  type Doc,
-  type Domain,
-  type Ref
-} from '@hcengineering/core'
+} from '@velcode/bitrix'
+import { type AnyAttribute, type Class, type Mixin as CoreMixin, type Doc, type Domain, type Ref } from '@velcode/core'
 
-import view, { createAction } from '@hcengineering/model-view'
+import view, { createAction } from '@velcode/model-view'
 
-import { getEmbeddedLabel } from '@hcengineering/platform'
-import setting from '@hcengineering/setting'
+import { getEmbeddedLabel } from '@velcode/platform'
+import setting from '@velcode/setting'
 
-export { bitrixId } from '@hcengineering/bitrix'
+export { bitrixId } from '@velcode/bitrix'
 export { bitrixOperation } from './migration'
 export { default } from './plugin'
 

@@ -23,9 +23,9 @@
     Menu,
     showPopup,
     NavItem
-  } from '@hcengineering/ui'
-  import { NotifyMarker } from '@hcengineering/notification-resources'
-  import { Asset, IntlString } from '@hcengineering/platform'
+  } from '@velcode/ui'
+  import { NotifyMarker } from '@velcode/notification-resources'
+  import { Asset, IntlString } from '@velcode/platform'
 
   export let _id: string
   export let icon: Asset | AnySvelteComponent | undefined

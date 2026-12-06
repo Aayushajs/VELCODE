@@ -2,10 +2,10 @@
   Copyright @ 2024 Hardcore Engineering Inc.
 -->
 <script lang="ts">
-  import { type TrainingAttempt, TrainingAttemptState, type TrainingRequest } from '@hcengineering/training'
-  import type { IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Loading, StateTag, StateType } from '@hcengineering/ui'
+  import { type TrainingAttempt, TrainingAttemptState, type TrainingRequest } from '@velcode/training'
+  import type { IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { Loading, StateTag, StateType } from '@velcode/ui'
   import type { ComponentProps } from 'svelte'
   import training from '../plugin'
   import { queryLatestOwnAttempt } from '../utils'

@@ -18,13 +18,13 @@ import {
   type MeasureContext,
   type WorkspaceIds,
   type WorkspaceInfoWithStatus
-} from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import { backupService, doBackupWorkspace } from '@hcengineering/server-backup'
-import serverClientPlugin from '@hcengineering/server-client'
-import { type DbConfiguration, type PipelineFactory, type StorageAdapter } from '@hcengineering/server-core'
-import { buildStorageFromConfig, createStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken, { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import { backupService, doBackupWorkspace } from '@velcode/server-backup'
+import serverClientPlugin from '@velcode/server-client'
+import { type DbConfiguration, type PipelineFactory, type StorageAdapter } from '@velcode/server-core'
+import { buildStorageFromConfig, createStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken, { generateToken } from '@velcode/server-token'
 import { config as _config } from './config'
 
 export function startBackup (

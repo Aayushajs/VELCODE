@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import core, { AnyAttribute, Hierarchy, Tx, TxRemoveDoc } from '@hcengineering/core'
-import type { TriggerControl } from '@hcengineering/server-core'
-import view from '@hcengineering/view'
+import core, { AnyAttribute, Hierarchy, Tx, TxRemoveDoc } from '@velcode/core'
+import type { TriggerControl } from '@velcode/server-core'
+import view from '@velcode/view'
 
 /**
  * @public

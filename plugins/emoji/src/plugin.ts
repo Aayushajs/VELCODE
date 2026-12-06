@@ -12,9 +12,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { Asset, type IntlString, plugin, type Plugin, Resource } from '@hcengineering/platform'
-import { AnyComponent } from '@hcengineering/ui'
-import type { Class, Ref, Doc } from '@hcengineering/core'
+import { Asset, type IntlString, plugin, type Plugin, Resource } from '@velcode/platform'
+import { AnyComponent } from '@velcode/ui'
+import type { Class, Ref, Doc } from '@velcode/core'
 import { CustomEmoji, ExtendedEmoji, ParsedTextWithEmojis } from './types'
 
 /** @public */

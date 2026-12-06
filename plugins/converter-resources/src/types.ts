@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Doc, Class, Ref, Hierarchy, DocumentQuery } from '@hcengineering/core'
-import type { AttributeModel, BuildModelKey, Viewlet } from '@hcengineering/view'
-import type { Resource } from '@hcengineering/platform'
+import type { Doc, Class, Ref, Hierarchy, DocumentQuery } from '@velcode/core'
+import type { AttributeModel, BuildModelKey, Viewlet } from '@velcode/view'
+import type { Resource } from '@velcode/platform'
 
 import { escapeMarkdownLinkText, escapeMarkdownLinkUrl } from './markdown/escape'
 

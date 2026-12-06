@@ -1,7 +1,7 @@
 <script lang="ts">
-  import core, { Association, Class, Data, Doc, Ref } from '@hcengineering/core'
-  import { IntlString, translate } from '@hcengineering/platform'
-  import { createQuery, getClient, MessageBox } from '@hcengineering/presentation'
+  import core, { Association, Class, Data, Doc, Ref } from '@velcode/core'
+  import { IntlString, translate } from '@velcode/platform'
+  import { createQuery, getClient, MessageBox } from '@velcode/presentation'
   import {
     Breadcrumb,
     Button,
@@ -11,10 +11,10 @@
     Separator,
     showPopup,
     twoPanelsSeparators
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view-resources/src/plugin'
+  } from '@velcode/ui'
+  import view from '@velcode/view-resources/src/plugin'
   import settings from '../plugin'
-  import card from '@hcengineering/card'
+  import card from '@velcode/card'
   import AssociationEditor from './AssociationEditor.svelte'
 
   export let _classes: Ref<Class<Doc>>[] = [core.class.Doc]
@@ -108,7 +108,7 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={settings.icon.Relations} label={core.string.Relations} size={'large'} isCurrent />
 
@@ -119,8 +119,8 @@
     </svelte:fragment>
   </Header>
 
-  <div class="hulyComponent-content__container columns">
-    <div class="hulyComponent-content__column">
+  <div class="velcodeComponent-content__container columns">
+    <div class="velcodeComponent-content__column">
       <div class="ulyComponent-content__navHeader flex-between trans-title flex-no-shrink bottom-divider p-3">
         <Button
           icon={view.icon.Add}

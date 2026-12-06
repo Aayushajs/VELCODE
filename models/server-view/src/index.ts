@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import core, { type Doc } from '@hcengineering/core'
-import { type Builder, Mixin } from '@hcengineering/model'
-import { TClass } from '@hcengineering/model-core'
-import { type Resource } from '@hcengineering/platform'
-import serverCore, { type TriggerControl } from '@hcengineering/server-core'
-import serverView, { type ServerLinkIdProvider } from '@hcengineering/server-view'
+import core, { type Doc } from '@velcode/core'
+import { type Builder, Mixin } from '@velcode/model'
+import { TClass } from '@velcode/model-core'
+import { type Resource } from '@velcode/platform'
+import serverCore, { type TriggerControl } from '@velcode/server-core'
+import serverView, { type ServerLinkIdProvider } from '@velcode/server-view'
 
-export { serverViewId } from '@hcengineering/server-view'
+export { serverViewId } from '@velcode/server-view'
 
 @Mixin(serverView.mixin.ServerLinkIdProvider, core.class.Class)
 export class TServerLinkIdProvider extends TClass implements ServerLinkIdProvider {

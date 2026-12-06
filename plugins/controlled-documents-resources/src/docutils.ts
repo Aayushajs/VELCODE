@@ -25,10 +25,10 @@ import {
   type MixinData,
   makeCollabId,
   makeDocCollabId
-} from '@hcengineering/core'
-import { setPlatformStatus, translate, unknownError } from '@hcengineering/platform'
-import { copyMarkup } from '@hcengineering/presentation'
-import { themeStore } from '@hcengineering/ui'
+} from '@velcode/core'
+import { setPlatformStatus, translate, unknownError } from '@velcode/platform'
+import { copyMarkup } from '@velcode/presentation'
+import { themeStore } from '@velcode/ui'
 import documents, {
   type ControlledDocument,
   type Document,
@@ -42,8 +42,8 @@ import documents, {
   DocumentState,
   createChangeControl,
   createControlledDocFromTemplate as controlledDocFromTemplate
-} from '@hcengineering/controlled-documents'
-import { getCurrentEmployee } from '@hcengineering/contact'
+} from '@velcode/controlled-documents'
+import { getCurrentEmployee } from '@velcode/contact'
 import documentsRes from './plugin'
 import { getDocumentVersionString } from './utils'
 

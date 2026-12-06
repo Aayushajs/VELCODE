@@ -14,14 +14,14 @@
 // limitations under the License.
 //
 
-import { type Client, type Doc, type Ref } from '@hcengineering/core'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { gmailId } from '@hcengineering/gmail'
-import gmail from '@hcengineering/gmail-resources/src/plugin'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import type { DocUpdateMessageViewlet } from '@hcengineering/activity'
-import { type Action } from '@hcengineering/view'
-import { type NotificationGroup } from '@hcengineering/notification'
+import { type Client, type Doc, type Ref } from '@velcode/core'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { gmailId } from '@velcode/gmail'
+import gmail from '@velcode/gmail-resources/src/plugin'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import type { DocUpdateMessageViewlet } from '@velcode/activity'
+import { type Action } from '@velcode/view'
+import { type NotificationGroup } from '@velcode/notification'
 
 export default mergeIds(gmailId, gmail, {
   action: {

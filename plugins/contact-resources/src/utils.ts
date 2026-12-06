@@ -16,7 +16,7 @@
 
 import { loadWorkspaceMemberStatuses } from './workspaceMemberStatus'
 
-import { type AccountClient, getClient as getAccountClientRaw } from '@hcengineering/account-client'
+import { type AccountClient, getClient as getAccountClientRaw } from '@velcode/account-client'
 import {
   addEmployeeListenrer,
   AvatarType,
@@ -51,7 +51,7 @@ import {
   type PersonsByPermission,
   type MembersBySpace,
   type SocialIdentity
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import core, {
   AccountRole,
   type AccountUuid,
@@ -80,12 +80,12 @@ import core, {
   type TypedSpace,
   type UserStatus,
   type WithLookup
-} from '@hcengineering/core'
-import login from '@hcengineering/login'
-import notification, { type DocNotifyContext, type InboxNotification } from '@hcengineering/notification'
-import { getMetadata, getResource, type IntlString, translate } from '@hcengineering/platform'
-import presentation, { addTxListener, createQuery, getClient, onClient } from '@hcengineering/presentation'
-import { type TemplateDataProvider } from '@hcengineering/templates'
+} from '@velcode/core'
+import login from '@velcode/login'
+import notification, { type DocNotifyContext, type InboxNotification } from '@velcode/notification'
+import { getMetadata, getResource, type IntlString, translate } from '@velcode/platform'
+import presentation, { addTxListener, createQuery, getClient, onClient } from '@velcode/presentation'
+import { type TemplateDataProvider } from '@velcode/templates'
 import {
   getCurrentResolvedLocation,
   getPanelURI,
@@ -93,10 +93,10 @@ import {
   type Location,
   type ResolvedLocation,
   type TabItem
-} from '@hcengineering/ui'
-import view, { type Filter, type GrouppingManager } from '@hcengineering/view'
-import { accessDeniedStore, FilterQuery } from '@hcengineering/view-resources'
-import { type LocationData } from '@hcengineering/workbench'
+} from '@velcode/ui'
+import view, { type Filter, type GrouppingManager } from '@velcode/view'
+import { accessDeniedStore, FilterQuery } from '@velcode/view-resources'
+import { type LocationData } from '@velcode/workbench'
 import { derived, get, type Readable, writable } from 'svelte/store'
 
 import contact from './plugin'

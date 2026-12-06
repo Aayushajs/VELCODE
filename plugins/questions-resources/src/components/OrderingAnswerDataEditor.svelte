@@ -14,8 +14,8 @@
     type OrderingQuestion,
     type OrderingQuestionAnswer,
     type OrderingQuestionData
-  } from '@hcengineering/questions'
-  import { Loading } from '@hcengineering/ui'
+  } from '@velcode/questions'
+  import { Loading } from '@velcode/ui'
   import { moveItem } from '../utils'
   import LabelEditor from './LabelEditor.svelte'
   import OptionsList, { type OptionsListDropEvent } from './OptionsList.svelte'

@@ -23,10 +23,10 @@ import {
   type SearchQuery,
   type Tx,
   toFindResult
-} from '@hcengineering/core'
-import { LiveQuery as LQ } from '@hcengineering/query'
-import { BaseMiddleware } from '@hcengineering/server-core'
-import type { Middleware, PipelineContext, ServerFindOptions, TxMiddlewareResult } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { LiveQuery as LQ } from '@velcode/query'
+import { BaseMiddleware } from '@velcode/server-core'
+import type { Middleware, PipelineContext, ServerFindOptions, TxMiddlewareResult } from '@velcode/server-core'
 
 /**
  * @public

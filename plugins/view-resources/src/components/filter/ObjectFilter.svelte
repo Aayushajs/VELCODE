@@ -13,18 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import {
-    Doc,
-    FindResult,
-    getObjectValue,
-    Ref,
-    RefTo,
-    SortingOrder,
-    Space,
-    type WithLookup
-  } from '@hcengineering/core'
-  import { getResourceC, translate } from '@hcengineering/platform'
-  import presentation, { getClient } from '@hcengineering/presentation'
+  import { Doc, FindResult, getObjectValue, Ref, RefTo, SortingOrder, Space, type WithLookup } from '@velcode/core'
+  import { getResourceC, translate } from '@velcode/platform'
+  import presentation, { getClient } from '@velcode/presentation'
   import ui, {
     addNotification,
     deviceOptionsStore,
@@ -36,8 +27,8 @@
     Loading,
     resizeObserver,
     themeStore
-  } from '@hcengineering/ui'
-  import { Filter, GrouppingManager } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { Filter, GrouppingManager } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { FILTER_DEBOUNCE_MS, sortFilterValues } from '../../filter'
   import view from '../../plugin'

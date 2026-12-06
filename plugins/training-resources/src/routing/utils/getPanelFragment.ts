@@ -2,10 +2,10 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import type { Doc } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import { getPanelURI } from '@hcengineering/ui'
-import view, { type ObjectPanel } from '@hcengineering/view'
+import type { Doc } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import { getPanelURI } from '@velcode/ui'
+import view, { type ObjectPanel } from '@velcode/view'
 
 export function getPanelFragment<T extends Doc> (object: Pick<T, '_class' | '_id'>): string {
   const hierarchy = getClient().getHierarchy()

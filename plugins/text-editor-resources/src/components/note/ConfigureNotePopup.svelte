@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { NoteKind } from '@hcengineering/text'
-  import textEditor from '@hcengineering/text-editor'
-  import { Card } from '@hcengineering/presentation'
-  import { Button, Label, PlainTextEditor } from '@hcengineering/ui'
+  import { NoteKind } from '@velcode/text'
+  import textEditor from '@velcode/text-editor'
+  import { Card } from '@velcode/presentation'
+  import { Button, Label, PlainTextEditor } from '@velcode/ui'
 
   export let text: string
   export let kind: NoteKind = NoteKind.Neutral

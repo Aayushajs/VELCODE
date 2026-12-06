@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import { OK, Severity, Status, translate } from '@hcengineering/platform'
-  import { Button, Label, StylishEdit, deviceOptionsStore as deviceInfo, themeStore } from '@hcengineering/ui'
+  import type { IntlString } from '@velcode/platform'
+  import { OK, Severity, Status, translate } from '@velcode/platform'
+  import { Button, Label, StylishEdit, deviceOptionsStore as deviceInfo, themeStore } from '@velcode/ui'
   import StatusControl from './StatusControl.svelte'
 
   import { onMount } from 'svelte'

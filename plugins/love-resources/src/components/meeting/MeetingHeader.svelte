@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { DocNavLink } from '@hcengineering/view-resources'
-  import love, { MeetingMinutes, MeetingStatus, Room } from '@hcengineering/love'
+  import { DocNavLink } from '@velcode/view-resources'
+  import love, { MeetingMinutes, MeetingStatus, Room } from '@velcode/love'
   import { onMount } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import { SortingOrder } from '@hcengineering/core'
+  import { getClient } from '@velcode/presentation'
+  import { SortingOrder } from '@velcode/core'
 
   export let room: Room
 

@@ -7,9 +7,9 @@ import {
   type Ref,
   type StorageIterator,
   type WorkspaceUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 
-export * from '@hcengineering/storage'
+export * from '@velcode/storage'
 
 /**
  * @public

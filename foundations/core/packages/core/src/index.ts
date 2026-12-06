@@ -27,7 +27,7 @@ export {
   configUserAccountUuid
 } from './component'
 export * from './hierarchy'
-export * from '@hcengineering/measurements'
+export * from '@velcode/measurements'
 export * from './memdb'
 export * from './objvalue'
 export * from './operations'

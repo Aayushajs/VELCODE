@@ -14,15 +14,15 @@
 -->
 
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import type { Project } from '@hcengineering/tracker'
-  import type { ToDo } from '@hcengineering/time'
+  import type { IntlString } from '@velcode/platform'
+  import type { Project } from '@velcode/tracker'
+  import type { ToDo } from '@velcode/time'
   import type { ToDosMode } from '..'
-  import { AccordionItem, getPlatformColorDef, getPlatformColorForTextDef, themeStore } from '@hcengineering/ui'
-  import { IconWithEmoji, getClient } from '@hcengineering/presentation'
-  import { makeRank } from '@hcengineering/task'
-  import tracker from '@hcengineering/tracker'
-  import view from '@hcengineering/view'
+  import { AccordionItem, getPlatformColorDef, getPlatformColorForTextDef, themeStore } from '@velcode/ui'
+  import { IconWithEmoji, getClient } from '@velcode/presentation'
+  import { makeRank } from '@velcode/task'
+  import tracker from '@velcode/tracker'
+  import view from '@velcode/view'
   import ToDoDraggable from './ToDoDraggable.svelte'
   import ToDoElement from './ToDoElement.svelte'
   import time from '../plugin'

@@ -1,6 +1,6 @@
-# Huly Utils
+# Velcode Utils
 
-Huly Utils is a monorepo managed by [Rush](https://rushjs.io/) that contains build tools to Huly platform.
+Velcode Utils is a monorepo managed by [Rush](https://rushjs.io/) that contains build tools to Velcode platform.
 This repository is structured to support scalable development and efficient collaboration.
 
 ## Repository Structure
@@ -31,8 +31,8 @@ packages/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/hcengineering/huly.utils.git
-   cd huly.utils
+   git clone https://github.com/Aayushajs/VELCODE.git
+   cd velcode.utils
    ```
 
 2. Install dependencies using Rush:
@@ -59,19 +59,19 @@ rush test
 
 ## Packages
 
-### `@hcengineering/platform-rig`
+### `@velcode/platform-rig`
 
 A set of utilities for managing platform configurations and profiles.
 
-### `@hcengineering/measurements`
+### `@velcode/measurements`
 
 Utilities for handling various measurement-related tasks.
 
-### `@hcengineering/measurements-otlp`
+### `@velcode/measurements-otlp`
 
 OpenTelemetry-based utilities for measurements and telemetry.
 
-### `@hcengineering/postgres-base`
+### `@velcode/postgres-base`
 
 Base utilities for working with PostgreSQL databases.
 

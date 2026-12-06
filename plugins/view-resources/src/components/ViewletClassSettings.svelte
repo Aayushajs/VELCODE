@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Button, ToggleWithLabel } from '@hcengineering/ui'
-  import { Viewlet } from '@hcengineering/view'
+  import { Button, ToggleWithLabel } from '@velcode/ui'
+  import { Viewlet } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import view from '../plugin'
   import { AttributeConfig, Config, isAttribute } from '../viewOptions'

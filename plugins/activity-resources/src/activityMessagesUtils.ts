@@ -24,25 +24,20 @@ import core, {
   type Mixin,
   type Ref,
   SortingOrder
-} from '@hcengineering/core'
-import view, { type AttributeModel } from '@hcengineering/view'
-import { getClient, getFiltredKeys } from '@hcengineering/presentation'
-import {
-  buildRemovedDoc,
-  getAttributePresenter,
-  getDocLinkTitle,
-  hasAttributePresenter
-} from '@hcengineering/view-resources'
-import contact, { type Person } from '@hcengineering/contact'
-import { type IntlString } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui'
+} from '@velcode/core'
+import view, { type AttributeModel } from '@velcode/view'
+import { getClient, getFiltredKeys } from '@velcode/presentation'
+import { buildRemovedDoc, getAttributePresenter, getDocLinkTitle, hasAttributePresenter } from '@velcode/view-resources'
+import contact, { type Person } from '@velcode/contact'
+import { type IntlString } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui'
 import activity, {
   type ActivityMessage,
   type DisplayActivityMessage,
   type DisplayDocUpdateMessage,
   type DocAttributeUpdates,
   type DocUpdateMessage
-} from '@hcengineering/activity'
+} from '@velcode/activity'
 
 // Use 5 minutes to combine similar messages
 const combineThresholdMs = 5 * 60 * 1000

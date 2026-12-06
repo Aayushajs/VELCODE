@@ -4,12 +4,12 @@
 -->
 
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { type Blob, type BlobMetadata, type Ref } from '@hcengineering/core'
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { getFileUrl } from '@hcengineering/presentation'
-  import print, { convertForPreview, type ConvertedPreview } from '@hcengineering/print'
-  import { Button, EmbeddedHTML, EmbeddedPDF, Label, Spinner, themeStore } from '@hcengineering/ui'
+  import { Analytics } from '@velcode/analytics'
+  import { type Blob, type BlobMetadata, type Ref } from '@velcode/core'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { getFileUrl } from '@velcode/presentation'
+  import print, { convertForPreview, type ConvertedPreview } from '@velcode/print'
+  import { Button, EmbeddedHTML, EmbeddedPDF, Label, Spinner, themeStore } from '@velcode/ui'
   import { onDestroy } from 'svelte'
 
   export let value: Ref<Blob>

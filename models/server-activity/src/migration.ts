@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import activity, { type DocUpdateMessage } from '@hcengineering/activity'
+import activity, { type DocUpdateMessage } from '@velcode/activity'
 import core, {
   MeasureMetricsContext,
   SortingOrder,
@@ -26,7 +26,7 @@ import core, {
   type Tx,
   type TxCUD,
   type TxCreateDoc
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   tryMigrate,
   type MigrateOperation,
@@ -34,15 +34,15 @@ import {
   type MigrationIterator,
   type MigrationUpgradeClient,
   type MigrateMode
-} from '@hcengineering/model'
-import { DOMAIN_ACTIVITY } from '@hcengineering/model-activity'
+} from '@velcode/model'
+import { DOMAIN_ACTIVITY } from '@velcode/model-activity'
 import {
   getAllObjectTransactions,
   serverActivityId,
   type ActivityControl,
   type DocObjectCache
-} from '@hcengineering/server-activity'
-import { generateDocUpdateMessages } from '@hcengineering/server-activity-resources'
+} from '@velcode/server-activity'
+import { generateDocUpdateMessages } from '@velcode/server-activity-resources'
 
 function getActivityControl (client: MigrationClient): ActivityControl {
   const txFactory = new TxFactory(core.account.System, false)

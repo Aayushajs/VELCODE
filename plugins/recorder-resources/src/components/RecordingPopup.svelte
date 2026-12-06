@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { type Blob, type Ref } from '@hcengineering/core'
-  import drive, { createFile } from '@hcengineering/drive'
-  import { getMediaDevices } from '@hcengineering/media'
-  import { micAccess, camAccess } from '@hcengineering/media-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { FilePreview, getClient, MessageBox, SpaceSelector } from '@hcengineering/presentation'
+  import core, { type Blob, type Ref } from '@velcode/core'
+  import drive, { createFile } from '@velcode/drive'
+  import { getMediaDevices } from '@velcode/media'
+  import { micAccess, camAccess } from '@velcode/media-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { FilePreview, getClient, MessageBox, SpaceSelector } from '@velcode/presentation'
   import {
     EditBox,
     IconUpOutline,
@@ -31,8 +31,8 @@
     eventToHTMLElement,
     resizeObserver,
     showPopup
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
 
   import plugin from '../plugin'
@@ -73,7 +73,7 @@
   import IconStop from './icons/Stop.svelte'
   import ShareSettingsPopup from './ShareSettingsPopup.svelte'
   import SettingsPopup from './SettingsPopup.svelte'
-  import { openDocFromRef } from '@hcengineering/view-resources'
+  import { openDocFromRef } from '@velcode/view-resources'
 
   const dispatch = createEventDispatcher()
 
@@ -339,7 +339,7 @@
   </div>
 
   <svelte:fragment slot="afterContent">
-    <div class="hulyModal-footer px-2">
+    <div class="velcodeModal-footer px-2">
       {#if state.state === 'ready'}
         <!-- Recording not started -->
         <ModernButton

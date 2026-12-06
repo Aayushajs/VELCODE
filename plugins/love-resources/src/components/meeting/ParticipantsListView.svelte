@@ -1,14 +1,14 @@
 <script lang="ts">
-  import { aiBotSocialIdentityStore } from '@hcengineering/ai-bot-resources'
+  import { aiBotSocialIdentityStore } from '@velcode/ai-bot-resources'
   import ParticipantView from './ParticipantView.svelte'
   import { Participant, RemoteParticipant, RoomEvent } from 'livekit-client'
   import { createEventDispatcher, onDestroy, onMount } from 'svelte'
   import { liveKitClient, lk } from '../../utils'
   import { infos } from '../../stores'
-  import { Ref } from '@hcengineering/core'
-  import { Person } from '@hcengineering/contact'
-  import { getPersonRefByPersonIdCb } from '@hcengineering/contact-resources'
-  import { Room as TypeRoom } from '@hcengineering/love'
+  import { Ref } from '@velcode/core'
+  import { Person } from '@velcode/contact'
+  import { getPersonRefByPersonIdCb } from '@velcode/contact-resources'
+  import { Room as TypeRoom } from '@velcode/love'
 
   export let room: Ref<TypeRoom>
 

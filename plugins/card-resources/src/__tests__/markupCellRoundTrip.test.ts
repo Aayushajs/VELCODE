@@ -6,29 +6,29 @@
 // obtain a copy of the License at https://www.eclipse.org/legal/epl-2.0
 //
 
-import { markdownToMarkup } from '@hcengineering/text-markdown'
+import { markdownToMarkup } from '@velcode/text-markdown'
 import { formatMarkupForCell } from '../cardTableFormatter'
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     translate: jest.fn(async (str: unknown) => String(str))
   }
 })
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   getClient: jest.fn()
 }))
 
 // converter-resources transitively pulls in svelte; only isIntlString is used
 // by cardTableFormatter and is not exercised by these round-trip tests.
-jest.mock('@hcengineering/converter-resources', () => ({
+jest.mock('@velcode/converter-resources', () => ({
   isIntlString: (value: unknown) => typeof value === 'string' && /^[a-z][a-z0-9-]*:[a-zA-Z][a-zA-Z0-9_]*:.+/.test(value)
 }))
 
 // Mirror of escapeMarkdownTableCellContent / escapeMarkdownLinkText from
-// @hcengineering/converter-resources so we don't pull svelte into Jest.
+// @velcode/converter-resources so we don't pull svelte into Jest.
 function escapeMarkdownTableCellContent (value: string): string {
   return value
     .replace(/\\/g, '\\\\')
@@ -133,7 +133,7 @@ describe('markup-in-cell round-trip', () => {
                           marks: [
                             {
                               type: 'link',
-                              attrs: { href: 'http://huly.local:8080/workbench/t4/card/6a05579937207bd342d60ff8' }
+                              attrs: { href: 'http://velcode.local:8080/workbench/t4/card/6a05579937207bd342d60ff8' }
                             }
                           ]
                         }
@@ -157,13 +157,13 @@ describe('markup-in-cell round-trip', () => {
     expect(cellValue).not.toContain('\n') // no embedded newlines
     expect(cellValue).toContain('test') // header text preserved
     // The inner link should still carry its URL.
-    expect(cellValue).toContain('http://huly.local:8080/workbench/t4/card/6a05579937207bd342d60ff8')
+    expect(cellValue).toContain('http://velcode.local:8080/workbench/t4/card/6a05579937207bd342d60ff8')
 
     const escaped = escapeMarkdownTableCellContent(cellValue)
     const outerTable =
       '| test | Type | Tags | TM 2 |\n' +
       '| --- | --- | --- | --- |\n' +
-      `| [new](http://huly.local:8087/workbench/t4/card/6a05606432d68883381bbeb6) | test |  | ${escaped} |\n`
+      `| [new](http://velcode.local:8087/workbench/t4/card/6a05606432d68883381bbeb6) | test |  | ${escaped} |\n`
 
     const parsed = markdownToMarkup(outerTable)
     expect(() => {

@@ -15,9 +15,9 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, onDestroy, onMount } from 'svelte'
-  import type { IntlString } from '@hcengineering/platform'
-  import { translateCB } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/theme'
+  import type { IntlString } from '@velcode/platform'
+  import { translateCB } from '@velcode/platform'
+  import { themeStore } from '@velcode/theme'
   import IconClose from './icons/Close.svelte'
   import IconSearch from './icons/Search.svelte'
   import plugin from '../plugin'

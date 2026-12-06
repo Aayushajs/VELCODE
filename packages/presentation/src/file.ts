@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { type Blob as PlatformBlob, type Ref, type WorkspaceUuid } from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import { type FileStorage, createFileStorage as createStorageClient } from '@hcengineering/storage-client'
+import { type Blob as PlatformBlob, type Ref, type WorkspaceUuid } from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import { type FileStorage, createFileStorage as createStorageClient } from '@velcode/storage-client'
 import { v4 as uuid } from 'uuid'
 
 import plugin from './plugin'
@@ -36,8 +36,8 @@ export function generateFileId (): string {
 }
 
 /** @public */
-export function createFileStorage (uploadUrl: string, datalakeUrl?: string, hulylakeUrl?: string): FileStorage {
-  return createStorageClient({ uploadUrl, datalakeUrl, hulylakeUrl })
+export function createFileStorage (uploadUrl: string, datalakeUrl?: string, velcodelakeUrl?: string): FileStorage {
+  return createStorageClient({ uploadUrl, datalakeUrl, velcodelakeUrl })
 }
 
 /** @public */

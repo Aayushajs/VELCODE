@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { uploaderId } from '@hcengineering/uploader'
-import uploader from '@hcengineering/uploader-resources/src/plugin'
+import { mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { uploaderId } from '@velcode/uploader'
+import uploader from '@velcode/uploader-resources/src/plugin'
 
 export default mergeIds(uploaderId, uploader, {
   component: {

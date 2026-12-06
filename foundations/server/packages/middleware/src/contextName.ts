@@ -24,10 +24,10 @@ import core, {
   type SessionData,
   type Tx,
   type TxApplyIf
-} from '@hcengineering/core'
-import type { DomainResult } from '@hcengineering/core/src'
-import type { Middleware, PipelineContext, TxMiddlewareResult } from '@hcengineering/server-core'
-import { BaseMiddleware } from '@hcengineering/server-core'
+} from '@velcode/core'
+import type { DomainResult } from '@velcode/core/src'
+import type { Middleware, PipelineContext, TxMiddlewareResult } from '@velcode/server-core'
+import { BaseMiddleware } from '@velcode/server-core'
 
 /**
  * Will support apply tx

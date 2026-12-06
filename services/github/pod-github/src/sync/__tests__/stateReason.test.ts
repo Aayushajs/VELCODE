@@ -1,7 +1,7 @@
 /* eslint-disable import/first */
-import type { Ref, Status } from '@hcengineering/core'
-import { GithubIssueStateReason } from '@hcengineering/github'
-import task from '@hcengineering/task'
+import type { Ref, Status } from '@velcode/core'
+import { GithubIssueStateReason } from '@velcode/github'
+import task from '@velcode/task'
 
 jest.mock('octokit', () => ({}), { virtual: true })
 

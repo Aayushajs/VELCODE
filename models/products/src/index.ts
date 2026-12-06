@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import documents, { TExternalSpace, TProject } from '@hcengineering/model-controlled-documents'
-import type { Document } from '@hcengineering/controlled-documents'
-import type { Product, ProductVersionState, ProductVersion } from '@hcengineering/products'
-import { productsId } from '@hcengineering/products'
-import activity from '@hcengineering/activity'
-import { type Attachment } from '@hcengineering/attachment'
-import contact from '@hcengineering/contact'
-import chunter from '@hcengineering/chunter'
-import { getRoleAttributeProps } from '@hcengineering/setting'
+import documents, { TExternalSpace, TProject } from '@velcode/model-controlled-documents'
+import type { Document } from '@velcode/controlled-documents'
+import type { Product, ProductVersionState, ProductVersion } from '@velcode/products'
+import { productsId } from '@velcode/products'
+import activity from '@velcode/activity'
+import { type Attachment } from '@velcode/attachment'
+import contact from '@velcode/contact'
+import chunter from '@velcode/chunter'
+import { getRoleAttributeProps } from '@velcode/setting'
 import type {
   Type,
   Ref,
@@ -32,8 +32,8 @@ import type {
   Role,
   Class,
   Doc
-} from '@hcengineering/core'
-import { AccountRole, IndexKind, AccountUuid } from '@hcengineering/core'
+} from '@velcode/core'
+import { AccountRole, IndexKind, AccountUuid } from '@velcode/core'
 import {
   type Builder,
   Model,
@@ -51,20 +51,20 @@ import {
   ReadOnly,
   Mixin,
   TypeAccountUuid
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import core, { TType } from '@hcengineering/model-core'
-import presentation from '@hcengineering/model-presentation'
-import tracker from '@hcengineering/model-tracker'
-import { type Action } from '@hcengineering/view'
-import view, { createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import { getEmbeddedLabel, type Asset } from '@hcengineering/platform'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import core, { TType } from '@velcode/model-core'
+import presentation from '@velcode/model-presentation'
+import tracker from '@velcode/model-tracker'
+import { type Action } from '@velcode/view'
+import view, { createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import { getEmbeddedLabel, type Asset } from '@velcode/platform'
 
 import products from './plugin'
 import { roles } from './roles'
 
-export { productsId } from '@hcengineering/products/src/index'
+export { productsId } from '@velcode/products/src/index'
 
 const productPermissions: Ref<Permission>[] = [
   documents.permission.CreateDocument,

@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { Class, IdMap, Ref, Status } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { DocPopup, getClient } from '@hcengineering/presentation'
-  import { Task, TaskType } from '@hcengineering/task'
-  import { getObjectId, ObjectPresenter, statusStore } from '@hcengineering/view-resources'
+  import { Analytics } from '@velcode/analytics'
+  import { Class, IdMap, Ref, Status } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { DocPopup, getClient } from '@velcode/presentation'
+  import { Task, TaskType } from '@velcode/task'
+  import { getObjectId, ObjectPresenter, statusStore } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import { taskTypeStore } from '..'
 

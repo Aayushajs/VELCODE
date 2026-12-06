@@ -14,7 +14,7 @@
 // limitations under the License.
 //
 
-import { type Attachment } from '@hcengineering/attachment'
+import { type Attachment } from '@velcode/attachment'
 import {
   type BlobMetadata,
   type Blob,
@@ -26,22 +26,22 @@ import {
   type Space,
   type WithLookup,
   type BlobType
-} from '@hcengineering/core'
-import { getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
+} from '@velcode/core'
+import { getResource, setPlatformStatus, unknownError } from '@velcode/platform'
 import {
   type FileOrBlob,
   getClient,
   getPreviewAlignment,
   uploadFile,
   UploadRestrictedError
-} from '@hcengineering/presentation'
-import { closeTooltip, showPopup, type PopupResult } from '@hcengineering/ui'
-import workbench, { type WidgetTab } from '@hcengineering/workbench'
-import view from '@hcengineering/view'
+} from '@velcode/presentation'
+import { closeTooltip, showPopup, type PopupResult } from '@velcode/ui'
+import workbench, { type WidgetTab } from '@velcode/workbench'
+import view from '@velcode/view'
 
 import attachment from './plugin'
 import AttachmentPreviewPopup from './components/AttachmentPreviewPopup.svelte'
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 
 const UPLOAD_RESTRICTED_EVENT = 'attachment.UploadRestricted'
 

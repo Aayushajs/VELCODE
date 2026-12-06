@@ -13,23 +13,23 @@
 // limitations under the License.
 //
 import { Request, Response } from 'express'
-import { MeasureContext } from '@hcengineering/core'
+import { MeasureContext } from '@velcode/core'
 import {
   type EmailContact,
   type EmailMessage,
   createMessages,
   getProducer,
   getMessageExtra,
-  isHulyMessage,
+  isVelcodeMessage,
   generateNewEmailId,
   MailHeader
-} from '@hcengineering/mail-common'
-import { getClient as getAccountClient } from '@hcengineering/account-client'
-import { createRestTxOperations } from '@hcengineering/api-client'
+} from '@velcode/mail-common'
+import { getClient as getAccountClient } from '@velcode/account-client'
+import { createRestTxOperations } from '@velcode/api-client'
 
 import { mailServiceToken, baseConfig, kvsClient } from './client'
 import config from './config'
-import { MtaMessage, HulyMessageType } from './types'
+import { MtaMessage, VelcodeMessageType } from './types'
 import { getHeader, parseContent } from './utils'
 import { decodeEncodedWords } from './decode'
 
@@ -45,7 +45,7 @@ export async function handleMtaHook (req: Request, res: Response, ctx: MeasureCo
     const mta: MtaMessage = req.body
 
     const headers: string[] = mta.message.headers.map((header) => header[0].trim()) ?? []
-    if (isHulyMessage(headers)) {
+    if (isVelcodeMessage(headers)) {
       return
     }
 
@@ -91,7 +91,7 @@ export async function handleMtaHook (req: Request, res: Response, ctx: MeasureCo
       incoming: true,
       modifiedOn: date,
       sendOn: date,
-      extra: getMessageExtra(HulyMessageType, true)
+      extra: getMessageExtra(VelcodeMessageType, true)
     }
 
     const accountClient = getAccountClient(config.accountsUrl, mailServiceToken)

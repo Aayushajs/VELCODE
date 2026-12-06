@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Widget, WidgetPreference } from '@hcengineering/workbench'
-  import { Ref } from '@hcengineering/core'
+  import { Widget, WidgetPreference } from '@velcode/workbench'
+  import { Ref } from '@velcode/core'
 
   import WidgetsBar from './widgets/WidgetsBar.svelte'
 

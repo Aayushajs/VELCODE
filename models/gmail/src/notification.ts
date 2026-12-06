@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import notification from '@hcengineering/model-notification'
-import core from '@hcengineering/model-core'
-import contact from '@hcengineering/model-contact'
-import love from '@hcengineering/model-love'
-import { type Builder } from '@hcengineering/model'
+import notification from '@velcode/model-notification'
+import core from '@velcode/model-core'
+import contact from '@velcode/model-contact'
+import love from '@velcode/model-love'
+import { type Builder } from '@velcode/model'
 
 import gmail from './plugin'
 

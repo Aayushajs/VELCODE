@@ -13,20 +13,20 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import notification, { DocNotifyContext, InboxNotification } from '@hcengineering/notification'
-  import { getResource } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Action, IconEdit } from '@hcengineering/ui'
-  import { getActions, getObjectLinkId } from '@hcengineering/view-resources'
+  import notification, { DocNotifyContext, InboxNotification } from '@velcode/notification'
+  import { getResource } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Action, IconEdit } from '@velcode/ui'
+  import { getActions, getObjectLinkId } from '@velcode/view-resources'
   import {
     getNotificationsCount,
     InboxNotificationsClientImpl,
     isActivityNotification,
     isMentionNotification
-  } from '@hcengineering/notification-resources'
+  } from '@velcode/notification-resources'
   import { createEventDispatcher } from 'svelte'
-  import view from '@hcengineering/view'
-  import { Doc } from '@hcengineering/core'
+  import view from '@velcode/view'
+  import { Doc } from '@velcode/core'
 
   import NavItem from './NavItem.svelte'
   import { ChatNavItemModel } from '../types'

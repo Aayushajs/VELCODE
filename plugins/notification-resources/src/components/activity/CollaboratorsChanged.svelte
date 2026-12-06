@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import activity, { DisplayDocUpdateMessage } from '@hcengineering/activity'
-  import { employeeRefByAccountUuidStore, PersonRefPresenter } from '@hcengineering/contact-resources'
-  import { Collaborator } from '@hcengineering/core'
-  import notification from '@hcengineering/notification'
-  import { Icon, Label } from '@hcengineering/ui'
+  import activity, { DisplayDocUpdateMessage } from '@velcode/activity'
+  import { employeeRefByAccountUuidStore, PersonRefPresenter } from '@velcode/contact-resources'
+  import { Collaborator } from '@velcode/core'
+  import notification from '@velcode/notification'
+  import { Icon, Label } from '@velcode/ui'
 
   export let message: DisplayDocUpdateMessage
   export let value: Collaborator | undefined

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import { ObjectBox } from '@hcengineering/view-resources'
-  import { ProductVersion } from '@hcengineering/products'
+  import { Ref } from '@velcode/core'
+  import { ButtonKind, ButtonSize } from '@velcode/ui'
+  import { ObjectBox } from '@velcode/view-resources'
+  import { ProductVersion } from '@velcode/products'
 
   import products from '../../plugin'
 

@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Button, CheckBox, Label, Loading, TimeSince, humanReadableFileSize } from '@hcengineering/ui'
+  import { Button, CheckBox, Label, Loading, TimeSince, humanReadableFileSize } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import type { LargestFileRow } from '../stores/largestFiles'

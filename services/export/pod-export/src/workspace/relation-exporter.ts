@@ -20,8 +20,8 @@ import {
   type LowLevelStorage,
   type MeasureContext,
   type Ref
-} from '@hcengineering/core'
-import { isId } from '@hcengineering/core'
+} from '@velcode/core'
+import { isId } from '@velcode/core'
 import { type ExportState, type RelationDefinition } from './types'
 
 /**

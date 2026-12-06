@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import contact from '@hcengineering/contact'
+import contact from '@velcode/contact'
 import core, {
   getDisplayTime,
   type AnyAttribute,
@@ -22,10 +22,10 @@ import core, {
   type Hierarchy,
   type PersonId,
   type Ref
-} from '@hcengineering/core'
-import { translate, type IntlString } from '@hcengineering/platform'
-import { markupToJSON } from '@hcengineering/text'
-import { markupToMarkdown } from '@hcengineering/text-markdown'
+} from '@velcode/core'
+import { translate, type IntlString } from '@velcode/platform'
+import { markupToJSON } from '@velcode/text'
+import { markupToMarkdown } from '@velcode/text-markdown'
 import { loadPersonNameByRef } from '../data/personLoader'
 
 export enum DocumentAttributeKey {

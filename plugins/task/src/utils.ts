@@ -27,12 +27,12 @@ import core, {
   type AnyAttribute,
   type Rank,
   type RefTo
-} from '@hcengineering/core'
-import { PlatformError, getEmbeddedLabel, unknownStatus } from '@hcengineering/platform'
+} from '@velcode/core'
+import { PlatformError, getEmbeddedLabel, unknownStatus } from '@velcode/platform'
 import task, { Project, ProjectStatus, ProjectType, Task, TaskType } from '.'
-import { makeRank } from '@hcengineering/rank'
+import { makeRank } from '@velcode/rank'
 
-export { genRanks, makeRank } from '@hcengineering/rank'
+export { genRanks, makeRank } from '@velcode/rank'
 
 /**
  * @deprecated Prefer {@link makeRank}

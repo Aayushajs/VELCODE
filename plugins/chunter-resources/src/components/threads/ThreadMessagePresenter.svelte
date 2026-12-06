@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ThreadMessage } from '@hcengineering/chunter'
-  import { Action, Label } from '@hcengineering/ui'
-  import { getDocLinkTitle } from '@hcengineering/view-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import activity from '@hcengineering/activity'
-  import { AttachmentImageSize } from '@hcengineering/attachment-resources'
+  import { ThreadMessage } from '@velcode/chunter'
+  import { Action, Label } from '@velcode/ui'
+  import { getDocLinkTitle } from '@velcode/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import activity from '@velcode/activity'
+  import { AttachmentImageSize } from '@velcode/attachment-resources'
 
   import chunter from '../../plugin'
   import ChatMessagePresenter from '../chat-message/ChatMessagePresenter.svelte'

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { ActivityMessage, Reaction } from '@hcengineering/activity'
+import { ActivityMessage, Reaction } from '@velcode/activity'
 import {
   PersonId,
   AnyAttribute,
@@ -33,14 +33,14 @@ import {
   AccountUuid,
   Collaborator,
   CollectionSize
-} from '@hcengineering/core'
-import type { Asset, IntlString, Metadata, Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { Preference } from '@hcengineering/preference'
-import { IntegrationType } from '@hcengineering/setting'
-import { AnyComponent, Location, ResolvedLocation } from '@hcengineering/ui'
-import { Action } from '@hcengineering/view'
-import { PersonSpace } from '@hcengineering/contact'
+} from '@velcode/core'
+import type { Asset, IntlString, Metadata, Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { Preference } from '@velcode/preference'
+import { IntegrationType } from '@velcode/setting'
+import { AnyComponent, Location, ResolvedLocation } from '@velcode/ui'
+import { Action } from '@velcode/view'
+import { PersonSpace } from '@velcode/contact'
 
 import { Readable, Writable } from './types'
 

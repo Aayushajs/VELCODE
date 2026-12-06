@@ -5,9 +5,9 @@
 
   import ServerManagerGeneral from './ServerManagerGeneral.svelte'
 
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation from '@hcengineering/presentation'
-  import { Breadcrumb, ButtonIcon, Header, IconClose, IconSettings, Switcher, TabItem } from '@hcengineering/ui'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import presentation from '@velcode/presentation'
+  import { Breadcrumb, ButtonIcon, Header, IconClose, IconSettings, Switcher, TabItem } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   const dispatch = createEventDispatcher()
@@ -29,7 +29,7 @@
   let selectedTab: string | number = tabs[0].id
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header type={'type-panel'} freezeBefore>
     <svelte:fragment slot="beforeTitle">
       <ButtonIcon
@@ -56,7 +56,7 @@
     </svelte:fragment>
   </Header>
 
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     {#if selectedTab === 'general'}
       <ServerManagerGeneral />
     {:else if selectedTab === 'users'}

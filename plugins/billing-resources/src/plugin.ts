@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import billing, { billingId } from '@hcengineering/billing'
-import { type IntlString, mergeIds } from '@hcengineering/platform'
+import billing, { billingId } from '@velcode/billing'
+import { type IntlString, mergeIds } from '@velcode/platform'
 
 export default mergeIds(billingId, billing, {
   string: {

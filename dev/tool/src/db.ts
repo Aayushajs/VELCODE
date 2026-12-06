@@ -10,8 +10,8 @@ import {
   mergeSpecifiedPersons,
   mergeSpecifiedAccounts,
   createAccount
-} from '@hcengineering/account'
-import { getFirstName, getLastName } from '@hcengineering/contact'
+} from '@velcode/account'
+import { getFirstName, getLastName } from '@velcode/contact'
 import {
   systemAccountUuid,
   type BackupClient,
@@ -31,8 +31,8 @@ import {
   generateUuid,
   type WorkspaceMode,
   type Tx
-} from '@hcengineering/core'
-import { getMongoClient, getWorkspaceMongoDB } from '@hcengineering/mongo'
+} from '@velcode/core'
+import { getMongoClient, getWorkspaceMongoDB } from '@velcode/mongo'
 import {
   convertDoc,
   createTables,
@@ -41,31 +41,31 @@ import {
   retryTxn,
   translateDomain,
   setDBExtraOptions
-} from '@hcengineering/postgres'
-import { type DBDoc } from '@hcengineering/postgres/types/utils'
-import { getTransactorEndpoint } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
-import { connect, sendTransactorEvent } from '@hcengineering/server-tool'
+} from '@velcode/postgres'
+import { type DBDoc } from '@velcode/postgres/types/utils'
+import { getTransactorEndpoint } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
+import { connect, sendTransactorEvent } from '@velcode/server-tool'
 import {
   type MongoAccountDB as v6MongoAccountDB,
   type Account as OldAccount,
   type Workspace as OldWorkspace
-} from '@hcengineering/account-service'
+} from '@velcode/account-service'
 import { type MongoClient } from 'mongodb'
 import type postgres from 'postgres'
 import { type Row } from 'postgres'
 import { getToolToken } from './utils'
-import { type BackupStorage, createFileBackupStorage, restore } from '@hcengineering/server-backup'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import { getPlatformQueue } from '@hcengineering/kafka'
+import { type BackupStorage, createFileBackupStorage, restore } from '@velcode/server-backup'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import { getPlatformQueue } from '@velcode/kafka'
 import {
   type Pipeline,
   QueueTopic,
   type QueueWorkspaceMessage,
   type StorageAdapter,
   workspaceEvents
-} from '@hcengineering/server-core'
-import { createBackupPipeline, createEmptyBroadcastOps } from '@hcengineering/server-pipeline'
+} from '@velcode/server-core'
+import { createBackupPipeline, createEmptyBroadcastOps } from '@velcode/server-pipeline'
 
 export async function moveFromMongoToPG (
   accountDb: AccountDB,
@@ -939,7 +939,7 @@ export async function migrateMergedAccounts (
     const personsAccounts = await pgClient`
       SELECT workspace_id, person_ref, array_agg(new_social_key) as social_keys
       FROM temp_data.account_socialkey_mapping
-      WHERE new_social_key != 'email:huly.ai.bot@hc.engineering'
+      WHERE new_social_key != 'email:velcode.ai.bot@velcode.example'
       GROUP BY workspace_id, person_ref
       HAVING count(*) > 1 
     `

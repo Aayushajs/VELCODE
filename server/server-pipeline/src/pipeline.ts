@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/unbound-method */
-import card from '@hcengineering/card'
+import card from '@velcode/card'
 import {
   DOMAIN_BENCHMARK,
   DOMAIN_BLOB,
@@ -16,7 +16,7 @@ import {
   type Ref,
   type Tx,
   type WorkspaceIds
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   ApplyTxMiddleware,
   BroadcastMiddleware,
@@ -50,7 +50,7 @@ import {
   TxMiddleware,
   TxOrderingMiddleware,
   UserStatusMiddleware
-} from '@hcengineering/middleware'
+} from '@velcode/middleware'
 import {
   createBenchmarkAdapter,
   createInMemoryAdapter,
@@ -67,12 +67,12 @@ import {
   type PlatformQueue,
   type StorageAdapter,
   type WorkspaceDestroyAdapter
-} from '@hcengineering/server-core'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/server-core'
+import { generateToken } from '@velcode/server-token'
 import { createStorageDataAdapter } from './blobStorage'
 import { CommunicationMiddleware, type CommunicationApiFactory } from './communication'
 
-import { RatingMiddleware } from '@hcengineering/server-rating'
+import { RatingMiddleware } from '@velcode/server-rating'
 
 /**
  * @public

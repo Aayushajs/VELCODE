@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import chunter, { chunterId } from '@hcengineering/chunter'
-import type { Client, Doc, Ref, Space } from '@hcengineering/core'
-import type { IntlString, Resource } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import { type ViewAction } from '@hcengineering/view'
-import { type DocNotifyContext, type InboxNotification } from '@hcengineering/notification'
+import chunter, { chunterId } from '@velcode/chunter'
+import type { Client, Doc, Ref, Space } from '@velcode/core'
+import type { IntlString, Resource } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import { type ViewAction } from '@velcode/view'
+import { type DocNotifyContext, type InboxNotification } from '@velcode/notification'
 
 export default mergeIds(chunterId, chunter, {
   component: {

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Document } from '@hcengineering/controlled-documents'
-  import { WithLookup } from '@hcengineering/core'
-  import { tooltip } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { Document } from '@velcode/controlled-documents'
+  import { WithLookup } from '@velcode/core'
+  import { tooltip } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
 
   export let value: WithLookup<Document>
   export let inline = false

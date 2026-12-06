@@ -1,6 +1,6 @@
-import { getMetadata, type Resources } from '@hcengineering/platform'
-import aiBot from '@hcengineering/ai-bot'
-import { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
+import { getMetadata, type Resources } from '@velcode/platform'
+import aiBot from '@velcode/ai-bot'
+import { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
 
 import ControlExt from './components/meeting/ControlExt.svelte'
 import EditMeetingData from './components/EditMeetingData.svelte'
@@ -39,7 +39,7 @@ import {
   getMeetingMinutesTitle,
   queryMeetingMinutes
 } from './utils'
-import { toggleMicState, toggleCamState } from '@hcengineering/media-resources'
+import { toggleMicState, toggleCamState } from '@velcode/media-resources'
 
 export { setCustomCreateScreenTracks } from './utils'
 

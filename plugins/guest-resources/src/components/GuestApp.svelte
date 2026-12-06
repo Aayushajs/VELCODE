@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import { Label, Loading, Notifications, location } from '@hcengineering/ui'
-  import { upgradeDownloadProgress } from '@hcengineering/presentation'
+  import { getMetadata } from '@velcode/platform'
+  import { Label, Loading, Notifications, location } from '@velcode/ui'
+  import { upgradeDownloadProgress } from '@velcode/presentation'
   import { connect, versionError, invalidError } from '../connect'
 
-  import { guestId } from '@hcengineering/guest'
-  import workbench from '@hcengineering/workbench'
+  import { guestId } from '@velcode/guest'
+  import workbench from '@velcode/workbench'
   import Guest from './Guest.svelte'
   import plugin from '../plugin'
 </script>

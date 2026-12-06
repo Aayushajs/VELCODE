@@ -13,18 +13,18 @@
 // limitations under the License.
 //
 
-import core, { type Class, type Doc, type Ref, type Space } from '@hcengineering/core'
-import { gmailId } from '@hcengineering/gmail'
+import core, { type Class, type Doc, type Ref, type Space } from '@velcode/core'
+import { gmailId } from '@velcode/gmail'
 import {
   migrateSpace,
   tryMigrate,
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
+} from '@velcode/model'
 import { DOMAIN_GMAIL } from '.'
-import notification from '@hcengineering/notification'
-import { DOMAIN_PREFERENCE } from '@hcengineering/preference'
+import notification from '@velcode/notification'
+import { DOMAIN_PREFERENCE } from '@velcode/preference'
 
 import gmail from './plugin'
 

@@ -1,19 +1,19 @@
 <script lang="ts">
-  import { Integration } from '@hcengineering/account-client'
+  import { Integration } from '@velcode/account-client'
   import presentation, {
     copyTextToClipboard,
     getCurrentWorkspaceUrl,
     getCurrentWorkspaceUuid
-  } from '@hcengineering/presentation'
-  import { Label, Modal, CheckBox, Spinner, Button, IconCopy, EditBox } from '@hcengineering/ui'
-  import calendar, { caldavIntegrationKind } from '@hcengineering/calendar'
+  } from '@velcode/presentation'
+  import { Label, Modal, CheckBox, Spinner, Button, IconCopy, EditBox } from '@velcode/ui'
+  import calendar, { caldavIntegrationKind } from '@velcode/calendar'
   import { createEventDispatcher, onMount } from 'svelte'
   import { slide } from 'svelte/transition'
   import { quintOut } from 'svelte/easing'
-  import { getMetadata } from '@hcengineering/platform'
-  import { getCurrentAccount, pickPrimarySocialId, SocialId, SocialIdType } from '@hcengineering/core'
+  import { getMetadata } from '@velcode/platform'
+  import { getCurrentAccount, pickPrimarySocialId, SocialId, SocialIdType } from '@velcode/core'
   import { getAccountClient } from '../utils'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   const workspaceUuid = getCurrentWorkspaceUuid()
 
@@ -23,7 +23,7 @@
   let loading = true
   let error: string | undefined
   let selectedSocialId: SocialId | undefined
-  let hulySocialId = ''
+  let velcodeSocialId = ''
   let accessEnabled = false
   let serverUrl = getMetadata(calendar.metadata.CalDavServerURL)
   let password = ''
@@ -62,14 +62,14 @@
       password = generateRandomPassword()
 
       const socialId = pickPrimarySocialId(getCurrentAccount().fullSocialIds)
-      if (socialId.type !== SocialIdType.HULY) {
+      if (socialId.type !== SocialIdType.VELCODE) {
         // Thid should not happen, no need to translate
         error = 'Appropriate account not found'
         return
       }
 
       const wsId = getCurrentWorkspaceUuid()
-      hulySocialId = socialId.value
+      velcodeSocialId = socialId.value
       const accountClient = getAccountClient()
       const integrations = await accountClient.listIntegrations({
         socialId: socialId._id,
@@ -236,7 +236,7 @@
     <div class="flex-col-stretch flex-gap-1-5" class:accessDisabled={!accessEnabled}>
       <Label label={calendar.string.CalDavAccessAccount} />
       <div class="flex-row-center flex-gap-1">
-        <EditBox bind:value={hulySocialId} kind="ghost" fullSize focusable disabled={true} />
+        <EditBox bind:value={velcodeSocialId} kind="ghost" fullSize focusable disabled={true} />
         <Button
           icon={IconCopy}
           size="small"

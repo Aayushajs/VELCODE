@@ -2,8 +2,8 @@
 // Copyright © 2023 Hardcore Engineering Inc.
 //
 
-import { loadMetadata } from '@hcengineering/platform'
-import github from '@hcengineering/github'
+import { loadMetadata } from '@velcode/platform'
+import github from '@velcode/github'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(github.icon, {

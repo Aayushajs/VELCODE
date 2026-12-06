@@ -64,14 +64,14 @@
     resizeObserver,
     showPopup,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import tracker from '../../plugin'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import GanttToolbarTiers from './GanttToolbarTiers.svelte'
   import GanttToolbarOverflowPopup from './GanttToolbarOverflowPopup.svelte'
   import GanttViewSettingsPopup from './GanttViewSettingsPopup.svelte'
   import { ganttToolbarHiddenTiers, ganttToolbarSnapshot } from './ganttToolbarStore'
-  import { TOOLBAR_TIERS, computeToolbarOverflow, type ToolbarTier } from '@hcengineering/gantt'
+  import { TOOLBAR_TIERS, computeToolbarOverflow, type ToolbarTier } from '@velcode/gantt'
 
   export let section: 'cluster' | 'settings' | 'trailing'
 
@@ -306,7 +306,7 @@
      single unmeasured frame can never push a control outside the viewport.
 
      Note the natural `row` direction — the surrounding
-     `.hulyHeader-buttonsGroup.search` is `row-reverse`, but that only
+     `.velcodeHeader-buttonsGroup.search` is `row-reverse`, but that only
      reverses ITS children, and the cluster is a single child. */
   .gantt-tb-cluster {
     display: flex;

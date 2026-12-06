@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, Ref } from '@hcengineering/core'
-  import { getAttributePresenterClass, getClient } from '@hcengineering/presentation'
-  import { Process } from '@hcengineering/process'
-  import { Component, Label, tooltip } from '@hcengineering/ui'
+  import { Class, Doc, DocumentQuery, Ref } from '@velcode/core'
+  import { getAttributePresenterClass, getClient } from '@velcode/presentation'
+  import { Process } from '@velcode/process'
+  import { Component, Label, tooltip } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { getCriteriaEditor, getContext } from '../../utils'
 

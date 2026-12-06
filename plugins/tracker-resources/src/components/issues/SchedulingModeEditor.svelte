@@ -27,10 +27,10 @@
   commit-stack as this editor.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import type { Issue } from '@hcengineering/tracker'
-  import { Button, Icon, type ButtonKind, type ButtonSize } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { getClient } from '@velcode/presentation'
+  import type { Issue } from '@velcode/tracker'
+  import { Button, Icon, type ButtonKind, type ButtonSize } from '@velcode/ui'
+  import view from '@velcode/view'
 
   import tracker from '../../plugin'
 

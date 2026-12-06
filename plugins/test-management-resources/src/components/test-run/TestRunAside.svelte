@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import type { TestRun } from '@hcengineering/test-management'
-  import { Scroller } from '@hcengineering/ui'
-  import { DocAttributeBar } from '@hcengineering/view-resources'
+  import { WithLookup } from '@velcode/core'
+  import type { TestRun } from '@velcode/test-management'
+  import { Scroller } from '@velcode/ui'
+  import { DocAttributeBar } from '@velcode/view-resources'
 
   import TestRunStats from './TestRunStats.svelte'
 

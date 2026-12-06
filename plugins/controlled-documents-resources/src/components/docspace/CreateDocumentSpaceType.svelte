@@ -15,10 +15,10 @@
 
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Data, SpaceTypeDescriptor, generateId } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import documents, { DocumentSpaceType, DocumentSpaceTypeDescriptor } from '@hcengineering/controlled-documents'
-  import { createSpaceType } from '@hcengineering/setting'
+  import { Data, SpaceTypeDescriptor, generateId } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import documents, { DocumentSpaceType, DocumentSpaceTypeDescriptor } from '@velcode/controlled-documents'
+  import { createSpaceType } from '@velcode/setting'
 
   const client = getClient()
 

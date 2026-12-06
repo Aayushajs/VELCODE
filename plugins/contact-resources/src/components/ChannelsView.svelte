@@ -14,12 +14,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Channel, ChannelProvider } from '@hcengineering/contact'
-  import { AttachedData, Doc, Ref, toIdMap } from '@hcengineering/core'
-  import notification, { DocNotifyContext, InboxNotification } from '@hcengineering/notification'
-  import { Asset, IntlString, getResource } from '@hcengineering/platform'
-  import type { AnyComponent } from '@hcengineering/ui'
-  import { Button } from '@hcengineering/ui'
+  import type { Channel, ChannelProvider } from '@velcode/contact'
+  import { AttachedData, Doc, Ref, toIdMap } from '@velcode/core'
+  import notification, { DocNotifyContext, InboxNotification } from '@velcode/notification'
+  import { Asset, IntlString, getResource } from '@velcode/platform'
+  import type { AnyComponent } from '@velcode/ui'
+  import { Button } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { readable, Readable, Writable, writable } from 'svelte/store'
 

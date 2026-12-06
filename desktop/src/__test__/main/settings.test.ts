@@ -50,7 +50,7 @@ describe('Settings', () => {
 
       const actualUrl = systemUnderTest.readServerUrl()
 
-      expect(actualUrl).toBe('http://huly.local:8087')
+      expect(actualUrl).toBe('http://velcode.local:8087')
     })
 
     test('isDev is true and FRONT_URL is set', () => {
@@ -101,7 +101,7 @@ describe('Settings', () => {
 
       const result = systemUnderTest.readServerUrl()
 
-      expect(result).toBe('https://huly.app')
+      expect(result).toBe('https://velcode.example')
     })
 
     test('all (store, packed config, environment) options are available', () => {

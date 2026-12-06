@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/unbound-method */
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import type {
   Class,
   Doc,
@@ -9,24 +9,24 @@ import type {
   SearchOptions,
   SearchQuery,
   Tx
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   createMongoAdapter,
   createMongoDestroyAdapter,
   createMongoTxAdapter,
   shutdownMongo
-} from '@hcengineering/mongo'
-import { setMetadata } from '@hcengineering/platform'
+} from '@velcode/mongo'
+import { setMetadata } from '@velcode/platform'
 import {
   createPostgreeDestroyAdapter,
   createPostgresAdapter,
   createPostgresTxAdapter,
   setDBExtraOptions,
   shutdownPostgres
-} from '@hcengineering/postgres'
-import serverClientPlugin from '@hcengineering/server-client'
-import serverCore, { workspaceEvents, type PlatformQueue, type StorageAdapter } from '@hcengineering/server-core'
-import { searchFulltext, type FulltextDBConfiguration } from '@hcengineering/server-indexer'
+} from '@velcode/postgres'
+import serverClientPlugin from '@velcode/server-client'
+import serverCore, { workspaceEvents, type PlatformQueue, type StorageAdapter } from '@velcode/server-core'
+import { searchFulltext, type FulltextDBConfiguration } from '@velcode/server-indexer'
 import {
   registerAdapterFactory,
   registerDestroyFactory,
@@ -34,8 +34,8 @@ import {
   registerStringLoaders,
   registerTxAdapterFactory,
   setAdapterSecurity
-} from '@hcengineering/server-pipeline'
-import serverToken, { decodeToken } from '@hcengineering/server-token'
+} from '@velcode/server-pipeline'
+import serverToken, { decodeToken } from '@velcode/server-token'
 import cors from '@koa/cors'
 import Koa from 'koa'
 import bodyParser from 'koa-bodyparser'
@@ -84,7 +84,7 @@ export async function startIndexer (
     queue: PlatformQueue
     model: Tx[]
     dbURL: string
-    hulylakeUrl: string
+    velcodelakeUrl: string
     config: FulltextDBConfiguration
     externalStorage: StorageAdapter
     elasticIndexName: string

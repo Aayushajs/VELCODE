@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Channel } from '@hcengineering/contact'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { ButtonSize, CircleButton, tooltip } from '@hcengineering/ui'
+  import { Channel } from '@velcode/contact'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { ButtonSize, CircleButton, tooltip } from '@velcode/ui'
   import { channelProviders } from '../utils'
 
   export let value: Channel

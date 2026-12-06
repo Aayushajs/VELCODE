@@ -19,8 +19,8 @@
     ProjectDocumentTree,
     type HierarchyDocument,
     type Project
-  } from '@hcengineering/controlled-documents'
-  import { type Ref } from '@hcengineering/core'
+  } from '@velcode/controlled-documents'
+  import { type Ref } from '@velcode/core'
 
   import { createDocumentHierarchyQuery } from '../../../../utils'
   import DocumentFlatTreeElement from './DocumentFlatTreeElement.svelte'

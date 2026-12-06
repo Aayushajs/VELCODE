@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import core, { AccountRole, Ref, Space } from '@hcengineering/core'
-  import { MultipleDraftController, createQuery, getClient } from '@hcengineering/presentation'
-  import { TrackerEvents } from '@hcengineering/tracker'
-  import { HeaderButton, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Analytics } from '@velcode/analytics'
+  import core, { AccountRole, Ref, Space } from '@velcode/core'
+  import { MultipleDraftController, createQuery, getClient } from '@velcode/presentation'
+  import { TrackerEvents } from '@velcode/tracker'
+  import { HeaderButton, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
 
   import { onDestroy } from 'svelte'
   import tracker from '../plugin'

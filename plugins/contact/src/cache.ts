@@ -24,7 +24,7 @@ import core, {
   TxProcessor,
   TxUpdateDoc,
   WithLookup
-} from '@hcengineering/core'
+} from '@velcode/core'
 
 import contact, { Person, SocialIdentity, SocialIdentityRef } from '.'
 

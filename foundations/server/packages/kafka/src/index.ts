@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type MeasureContext, type WorkspaceUuid } from '@hcengineering/core'
+import { type MeasureContext, type WorkspaceUuid } from '@velcode/core'
 import {
   QueueTopic,
   type ConsumerControl,
@@ -21,7 +21,7 @@ import {
   type ConsumerMessage,
   type PlatformQueue,
   type PlatformQueueProducer
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import { Kafka, Partitioners, type Consumer, type Producer, CompressionTypes } from 'kafkajs'
 import type * as tls from 'tls'
 
@@ -345,7 +345,7 @@ class PlatformQueueConsumerImpl implements ConsumerHandle {
  * Constructs a platform queue.
  */
 export function getPlatformQueue (serviceId: string, region?: string): PlatformQueue {
-  const queueConfig = process.env.QUEUE_CONFIG ?? 'huly.local:9092'
+  const queueConfig = process.env.QUEUE_CONFIG ?? 'velcode.local:9092'
   if (queueConfig === undefined) {
     throw new Error('Please provide queue config')
   }

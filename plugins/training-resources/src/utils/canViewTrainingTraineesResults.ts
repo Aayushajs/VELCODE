@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-import type { Training } from '@hcengineering/training'
+import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+import type { Training } from '@velcode/training'
 import { get } from 'svelte/store'
 import { canViewTraining } from './canViewTraining'
 import { getCurrentEmployeeRef } from './getCurrentEmployeeRef'

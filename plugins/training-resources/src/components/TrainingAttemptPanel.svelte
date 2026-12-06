@@ -16,13 +16,13 @@
 -->
 
 <script lang="ts">
-  import { Class, Ref, type WithLookup } from '@hcengineering/core'
-  import { Panel } from '@hcengineering/panel'
-  import { ActionContext, createQuery } from '@hcengineering/presentation'
-  import { Button, IconMoreH, navigate, type IModeSelector, rawLocation } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { showMenu } from '@hcengineering/view-resources'
-  import { type Training, type TrainingAttempt, type TrainingRequest } from '@hcengineering/training'
+  import { Class, Ref, type WithLookup } from '@velcode/core'
+  import { Panel } from '@velcode/panel'
+  import { ActionContext, createQuery } from '@velcode/presentation'
+  import { Button, IconMoreH, navigate, type IModeSelector, rawLocation } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { showMenu } from '@velcode/view-resources'
+  import { type Training, type TrainingAttempt, type TrainingRequest } from '@velcode/training'
   import training from '../plugin'
   import { MyResultsRouteTab, myResultsRoute } from '../routing/routes/myResultsRoute'
   import { TrainingAttemptRouteTab, trainingAttemptRoute } from '../routing/routes/trainingAttemptRoute'

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import cardPlugin, { MasterTag } from '@hcengineering/card'
-  import core, { Class, ClassifierKind, Doc, Ref } from '@hcengineering/core'
-  import { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import { Icon, Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import cardPlugin, { MasterTag } from '@velcode/card'
+  import core, { Class, ClassifierKind, Doc, Ref } from '@velcode/core'
+  import { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import { Icon, Label } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
 
   export let classes: Ref<Class<Doc>>[] = []
@@ -70,13 +70,13 @@
 {#each classes as cl}
   {@const clazz = getMasterTag(cl)}
   <button
-    class="hulyTableAttr-content__row justify-start cursor-pointer"
+    class="velcodeTableAttr-content__row justify-start cursor-pointer"
     on:click={() => {
       dispatch('select', cl)
     }}
   >
     <div
-      class="hulyTableAttr-content__row-label font-medium-14 flex flex-gap-2"
+      class="velcodeTableAttr-content__row-label font-medium-14 flex flex-gap-2"
       style:margin-left={`${level * 1.25}rem`}
     >
       <Icon

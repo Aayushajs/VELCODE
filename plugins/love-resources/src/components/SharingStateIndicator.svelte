@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { tooltip, eventToHTMLElement, showPopup } from '@hcengineering/ui'
+  import { tooltip, eventToHTMLElement, showPopup } from '@velcode/ui'
 
   import love from '../plugin'
   import { isShareWithSound, liveKitClient } from '../utils'
@@ -40,7 +40,7 @@
 {#if $lkSessionConnected}
   {#if $screenSharingState === ScreenSharingState.Local}
     <button
-      class="hulyStatusBarButton mini positive positiveContent"
+      class="velcodeStatusBarButton mini positive positiveContent"
       class:pressed
       use:tooltip={{ label: love.string.Sharing, direction: 'bottom' }}
       on:click={handleShowPopup}
@@ -49,7 +49,7 @@
     </button>
   {:else}
     <button
-      class="hulyStatusBarButton mini disabled"
+      class="velcodeStatusBarButton mini disabled"
       class:pressed
       use:tooltip={{ label: love.string.Share, direction: 'bottom' }}
       on:click={handleShare}

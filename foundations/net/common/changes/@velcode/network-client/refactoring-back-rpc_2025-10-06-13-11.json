@@ -1,0 +1,10 @@
+{
+  "changes": [
+    {
+      "packageName": "@velcode/network-client",
+      "comment": "renamings",
+      "type": "none"
+    }
+  ],
+  "packageName": "@velcode/network-client"
+}

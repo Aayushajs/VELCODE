@@ -1,6 +1,6 @@
 {
-  "huly.local:8080": {
-    "title": "Huly",
+  "velcode.local:8080": {
+    "title": "Velcode",
     "languages": "en,ru,pl,pt,pt-br,es,zh,fr,de,ja,ko,tr",
     "defaultLanguage": "en",
     "defaultApplication": "tracker",
@@ -10,26 +10,26 @@
     "links": [
       {
         "rel": "manifest",
-        "href": "/huly/site.webmanifest"
+        "href": "/velcode/site.webmanifest"
       },
       {
         "rel": "icon",
-        "href": "/huly/favicon.svg",
+        "href": "/velcode/favicon.svg",
         "type": "image/svg+xml"
       },
       {
         "rel": "shortcut icon",
-        "href": "/huly/favicon.ico",
+        "href": "/velcode/favicon.ico",
         "sizes": "any"
       },
       {
         "rel": "apple-touch-icon",
-        "href": "/huly/apple-touch-icon.png"
+        "href": "/velcode/apple-touch-icon.png"
       }
     ]
   },
-  "huly.local:8087": {
-    "title": "Huly",
+  "velcode.local:8087": {
+    "title": "Velcode",
     "languages": "en,ru,pl,pt,pt-br,es,zh,fr,de,ja,ko,tr",
     "defaultLanguage": "en",
     "defaultApplication": "tracker",
@@ -39,26 +39,26 @@
     "links": [
       {
         "rel": "manifest",
-        "href": "/huly/site.webmanifest"
+        "href": "/velcode/site.webmanifest"
       },
       {
         "rel": "icon",
-        "href": "/huly/favicon.svg",
+        "href": "/velcode/favicon.svg",
         "type": "image/svg+xml"
       },
       {
         "rel": "shortcut icon",
-        "href": "/huly/favicon.ico",
+        "href": "/velcode/favicon.ico",
         "sizes": "any"
       },
       {
         "rel": "apple-touch-icon",
-        "href": "/huly/apple-touch-icon.png"
+        "href": "/velcode/apple-touch-icon.png"
       }
     ]
   },
-  "huly.local:8081": {
-    "title": "TraceX",
+  "velcode.local:8081": {
+    "title": "VelcodeQMS",
     "languages": "en",
     "defaultLanguage": "en",
     "defaultApplication": "documents",
@@ -69,36 +69,36 @@
       {
         "rel": "shortcut icon",
         "type": "image/x-icon",
-        "href": "/tracex/favicon.ico"
+        "href": "/velcodeqms/favicon.ico"
       },
       {
         "rel": "icon",
         "type": "image/svg+xml",
         "sizes": "any",
-        "href": "/tracex/favicon.svg"
+        "href": "/velcodeqms/favicon.svg"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "16x16",
-        "href": "/tracex/favicon_16.png"
+        "href": "/velcodeqms/favicon_16.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "32x32",
-        "href": "/tracex/favicon_32.png"
+        "href": "/velcodeqms/favicon_32.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "192x192",
-        "href": "/tracex/favicon_192.png"
+        "href": "/velcodeqms/favicon_192.png"
       }
     ]
   },
-  "huly.local:8088": {
-    "title": "TraceX",
+  "velcode.local:8088": {
+    "title": "VelcodeQMS",
     "languages": "en",
     "defaultLanguage": "en",
     "defaultApplication": "documents",
@@ -108,31 +108,31 @@
       {
         "rel": "shortcut icon",
         "type": "image/x-icon",
-        "href": "/tracex/favicon.ico"
+        "href": "/velcodeqms/favicon.ico"
       },
       {
         "rel": "icon",
         "type": "image/svg+xml",
         "sizes": "any",
-        "href": "/tracex/favicon.svg"
+        "href": "/velcodeqms/favicon.svg"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "16x16",
-        "href": "/tracex/favicon_16.png"
+        "href": "/velcodeqms/favicon_16.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "32x32",
-        "href": "/tracex/favicon_32.png"
+        "href": "/velcodeqms/favicon_32.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "192x192",
-        "href": "/tracex/favicon_192.png"
+        "href": "/velcodeqms/favicon_192.png"
       }
     ]
   }

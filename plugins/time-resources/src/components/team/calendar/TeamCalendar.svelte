@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import calendar, { Event, getAllEvents } from '@hcengineering/calendar'
-  import { calendarByIdStore } from '@hcengineering/calendar-resources'
-  import contact, { getCurrentEmployee, Person } from '@hcengineering/contact'
-  import { employeeRefByAccountUuidStore, getPersonRefsByPersonIdsCb } from '@hcengineering/contact-resources'
+  import calendar, { Event, getAllEvents } from '@velcode/calendar'
+  import { calendarByIdStore } from '@velcode/calendar-resources'
+  import contact, { getCurrentEmployee, Person } from '@velcode/contact'
+  import { employeeRefByAccountUuidStore, getPersonRefsByPersonIdsCb } from '@velcode/contact-resources'
   import core, {
     Doc,
     IdMap,
@@ -28,13 +28,13 @@
     TxCUD,
     TxUpdateDoc,
     unique
-  } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Project } from '@hcengineering/task'
-  import { ToDo, WorkSlot } from '@hcengineering/time'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Project } from '@velcode/task'
+  import { ToDo, WorkSlot } from '@velcode/time'
+  import { Icon, tooltip } from '@velcode/ui'
+  import view from '@velcode/view'
   import time from '../../../plugin'
   import TimePresenter from '../../presenters/TimePresenter.svelte'
   import WithTeamData from '../WithTeamData.svelte'

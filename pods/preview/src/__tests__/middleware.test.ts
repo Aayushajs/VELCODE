@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { type AccountUuid, systemAccountUuid, type WorkspaceUuid } from '@hcengineering/core'
-import { extractToken } from '@hcengineering/server-client'
-import { type Token } from '@hcengineering/server-token'
+import { type AccountUuid, systemAccountUuid, type WorkspaceUuid } from '@velcode/core'
+import { extractToken } from '@velcode/server-client'
+import { type Token } from '@velcode/server-token'
 import { type NextFunction, type Response } from 'express'
 
 import { HttpError } from '../error'
 import { type RequestWithAuth, withAuthorization, withBlob } from '../middleware'
 
-jest.mock('@hcengineering/server-client', () => ({
+jest.mock('@velcode/server-client', () => ({
   extractToken: jest.fn()
 }))
 

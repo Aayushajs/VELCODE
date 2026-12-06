@@ -2,11 +2,7 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import type {
-  AnswerDataAssessFunction,
-  SingleChoiceAssessment,
-  SingleChoiceAssessmentAnswer
-} from '@hcengineering/questions'
+import type { AnswerDataAssessFunction, SingleChoiceAssessment, SingleChoiceAssessmentAnswer } from '@velcode/questions'
 
 /** @public */
 export const SingleChoiceAssessmentAssess: AnswerDataAssessFunction<

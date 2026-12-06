@@ -2,9 +2,9 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import { focusActionWithAvailability } from '@hcengineering/questions-resources'
-import type { Training } from '@hcengineering/training'
-import { showPopup } from '@hcengineering/ui'
+import { focusActionWithAvailability } from '@velcode/questions-resources'
+import type { Training } from '@velcode/training'
+import { showPopup } from '@velcode/ui'
 import TrainingRequestCreator from '../components/TrainingRequestCreator.svelte'
 import { canCreateTrainingRequest, type CreateTrainingRequestData } from '../utils'
 

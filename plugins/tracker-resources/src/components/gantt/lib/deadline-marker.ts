@@ -2,7 +2,7 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { Issue } from '@hcengineering/tracker'
+import type { Issue } from '@velcode/tracker'
 
 /**
  * True iff the issue has a deadline set. Treats both null and undefined

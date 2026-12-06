@@ -14,8 +14,8 @@
 -->
 
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { getFileUrl } from '@hcengineering/presentation'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { getFileUrl } from '@velcode/presentation'
   import HLS, { HlsConfig, LoaderConfiguration, LoaderContext, LoaderCallbacks, LoadPolicy } from 'hls.js'
   import { onDestroy, onMount } from 'svelte'
   import Plyr from 'plyr'

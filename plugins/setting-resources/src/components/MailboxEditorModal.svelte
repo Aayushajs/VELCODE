@@ -13,16 +13,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MailboxOptions } from '@hcengineering/account-client'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { Dropdown, ListItem, Modal, ModernEditbox, Spinner, themeStore } from '@hcengineering/ui'
-  import setting from '@hcengineering/setting'
+  import { MailboxOptions } from '@velcode/account-client'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { Dropdown, ListItem, Modal, ModernEditbox, Spinner, themeStore } from '@velcode/ui'
+  import setting from '@velcode/setting'
   import { createEventDispatcher } from 'svelte'
   import { getAccountClient } from '../utils'
-  import { IntlString, translateCB } from '@hcengineering/platform'
-  import contact, { getCurrentEmployee, SocialIdentityRef } from '@hcengineering/contact'
-  import { buildSocialIdString, SocialIdType } from '@hcengineering/core'
-  import { Analytics } from '@hcengineering/analytics'
+  import { IntlString, translateCB } from '@velcode/platform'
+  import contact, { getCurrentEmployee, SocialIdentityRef } from '@velcode/contact'
+  import { buildSocialIdString, SocialIdType } from '@velcode/core'
+  import { Analytics } from '@velcode/analytics'
 
   export let mailboxOptions: MailboxOptions
 

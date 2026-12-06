@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { BitrixEntityMapping, BitrixFieldMapping, MappingOperation, Fields } from '@hcengineering/bitrix'
-  import core, { AnyAttribute } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, eventToHTMLElement, IconDelete, Menu, showPopup, Action, IconEdit } from '@hcengineering/ui'
+  import { BitrixEntityMapping, BitrixFieldMapping, MappingOperation, Fields } from '@velcode/bitrix'
+  import core, { AnyAttribute } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Button, eventToHTMLElement, IconDelete, Menu, showPopup, Action, IconEdit } from '@velcode/ui'
   import bitrix from '../plugin'
   import CreateMappingAttribute from './CreateMappingAttribute.svelte'
   export let mapping: BitrixEntityMapping

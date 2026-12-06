@@ -15,11 +15,11 @@
 //
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { jsonToPmNode, MarkupNode } from '@hcengineering/text'
-  import presentation from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
+  import { Analytics } from '@velcode/analytics'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { jsonToPmNode, MarkupNode } from '@velcode/text'
+  import presentation from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
   import { Editor, Extension, mergeAttributes } from '@tiptap/core'
   import { Plugin, PluginKey } from '@tiptap/pm/state'
   import { DecorationSet } from '@tiptap/pm/view'

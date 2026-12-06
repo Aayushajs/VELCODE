@@ -15,8 +15,8 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { Document } from '@hcengineering/document'
+  import { WithLookup } from '@velcode/core'
+  import { Document } from '@velcode/document'
   import document from '../plugin'
   import DocumentIcon from './DocumentIcon.svelte'
 

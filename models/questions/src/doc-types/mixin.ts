@@ -13,11 +13,11 @@ import type {
   QuestionDataEditor,
   AnswerDataPresenter,
   AnswerDataEditor
-} from '@hcengineering/questions'
-import type { Class, Ref } from '@hcengineering/core'
-import { Mixin } from '@hcengineering/model'
-import core, { TClass } from '@hcengineering/model-core'
-import type { Resource } from '@hcengineering/platform'
+} from '@velcode/questions'
+import type { Class, Ref } from '@velcode/core'
+import { Mixin } from '@velcode/model'
+import core, { TClass } from '@velcode/model-core'
+import type { Resource } from '@velcode/platform'
 import questions from '../plugin'
 
 /** @public */

@@ -1,8 +1,8 @@
 <script lang="ts">
-  import board, { Card } from '@hcengineering/board'
-  import core, { Space } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
+  import board, { Card } from '@velcode/board'
+  import core, { Space } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
 
   export let value: Card
   export let withoutSpace: boolean

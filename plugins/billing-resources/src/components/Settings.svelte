@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Asset, type IntlString, getMetadata } from '@hcengineering/platform'
+  import { type Asset, type IntlString, getMetadata } from '@velcode/platform'
   import {
     AnySvelteComponent,
     Breadcrumb,
@@ -28,9 +28,9 @@
     navigate,
     resolvedLocationStore,
     twoPanelsSeparators
-  } from '@hcengineering/ui'
-  import presentation from '@hcengineering/presentation'
-  import { getCurrentAccount } from '@hcengineering/core'
+  } from '@velcode/ui'
+  import presentation from '@velcode/presentation'
+  import { getCurrentAccount } from '@velcode/core'
   import { onDestroy } from 'svelte'
 
   // import ResourceUsage from './ResourceUsage.svelte'
@@ -98,12 +98,12 @@
   defineSeparators('billingSettings', twoPanelsSeparators)
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={plugin.icon.Billing} label={plugin.string.Billing} size={'large'} isCurrent />
   </Header>
-  <div class="hulyComponent-content__container columns">
-    <div class="hulyComponent-content__column navigation py-2">
+  <div class="velcodeComponent-content__container columns">
+    <div class="velcodeComponent-content__column navigation py-2">
       <Scroller shrink>
         {#each groups as group}
           <NavItem
@@ -126,7 +126,7 @@
     <Separator name="billingSettings" index={0} color={'var(--theme-divider-color)'} />
 
     {#if currentGroup != null}
-      <div class="hulyComponent-content__column content">
+      <div class="velcodeComponent-content__column content">
         <Component is={currentGroup.component} />
       </div>
     {/if}

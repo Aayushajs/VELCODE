@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Issue } from '@hcengineering/tracker'
-  import { Button, IconClose } from '@hcengineering/ui'
+  import { Issue } from '@velcode/tracker'
+  import { Button, IconClose } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../../plugin'
   import PriorityRefPresenter from './PriorityRefPresenter.svelte'

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Association, Class, Doc, Ref } from '@hcengineering/core'
-  import { Label } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import { IntlString } from '@hcengineering/platform'
-  import { Analytics } from '@hcengineering/analytics'
+  import core, { Association, Class, Doc, Ref } from '@velcode/core'
+  import { Label } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import { IntlString } from '@velcode/platform'
+  import { Analytics } from '@velcode/analytics'
 
   export let value: Association
 
@@ -34,7 +34,7 @@
   }
 </script>
 
-<div class="hulyTableAttr-content__row-label cursor-pointer">
+<div class="velcodeTableAttr-content__row-label cursor-pointer">
   {value.nameA} (<Label label={getClassLabel(value.classA)} />) - {value.nameB} (<Label
     label={getClassLabel(value.classB)}
   />)

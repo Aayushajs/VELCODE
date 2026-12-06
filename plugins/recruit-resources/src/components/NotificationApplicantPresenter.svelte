@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getName } from '@hcengineering/contact'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Applicant, Candidate, Vacancy } from '@hcengineering/recruit'
+  import { getName } from '@velcode/contact'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Applicant, Candidate, Vacancy } from '@velcode/recruit'
   import recruit from '../plugin'
 
   export let value: Applicant

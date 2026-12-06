@@ -9,21 +9,21 @@
 // (`BarColorMode`, `BarColorContext`, `resolveBarColors`). Resolver types are
 // kept co-located with the resolver implementation.
 //
-import type { Ref } from '@hcengineering/core'
-import type { Issue, IssueStatus, Component, Milestone } from '@hcengineering/tracker'
-import { IssuePriority } from '@hcengineering/tracker'
-import type { Person } from '@hcengineering/contact'
+import type { Ref } from '@velcode/core'
+import type { Issue, IssueStatus, Component, Milestone } from '@velcode/tracker'
+import { IssuePriority } from '@velcode/tracker'
+import type { Person } from '@velcode/contact'
 
 // `BarColorMode` is defined by the domain-neutral engine package. It is imported
 // for use by the resolver below and re-exported so adapter-side consumers keep
 // importing it from `./bar-colors`.
-import type { BarColorMode } from '@hcengineering/gantt'
+import type { BarColorMode } from '@velcode/gantt'
 
 // ---------------------------------------------------------------------------
 // Bar-color resolver
 // ---------------------------------------------------------------------------
 
-import { PaletteColorIndexes } from '@hcengineering/ui'
+import { PaletteColorIndexes } from '@velcode/ui'
 export type { BarColorMode }
 
 /**

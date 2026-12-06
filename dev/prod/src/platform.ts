@@ -13,144 +13,144 @@
 // limitations under the License.
 //
 
-import platform, { type Plugin, addLocation, addStringsLoader, platformId } from '@hcengineering/platform'
+import platform, { type Plugin, addLocation, addStringsLoader, platformId } from '@velcode/platform'
 
-import { activityId } from '@hcengineering/activity'
-import aiBot, { aiBotId } from '@hcengineering/ai-bot'
-import analyticsCollector, { analyticsCollectorId } from '@hcengineering/analytics-collector'
-import { attachmentId } from '@hcengineering/attachment'
-import { boardId } from '@hcengineering/board'
-import calendar, { calendarId } from '@hcengineering/calendar'
-import { cardId } from '@hcengineering/card'
-import { chunterId } from '@hcengineering/chunter'
-import client, { clientId } from '@hcengineering/client'
-import contactPlugin, { contactId } from '@hcengineering/contact'
-import { converterId } from '@hcengineering/converter'
-import { documentsId } from '@hcengineering/controlled-documents'
-import { desktopPreferencesId } from '@hcengineering/desktop-preferences'
-import { diffviewId } from '@hcengineering/diffview'
-import { documentId } from '@hcengineering/document'
-import { driveId } from '@hcengineering/drive'
-import exportPlugin, { exportId } from '@hcengineering/export'
-import gmail, { gmailId } from '@hcengineering/gmail'
-import globalProfile, { globalProfileId, globalProfileRoute } from '@hcengineering/global-profile'
-import guest, { guestId } from '@hcengineering/guest'
-import { hrId } from '@hcengineering/hr'
-import { imageCropperId } from '@hcengineering/image-cropper'
-import { inventoryId } from '@hcengineering/inventory'
-import { leadId } from '@hcengineering/lead'
-import login, { loginId } from '@hcengineering/login'
-import love, { loveId } from '@hcengineering/love'
-import notification, { notificationId } from '@hcengineering/notification'
-import onboard, { onboardId } from '@hcengineering/onboard'
-import presence, { presenceId } from '@hcengineering/presence'
-import print, { printId } from '@hcengineering/print'
-import { processId } from '@hcengineering/process'
-import { productsId } from '@hcengineering/products'
-import { questionsId } from '@hcengineering/questions'
-import { recruitId } from '@hcengineering/recruit'
-import rekoni from '@hcengineering/rekoni'
-import { requestId } from '@hcengineering/request'
-import setting, { settingId } from '@hcengineering/setting'
-import sign from '@hcengineering/sign'
-import support, { supportId, supportLink, reportBugLink, docsLink, privacyPolicyLink } from '@hcengineering/support'
-import { surveyId } from '@hcengineering/survey'
-import { tagsId } from '@hcengineering/tags'
-import { taskId } from '@hcengineering/task'
-import telegram, { telegramId } from '@hcengineering/telegram'
-import { templatesId } from '@hcengineering/templates'
-import { testManagementId } from '@hcengineering/test-management'
-import textEditor, { textEditorId } from '@hcengineering/text-editor'
-import { timeId } from '@hcengineering/time'
-import tracker, { trackerId } from '@hcengineering/tracker'
-import { trainingId } from '@hcengineering/training'
-import uiPlugin from '@hcengineering/ui'
-import { uploaderId } from '@hcengineering/uploader'
-import { mediaId } from '@hcengineering/media'
-import recorder, { recorderId } from '@hcengineering/recorder'
-import { viewId } from '@hcengineering/view'
-import workbench, { workbenchId } from '@hcengineering/workbench'
-import { mailId } from '@hcengineering/mail'
-import { chatId } from '@hcengineering/chat'
-import github, { githubId } from '@hcengineering/github'
-import { bitrixId } from '@hcengineering/bitrix'
-import { inboxId } from '@hcengineering/inbox'
-import { achievementId } from '@hcengineering/achievement'
-import communication, { communicationId } from '@hcengineering/communication'
-import { emojiId } from '@hcengineering/emoji'
-import billingPlugin, { billingId } from '@hcengineering/billing'
-import { hulyMailId } from '@hcengineering/huly-mail'
-import { aiAssistantId } from '@hcengineering/ai-assistant'
-import { ratingId } from '@hcengineering/rating'
+import { activityId } from '@velcode/activity'
+import aiBot, { aiBotId } from '@velcode/ai-bot'
+import analyticsCollector, { analyticsCollectorId } from '@velcode/analytics-collector'
+import { attachmentId } from '@velcode/attachment'
+import { boardId } from '@velcode/board'
+import calendar, { calendarId } from '@velcode/calendar'
+import { cardId } from '@velcode/card'
+import { chunterId } from '@velcode/chunter'
+import client, { clientId } from '@velcode/client'
+import contactPlugin, { contactId } from '@velcode/contact'
+import { converterId } from '@velcode/converter'
+import { documentsId } from '@velcode/controlled-documents'
+import { desktopPreferencesId } from '@velcode/desktop-preferences'
+import { diffviewId } from '@velcode/diffview'
+import { documentId } from '@velcode/document'
+import { driveId } from '@velcode/drive'
+import exportPlugin, { exportId } from '@velcode/export'
+import gmail, { gmailId } from '@velcode/gmail'
+import globalProfile, { globalProfileId, globalProfileRoute } from '@velcode/global-profile'
+import guest, { guestId } from '@velcode/guest'
+import { hrId } from '@velcode/hr'
+import { imageCropperId } from '@velcode/image-cropper'
+import { inventoryId } from '@velcode/inventory'
+import { leadId } from '@velcode/lead'
+import login, { loginId } from '@velcode/login'
+import love, { loveId } from '@velcode/love'
+import notification, { notificationId } from '@velcode/notification'
+import onboard, { onboardId } from '@velcode/onboard'
+import presence, { presenceId } from '@velcode/presence'
+import print, { printId } from '@velcode/print'
+import { processId } from '@velcode/process'
+import { productsId } from '@velcode/products'
+import { questionsId } from '@velcode/questions'
+import { recruitId } from '@velcode/recruit'
+import rekoni from '@velcode/rekoni'
+import { requestId } from '@velcode/request'
+import setting, { settingId } from '@velcode/setting'
+import sign from '@velcode/sign'
+import support, { supportId, supportLink, reportBugLink, docsLink, privacyPolicyLink } from '@velcode/support'
+import { surveyId } from '@velcode/survey'
+import { tagsId } from '@velcode/tags'
+import { taskId } from '@velcode/task'
+import telegram, { telegramId } from '@velcode/telegram'
+import { templatesId } from '@velcode/templates'
+import { testManagementId } from '@velcode/test-management'
+import textEditor, { textEditorId } from '@velcode/text-editor'
+import { timeId } from '@velcode/time'
+import tracker, { trackerId } from '@velcode/tracker'
+import { trainingId } from '@velcode/training'
+import uiPlugin from '@velcode/ui'
+import { uploaderId } from '@velcode/uploader'
+import { mediaId } from '@velcode/media'
+import recorder, { recorderId } from '@velcode/recorder'
+import { viewId } from '@velcode/view'
+import workbench, { workbenchId } from '@velcode/workbench'
+import { mailId } from '@velcode/mail'
+import { chatId } from '@velcode/chat'
+import github, { githubId } from '@velcode/github'
+import { bitrixId } from '@velcode/bitrix'
+import { inboxId } from '@velcode/inbox'
+import { achievementId } from '@velcode/achievement'
+import communication, { communicationId } from '@velcode/communication'
+import { emojiId } from '@velcode/emoji'
+import billingPlugin, { billingId } from '@velcode/billing'
+import { velcodeMailId } from '@velcode/velcode-mail'
+import { aiAssistantId } from '@velcode/ai-assistant'
+import { ratingId } from '@velcode/rating'
 
-import '@hcengineering/activity-assets'
-import '@hcengineering/analytics-collector-assets'
-import '@hcengineering/attachment-assets'
-import '@hcengineering/bitrix-assets'
-import '@hcengineering/board-assets'
-import '@hcengineering/calendar-assets'
-import '@hcengineering/card-assets'
-import '@hcengineering/chunter-assets'
-import '@hcengineering/contact-assets'
-import '@hcengineering/controlled-documents-assets'
-import '@hcengineering/desktop-preferences-assets'
-import '@hcengineering/diffview-assets'
-import '@hcengineering/document-assets'
-import '@hcengineering/drive-assets'
-import '@hcengineering/export-assets'
-import '@hcengineering/gmail-assets'
-import '@hcengineering/guest-assets'
-import '@hcengineering/global-profile-assets'
-import '@hcengineering/hr-assets'
-import '@hcengineering/inventory-assets'
-import '@hcengineering/lead-assets'
-import '@hcengineering/login-assets'
-import '@hcengineering/love-assets'
-import '@hcengineering/notification-assets'
-import '@hcengineering/preference-assets'
-import '@hcengineering/print-assets'
-import '@hcengineering/process-assets'
-import '@hcengineering/products-assets'
-import '@hcengineering/questions-assets'
-import '@hcengineering/recruit-assets'
-import '@hcengineering/request-assets'
-import '@hcengineering/setting-assets'
-import '@hcengineering/support-assets'
-import '@hcengineering/survey-assets'
-import '@hcengineering/tags-assets'
-import '@hcengineering/task-assets'
-import '@hcengineering/telegram-assets'
-import '@hcengineering/templates-assets'
-import '@hcengineering/test-management-assets'
-import '@hcengineering/text-editor-assets'
-import '@hcengineering/time-assets'
-import '@hcengineering/tracker-assets'
-import '@hcengineering/training-assets'
-import '@hcengineering/uploader-assets'
-import '@hcengineering/recorder-assets'
-import '@hcengineering/media-assets'
-import '@hcengineering/view-assets'
-import '@hcengineering/workbench-assets'
-import '@hcengineering/chat-assets'
-import '@hcengineering/inbox-assets'
-import '@hcengineering/mail-assets'
-import '@hcengineering/github-assets'
-import '@hcengineering/achievement-assets'
-import '@hcengineering/communication-assets'
-import '@hcengineering/emoji-assets'
-import '@hcengineering/billing-assets'
-import '@hcengineering/huly-mail-assets'
-import '@hcengineering/ai-assistant-assets'
-import '@hcengineering/rating-assets'
+import '@velcode/activity-assets'
+import '@velcode/analytics-collector-assets'
+import '@velcode/attachment-assets'
+import '@velcode/bitrix-assets'
+import '@velcode/board-assets'
+import '@velcode/calendar-assets'
+import '@velcode/card-assets'
+import '@velcode/chunter-assets'
+import '@velcode/contact-assets'
+import '@velcode/controlled-documents-assets'
+import '@velcode/desktop-preferences-assets'
+import '@velcode/diffview-assets'
+import '@velcode/document-assets'
+import '@velcode/drive-assets'
+import '@velcode/export-assets'
+import '@velcode/gmail-assets'
+import '@velcode/guest-assets'
+import '@velcode/global-profile-assets'
+import '@velcode/hr-assets'
+import '@velcode/inventory-assets'
+import '@velcode/lead-assets'
+import '@velcode/login-assets'
+import '@velcode/love-assets'
+import '@velcode/notification-assets'
+import '@velcode/preference-assets'
+import '@velcode/print-assets'
+import '@velcode/process-assets'
+import '@velcode/products-assets'
+import '@velcode/questions-assets'
+import '@velcode/recruit-assets'
+import '@velcode/request-assets'
+import '@velcode/setting-assets'
+import '@velcode/support-assets'
+import '@velcode/survey-assets'
+import '@velcode/tags-assets'
+import '@velcode/task-assets'
+import '@velcode/telegram-assets'
+import '@velcode/templates-assets'
+import '@velcode/test-management-assets'
+import '@velcode/text-editor-assets'
+import '@velcode/time-assets'
+import '@velcode/tracker-assets'
+import '@velcode/training-assets'
+import '@velcode/uploader-assets'
+import '@velcode/recorder-assets'
+import '@velcode/media-assets'
+import '@velcode/view-assets'
+import '@velcode/workbench-assets'
+import '@velcode/chat-assets'
+import '@velcode/inbox-assets'
+import '@velcode/mail-assets'
+import '@velcode/github-assets'
+import '@velcode/achievement-assets'
+import '@velcode/communication-assets'
+import '@velcode/emoji-assets'
+import '@velcode/billing-assets'
+import '@velcode/velcode-mail-assets'
+import '@velcode/ai-assistant-assets'
+import '@velcode/rating-assets'
 
-import { coreId } from '@hcengineering/core'
-import presentation, { loadServerConfig, createFileStorage, presentationId } from '@hcengineering/presentation'
+import { coreId } from '@velcode/core'
+import presentation, { loadServerConfig, createFileStorage, presentationId } from '@velcode/presentation'
 
-import { setMetadata } from '@hcengineering/platform'
-import { initThemeStore, setDefaultLanguage } from '@hcengineering/theme'
+import { setMetadata } from '@velcode/platform'
+import { initThemeStore, setDefaultLanguage } from '@velcode/theme'
 
-import { preferenceId } from '@hcengineering/preference'
-import { uiId } from '@hcengineering/ui/src/plugin'
+import { preferenceId } from '@velcode/preference'
+import { uiId } from '@velcode/ui/src/plugin'
 import { configureAnalytics } from './analytics'
 
 export interface Config {
@@ -201,7 +201,7 @@ export interface Config {
   PAYMENT_URL?: string
   EXCLUDED_APPLICATIONS_FOR_ANONYMOUS?: string
   PULSE_URL?: string
-  HULYLAKE_URL?: string
+  VELCODELAKE_URL?: string
   DISABLED_FEATURES?: string
   SIGNUP_URL?: string
 }
@@ -236,7 +236,7 @@ export type BrandingMap = Record<string, Branding>
 const clientType = process.env.CLIENT_TYPE
 const configs: Record<string, string> = {
   'dev-production': '/config-dev.json',
-  'dev-huly': '/config-huly.json',
+  'dev-velcode': '/config-velcode.json',
   'dev-bold': '/config.json',
   'dev-server': '/config.json',
   'dev-server-test': '/config-test.json',
@@ -284,7 +284,7 @@ function configureI18n(): void {
         /* webpackInclude: /\.json$/ */
         /* webpackMode: "lazy" */
         /* webpackChunkName: "lang-[request]" */
-        `@hcengineering/platform/lang/${lang}.json`
+        `@velcode/platform/lang/${lang}.json`
       )
   )
   addStringsLoader(
@@ -294,126 +294,126 @@ function configureI18n(): void {
         /* webpackInclude: /\.json$/ */
         /* webpackMode: "lazy" */
         /* webpackChunkName: "lang-[request]" */
-        `@hcengineering/core/lang/${lang}.json`
+        `@velcode/core/lang/${lang}.json`
       )
   )
   addStringsLoader(
     presentationId,
-    async (lang: string) => await import(`@hcengineering/presentation/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/presentation/lang/${lang}.json`)
   )
   addStringsLoader(
     textEditorId,
-    async (lang: string) => await import(`@hcengineering/text-editor-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/text-editor-assets/lang/${lang}.json`)
   )
-  addStringsLoader(uiId, async (lang: string) => await import(`@hcengineering/ui/lang/${lang}.json`))
-  addStringsLoader(uploaderId, async (lang: string) => await import(`@hcengineering/uploader-assets/lang/${lang}.json`))
-  addStringsLoader(recorderId, async (lang: string) => await import(`@hcengineering/recorder-assets/lang/${lang}.json`))
-  addStringsLoader(mediaId, async (lang: string) => await import(`@hcengineering/media-assets/lang/${lang}.json`))
-  addStringsLoader(activityId, async (lang: string) => await import(`@hcengineering/activity-assets/lang/${lang}.json`))
+  addStringsLoader(uiId, async (lang: string) => await import(`@velcode/ui/lang/${lang}.json`))
+  addStringsLoader(uploaderId, async (lang: string) => await import(`@velcode/uploader-assets/lang/${lang}.json`))
+  addStringsLoader(recorderId, async (lang: string) => await import(`@velcode/recorder-assets/lang/${lang}.json`))
+  addStringsLoader(mediaId, async (lang: string) => await import(`@velcode/media-assets/lang/${lang}.json`))
+  addStringsLoader(activityId, async (lang: string) => await import(`@velcode/activity-assets/lang/${lang}.json`))
   addStringsLoader(
     attachmentId,
-    async (lang: string) => await import(`@hcengineering/attachment-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/attachment-assets/lang/${lang}.json`)
   )
-  addStringsLoader(bitrixId, async (lang: string) => await import(`@hcengineering/bitrix-assets/lang/${lang}.json`))
-  addStringsLoader(boardId, async (lang: string) => await import(`@hcengineering/board-assets/lang/${lang}.json`))
-  addStringsLoader(calendarId, async (lang: string) => await import(`@hcengineering/calendar-assets/lang/${lang}.json`))
-  addStringsLoader(chunterId, async (lang: string) => await import(`@hcengineering/chunter-assets/lang/${lang}.json`))
-  addStringsLoader(contactId, async (lang: string) => await import(`@hcengineering/contact-assets/lang/${lang}.json`))
-  addStringsLoader(driveId, async (lang: string) => await import(`@hcengineering/drive-assets/lang/${lang}.json`))
-  addStringsLoader(gmailId, async (lang: string) => await import(`@hcengineering/gmail-assets/lang/${lang}.json`))
-  addStringsLoader(hrId, async (lang: string) => await import(`@hcengineering/hr-assets/lang/${lang}.json`))
+  addStringsLoader(bitrixId, async (lang: string) => await import(`@velcode/bitrix-assets/lang/${lang}.json`))
+  addStringsLoader(boardId, async (lang: string) => await import(`@velcode/board-assets/lang/${lang}.json`))
+  addStringsLoader(calendarId, async (lang: string) => await import(`@velcode/calendar-assets/lang/${lang}.json`))
+  addStringsLoader(chunterId, async (lang: string) => await import(`@velcode/chunter-assets/lang/${lang}.json`))
+  addStringsLoader(contactId, async (lang: string) => await import(`@velcode/contact-assets/lang/${lang}.json`))
+  addStringsLoader(driveId, async (lang: string) => await import(`@velcode/drive-assets/lang/${lang}.json`))
+  addStringsLoader(gmailId, async (lang: string) => await import(`@velcode/gmail-assets/lang/${lang}.json`))
+  addStringsLoader(hrId, async (lang: string) => await import(`@velcode/hr-assets/lang/${lang}.json`))
   addStringsLoader(
     inventoryId,
-    async (lang: string) => await import(`@hcengineering/inventory-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/inventory-assets/lang/${lang}.json`)
   )
-  addStringsLoader(leadId, async (lang: string) => await import(`@hcengineering/lead-assets/lang/${lang}.json`))
-  addStringsLoader(loginId, async (lang: string) => await import(`@hcengineering/login-assets/lang/${lang}.json`))
+  addStringsLoader(leadId, async (lang: string) => await import(`@velcode/lead-assets/lang/${lang}.json`))
+  addStringsLoader(loginId, async (lang: string) => await import(`@velcode/login-assets/lang/${lang}.json`))
   addStringsLoader(
     notificationId,
-    async (lang: string) => await import(`@hcengineering/notification-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/notification-assets/lang/${lang}.json`)
   )
-  addStringsLoader(onboardId, async (lang: string) => await import(`@hcengineering/onboard-assets/lang/${lang}.json`))
+  addStringsLoader(onboardId, async (lang: string) => await import(`@velcode/onboard-assets/lang/${lang}.json`))
   addStringsLoader(
     preferenceId,
-    async (lang: string) => await import(`@hcengineering/preference-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/preference-assets/lang/${lang}.json`)
   )
-  addStringsLoader(recruitId, async (lang: string) => await import(`@hcengineering/recruit-assets/lang/${lang}.json`))
-  addStringsLoader(requestId, async (lang: string) => await import(`@hcengineering/request-assets/lang/${lang}.json`))
-  addStringsLoader(settingId, async (lang: string) => await import(`@hcengineering/setting-assets/lang/${lang}.json`))
-  addStringsLoader(supportId, async (lang: string) => await import(`@hcengineering/support-assets/lang/${lang}.json`))
-  addStringsLoader(tagsId, async (lang: string) => await import(`@hcengineering/tags-assets/lang/${lang}.json`))
-  addStringsLoader(taskId, async (lang: string) => await import(`@hcengineering/task-assets/lang/${lang}.json`))
-  addStringsLoader(telegramId, async (lang: string) => await import(`@hcengineering/telegram-assets/lang/${lang}.json`))
+  addStringsLoader(recruitId, async (lang: string) => await import(`@velcode/recruit-assets/lang/${lang}.json`))
+  addStringsLoader(requestId, async (lang: string) => await import(`@velcode/request-assets/lang/${lang}.json`))
+  addStringsLoader(settingId, async (lang: string) => await import(`@velcode/setting-assets/lang/${lang}.json`))
+  addStringsLoader(supportId, async (lang: string) => await import(`@velcode/support-assets/lang/${lang}.json`))
+  addStringsLoader(tagsId, async (lang: string) => await import(`@velcode/tags-assets/lang/${lang}.json`))
+  addStringsLoader(taskId, async (lang: string) => await import(`@velcode/task-assets/lang/${lang}.json`))
+  addStringsLoader(telegramId, async (lang: string) => await import(`@velcode/telegram-assets/lang/${lang}.json`))
   addStringsLoader(
     templatesId,
-    async (lang: string) => await import(`@hcengineering/templates-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/templates-assets/lang/${lang}.json`)
   )
-  addStringsLoader(trackerId, async (lang: string) => await import(`@hcengineering/tracker-assets/lang/${lang}.json`))
-  addStringsLoader(viewId, async (lang: string) => await import(`@hcengineering/view-assets/lang/${lang}.json`))
+  addStringsLoader(trackerId, async (lang: string) => await import(`@velcode/tracker-assets/lang/${lang}.json`))
+  addStringsLoader(viewId, async (lang: string) => await import(`@velcode/view-assets/lang/${lang}.json`))
   addStringsLoader(
     workbenchId,
-    async (lang: string) => await import(`@hcengineering/workbench-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/workbench-assets/lang/${lang}.json`)
   )
 
   addStringsLoader(
     desktopPreferencesId,
-    async (lang: string) => await import(`@hcengineering/desktop-preferences-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/desktop-preferences-assets/lang/${lang}.json`)
   )
-  addStringsLoader(diffviewId, async (lang: string) => await import(`@hcengineering/diffview-assets/lang/${lang}.json`))
-  addStringsLoader(documentId, async (lang: string) => await import(`@hcengineering/document-assets/lang/${lang}.json`))
-  addStringsLoader(timeId, async (lang: string) => await import(`@hcengineering/time-assets/lang/${lang}.json`))
-  addStringsLoader(githubId, async (lang: string) => await import(`@hcengineering/github-assets/lang/${lang}.json`))
+  addStringsLoader(diffviewId, async (lang: string) => await import(`@velcode/diffview-assets/lang/${lang}.json`))
+  addStringsLoader(documentId, async (lang: string) => await import(`@velcode/document-assets/lang/${lang}.json`))
+  addStringsLoader(timeId, async (lang: string) => await import(`@velcode/time-assets/lang/${lang}.json`))
+  addStringsLoader(githubId, async (lang: string) => await import(`@velcode/github-assets/lang/${lang}.json`))
   addStringsLoader(
     documentsId,
-    async (lang: string) => await import(`@hcengineering/controlled-documents-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/controlled-documents-assets/lang/${lang}.json`)
   )
-  addStringsLoader(productsId, async (lang: string) => await import(`@hcengineering/products-assets/lang/${lang}.json`))
+  addStringsLoader(productsId, async (lang: string) => await import(`@velcode/products-assets/lang/${lang}.json`))
   addStringsLoader(
     questionsId,
-    async (lang: string) => await import(`@hcengineering/questions-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/questions-assets/lang/${lang}.json`)
   )
-  addStringsLoader(trainingId, async (lang: string) => await import(`@hcengineering/training-assets/lang/${lang}.json`))
-  addStringsLoader(guestId, async (lang: string) => await import(`@hcengineering/guest-assets/lang/${lang}.json`))
+  addStringsLoader(trainingId, async (lang: string) => await import(`@velcode/training-assets/lang/${lang}.json`))
+  addStringsLoader(guestId, async (lang: string) => await import(`@velcode/guest-assets/lang/${lang}.json`))
   addStringsLoader(
     globalProfileId,
-    async (lang: string) => await import(`@hcengineering/global-profile-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/global-profile-assets/lang/${lang}.json`)
   )
-  addStringsLoader(loveId, async (lang: string) => await import(`@hcengineering/love-assets/lang/${lang}.json`))
-  addStringsLoader(printId, async (lang: string) => await import(`@hcengineering/print-assets/lang/${lang}.json`))
-  addStringsLoader(exportId, async (lang: string) => await import(`@hcengineering/export-assets/lang/${lang}.json`))
+  addStringsLoader(loveId, async (lang: string) => await import(`@velcode/love-assets/lang/${lang}.json`))
+  addStringsLoader(printId, async (lang: string) => await import(`@velcode/print-assets/lang/${lang}.json`))
+  addStringsLoader(exportId, async (lang: string) => await import(`@velcode/export-assets/lang/${lang}.json`))
   addStringsLoader(
     analyticsCollectorId,
-    async (lang: string) => await import(`@hcengineering/analytics-collector-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/analytics-collector-assets/lang/${lang}.json`)
   )
   addStringsLoader(
     testManagementId,
-    async (lang: string) => await import(`@hcengineering/test-management-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/test-management-assets/lang/${lang}.json`)
   )
-  addStringsLoader(surveyId, async (lang: string) => await import(`@hcengineering/survey-assets/lang/${lang}.json`))
-  addStringsLoader(cardId, async (lang: string) => await import(`@hcengineering/card-assets/lang/${lang}.json`))
-  addStringsLoader(mailId, async (lang: string) => await import(`@hcengineering/mail-assets/lang/${lang}.json`))
-  addStringsLoader(chatId, async (lang: string) => await import(`@hcengineering/chat-assets/lang/${lang}.json`))
-  addStringsLoader(processId, async (lang: string) => await import(`@hcengineering/process-assets/lang/${lang}.json`))
+  addStringsLoader(surveyId, async (lang: string) => await import(`@velcode/survey-assets/lang/${lang}.json`))
+  addStringsLoader(cardId, async (lang: string) => await import(`@velcode/card-assets/lang/${lang}.json`))
+  addStringsLoader(mailId, async (lang: string) => await import(`@velcode/mail-assets/lang/${lang}.json`))
+  addStringsLoader(chatId, async (lang: string) => await import(`@velcode/chat-assets/lang/${lang}.json`))
+  addStringsLoader(processId, async (lang: string) => await import(`@velcode/process-assets/lang/${lang}.json`))
   addStringsLoader(
     achievementId,
-    async (lang: string) => await import(`@hcengineering/achievement-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/achievement-assets/lang/${lang}.json`)
   )
   addStringsLoader(
     communicationId,
-    async (lang: string) => await import(`@hcengineering/communication-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/communication-assets/lang/${lang}.json`)
   )
-  addStringsLoader(inboxId, async (lang: string) => await import(`@hcengineering/inbox-assets/lang/${lang}.json`))
-  addStringsLoader(emojiId, async (lang: string) => await import(`@hcengineering/emoji-assets/lang/${lang}.json`))
-  addStringsLoader(billingId, async (lang: string) => await import(`@hcengineering/billing-assets/lang/${lang}.json`))
+  addStringsLoader(inboxId, async (lang: string) => await import(`@velcode/inbox-assets/lang/${lang}.json`))
+  addStringsLoader(emojiId, async (lang: string) => await import(`@velcode/emoji-assets/lang/${lang}.json`))
+  addStringsLoader(billingId, async (lang: string) => await import(`@velcode/billing-assets/lang/${lang}.json`))
   addStringsLoader(
-    hulyMailId,
-    async (lang: string) => await import(`@hcengineering/huly-mail-assets/lang/${lang}.json`)
+    velcodeMailId,
+    async (lang: string) => await import(`@velcode/velcode-mail-assets/lang/${lang}.json`)
   )
   addStringsLoader(
     aiAssistantId,
-    async (lang: string) => await import(`@hcengineering/ai-assistant-assets/lang/${lang}.json`)
+    async (lang: string) => await import(`@velcode/ai-assistant-assets/lang/${lang}.json`)
   )
-  addStringsLoader(ratingId, async (lang: string) => await import(`@hcengineering/rating-assets/lang/${lang}.json`))
+  addStringsLoader(ratingId, async (lang: string) => await import(`@velcode/rating-assets/lang/${lang}.json`))
 }
 
 export async function configurePlatform() {
@@ -474,7 +474,7 @@ export async function configurePlatform() {
   }
 
   configureAnalytics(config)
-  // tryOpenInDesktopApp(config.APP_PROTOCOL ?? 'huly://')
+  // tryOpenInDesktopApp(config.APP_PROTOCOL ?? 'velcode://')
 
   setMetadata(login.metadata.AccountsUrl, config.ACCOUNTS_URL)
   setMetadata(login.metadata.DisableSignUp, config.DISABLE_SIGNUP === 'true')
@@ -486,7 +486,7 @@ export async function configurePlatform() {
   setMetadata(presentation.metadata.DatalakeUrl, config.DATALAKE_URL)
   setMetadata(
     presentation.metadata.FileStorage,
-    createFileStorage(config.UPLOAD_URL, config.DATALAKE_URL, config.HULYLAKE_URL)
+    createFileStorage(config.UPLOAD_URL, config.DATALAKE_URL, config.VELCODELAKE_URL)
   )
   setMetadata(presentation.metadata.CollaboratorUrl, config.COLLABORATOR_URL)
 
@@ -495,7 +495,7 @@ export async function configurePlatform() {
   setMetadata(presentation.metadata.StatsUrl, config.STATS_URL)
   setMetadata(presentation.metadata.LinkPreviewUrl, config.LINK_PREVIEW_URL)
   setMetadata(presentation.metadata.MailUrl, config.MAIL_URL)
-  setMetadata(presentation.metadata.SignupUrl, config.SIGNUP_URL ?? 'https://huly.io/signup')
+  setMetadata(presentation.metadata.SignupUrl, config.SIGNUP_URL ?? 'https://velcode.example/signup')
 
   const disabledFeatures = (config.DISABLED_FEATURES ??'').split(',').map(it => it.trim()).filter(it => it.length > 0)
   setMetadata(presentation.metadata.DisabledFeatures, new Set(disabledFeatures))
@@ -513,7 +513,7 @@ export async function configurePlatform() {
     setMetadata(presentation.metadata.FrontVersion, config.VERSION)
   }
   setMetadata(telegram.metadata.TelegramURL, config.TELEGRAM_URL ?? 'http://localhost:8086')
-  setMetadata(telegram.metadata.BotUrl, config.TELEGRAM_BOT_URL ?? 'http://huly.local:4020')
+  setMetadata(telegram.metadata.BotUrl, config.TELEGRAM_BOT_URL ?? 'http://velcode.local:4020')
   setMetadata(gmail.metadata.GmailURL, config.GMAIL_URL ?? 'http://localhost:8087')
   setMetadata(calendar.metadata.CalendarServiceURL, config.CALENDAR_URL ?? 'http://localhost:8095')
   setMetadata(calendar.metadata.PublicScheduleURL, config.PUBLIC_SCHEDULE_URL)
@@ -541,7 +541,7 @@ export async function configurePlatform() {
   setMetadata(presentation.metadata.PaymentUrl, config.PAYMENT_URL ?? '')
 
   setMetadata(presentation.metadata.PulseUrl, config.PULSE_URL)
-  setMetadata(presentation.metadata.HulylakeUrl, config.HULYLAKE_URL ?? '')
+  setMetadata(presentation.metadata.VelcodelakeUrl, config.VELCODELAKE_URL ?? '')
 
   setMetadata(support.metadata.SupportLink, myBranding.support?.supportLink ?? supportLink)
   setMetadata(support.metadata.ReportBugLink, myBranding.support?.reportBugLink ?? reportBugLink)
@@ -570,156 +570,156 @@ export async function configurePlatform() {
   addLocation(coreId, async () => ({ default: async () => ({}) }))
   addLocation(presentationId, async () => ({ default: async () => ({}) }))
 
-  addLocation(clientId, async () => await import(/* webpackChunkName: "client" */ '@hcengineering/client-resources'))
-  addLocation(loginId, async () => await import(/* webpackChunkName: "login" */ '@hcengineering/login-resources'))
-  addLocation(onboardId, async () => await import(/* webpackChunkName: "onboard" */ '@hcengineering/onboard-resources'))
+  addLocation(clientId, async () => await import(/* webpackChunkName: "client" */ '@velcode/client-resources'))
+  addLocation(loginId, async () => await import(/* webpackChunkName: "login" */ '@velcode/login-resources'))
+  addLocation(onboardId, async () => await import(/* webpackChunkName: "onboard" */ '@velcode/onboard-resources'))
   addLocation(
     workbenchId,
-    async () => await import(/* webpackChunkName: "workbench" */ '@hcengineering/workbench-resources')
+    async () => await import(/* webpackChunkName: "workbench" */ '@velcode/workbench-resources')
   )
-  addLocation(viewId, async () => await import(/* webpackChunkName: "view" */ '@hcengineering/view-resources'))
-  addLocation(converterId, async () => await import(/* webpackChunkName: "converter" */ '@hcengineering/converter-resources'))
-  addLocation(taskId, async () => await import(/* webpackChunkName: "task" */ '@hcengineering/task-resources'))
-  addLocation(contactId, async () => await import(/* webpackChunkName: "contact" */ '@hcengineering/contact-resources'))
-  addLocation(chunterId, async () => await import(/* webpackChunkName: "chunter" */ '@hcengineering/chunter-resources'))
-  addLocation(recruitId, async () => await import(/* webpackChunkName: "recruit" */ '@hcengineering/recruit-resources'))
+  addLocation(viewId, async () => await import(/* webpackChunkName: "view" */ '@velcode/view-resources'))
+  addLocation(converterId, async () => await import(/* webpackChunkName: "converter" */ '@velcode/converter-resources'))
+  addLocation(taskId, async () => await import(/* webpackChunkName: "task" */ '@velcode/task-resources'))
+  addLocation(contactId, async () => await import(/* webpackChunkName: "contact" */ '@velcode/contact-resources'))
+  addLocation(chunterId, async () => await import(/* webpackChunkName: "chunter" */ '@velcode/chunter-resources'))
+  addLocation(recruitId, async () => await import(/* webpackChunkName: "recruit" */ '@velcode/recruit-resources'))
   addLocation(
     activityId,
-    async () => await import(/* webpackChunkName: "activity" */ '@hcengineering/activity-resources')
+    async () => await import(/* webpackChunkName: "activity" */ '@velcode/activity-resources')
   )
-  addLocation(settingId, async () => await import(/* webpackChunkName: "setting" */ '@hcengineering/setting-resources'))
-  addLocation(leadId, async () => await import(/* webpackChunkName: "lead" */ '@hcengineering/lead-resources'))
+  addLocation(settingId, async () => await import(/* webpackChunkName: "setting" */ '@velcode/setting-resources'))
+  addLocation(leadId, async () => await import(/* webpackChunkName: "lead" */ '@velcode/lead-resources'))
   addLocation(
     telegramId,
-    async () => await import(/* webpackChunkName: "telegram" */ '@hcengineering/telegram-resources')
+    async () => await import(/* webpackChunkName: "telegram" */ '@velcode/telegram-resources')
   )
   addLocation(
     attachmentId,
-    async () => await import(/* webpackChunkName: "attachment" */ '@hcengineering/attachment-resources')
+    async () => await import(/* webpackChunkName: "attachment" */ '@velcode/attachment-resources')
   )
-  addLocation(gmailId, async () => await import(/* webpackChunkName: "gmail" */ '@hcengineering/gmail-resources'))
+  addLocation(gmailId, async () => await import(/* webpackChunkName: "gmail" */ '@velcode/gmail-resources'))
   addLocation(
     imageCropperId,
-    async () => await import(/* webpackChunkName: "image-cropper" */ '@hcengineering/image-cropper-resources')
+    async () => await import(/* webpackChunkName: "image-cropper" */ '@velcode/image-cropper-resources')
   )
   addLocation(
     inventoryId,
-    async () => await import(/* webpackChunkName: "inventory" */ '@hcengineering/inventory-resources')
+    async () => await import(/* webpackChunkName: "inventory" */ '@velcode/inventory-resources')
   )
   addLocation(
     templatesId,
-    async () => await import(/* webpackChunkName: "templates" */ '@hcengineering/templates-resources')
+    async () => await import(/* webpackChunkName: "templates" */ '@velcode/templates-resources')
   )
   addLocation(
     notificationId,
-    async () => await import(/* webpackChunkName: "notification" */ '@hcengineering/notification-resources')
+    async () => await import(/* webpackChunkName: "notification" */ '@velcode/notification-resources')
   )
-  addLocation(tagsId, async () => await import(/* webpackChunkName: "tags" */ '@hcengineering/tags-resources'))
+  addLocation(tagsId, async () => await import(/* webpackChunkName: "tags" */ '@velcode/tags-resources'))
   addLocation(
     calendarId,
-    async () => await import(/* webpackChunkName: "calendar" */ '@hcengineering/calendar-resources')
+    async () => await import(/* webpackChunkName: "calendar" */ '@velcode/calendar-resources')
   )
   addLocation(
     diffviewId,
-    async () => await import(/* webpackChunkName: "diffview" */ '@hcengineering/diffview-resources')
+    async () => await import(/* webpackChunkName: "diffview" */ '@velcode/diffview-resources')
   )
-  addLocation(timeId, async () => await import(/* webpackChunkName: "time" */ '@hcengineering/time-resources'))
+  addLocation(timeId, async () => await import(/* webpackChunkName: "time" */ '@velcode/time-resources'))
   addLocation(
     desktopPreferencesId,
     async () =>
-      await import(/* webpackChunkName: "desktop-preferences" */ '@hcengineering/desktop-preferences-resources')
+      await import(/* webpackChunkName: "desktop-preferences" */ '@velcode/desktop-preferences-resources')
   )
-  addLocation(analyticsCollectorId, async () => await import('@hcengineering/analytics-collector-resources'))
-  addLocation(aiBotId, async () => await import('@hcengineering/ai-bot-resources'))
+  addLocation(analyticsCollectorId, async () => await import('@velcode/analytics-collector-resources'))
+  addLocation(aiBotId, async () => await import('@velcode/ai-bot-resources'))
 
-  addLocation(trackerId, async () => await import(/* webpackChunkName: "tracker" */ '@hcengineering/tracker-resources'))
-  addLocation(boardId, async () => await import(/* webpackChunkName: "board" */ '@hcengineering/board-resources'))
-  addLocation(hrId, async () => await import(/* webpackChunkName: "hr" */ '@hcengineering/hr-resources'))
-  addLocation(bitrixId, async () => await import(/* webpackChunkName: "bitrix" */ '@hcengineering/bitrix-resources'))
-  addLocation(requestId, async () => await import(/* webpackChunkName: "request" */ '@hcengineering/request-resources'))
-  addLocation(driveId, async () => await import(/* webpackChunkName: "drive" */ '@hcengineering/drive-resources'))
-  addLocation(supportId, async () => await import(/* webpackChunkName: "support" */ '@hcengineering/support-resources'))
+  addLocation(trackerId, async () => await import(/* webpackChunkName: "tracker" */ '@velcode/tracker-resources'))
+  addLocation(boardId, async () => await import(/* webpackChunkName: "board" */ '@velcode/board-resources'))
+  addLocation(hrId, async () => await import(/* webpackChunkName: "hr" */ '@velcode/hr-resources'))
+  addLocation(bitrixId, async () => await import(/* webpackChunkName: "bitrix" */ '@velcode/bitrix-resources'))
+  addLocation(requestId, async () => await import(/* webpackChunkName: "request" */ '@velcode/request-resources'))
+  addLocation(driveId, async () => await import(/* webpackChunkName: "drive" */ '@velcode/drive-resources'))
+  addLocation(supportId, async () => await import(/* webpackChunkName: "support" */ '@velcode/support-resources'))
 
   addLocation(
     documentId,
-    async () => await import(/* webpackChunkName: "document" */ '@hcengineering/document-resources')
+    async () => await import(/* webpackChunkName: "document" */ '@velcode/document-resources')
   )
-  addLocation(githubId, async () => await import(/* webpackChunkName: "github" */ '@hcengineering/github-resources'))
+  addLocation(githubId, async () => await import(/* webpackChunkName: "github" */ '@velcode/github-resources'))
   addLocation(
     questionsId,
-    async () => await import(/* webpackChunkName: "training" */ '@hcengineering/questions-resources')
+    async () => await import(/* webpackChunkName: "training" */ '@velcode/questions-resources')
   )
   addLocation(
     trainingId,
-    async () => await import(/* webpackChunkName: "training" */ '@hcengineering/training-resources')
+    async () => await import(/* webpackChunkName: "training" */ '@velcode/training-resources')
   )
   addLocation(
     productsId,
-    async () => await import(/* webpackChunkName: "products" */ '@hcengineering/products-resources')
+    async () => await import(/* webpackChunkName: "products" */ '@velcode/products-resources')
   )
   addLocation(
     documentsId,
-    async () => await import(/* webpackChunkName: "documents" */ '@hcengineering/controlled-documents-resources')
+    async () => await import(/* webpackChunkName: "documents" */ '@velcode/controlled-documents-resources')
   )
-  addLocation(guestId, async () => await import(/* webpackChunkName: "guest" */ '@hcengineering/guest-resources'))
+  addLocation(guestId, async () => await import(/* webpackChunkName: "guest" */ '@velcode/guest-resources'))
   addLocation(
     globalProfileId,
-    async () => await import(/* webpackChunkName: "global-profile" */ '@hcengineering/global-profile-resources')
+    async () => await import(/* webpackChunkName: "global-profile" */ '@velcode/global-profile-resources')
   )
-  addLocation(loveId, async () => await import(/* webpackChunkName: "love" */ '@hcengineering/love-resources'))
-  addLocation(printId, async () => await import(/* webpackChunkName: "print" */ '@hcengineering/print-resources'))
-  addLocation(exportId, async () => await import(/* webpackChunkName: "export" */ '@hcengineering/export-resources'))
+  addLocation(loveId, async () => await import(/* webpackChunkName: "love" */ '@velcode/love-resources'))
+  addLocation(printId, async () => await import(/* webpackChunkName: "print" */ '@velcode/print-resources'))
+  addLocation(exportId, async () => await import(/* webpackChunkName: "export" */ '@velcode/export-resources'))
   addLocation(
     textEditorId,
-    async () => await import(/* webpackChunkName: "text-editor" */ '@hcengineering/text-editor-resources')
+    async () => await import(/* webpackChunkName: "text-editor" */ '@velcode/text-editor-resources')
   )
   addLocation(
     uploaderId,
-    async () => await import(/* webpackChunkName: "uploader" */ '@hcengineering/uploader-resources')
+    async () => await import(/* webpackChunkName: "uploader" */ '@velcode/uploader-resources')
   )
   addLocation(
     recorderId,
-    async () => await import(/* webpackChunkName: "recorder" */ '@hcengineering/recorder-resources')
+    async () => await import(/* webpackChunkName: "recorder" */ '@velcode/recorder-resources')
   )
-  addLocation(mediaId, async () => await import(/* webpackChunkName: "media" */ '@hcengineering/media-resources'))
+  addLocation(mediaId, async () => await import(/* webpackChunkName: "media" */ '@velcode/media-resources'))
 
   addLocation(
     testManagementId,
-    async () => await import(/* webpackChunkName: "test-management" */ '@hcengineering/test-management-resources')
+    async () => await import(/* webpackChunkName: "test-management" */ '@velcode/test-management-resources')
   )
-  addLocation(surveyId, async () => await import(/* webpackChunkName: "survey" */ '@hcengineering/survey-resources'))
+  addLocation(surveyId, async () => await import(/* webpackChunkName: "survey" */ '@velcode/survey-resources'))
   addLocation(
     presenceId,
-    async () => await import(/* webpackChunkName: "presence" */ '@hcengineering/presence-resources')
+    async () => await import(/* webpackChunkName: "presence" */ '@velcode/presence-resources')
   )
-  addLocation(cardId, async () => await import(/* webpackChunkName: "card" */ '@hcengineering/card-resources'))
-  addLocation(chatId, async () => await import(/* webpackChunkName: "chat" */ '@hcengineering/chat-resources'))
-  addLocation(processId, async () => await import(/* webpackChunkName: "process" */ '@hcengineering/process-resources'))
+  addLocation(cardId, async () => await import(/* webpackChunkName: "card" */ '@velcode/card-resources'))
+  addLocation(chatId, async () => await import(/* webpackChunkName: "chat" */ '@velcode/chat-resources'))
+  addLocation(processId, async () => await import(/* webpackChunkName: "process" */ '@velcode/process-resources'))
   addLocation(
     achievementId,
-    async () => await import(/* webpackChunkName: "achievement" */ '@hcengineering/achievement-resources')
+    async () => await import(/* webpackChunkName: "achievement" */ '@velcode/achievement-resources')
   )
   addLocation(
     communicationId,
-    async () => await import(/* webpackChunkName: "communication" */ '@hcengineering/communication-resources')
+    async () => await import(/* webpackChunkName: "communication" */ '@velcode/communication-resources')
   )
-  addLocation(emojiId, async () => await import(/* webpackChunkName: "emoji" */ '@hcengineering/emoji-resources'))
+  addLocation(emojiId, async () => await import(/* webpackChunkName: "emoji" */ '@velcode/emoji-resources'))
   if ((config.BILLING_URL ?? '') !== '') {
     addLocation(
       billingId,
-      async () => await import(/* webpackChunkName: "billing" */ '@hcengineering/billing-resources')
+      async () => await import(/* webpackChunkName: "billing" */ '@velcode/billing-resources')
     )
   }
   addLocation(
-    hulyMailId,
-    async () => await import(/* webpackChunkName: "hulyMail" */ '@hcengineering/huly-mail-resources')
+    velcodeMailId,
+    async () => await import(/* webpackChunkName: "velcodeMail" */ '@velcode/velcode-mail-resources')
   )
   addLocation(
     aiAssistantId,
-    async () => await import(/* webpackChunkName: "ai-assistant" */ '@hcengineering/ai-assistant-resources')
+    async () => await import(/* webpackChunkName: "ai-assistant" */ '@velcode/ai-assistant-resources')
   )
-  addLocation(inboxId, async () => await import(/* webpackChunkName: "inbox" */ '@hcengineering/inbox-resources'))
-  addLocation(ratingId, async () => await import(/* webpackChunkName: "rating" */ '@hcengineering/rating-resources'))
+  addLocation(inboxId, async () => await import(/* webpackChunkName: "inbox" */ '@velcode/inbox-resources'))
+  addLocation(ratingId, async () => await import(/* webpackChunkName: "rating" */ '@velcode/rating-resources'))
 
   setMetadata(client.metadata.FilterModel, 'ui')
   setMetadata(client.metadata.ExtraFilter, disabledFeatures)

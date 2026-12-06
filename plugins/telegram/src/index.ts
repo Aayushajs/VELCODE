@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { ChannelItem } from '@hcengineering/contact'
-import { AttachedDoc, Class, Doc, IntegrationKind, Ref, Timestamp } from '@hcengineering/core'
-import { NotificationProvider, NotificationType } from '@hcengineering/notification'
-import type { Asset, IntlString, Metadata, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { Handler, IntegrationType } from '@hcengineering/setting'
-import { TemplateField } from '@hcengineering/templates'
-import type { AnyComponent } from '@hcengineering/ui'
+import { ChannelItem } from '@velcode/contact'
+import { AttachedDoc, Class, Doc, IntegrationKind, Ref, Timestamp } from '@velcode/core'
+import { NotificationProvider, NotificationType } from '@velcode/notification'
+import type { Asset, IntlString, Metadata, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { Handler, IntegrationType } from '@velcode/setting'
+import { TemplateField } from '@velcode/templates'
+import type { AnyComponent } from '@velcode/ui'
 
 /**
  * @public
@@ -61,7 +61,7 @@ export interface SharedTelegramMessages extends AttachedDoc {
 /**
  * @public
  */
-export const telegramIntegrationKind = 'hulygram' as IntegrationKind
+export const telegramIntegrationKind = 'velcodegram' as IntegrationKind
 
 /**
  * @public

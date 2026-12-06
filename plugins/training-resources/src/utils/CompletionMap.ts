@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Employee } from '@hcengineering/contact'
-import type { Ref } from '@hcengineering/core'
-import { type TrainingAttempt, TrainingAttemptState, type TrainingRequest } from '@hcengineering/training'
+import type { Employee } from '@velcode/contact'
+import type { Ref } from '@velcode/core'
+import { type TrainingAttempt, TrainingAttemptState, type TrainingRequest } from '@velcode/training'
 
 export enum CompletionMapValueState {
   Passed,

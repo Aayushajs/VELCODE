@@ -11,9 +11,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type DocumentQuery } from '@hcengineering/core'
-import { type IntlString } from '@hcengineering/platform'
-import { type ProcessContext, type Execution } from '@hcengineering/process'
+import { type DocumentQuery } from '@velcode/core'
+import { type IntlString } from '@velcode/platform'
+import { type ProcessContext, type Execution } from '@velcode/process'
 
 export interface Special {
   _id: string

@@ -13,13 +13,8 @@
 // limitations under the License.
 //
 
-import {
-  type DocAttributeUpdates,
-  type ActivityMessage,
-  type DocUpdateMessage,
-  type Reaction
-} from '@hcengineering/activity'
-import contact from '@hcengineering/contact'
+import { type DocAttributeUpdates, type ActivityMessage, type DocUpdateMessage, type Reaction } from '@velcode/activity'
+import contact from '@velcode/contact'
 import core, {
   type AccountUuid,
   type Class,
@@ -29,7 +24,7 @@ import core, {
   type PersonId,
   type Ref,
   type Space
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   type MigrateOperation,
   type MigrateUpdate,
@@ -38,13 +33,9 @@ import {
   type MigrationIterator,
   type MigrationUpgradeClient,
   tryMigrate
-} from '@hcengineering/model'
-import { htmlToMarkup } from '@hcengineering/text'
-import {
-  getAccountUuidByOldAccount,
-  getSocialIdFromOldAccount,
-  getSocialKeyByOldAccount
-} from '@hcengineering/model-core'
+} from '@velcode/model'
+import { htmlToMarkup } from '@velcode/text'
+import { getAccountUuidByOldAccount, getSocialIdFromOldAccount, getSocialKeyByOldAccount } from '@velcode/model-core'
 
 import { activityId, DOMAIN_ACTIVITY, DOMAIN_REACTION, DOMAIN_USER_MENTION } from './index'
 import activity from './plugin'

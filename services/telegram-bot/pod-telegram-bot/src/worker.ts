@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { AccountUuid, MeasureContext, PersonId, Ref, WorkspaceUuid } from '@hcengineering/core'
-import { StorageAdapter, type StorageConfiguration } from '@hcengineering/server-core'
-import chunter, { ChunterSpace } from '@hcengineering/chunter'
-import { formatName } from '@hcengineering/contact'
-import { getAccountClient } from '@hcengineering/server-client'
-import { ActivityMessage } from '@hcengineering/activity'
+import { AccountUuid, MeasureContext, PersonId, Ref, WorkspaceUuid } from '@velcode/core'
+import { StorageAdapter, type StorageConfiguration } from '@velcode/server-core'
+import chunter, { ChunterSpace } from '@velcode/chunter'
+import { formatName } from '@velcode/contact'
+import { getAccountClient } from '@velcode/server-client'
+import { ActivityMessage } from '@velcode/activity'
 
 import {
   ChannelId,
@@ -36,10 +36,10 @@ import config from './config'
 import {
   TelegramNotificationQueueMessage,
   TelegramWorkspaceSubscriptionQueueMessage
-} from '@hcengineering/server-telegram'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/server-telegram'
+import { generateToken } from '@velcode/server-token'
 import { Telegraf } from 'telegraf'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
 
 import { Limiter } from './limiter'
 import { TgContext } from './telegraf/types'

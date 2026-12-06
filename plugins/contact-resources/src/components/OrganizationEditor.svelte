@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Organization } from '@hcengineering/contact'
-  import { Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
+  import { Organization } from '@velcode/contact'
+  import { Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
   import UserBox from './UserBox.svelte'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
   import contact from '../plugin'
 
   export let value: Ref<Organization> | undefined

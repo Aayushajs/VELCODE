@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { newMetrics, type Tx } from '@hcengineering/core'
-import { initStatisticsContext } from '@hcengineering/server-core'
+import { Analytics } from '@velcode/analytics'
+import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { newMetrics, type Tx } from '@velcode/core'
+import { initStatisticsContext } from '@velcode/server-core'
 import { join } from 'path'
 
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { setMetadata } from '@hcengineering/platform'
-import serverToken from '@hcengineering/server-token'
+import { getPlatformQueue } from '@velcode/kafka'
+import { setMetadata } from '@velcode/platform'
+import serverToken from '@velcode/server-token'
 import { readFileSync } from 'fs'
 import { startIndexer as startRating } from './server'
 export * from './calculator'

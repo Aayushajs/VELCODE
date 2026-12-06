@@ -15,7 +15,7 @@
 //
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
   import {
     AccountRole,
     type Blob,
@@ -27,8 +27,8 @@
     hasAccountRole,
     makeDocCollabId,
     type Ref
-  } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
+  } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
   import {
     DrawingCmd,
     getAttribute,
@@ -37,9 +37,9 @@
     getImageSize,
     imageSizeToRatio,
     KeyedAttribute
-  } from '@hcengineering/presentation'
-  import { isDocCreatedByAccount } from '@hcengineering/contact'
-  import { markupToJSON } from '@hcengineering/text'
+  } from '@velcode/presentation'
+  import { isDocCreatedByAccount } from '@velcode/contact'
+  import { markupToJSON } from '@velcode/text'
   import {
     AnySvelteComponent,
     Button,
@@ -51,8 +51,8 @@
     PopupAlignment,
     themeStore,
     ThrottledCaller
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
   import { Editor, FocusPosition, mergeAttributes } from '@tiptap/core'
   import { isChangeOrigin } from '@tiptap/extension-collaboration'
   import { createEventDispatcher, getContext, onDestroy, onMount } from 'svelte'
@@ -64,7 +64,7 @@
     RefAction,
     TextEditorCommandHandler,
     TextEditorHandler
-  } from '@hcengineering/text-editor'
+  } from '@velcode/text-editor'
   import { EditorKitOptions, getEditorKit } from '../../src/kits/editor-kit'
   import { deleteAttachment } from '../command/deleteAttachment'
   import { textEditorCommandHandler } from '../commands'

@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import presentation, { createQuery, getClient } from '@hcengineering/presentation'
-  import { Process, State, Transition, Trigger } from '@hcengineering/process'
-  import { clearSettingsStore } from '@hcengineering/setting-resources'
+  import { Ref } from '@velcode/core'
+  import presentation, { createQuery, getClient } from '@velcode/presentation'
+  import { Process, State, Transition, Trigger } from '@velcode/process'
+  import { clearSettingsStore } from '@velcode/setting-resources'
   import {
     ButtonIcon,
     Component,
@@ -13,7 +13,7 @@
     Label,
     ListItem,
     Modal
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import plugin from '../../plugin'
   import TransitionPresenter from './TransitionPresenter.svelte'
 

@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { type Client, type Doc, type Ref } from '@hcengineering/core'
-import { type NotificationType, type NotificationGroup } from '@hcengineering/notification'
-import { type Resource, mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type ActionCategory, type ViewAction } from '@hcengineering/view'
-import { loveId } from '@hcengineering/love'
-import love from '@hcengineering/love-resources/src/plugin'
-import { type ObjectSearchCategory, type ObjectSearchFactory } from '@hcengineering/model-presentation'
+import { type Client, type Doc, type Ref } from '@velcode/core'
+import { type NotificationType, type NotificationGroup } from '@velcode/notification'
+import { type Resource, mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type ActionCategory, type ViewAction } from '@velcode/view'
+import { loveId } from '@velcode/love'
+import love from '@velcode/love-resources/src/plugin'
+import { type ObjectSearchCategory, type ObjectSearchFactory } from '@velcode/model-presentation'
 
 export default mergeIds(loveId, love, {
   component: {

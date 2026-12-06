@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card, MasterTag } from '@hcengineering/card'
-  import core, { AnyAttribute, Class, Ref } from '@hcengineering/core'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { Process, Step } from '@hcengineering/process'
-  import { Button, eventToHTMLElement, SelectPopup, showPopup } from '@hcengineering/ui'
+  import { Card, MasterTag } from '@velcode/card'
+  import core, { AnyAttribute, Class, Ref } from '@velcode/core'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { Process, Step } from '@velcode/process'
+  import { Button, eventToHTMLElement, SelectPopup, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import ParamsEditor from './ParamsEditor.svelte'
 

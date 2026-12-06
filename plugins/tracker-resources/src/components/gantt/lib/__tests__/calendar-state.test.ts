@@ -2,9 +2,9 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import { type Class, type Ref } from '@hcengineering/core'
-import { type Department } from '@hcengineering/hr'
-import { type Project } from '@hcengineering/tracker'
+import { type Class, type Ref } from '@velcode/core'
+import { type Department } from '@velcode/hr'
+import { type Project } from '@velcode/tracker'
 import { CalendarStateMachine, type CalendarSnapshot, type LiveQueryLike } from '../calendar-state'
 
 // Dedupe- and dispatch-faithful fake of the LiveQuery wrapper (`createQuery()`,
@@ -17,7 +17,7 @@ import { CalendarStateMachine, type CalendarSnapshot, type LiveQueryLike } from 
 // - unsubscribe() clears the comparison state (:541-550); only then is a later
 //   IDENTICAL re-subscription accepted again.
 // An always-success fake would hide exactly the dedupe/async races this suite
-// exists for. (`@hcengineering/presentation` itself is not loadable in the node
+// exists for. (`@velcode/presentation` itself is not loadable in the node
 // jest env — hence this contract-faithful adapter behind the structural
 // `LiveQueryLike` seam.)
 class FakeQuery implements LiveQueryLike {

@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { Model, UX, type Builder } from '@hcengineering/model'
-import core, { TDoc } from '@hcengineering/model-core'
-import { type IntlString } from '@hcengineering/platform'
-import setting from '@hcengineering/setting'
-import billing, { TIER_LIMITS_GB, type Tier } from '@hcengineering/billing'
-import { AccountRole, DOMAIN_MODEL } from '@hcengineering/core'
-import presentation from '@hcengineering/model-presentation'
-import workbench from '@hcengineering/workbench'
+import { Model, UX, type Builder } from '@velcode/model'
+import core, { TDoc } from '@velcode/model-core'
+import { type IntlString } from '@velcode/platform'
+import setting from '@velcode/setting'
+import billing, { TIER_LIMITS_GB, type Tier } from '@velcode/billing'
+import { AccountRole, DOMAIN_MODEL } from '@velcode/core'
+import presentation from '@velcode/model-presentation'
+import workbench from '@velcode/workbench'
 
-export { billingId } from '@hcengineering/billing'
+export { billingId } from '@velcode/billing'
 export { billing as default }
 
 @Model(billing.class.Tier, core.class.Doc, DOMAIN_MODEL)

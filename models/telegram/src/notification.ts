@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import notification from '@hcengineering/model-notification'
-import core from '@hcengineering/model-core'
-import contact from '@hcengineering/model-contact'
-import chunter from '@hcengineering/chunter'
-import love from '@hcengineering/love'
+import { type Builder } from '@velcode/model'
+import notification from '@velcode/model-notification'
+import core from '@velcode/model-core'
+import contact from '@velcode/model-contact'
+import chunter from '@velcode/chunter'
+import love from '@velcode/love'
 
 import telegram from './plugin'
 

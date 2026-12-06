@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Blob, Class, Doc, Markup, Ref } from '@hcengineering/core'
-  import { Asset, IntlString } from '@hcengineering/platform'
-  import { EmptyMarkup, isEmptyMarkup, mergeKitOptions } from '@hcengineering/text'
-  import textEditor, { RefAction, TextEditorHandler } from '@hcengineering/text-editor'
+  import { Blob, Class, Doc, Markup, Ref } from '@velcode/core'
+  import { Asset, IntlString } from '@velcode/platform'
+  import { EmptyMarkup, isEmptyMarkup, mergeKitOptions } from '@velcode/text'
+  import textEditor, { RefAction, TextEditorHandler } from '@velcode/text-editor'
   import {
     AnySvelteComponent,
     Button,
@@ -26,12 +26,12 @@
     handler,
     IconClose,
     registerFocus
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { FocusPosition } from '@tiptap/core'
   import { EditorView } from '@tiptap/pm/view'
   import { createEventDispatcher } from 'svelte'
 
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import TextEditor from './TextEditor.svelte'
   import { defaultRefActions, getModelRefActions } from './editor/actions'
   import Send from './icons/Send.svelte'

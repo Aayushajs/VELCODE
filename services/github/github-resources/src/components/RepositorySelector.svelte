@@ -3,11 +3,11 @@
 //
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { IntlString, getEmbeddedLabel } from '@hcengineering/platform'
-  import type { ButtonKind, ButtonShape, ButtonSize, LabelAndProps, SelectPopupValueType } from '@hcengineering/ui'
-  import { ButtonWithDropdown, Icon, IconDropdown, SelectPopup, eventToHTMLElement, showPopup } from '@hcengineering/ui'
-  import { GithubIntegrationRepository, GithubProject } from '@hcengineering/github'
+  import { Ref } from '@velcode/core'
+  import { IntlString, getEmbeddedLabel } from '@velcode/platform'
+  import type { ButtonKind, ButtonShape, ButtonSize, LabelAndProps, SelectPopupValueType } from '@velcode/ui'
+  import { ButtonWithDropdown, Icon, IconDropdown, SelectPopup, eventToHTMLElement, showPopup } from '@velcode/ui'
+  import { GithubIntegrationRepository, GithubProject } from '@velcode/github'
   import github from '../plugin'
   import { integrationRepositories } from './utils'
 

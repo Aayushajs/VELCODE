@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { IdMap, Ref, Status } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import task, { Project, ProjectType } from '@hcengineering/task'
-  import { resizeObserver } from '@hcengineering/ui'
-  import { ObjectPresenter, statusStore } from '@hcengineering/view-resources'
+  import { IdMap, Ref, Status } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import task, { Project, ProjectType } from '@velcode/task'
+  import { resizeObserver } from '@velcode/ui'
+  import { ObjectPresenter, statusStore } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import { typeStore } from '../..'
 

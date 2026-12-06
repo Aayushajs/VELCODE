@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { PersonId } from '@hcengineering/core'
-  import contact from '@hcengineering/contact'
-  import { IntlString } from '@hcengineering/platform'
-  import { ButtonKind, ButtonSize, Component } from '@hcengineering/ui'
+  import { PersonId } from '@velcode/core'
+  import contact from '@velcode/contact'
+  import { IntlString } from '@velcode/platform'
+  import { ButtonKind, ButtonSize, Component } from '@velcode/ui'
 
   export let label: IntlString
   export let value: PersonId[]

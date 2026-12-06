@@ -1,13 +1,13 @@
 # Backup & Restore Guide
 
-Download a workspace backup and restore it into another Huly instance —
+Download a workspace backup and restore it into another Velcode instance —
 whether that's a self-hosted deployment or one of the hosted options. This is
 the recommended way to move your data off a hosted workspace before it
 becomes unavailable.
 
 > [!TIP]
 > Don't want to run your own server? You can also move to one of the
-> existing hosted Huly forks instead of self-hosting. We're glad to help
+> existing hosted Velcode forks instead of self-hosting. We're glad to help
 > with the data migration either way — just keep in mind that none of these
 > hosting options are free, since keeping servers running costs real money.
 > See [Need help?](#need-help) below to get in touch.
@@ -17,7 +17,7 @@ becomes unavailable.
 1. **Download** — from *Settings → Backup* in the workspace you want to move,
    grab a full copy of your data.
 2. **Restore** — replay that backup into the destination workspace — either
-   with the ready-made [huly-selfhost](https://github.com/hcengineering/huly-selfhost)
+   with the ready-made [velcode-selfhost](https://github.com/Aayushajs/VELCODE/tree/main/deploy)
    scripts (`restore-workspace.sh`) or with the platform's admin tool
    (`dev/tool`) directly.
 
@@ -46,7 +46,7 @@ You have two ways to get the files:
 - **Copy download script** (+ **Copy token**) — copies a small shell script
   that downloads every file with `curl`. The script is safe to save or share:
   it does **not** contain your token — it reads it from the
-  `HULY_BACKUP_TOKEN` environment variable, or prompts for it when you run it.
+  `VELCODE_BACKUP_TOKEN` environment variable, or prompts for it when you run it.
 
 Either option produces a folder that the restore tool can consume directly
 (see Step 2).
@@ -68,22 +68,22 @@ individual files, e.g. to verify access or fetch a single snapshot.
 > above — if you need them on the destination, download each one individually
 > from that list before you migrate.
 
-## Step 2. Restore into a Huly instance
+## Step 2. Restore into a Velcode instance
 
-You'll need a Huly platform you control to restore into — either
-[huly-selfhost](https://github.com/hcengineering/huly-selfhost), a
+You'll need a Velcode platform you control to restore into — either
+[velcode-selfhost](https://github.com/Aayushajs/VELCODE/tree/main/deploy), a
 self-hosted deployment built from this monorepo, or another hosted instance
 where you have admin access.
 
-### Option A: huly-selfhost scripts (recommended)
+### Option A: velcode-selfhost scripts (recommended)
 
-The [huly-selfhost](https://github.com/hcengineering/huly-selfhost)
+The [velcode-selfhost](https://github.com/Aayushajs/VELCODE/tree/main/deploy)
 repository ships helper scripts that wrap the admin tool with the right
-connection settings read from your `huly_v7.conf` (created by `./setup.sh`).
+connection settings read from your `velcode_v7.conf` (created by `./setup.sh`).
 Make sure the stack is running (`docker compose up -d`), then from the
-`huly-selfhost` folder:
+`velcode-selfhost` folder:
 
-- [`restore-workspace.sh`](https://github.com/hcengineering/huly-selfhost/blob/main/restore-workspace.sh)
+- [`restore-workspace.sh`](https://github.com/Aayushajs/VELCODE/tree/main/deploy/blob/main/restore-workspace.sh)
   — one-shot migration: creates the admin account, creates and assigns the
   workspace, then restores the backup into it.
 
@@ -97,7 +97,7 @@ Make sure the stack is running (`docker compose up -d`), then from the
   snapshot. Anything after `--` is passed to the underlying restore
   (e.g. `-- --merge`).
 
-- [`backup-restore.sh`](https://github.com/hcengineering/huly-selfhost/blob/main/backup-restore.sh)
+- [`backup-restore.sh`](https://github.com/Aayushajs/VELCODE/tree/main/deploy/blob/main/backup-restore.sh)
   — restore into an **existing** workspace:
 
   ```
@@ -108,7 +108,7 @@ Make sure the stack is running (`docker compose up -d`), then from the
   default** (disable with `--no-accounts` / `--no-upgrade`), so there's no
   need to pass `--accounts` or configure `ACCOUNT_DB_URL` manually.
 
-- [`run-tool.sh`](https://github.com/hcengineering/huly-selfhost/blob/main/run-tool.sh)
+- [`run-tool.sh`](https://github.com/Aayushajs/VELCODE/tree/main/deploy/blob/main/run-tool.sh)
   — general-purpose wrapper that runs any admin tool command (or an
   interactive shell) against your deployment, e.g.
   `./run-tool.sh create-account user@example.com -p pass -f First -l Last`.
@@ -122,14 +122,14 @@ Example — full migration in one command:
 ### Option B: run the admin tool manually
 
 For other deployments, restoring is done with the `backup-restore` command
-of the platform admin tool (`@hcengineering/tool`, `dev/tool` in this repo).
+of the platform admin tool (`@velcode/tool`, `dev/tool` in this repo).
 Create the destination workspace first if it doesn't exist yet. Exactly how
 you invoke the tool depends on how the destination platform is run:
 
-- **huly-selfhost deployment** — use
-  [`run-tool.sh`](https://github.com/hcengineering/huly-selfhost/blob/main/run-tool.sh):
-  it starts the `hardcoreeng/tool` container with all connection settings
-  taken from your `huly_v7.conf`. Mount the backup folder into the container
+- **velcode-selfhost deployment** — use
+  [`run-tool.sh`](https://github.com/Aayushajs/VELCODE/tree/main/deploy/blob/main/run-tool.sh):
+  it starts the `velcode/tool` container with all connection settings
+  taken from your `velcode_v7.conf`. Mount the backup folder into the container
   via `RUN_TOOL_DOCKER_ARGS`:
 
   ```
@@ -137,7 +137,7 @@ you invoke the tool depends on how the destination platform is run:
     ./run-tool.sh backup-restore /backup <target-workspace> --accounts
   ```
 
-- **Other Docker setups** — run the `hardcoreeng/tool` image on your stack's
+- **Other Docker setups** — run the `velcode/tool` image on your stack's
   network with the same environment variables your services use
   (`SERVER_SECRET`, `DB_URL`, `ACCOUNT_DB_URL`, `STORAGE_CONFIG`,
   `ACCOUNTS_URL`, `TRANSACTOR_URL`, ...) and the backup folder mounted —
@@ -175,7 +175,7 @@ one-time code (OTP) — make sure the destination platform can send mail.
 
 ## Need help?
 
-Our team is happy to help with migration. Join the [Huly community](https://link.huly.io/slack) to ask questions and get updates, or email us directly at [artem@hardcoreeng.com](mailto:artem@hardcoreeng.com).
+Our team is happy to help with migration. Join the [Velcode community](https://link.velcode.example/slack) to ask questions and get updates, or email us directly at [artem@velcode.example](mailto:artem@velcode.example).
 
 ## Troubleshooting
 
@@ -183,18 +183,18 @@ Our team is happy to help with migration. Join the [Huly community](https://link
   an owner/admin of the workspace. Get a fresh token from the Backup page.
 - **Members are missing after restore** — re-run with `--accounts` and a
   valid `ACCOUNT_DB_URL`; without both, only documents are restored. (The
-  huly-selfhost scripts do this by default — check you didn't pass
+  velcode-selfhost scripts do this by default — check you didn't pass
   `--no-accounts`.)
 - **A file/video is missing on the destination** — check the **Not backed
   up** list on the Backup page and download it individually; it isn't part
   of the regular backup.
 - **Restore fails with a model/version error** — add `--upgrade` if the
   destination runs a newer platform version than the source. (The
-  huly-selfhost `backup-restore.sh` upgrades the workspace after restore by
+  velcode-selfhost `backup-restore.sh` upgrades the workspace after restore by
   default.)
-- **`Config not found: huly_v7.conf`** — the huly-selfhost scripts read
+- **`Config not found: velcode_v7.conf`** — the velcode-selfhost scripts read
   connection settings from the config created by `./setup.sh`; run it first.
-- **`Network ... not found`** — the huly-selfhost scripts need the stack
+- **`Network ... not found`** — the velcode-selfhost scripts need the stack
   running; start it with `docker compose up -d`.
 - **Warning about `blobs/blobs.json`** — the backup came from a
   datalake-based deployment and contains extra blobs the minio-based
@@ -202,8 +202,8 @@ Our team is happy to help with migration. Join the [Huly community](https://link
 
 ## See also
 
-- [huly-selfhost](https://github.com/hcengineering/huly-selfhost) — official
+- [velcode-selfhost](https://github.com/Aayushajs/VELCODE/tree/main/deploy) — official
   self-hosted distribution, including
-  [`restore-workspace.sh`](https://github.com/hcengineering/huly-selfhost/blob/main/restore-workspace.sh),
-  [`backup-restore.sh`](https://github.com/hcengineering/huly-selfhost/blob/main/backup-restore.sh) and
-  [`run-tool.sh`](https://github.com/hcengineering/huly-selfhost/blob/main/run-tool.sh).
+  [`restore-workspace.sh`](https://github.com/Aayushajs/VELCODE/tree/main/deploy/blob/main/restore-workspace.sh),
+  [`backup-restore.sh`](https://github.com/Aayushajs/VELCODE/tree/main/deploy/blob/main/backup-restore.sh) and
+  [`run-tool.sh`](https://github.com/Aayushajs/VELCODE/tree/main/deploy/blob/main/run-tool.sh).

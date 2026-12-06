@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import contact from '@hcengineering/contact'
-  import { myEmployeeStore } from '@hcengineering/contact-resources'
+  import { Analytics } from '@velcode/analytics'
+  import contact from '@velcode/contact'
+  import { myEmployeeStore } from '@velcode/contact-resources'
   import core, {
     AccountRole,
     Class,
@@ -25,12 +25,12 @@
     Ref,
     SortingOrder,
     Space
-  } from '@hcengineering/core'
-  import login, { loginId } from '@hcengineering/login'
-  import notification, { DocNotifyContext, InboxNotification, notificationId } from '@hcengineering/notification'
-  import { BrowserNotificatator, InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import inbox, { inboxId } from '@hcengineering/inbox'
-  import { broadcastEvent, getMetadata, getResource, IntlString, translate } from '@hcengineering/platform'
+  } from '@velcode/core'
+  import login, { loginId } from '@velcode/login'
+  import notification, { DocNotifyContext, InboxNotification, notificationId } from '@velcode/notification'
+  import { BrowserNotificatator, InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import inbox, { inboxId } from '@velcode/inbox'
+  import { broadcastEvent, getMetadata, getResource, IntlString, translate } from '@velcode/platform'
   import {
     ActionContext,
     ComponentExtensions,
@@ -39,9 +39,9 @@
     getClient,
     isAdminUser,
     reduceCalls
-  } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import support, { supportLink, SupportStatus } from '@hcengineering/support'
+  } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import support, { supportLink, SupportStatus } from '@velcode/support'
   import {
     AnyComponent,
     areLocationsEqual,
@@ -83,8 +83,8 @@
     showPopup,
     TooltipInstance,
     workbenchSeparators
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
   import {
     accessDeniedStore,
     ActionHandler,
@@ -93,15 +93,15 @@
     NavLink,
     parseLinkId,
     updateFocus
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import type {
     Application,
     NavigatorModel,
     SpecialNavModel,
     ViewConfiguration,
     WorkbenchTab
-  } from '@hcengineering/workbench'
-  import communication from '@hcengineering/communication'
+  } from '@velcode/workbench'
+  import communication from '@velcode/communication'
   import { getContext, onDestroy, onMount, tick } from 'svelte'
   import { subscribeMobile } from '../mobile'
   import workbench from '../plugin'
@@ -1005,7 +1005,7 @@
               : 'landscape'} border-left"
             class:fly={$deviceInfo.navigator.float}
           >
-            <div class="antiPanel-wrap__content hulyNavPanel-container">
+            <div class="antiPanel-wrap__content velcodeNavPanel-container">
               {#if currentApplication}
                 <NavHeader label={currentApplication.label}>
                   {#if currentApplication.navHeaderActions != null}
@@ -1065,7 +1065,7 @@
         {/if}
         <div
           bind:this={contentPanel}
-          class={navigatorModel === undefined ? 'hulyPanels-container' : 'hulyComponent overflow-hidden'}
+          class={navigatorModel === undefined ? 'velcodePanels-container' : 'velcodeComponent overflow-hidden'}
           class:straighteningCorners={$sidebarStore.float &&
             $sidebarStore.variant === SidebarVariant.EXPANDED &&
             !(mobileAdaptive && $deviceInfo.isPortrait)}

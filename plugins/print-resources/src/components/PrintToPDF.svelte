@@ -4,11 +4,11 @@
 -->
 
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { Doc, type Blob, type Ref } from '@hcengineering/core'
-  import presentation, { PDFViewer, createQuery, getClient } from '@hcengineering/presentation'
-  import guest, { PublicLink, createPublicLink } from '@hcengineering/guest'
-  import view from '@hcengineering/view'
+  import { Analytics } from '@velcode/analytics'
+  import { Doc, type Blob, type Ref } from '@velcode/core'
+  import presentation, { PDFViewer, createQuery, getClient } from '@velcode/presentation'
+  import guest, { PublicLink, createPublicLink } from '@velcode/guest'
+  import view from '@velcode/view'
   import {
     Button,
     DropdownIntlItem,
@@ -18,11 +18,11 @@
     Location,
     ModernPopup,
     showPopup
-  } from '@hcengineering/ui'
-  import { getDocTitle, getObjectLinkFragment } from '@hcengineering/view-resources'
-  import { printToPDF, type PrintPageOrientation } from '@hcengineering/print'
-  import { signPDF } from '@hcengineering/sign'
-  import { getMetadata } from '@hcengineering/platform'
+  } from '@velcode/ui'
+  import { getDocTitle, getObjectLinkFragment } from '@velcode/view-resources'
+  import { printToPDF, type PrintPageOrientation } from '@velcode/print'
+  import { signPDF } from '@velcode/sign'
+  import { getMetadata } from '@velcode/platform'
 
   import print from '../plugin'
 

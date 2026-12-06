@@ -3,12 +3,12 @@
 //
 //
 
-import type { Plugin } from '@hcengineering/platform'
-import products from '@hcengineering/products'
+import type { Plugin } from '@velcode/platform'
+import products from '@velcode/products'
 
-import core from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import serverCore from '@hcengineering/server-core'
+import core from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import serverCore from '@velcode/server-core'
 
 export const serverProductsId = 'server-products' as Plugin
 

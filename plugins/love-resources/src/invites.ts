@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { AccountRole, getCurrentAccount, type Ref } from '@hcengineering/core'
-import { getCurrentEmployee, type Person } from '@hcengineering/contact'
-import { type PopupResult, showPopup } from '@hcengineering/ui'
-import { type UnsubscribeCallback } from '@hcengineering/hulypulse-client'
-import presentation, { createPulseClient } from '@hcengineering/presentation'
-import { getMetadata } from '@hcengineering/platform'
+import { AccountRole, getCurrentAccount, type Ref } from '@velcode/core'
+import { getCurrentEmployee, type Person } from '@velcode/contact'
+import { type PopupResult, showPopup } from '@velcode/ui'
+import { type UnsubscribeCallback } from '@velcode/velcodepulse-client'
+import presentation, { createPulseClient } from '@velcode/presentation'
+import { getMetadata } from '@velcode/platform'
 import { get } from 'svelte/store'
 import { myInfo } from './stores'
-import love, { type Room } from '@hcengineering/love'
+import love, { type Room } from '@velcode/love'
 import InviteRequestPopup from './components/meeting/invites/InviteRequestPopup.svelte'
 import InviteResponsePopup from './components/meeting/invites/InviteResponsePopup.svelte'
 import { joinOrCreateMeetingByInvite } from './meetings'

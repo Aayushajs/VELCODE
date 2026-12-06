@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import type { AnySvelteComponent } from '@hcengineering/ui'
-  import { AppItem } from '@hcengineering/workbench-resources'
-  import { RoomType } from '@hcengineering/love'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import type { AnySvelteComponent } from '@velcode/ui'
+  import { AppItem } from '@velcode/workbench-resources'
+  import { RoomType } from '@velcode/love'
   import { currentRoom } from '../../../stores'
-  import { state } from '@hcengineering/media-resources'
+  import { state } from '@velcode/media-resources'
   import love from '../../../plugin'
   import { lkSessionConnected, ScreenSharingState, screenSharingState } from '../../../liveKitClient'
 

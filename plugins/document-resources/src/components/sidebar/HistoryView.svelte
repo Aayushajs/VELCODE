@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { EmployeePresenter, getPersonByPersonIdCb } from '@hcengineering/contact-resources'
-  import { DocumentSnapshot } from '@hcengineering/document'
-  import { TimeSince } from '@hcengineering/ui'
+  import { Person } from '@velcode/contact'
+  import { EmployeePresenter, getPersonByPersonIdCb } from '@velcode/contact-resources'
+  import { DocumentSnapshot } from '@velcode/document'
+  import { TimeSince } from '@velcode/ui'
 
   export let value: DocumentSnapshot
 

@@ -1,7 +1,7 @@
-import type { Blob, Ref } from '@hcengineering/core'
-import { concatLink } from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import { withRetry } from '@hcengineering/retry'
+import type { Blob, Ref } from '@velcode/core'
+import { concatLink } from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import { withRetry } from '@velcode/retry'
 
 import { getFileUrl, getCurrentWorkspaceUuid, getFileStorage } from './file'
 import presentation from './plugin'

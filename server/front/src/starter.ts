@@ -14,11 +14,11 @@
 // limitations under the License.
 //
 
-import { MeasureContext } from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import { StorageConfiguration } from '@hcengineering/server-core'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken from '@hcengineering/server-token'
+import { MeasureContext } from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import { StorageConfiguration } from '@velcode/server-core'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken from '@velcode/server-token'
 import { start } from '.'
 
 export function startFront (ctx: MeasureContext, extraConfig?: Record<string, string | undefined>): void {
@@ -121,7 +121,7 @@ export function startFront (ctx: MeasureContext, extraConfig?: Record<string, st
 
   const paymentUrl = process.env.PAYMENT_URL
 
-  const hulylakeUrl = process.env.HULYLAKE_URL
+  const velcodelakeUrl = process.env.VELCODELAKE_URL
 
   const datalakeUrl = process.env.DATALAKE_URL
 
@@ -156,7 +156,7 @@ export function startFront (ctx: MeasureContext, extraConfig?: Record<string, st
     billingUrl,
     paymentUrl,
     pulseUrl,
-    hulylakeUrl,
+    velcodelakeUrl,
     datalakeUrl
   }
   console.log('Starting Front service with', config)

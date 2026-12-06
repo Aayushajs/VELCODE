@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { Class, Doc, Mixin, Ref, Tx } from '@hcengineering/core'
-import type { Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { TriggerControl, TriggerFunc } from '@hcengineering/server-core'
-import { Task } from '@hcengineering/task'
-import { ToDo, WorkSlot } from '@hcengineering/time'
+import { Class, Doc, Mixin, Ref, Tx } from '@velcode/core'
+import type { Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { TriggerControl, TriggerFunc } from '@velcode/server-core'
+import { Task } from '@velcode/task'
+import { ToDo, WorkSlot } from '@velcode/time'
 
 /**
  * @public

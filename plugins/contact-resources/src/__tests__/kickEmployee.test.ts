@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { Person } from '@hcengineering/contact'
-import type { AccountUuid, Ref } from '@hcengineering/core'
+import type { Person } from '@velcode/contact'
+import type { AccountUuid, Ref } from '@velcode/core'
 import { canKick, isCurrentUser } from '../kickEmployee'
 
 const me = 'account-me' as AccountUuid

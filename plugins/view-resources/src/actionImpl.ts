@@ -1,4 +1,4 @@
-import contact from '@hcengineering/contact'
+import contact from '@velcode/contact'
 import core, {
   type Blob,
   type Class,
@@ -10,8 +10,8 @@ import core, {
   type TxResult,
   getCurrentAccount,
   makeDocCollabId
-} from '@hcengineering/core'
-import { type Asset, type IntlString, type Resource, getResource } from '@hcengineering/platform'
+} from '@velcode/core'
+import { type Asset, type IntlString, type Resource, getResource } from '@velcode/platform'
 import {
   type ContextStore,
   MessageBox,
@@ -21,9 +21,9 @@ import {
   getMarkup,
   hasResource,
   updateAttribute
-} from '@hcengineering/presentation'
-import { markupToJSON } from '@hcengineering/text'
-import { markupToMarkdown } from '@hcengineering/text-markdown'
+} from '@velcode/presentation'
+import { markupToJSON } from '@velcode/text'
+import { markupToMarkdown } from '@velcode/text-markdown'
 import {
   type AnyComponent,
   type AnySvelteComponent,
@@ -35,7 +35,7 @@ import {
   navigate,
   showPanel,
   showPopup
-} from '@hcengineering/ui'
+} from '@velcode/ui'
 import { get } from 'svelte/store'
 import MoveView from './components/Move.svelte'
 import view from './plugin'
@@ -49,8 +49,8 @@ import {
   selectionStore
 } from './selection'
 import { deleteObjects, getObjectId, getObjectLinkFragment, restrictionStore } from './utils'
-import workbenchPlugin from '@hcengineering/workbench'
-import converter from '@hcengineering/converter'
+import workbenchPlugin from '@velcode/workbench'
+import converter from '@velcode/converter'
 import { viewletContextStore } from './viewletContextStore'
 
 /**
@@ -127,7 +127,7 @@ export async function copyMarkdown (markdown: string, metadata?: Record<string, 
   let markdownToCopy = markdown
   if (metadata !== undefined) {
     try {
-      const metadataComment = `<!-- huly-table-metadata:${JSON.stringify(metadata)} -->`
+      const metadataComment = `<!-- velcode-table-metadata:${JSON.stringify(metadata)} -->`
       markdownToCopy = markdown + '\n' + metadataComment
     } catch (e) {
       console.error('Failed to embed metadata in markdown:', e)
@@ -144,7 +144,7 @@ export async function copyMarkdown (markdown: string, metadata?: Record<string, 
       // Add custom MIME type for fast parsing in modern browsers
       if (metadata !== undefined) {
         try {
-          clipboardData['application/x-huly-table-metadata'] = Promise.resolve(JSON.stringify(metadata))
+          clipboardData['application/x-velcode-table-metadata'] = Promise.resolve(JSON.stringify(metadata))
         } catch (e) {
           console.error('Failed to stringify metadata for custom MIME type:', e)
         }

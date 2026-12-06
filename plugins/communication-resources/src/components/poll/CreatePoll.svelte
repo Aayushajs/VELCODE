@@ -22,13 +22,13 @@
     ButtonIcon,
     showPopup,
     DateTimePresenter
-  } from '@hcengineering/ui'
-  import { Applet } from '@hcengineering/communication'
-  import presentation from '@hcengineering/presentation'
+  } from '@velcode/ui'
+  import { Applet } from '@velcode/communication'
+  import presentation from '@velcode/presentation'
   import { createEventDispatcher } from 'svelte'
-  import { IntlString } from '@hcengineering/platform'
-  import { generateId } from '@hcengineering/core'
-  import emoji from '@hcengineering/emoji'
+  import { IntlString } from '@velcode/platform'
+  import { generateId } from '@velcode/core'
+  import emoji from '@velcode/emoji'
 
   import communication from '../../plugin'
 

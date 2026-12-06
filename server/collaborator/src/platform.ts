@@ -22,10 +22,10 @@ import core, {
   systemAccountUuid,
   TxOperations,
   WorkspaceUuid
-} from '@hcengineering/core'
-import { createClient, getTransactorEndpoint } from '@hcengineering/server-client'
-import { Token, generateToken } from '@hcengineering/server-token'
-import { getClient as getAccountClient } from '@hcengineering/account-client'
+} from '@velcode/core'
+import { createClient, getTransactorEndpoint } from '@velcode/server-client'
+import { Token, generateToken } from '@velcode/server-token'
+import { getClient as getAccountClient } from '@velcode/account-client'
 
 import config from './config'
 

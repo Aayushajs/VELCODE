@@ -15,9 +15,9 @@
 //
 -->
 <script lang="ts">
-  import { type File, type Folder, type Resource } from '@hcengineering/drive'
-  import { getClient } from '@hcengineering/presentation'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  import { type File, type Folder, type Resource } from '@velcode/drive'
+  import { getClient } from '@velcode/presentation'
+  import { ObjectPresenterType } from '@velcode/view'
 
   import drive from '../plugin'
 

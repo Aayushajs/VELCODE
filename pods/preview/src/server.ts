@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { MeasureContext, metricsAggregate, WorkspaceUuid } from '@hcengineering/core'
-import { getCPUInfo, getMemoryInfo, StorageConfiguration } from '@hcengineering/server-core'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import { decodeToken, TokenError } from '@hcengineering/server-token'
+import { Analytics } from '@velcode/analytics'
+import { MeasureContext, metricsAggregate, WorkspaceUuid } from '@velcode/core'
+import { getCPUInfo, getMemoryInfo, StorageConfiguration } from '@velcode/server-core'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import { decodeToken, TokenError } from '@velcode/server-token'
 
 import cors from 'cors'
 import express, { type Express, type NextFunction, type Response } from 'express'
@@ -233,8 +233,8 @@ export async function createServer (ctx: MeasureContext, config: Config): Promis
 
   app.get('/', (_req, res) => {
     res.send(`
-      Huly&reg; Preview&trade; <a href="https://huly.io">https://huly.io</a>
-      © 2025 <a href="https://hulylabs.com">Huly Labs</a>
+      Velcode&reg; Preview&trade; <a href="https://velcode.example">https://velcode.example</a>
+      © 2025 Velcode
     `)
   })
 

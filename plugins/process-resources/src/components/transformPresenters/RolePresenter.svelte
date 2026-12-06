@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Role } from '@hcengineering/card'
-  import { getClient } from '@hcengineering/presentation'
-  import { SelectedContextFunc } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  import { Role } from '@velcode/card'
+  import { getClient } from '@velcode/presentation'
+  import { SelectedContextFunc } from '@velcode/process'
+  import { Label } from '@velcode/ui'
 
   export let contextValue: SelectedContextFunc
 

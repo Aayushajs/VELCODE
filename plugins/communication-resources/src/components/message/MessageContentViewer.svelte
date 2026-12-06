@@ -14,12 +14,12 @@
 -->
 
 <script lang="ts">
-  import { MessageViewer as MarkupMessageViewer } from '@hcengineering/presentation'
-  import { Markdown, Message } from '@hcengineering/communication-types'
-  import { Card } from '@hcengineering/card'
-  import { Person } from '@hcengineering/contact'
-  import { Markup } from '@hcengineering/core'
-  import { ShowMore } from '@hcengineering/ui'
+  import { MessageViewer as MarkupMessageViewer } from '@velcode/presentation'
+  import { Markdown, Message } from '@velcode/communication-types'
+  import { Card } from '@velcode/card'
+  import { Person } from '@velcode/contact'
+  import { Markup } from '@velcode/core'
+  import { ShowMore } from '@velcode/ui'
 
   import ActivityMessageViewer from './ActivityMessageViewer.svelte'
   import { toMarkup } from '../../utils'

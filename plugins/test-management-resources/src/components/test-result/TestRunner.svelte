@@ -14,16 +14,16 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, onMount, onDestroy } from 'svelte'
-  import { ActionContext } from '@hcengineering/presentation'
-  import { WithLookup } from '@hcengineering/core'
-  import testManagement, { TestResult, TestCase } from '@hcengineering/test-management'
-  import { Panel } from '@hcengineering/panel'
-  import { Button } from '@hcengineering/ui'
+  import { ActionContext } from '@velcode/presentation'
+  import { WithLookup } from '@velcode/core'
+  import testManagement, { TestResult, TestCase } from '@velcode/test-management'
+  import { Panel } from '@velcode/panel'
+  import { Button } from '@velcode/ui'
 
   import { testResultIteratorProvider, testIteratorStore } from './store/testIteratorStore'
   import TestResultAside from './TestResultAside.svelte'
   import TestCaseDetails from '../test-case/TestCaseDetails.svelte'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
 
   const dispatch = createEventDispatcher()
 

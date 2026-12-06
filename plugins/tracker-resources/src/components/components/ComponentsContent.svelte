@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { DocumentQuery, Ref, Space, WithLookup } from '@hcengineering/core'
-  import { Component } from '@hcengineering/tracker'
-  import { Loading, Component as ViewComponent } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference, ViewOptions } from '@hcengineering/view'
+  import core, { DocumentQuery, Ref, Space, WithLookup } from '@velcode/core'
+  import { Component } from '@velcode/tracker'
+  import { Loading, Component as ViewComponent } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference, ViewOptions } from '@velcode/view'
   import tracker from '../../plugin'
   import CreateComponent from './NewComponent.svelte'
-  import { createQuery } from '@hcengineering/presentation'
+  import { createQuery } from '@velcode/presentation'
 
   export let viewlet: WithLookup<Viewlet>
   export let viewOptions: ViewOptions

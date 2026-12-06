@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment } from '@hcengineering/attachment'
-  import { createQuery, getClient, uploadFile } from '@hcengineering/presentation'
-  import { ActionIcon, IconAdd, Label, Loading } from '@hcengineering/ui'
+  import { Attachment } from '@velcode/attachment'
+  import { createQuery, getClient, uploadFile } from '@velcode/presentation'
+  import { ActionIcon, IconAdd, Label, Loading } from '@velcode/ui'
 
-  import core, { Doc, Ref, Space, WithLookup } from '@hcengineering/core'
+  import core, { Doc, Ref, Space, WithLookup } from '@velcode/core'
 
-  import { setPlatformStatus, unknownError } from '@hcengineering/platform'
+  import { setPlatformStatus, unknownError } from '@velcode/platform'
   import { AttachmentPresenter } from '..'
   import attachment from '../plugin'
 

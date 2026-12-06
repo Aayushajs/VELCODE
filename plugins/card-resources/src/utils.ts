@@ -11,12 +11,12 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type AccountClient, getClient as getAccountClientRaw } from '@hcengineering/account-client'
-import { Analytics } from '@hcengineering/analytics'
-import { type Card, CardEvents, cardId, type CardSpace, type MasterTag, type Tag } from '@hcengineering/card'
-import { chatId } from '@hcengineering/chat'
-import communication from '@hcengineering/communication'
-import { type PermissionsStore } from '@hcengineering/contact'
+import { type AccountClient, getClient as getAccountClientRaw } from '@velcode/account-client'
+import { Analytics } from '@velcode/analytics'
+import { type Card, CardEvents, cardId, type CardSpace, type MasterTag, type Tag } from '@velcode/card'
+import { chatId } from '@velcode/chat'
+import communication from '@velcode/communication'
+import { type PermissionsStore } from '@velcode/contact'
 import core, {
   AccountRole,
   type Class,
@@ -41,9 +41,9 @@ import core, {
   toRank,
   type TxOperations,
   type WithLookup
-} from '@hcengineering/core'
-import login from '@hcengineering/login'
-import { getMetadata, translate } from '@hcengineering/platform'
+} from '@velcode/core'
+import login from '@velcode/login'
+import { getMetadata, translate } from '@velcode/platform'
 import presentation, {
   createMarkup,
   getClient,
@@ -51,8 +51,8 @@ import presentation, {
   IconWithEmoji,
   MessageBox,
   type ObjectSearchResult
-} from '@hcengineering/presentation'
-import { EmptyMarkup, isEmptyMarkup } from '@hcengineering/text'
+} from '@velcode/presentation'
+import { EmptyMarkup, isEmptyMarkup } from '@velcode/text'
 import {
   getCurrentLocation,
   getCurrentResolvedLocation,
@@ -63,14 +63,14 @@ import {
   navigate,
   type ResolvedLocation,
   showPopup
-} from '@hcengineering/ui'
-import view, { canCopyLink, encodeObjectURI } from '@hcengineering/view'
-import { accessDeniedStore } from '@hcengineering/view-resources'
-import workbench, { type LocationData, type Widget, type WidgetTab } from '@hcengineering/workbench'
-import { createWidgetTab } from '@hcengineering/workbench-resources'
+} from '@velcode/ui'
+import view, { canCopyLink, encodeObjectURI } from '@velcode/view'
+import { accessDeniedStore } from '@velcode/view-resources'
+import workbench, { type LocationData, type Widget, type WidgetTab } from '@velcode/workbench'
+import { createWidgetTab } from '@velcode/workbench-resources'
 
-import attachment from '@hcengineering/attachment'
-import { makeRank } from '@hcengineering/rank'
+import attachment from '@velcode/attachment'
+import { makeRank } from '@velcode/rank'
 import { writable } from 'svelte/store'
 import CardSearchItem from './components/CardSearchItem.svelte'
 import CreateSpace from './components/navigator/CreateSpace.svelte'

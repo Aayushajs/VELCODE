@@ -21,17 +21,9 @@ import {
   type CardCover,
   type CommonBoardPreference,
   type MenuPage
-} from '@hcengineering/board'
-import type { Employee } from '@hcengineering/contact'
-import {
-  DOMAIN_MODEL,
-  IndexKind,
-  type Markup,
-  type Ref,
-  type Status,
-  type Timestamp,
-  type Type
-} from '@hcengineering/core'
+} from '@velcode/board'
+import type { Employee } from '@velcode/contact'
+import { DOMAIN_MODEL, IndexKind, type Markup, type Ref, type Status, type Timestamp, type Type } from '@velcode/core'
 import {
   ArrOf,
   type Builder,
@@ -44,19 +36,19 @@ import {
   TypeRef,
   TypeString,
   UX
-} from '@hcengineering/model'
-import contact from '@hcengineering/model-contact'
-import core, { TDoc, TType } from '@hcengineering/model-core'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import tags from '@hcengineering/model-tags'
-import task, { actionTemplates as taskActionTemplates, TProject, TTask } from '@hcengineering/model-task'
-import view, { actionTemplates, createAction, actionTemplates as viewTemplates } from '@hcengineering/model-view'
-import workbench, { type Application } from '@hcengineering/model-workbench'
-import { type IntlString } from '@hcengineering/platform'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
+} from '@velcode/model'
+import contact from '@velcode/model-contact'
+import core, { TDoc, TType } from '@velcode/model-core'
+import preference, { TPreference } from '@velcode/model-preference'
+import tags from '@velcode/model-tags'
+import task, { actionTemplates as taskActionTemplates, TProject, TTask } from '@velcode/model-task'
+import view, { actionTemplates, createAction, actionTemplates as viewTemplates } from '@velcode/model-view'
+import workbench, { type Application } from '@velcode/model-workbench'
+import { type IntlString } from '@velcode/platform'
+import type { AnyComponent } from '@velcode/ui/src/types'
 import board from './plugin'
 
-export { boardId } from '@hcengineering/board'
+export { boardId } from '@velcode/board'
 export { boardOperation } from './migration'
 export { default } from './plugin'
 

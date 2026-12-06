@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { Asset } from '@hcengineering/platform'
-  import { AnySvelteComponent } from '@hcengineering/ui'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  import { Card } from '@velcode/card'
+  import { Asset } from '@velcode/platform'
+  import { AnySvelteComponent } from '@velcode/ui'
+  import { ObjectPresenterType } from '@velcode/view'
   import CardPresenter from './CardPresenter.svelte'
 
   export let value: Card[] | Card | undefined

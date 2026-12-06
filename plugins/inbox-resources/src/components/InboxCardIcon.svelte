@@ -12,13 +12,13 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import cardPlugin from '@hcengineering/card'
-  import { Component, IconSize, Icon } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import communication from '@hcengineering/communication'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { ObjectIcon } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view'
+  import cardPlugin from '@velcode/card'
+  import { Component, IconSize, Icon } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import communication from '@velcode/communication'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { ObjectIcon } from '@velcode/view-resources'
+  import view from '@velcode/view'
 
   import NotifyMarker from './NotifyMarker.svelte'
 

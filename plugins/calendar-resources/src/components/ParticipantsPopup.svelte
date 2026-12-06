@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { PersonRefPresenter } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
-  import { ListView } from '@hcengineering/ui'
+  import { Person } from '@velcode/contact'
+  import { PersonRefPresenter } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
+  import { ListView } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   export let participants: Ref<Person>[]

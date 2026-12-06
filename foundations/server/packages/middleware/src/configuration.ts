@@ -22,16 +22,11 @@ import {
   type TxCUD,
   TxProcessor,
   type SessionData
-} from '@hcengineering/core'
-import platform, { PlatformError, Severity, Status } from '@hcengineering/platform'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type TxMiddlewareResult,
-  type PipelineContext
-} from '@hcengineering/server-core'
+} from '@velcode/core'
+import platform, { PlatformError, Severity, Status } from '@velcode/platform'
+import { BaseMiddleware, type Middleware, type TxMiddlewareResult, type PipelineContext } from '@velcode/server-core'
 
-export const configurationAccountEmail = '#configurator@hc.engineering'
+export const configurationAccountEmail = '#configurator@velcode.example'
 /**
  * @public
  */

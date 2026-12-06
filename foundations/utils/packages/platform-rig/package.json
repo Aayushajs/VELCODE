@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/platform-rig",
+  "name": "@velcode/platform-rig",
   "version": "0.7.21",
   "scripts": {
     "build": "echo 'Not required'",

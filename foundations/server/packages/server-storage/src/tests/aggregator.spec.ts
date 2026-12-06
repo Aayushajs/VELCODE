@@ -4,8 +4,8 @@ import {
   type MeasureContext,
   type WorkspaceUuid,
   type WorkspaceIds
-} from '@hcengineering/core'
-import type { NamedStorageAdapter } from '@hcengineering/storage'
+} from '@velcode/core'
+import type { NamedStorageAdapter } from '@velcode/storage'
 import { FallbackStorageAdapter } from '../fallback'
 import { MemStorageAdapter } from './memAdapters'
 

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee } from '@hcengineering/contact'
-  import { AccountRole, getCurrentAccount, Ref } from '@hcengineering/core'
-  import { tzDateCompare, type Department, type Request, type RequestType, type Staff } from '@hcengineering/hr'
-  import { isAdminUser } from '@hcengineering/presentation'
+  import contact, { Employee } from '@velcode/contact'
+  import { AccountRole, getCurrentAccount, Ref } from '@velcode/core'
+  import { tzDateCompare, type Department, type Request, type RequestType, type Staff } from '@velcode/hr'
+  import { isAdminUser } from '@velcode/presentation'
   import {
     areDatesEqual,
     daysInMonth,
@@ -31,7 +31,7 @@
     Scroller,
     showPopup,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import hr from '../../plugin'
   import { getHolidayDatesForEmployee, getRequests, isHoliday } from '../../utils'
   import CreateRequest from '../CreateRequest.svelte'

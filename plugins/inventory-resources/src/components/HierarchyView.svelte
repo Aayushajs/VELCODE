@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, FindOptions, Ref, SortingOrder } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Label, Loading } from '@hcengineering/ui'
-  import { buildModel } from '@hcengineering/view-resources'
-  import { Category } from '@hcengineering/inventory'
+  import { Class, Doc, DocumentQuery, FindOptions, Ref, SortingOrder } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Label, Loading } from '@velcode/ui'
+  import { buildModel } from '@velcode/view-resources'
+  import { Category } from '@velcode/inventory'
   import HierarchyElement from './HierarchyElement.svelte'
-  import { buildConfigLookup } from '@hcengineering/view-resources/src/utils'
+  import { buildConfigLookup } from '@velcode/view-resources/src/utils'
 
   export let _class: Ref<Class<Category>>
   export let query: DocumentQuery<Category> = {}

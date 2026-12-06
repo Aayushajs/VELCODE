@@ -12,15 +12,15 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { groupByArray, MeasureContext, systemAccountUuid, WorkspaceUuid } from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
+import { groupByArray, MeasureContext, systemAccountUuid, WorkspaceUuid } from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
 import {
   getClient as getBillingClient,
   type BillingClient,
   AiTranscriptData,
   AiTokensData
-} from '@hcengineering/billing-client'
-import { withRetry } from '@hcengineering/retry'
+} from '@velcode/billing-client'
+import { withRetry } from '@velcode/retry'
 
 import config from './config'
 

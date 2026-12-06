@@ -32,7 +32,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents', () => {
     await allure.description(
       'Requirement\nUsers need to make a resolve all comments and done documents for the Effective status'
     )
-    await allure.tms('TESTS-399', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-399')
+    await allure.tms('TESTS-399', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-399')
 
     const userSecondPage = await getSecondPage(browser)
     const completeDocument: NewDocument = {
@@ -101,7 +101,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents', () => {
     await allure.description(
       'Requirement\nUsers need to make a resolve all comments and done documents for the Effective status'
     )
-    await allure.tms('TESTS-272', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-272')
+    await allure.tms('TESTS-272', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-272')
 
     const userSecondPage = await getSecondPage(browser)
     const completeDocument: NewDocument = {

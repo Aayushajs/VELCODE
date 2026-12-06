@@ -1,5 +1,5 @@
-import { type Card } from '@hcengineering/board'
-import { type Employee, getCurrentEmployee } from '@hcengineering/contact'
+import { type Card } from '@velcode/board'
+import { type Employee, getCurrentEmployee } from '@velcode/contact'
 import core, {
   type TxOperations as Client,
   type TxResult,
@@ -7,8 +7,8 @@ import core, {
   type Space,
   type AttachedData,
   type Status
-} from '@hcengineering/core'
-import { showPanel } from '@hcengineering/ui'
+} from '@velcode/core'
+import { showPanel } from '@velcode/ui'
 import board from '../plugin'
 
 export async function createCard (

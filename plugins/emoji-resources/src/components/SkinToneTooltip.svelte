@@ -4,9 +4,9 @@
   // Licensed under the Eclipse Public License v2.0 (SPDX: EPL-2.0).
   //
   import { createEventDispatcher } from 'svelte'
-  import { ButtonBase, closeTooltip } from '@hcengineering/ui'
+  import { ButtonBase, closeTooltip } from '@velcode/ui'
 
-  import { Emoji } from '@hcengineering/emoji'
+  import { Emoji } from '@velcode/emoji'
   import { getEmojiSkins } from '../utils'
 
   export let emoji: Emoji.Emoji

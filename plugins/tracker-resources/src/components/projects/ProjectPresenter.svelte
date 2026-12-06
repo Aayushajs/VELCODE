@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentAccount, Ref } from '@hcengineering/core'
-  import presentation, { createQuery, IconWithEmoji, isAdminUser } from '@hcengineering/presentation'
-  import { Project } from '@hcengineering/tracker'
-  import { Icon, Label, getPlatformColorDef, getPlatformColorForTextDef, themeStore } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { NavLink } from '@hcengineering/view-resources'
+  import { getCurrentAccount, Ref } from '@velcode/core'
+  import presentation, { createQuery, IconWithEmoji, isAdminUser } from '@velcode/presentation'
+  import { Project } from '@velcode/tracker'
+  import { Icon, Label, getPlatformColorDef, getPlatformColorForTextDef, themeStore } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { NavLink } from '@velcode/view-resources'
   import tracker from '../../plugin'
 
   export let value: Project | Ref<Project> | undefined

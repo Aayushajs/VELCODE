@@ -13,14 +13,14 @@ import account, {
   getMethods,
   cleanExpiredOtp,
   isProviderSignUpDisabled
-} from '@hcengineering/account'
-import accountEn from '@hcengineering/account/lang/en.json'
-import accountRu from '@hcengineering/account/lang/ru.json'
-import { Analytics } from '@hcengineering/analytics'
-import { registerProviders } from '@hcengineering/auth-providers'
-import { metricsAggregate, type Branding, type BrandingMap, type MeasureContext } from '@hcengineering/core'
-import platform, { Severity, Status, addStringsLoader, setMetadata, unknownStatus } from '@hcengineering/platform'
-import serverToken, { decodeToken, decodeTokenVerbose, generateToken } from '@hcengineering/server-token'
+} from '@velcode/account'
+import accountEn from '@velcode/account/lang/en.json'
+import accountRu from '@velcode/account/lang/ru.json'
+import { Analytics } from '@velcode/analytics'
+import { registerProviders } from '@velcode/auth-providers'
+import { metricsAggregate, type Branding, type BrandingMap, type MeasureContext } from '@velcode/core'
+import platform, { Severity, Status, addStringsLoader, setMetadata, unknownStatus } from '@velcode/platform'
+import serverToken, { decodeToken, decodeTokenVerbose, generateToken } from '@velcode/server-token'
 import cors from '@koa/cors'
 import type Cookies from 'cookies'
 import { type IncomingHttpHeaders } from 'http'
@@ -67,7 +67,7 @@ export function serveAccount (measureCtx: MeasureContext, brandings: BrandingMap
 
         ➡️ Recommended Action:
         Migrate to CockroachDB before upgrading to v7. See migration instructions at:
-        https://github.com/hcengineering/huly-selfhost
+        https://github.com/Aayushajs/VELCODE/tree/main/deploy
 
         To proceed with MongoDB (despite these limitations):
         Set environment variable PROCEED_V7_MONGO=true.
@@ -106,7 +106,7 @@ export function serveAccount (measureCtx: MeasureContext, brandings: BrandingMap
   const mailAuthToken = process.env.MAIL_AUTH_TOKEN
 
   const frontURL = process.env.FRONT_URL
-  const productName = process.env.PRODUCT_NAME
+  const productName = process.env.PRODUCT_NAME ?? process.env.VELCODE_PRODUCT_NAME ?? 'Velcode'
   const lang = process.env.LANGUAGE ?? 'en'
 
   const wsLivenessDaysRaw = process.env.WS_LIVENESS_DAYS

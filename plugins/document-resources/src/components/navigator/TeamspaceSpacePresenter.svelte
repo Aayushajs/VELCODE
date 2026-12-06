@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { Ref, SortingOrder, Space, generateId } from '@hcengineering/core'
-  import { Document, DocumentEvents, Teamspace } from '@hcengineering/document'
-  import { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
+  import { Analytics } from '@velcode/analytics'
+  import { Ref, SortingOrder, Space, generateId } from '@velcode/core'
+  import { Document, DocumentEvents, Teamspace } from '@velcode/document'
+  import { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
   import {
     IconEdit,
     getPlatformColorDef,
@@ -25,11 +25,11 @@
     Action,
     IconAdd,
     closeTooltip
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { TreeNode, openDoc, getActions as getContributedActions } from '@hcengineering/view-resources'
-  import { SpacesNavModel } from '@hcengineering/workbench'
-  import { getResource } from '@hcengineering/platform'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { TreeNode, openDoc, getActions as getContributedActions } from '@velcode/view-resources'
+  import { SpacesNavModel } from '@velcode/workbench'
+  import { getResource } from '@velcode/platform'
 
   import document from '../../plugin'
   import {

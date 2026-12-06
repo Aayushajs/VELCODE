@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type MicState } from '@hcengineering/media'
-  import { Icon, tooltip } from '@hcengineering/ui'
+  import { type MicState } from '@velcode/media'
+  import { Icon, tooltip } from '@velcode/ui'
 
   import media from '../plugin'
 
@@ -27,7 +27,7 @@
 
 {#if state != null}
   <button
-    class="hulyStatusBarButton mini positive {state.enabled ? 'positiveContent' : 'negativeContent'}"
+    class="velcodeStatusBarButton mini positive {state.enabled ? 'positiveContent' : 'negativeContent'}"
     use:tooltip={{ label: state.enabled ? media.string.TurnOffMic : media.string.TurnOnMic, direction: 'bottom' }}
     on:click={toggleMicState}
   >

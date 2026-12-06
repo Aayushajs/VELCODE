@@ -13,21 +13,21 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Action, Menu, ModernTab, showPopup } from '@hcengineering/ui'
-  import { Widget } from '@hcengineering/workbench'
-  import { getResource } from '@hcengineering/platform'
-  import { ChatWidgetTab } from '@hcengineering/chunter'
-  import { InboxNotification } from '@hcengineering/notification'
+  import { Action, Menu, ModernTab, showPopup } from '@velcode/ui'
+  import { Widget } from '@velcode/workbench'
+  import { getResource } from '@velcode/platform'
+  import { ChatWidgetTab } from '@velcode/chunter'
+  import { InboxNotification } from '@velcode/notification'
   import {
     getNotificationsCount,
     InboxNotificationsClientImpl,
     isActivityNotification,
     isMentionNotification,
     NotifyMarker
-  } from '@hcengineering/notification-resources'
+  } from '@velcode/notification-resources'
   import chunter from '../plugin'
   import { onDestroy } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
+  import { getClient } from '@velcode/presentation'
 
   export let tab: ChatWidgetTab
   export let widget: Widget

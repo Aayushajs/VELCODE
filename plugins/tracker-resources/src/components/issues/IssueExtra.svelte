@@ -14,11 +14,11 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, afterUpdate } from 'svelte'
-  import { WithLookup } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import type { Issue } from '@hcengineering/tracker'
-  import { Component } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { WithLookup } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import type { Issue } from '@velcode/tracker'
+  import { Component } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let value: WithLookup<Issue>
   export let shouldUseMargin: boolean = false

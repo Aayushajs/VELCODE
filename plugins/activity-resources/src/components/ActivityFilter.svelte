@@ -14,12 +14,12 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { ActivityMessage, ActivityMessagesFilter } from '@hcengineering/activity'
-  import { Doc, Ref, SortingOrder } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, eventToHTMLElement, Icon, Label, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { ActivityMessage, ActivityMessagesFilter } from '@velcode/activity'
+  import { Doc, Ref, SortingOrder } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Button, eventToHTMLElement, Icon, Label, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
 
   import activity from '../plugin'
   import FilterPopup from './FilterPopup.svelte'

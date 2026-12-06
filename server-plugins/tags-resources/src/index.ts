@@ -26,9 +26,9 @@ import core, {
   TxCUD,
   TxProcessor,
   TxRemoveDoc
-} from '@hcengineering/core'
-import { TriggerControl } from '@hcengineering/server-core'
-import tags, { TagElement, TagReference } from '@hcengineering/tags'
+} from '@velcode/core'
+import { TriggerControl } from '@velcode/server-core'
+import tags, { TagElement, TagReference } from '@velcode/tags'
 
 /**
  * @public

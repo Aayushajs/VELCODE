@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { AccountRole, type Account } from '@hcengineering/core'
-import { RoleCapability } from '@hcengineering/setting'
+import { AccountRole, type Account } from '@velcode/core'
+import { RoleCapability } from '@velcode/setting'
 import { DEFAULT_INVITE_LINK_GENERATOR_ROLES } from '../inviteSettingsUtils'
 import { getRolesForCapability, hasRoleCapability } from '../roleCapability'
 

@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import type { Doc, Ref } from '@hcengineering/core'
-import {} from '@hcengineering/core'
-import { documentId } from '@hcengineering/document'
-import document from '@hcengineering/document-resources/src/plugin'
-import { type ObjectSearchCategory, type ObjectSearchFactory } from '@hcengineering/model-presentation'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { type TagCategory } from '@hcengineering/tags'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import type { Action, ActionCategory, ViewAction, Viewlet } from '@hcengineering/view'
+import type { Doc, Ref } from '@velcode/core'
+import {} from '@velcode/core'
+import { documentId } from '@velcode/document'
+import document from '@velcode/document-resources/src/plugin'
+import { type ObjectSearchCategory, type ObjectSearchFactory } from '@velcode/model-presentation'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { type TagCategory } from '@velcode/tags'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import type { Action, ActionCategory, ViewAction, Viewlet } from '@velcode/view'
 
 export default mergeIds(documentId, document, {
   component: {

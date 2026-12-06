@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { coreId } from '@hcengineering/core'
-import coreEng from '@hcengineering/core/lang/en.json'
-import platformEng from '@hcengineering/platform/lang/en.json'
+import { coreId } from '@velcode/core'
+import coreEng from '@velcode/core/lang/en.json'
+import platformEng from '@velcode/platform/lang/en.json'
 
-import { addStringsLoader, platformId } from '@hcengineering/platform'
+import { addStringsLoader, platformId } from '@velcode/platform'
 
 export function registerLoaders (): void {
   addStringsLoader(coreId, async (lang: string) => coreEng)

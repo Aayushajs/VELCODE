@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { BitrixEntityMapping, BitrixFieldMapping, MappingOperation } from '@hcengineering/bitrix'
-  import { AnyAttribute } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, Icon, IconArrowLeft, IconClose, Label } from '@hcengineering/ui'
+  import { BitrixEntityMapping, BitrixFieldMapping, MappingOperation } from '@velcode/bitrix'
+  import { AnyAttribute } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, Icon, IconArrowLeft, IconClose, Label } from '@velcode/ui'
   import CopyMappingPresenter from './mappings/CopyMappingPresenter.svelte'
   import CreateAttachedDocPresenter from './mappings/CreateHRApplicationPresenter.svelte'
   import CreateChannelMappingPresenter from './mappings/CreateChannelMappingPresenter.svelte'

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Widget, WidgetTab } from '@hcengineering/workbench'
+  import { Widget, WidgetTab } from '@velcode/workbench'
   import { createEventDispatcher } from 'svelte'
-  import presentation from '@hcengineering/presentation'
-  import { Action, Component } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import presentation from '@velcode/presentation'
+  import { Action, Component } from '@velcode/ui'
+  import view from '@velcode/view'
 
   import SidebarTab from './SidebarTab.svelte'
   import { closeWidgetTab, pinWidgetTab, unpinWidgetTab } from '../../sidebar'

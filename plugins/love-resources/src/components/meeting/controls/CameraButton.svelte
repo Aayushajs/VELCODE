@@ -1,12 +1,12 @@
 <script lang="ts">
-  import { eventToHTMLElement, IconUpOutline, showPopup, SplitButton } from '@hcengineering/ui'
+  import { eventToHTMLElement, IconUpOutline, showPopup, SplitButton } from '@velcode/ui'
   import CamSettingPopup from '../CamSettingPopup.svelte'
-  import { RoomType } from '@hcengineering/love'
+  import { RoomType } from '@velcode/love'
   import { currentRoom } from '../../../stores'
   import love from '../../../plugin'
-  import { state, toggleCamState } from '@hcengineering/media-resources'
-  import view from '@hcengineering/view'
-  import { getClient } from '@hcengineering/presentation'
+  import { state, toggleCamState } from '@velcode/media-resources'
+  import view from '@velcode/view'
+  import { getClient } from '@velcode/presentation'
 
   export let size: 'large' | 'medium' | 'small' | 'extra-small' | 'min' = 'large'
 

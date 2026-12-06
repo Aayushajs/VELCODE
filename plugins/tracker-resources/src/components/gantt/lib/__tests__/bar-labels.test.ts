@@ -2,8 +2,8 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { Issue } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+import type { Issue } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 import { resolveBarLabel, type BarLabelSlot } from '../bar-labels'
 
 function makeIssue (overrides: Partial<Issue> = {}): Issue {

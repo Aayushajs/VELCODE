@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import { upgradeDownloadProgress } from '@hcengineering/presentation'
-  import { Button, Component, AppLoading, Label, Notifications, location } from '@hcengineering/ui'
+  import { getMetadata } from '@velcode/platform'
+  import { upgradeDownloadProgress } from '@velcode/presentation'
+  import { Button, Component, AppLoading, Label, Notifications, location } from '@velcode/ui'
   import { connect, disconnect, error, errorActions } from '../connect'
 
-  import workbench, { workbenchId } from '@hcengineering/workbench'
+  import workbench, { workbenchId } from '@velcode/workbench'
   import { onDestroy } from 'svelte'
   import workbenchRes from '../plugin'
   import { workspaceCreating } from '../utils'

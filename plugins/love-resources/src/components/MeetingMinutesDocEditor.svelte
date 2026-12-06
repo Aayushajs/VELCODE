@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MeetingMinutes } from '@hcengineering/love'
-  import { ObjectPresenter, openDoc } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view'
-  import { ActionIcon } from '@hcengineering/ui'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import type { Doc } from '@hcengineering/core'
+  import { MeetingMinutes } from '@velcode/love'
+  import { ObjectPresenter, openDoc } from '@velcode/view-resources'
+  import view from '@velcode/view'
+  import { ActionIcon } from '@velcode/ui'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import type { Doc } from '@velcode/core'
 
   export let object: MeetingMinutes
 

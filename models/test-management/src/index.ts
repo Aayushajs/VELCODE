@@ -13,20 +13,20 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import chunter from '@hcengineering/chunter'
-import core from '@hcengineering/model-core'
-import { AccountRole, SortingOrder, type FindOptions } from '@hcengineering/core'
+import activity from '@velcode/activity'
+import chunter from '@velcode/chunter'
+import core from '@velcode/model-core'
+import { AccountRole, SortingOrder, type FindOptions } from '@velcode/core'
 
-import { type Builder } from '@hcengineering/model'
-import view, { createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import print from '@hcengineering/model-print'
-import tracker from '@hcengineering/model-tracker'
-import { type ViewOptionsModel } from '@hcengineering/view'
-import contact from '@hcengineering/contact'
+import { type Builder } from '@velcode/model'
+import view, { createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import print from '@velcode/model-print'
+import tracker from '@velcode/model-tracker'
+import { type ViewOptionsModel } from '@velcode/view'
+import contact from '@velcode/contact'
 
-import { testManagementId, type TestPlanItem, type TestResult } from '@hcengineering/test-management'
+import { testManagementId, type TestPlanItem, type TestResult } from '@velcode/test-management'
 
 import {
   DOMAIN_TEST_MANAGEMENT,
@@ -47,7 +47,7 @@ import {
 import testManagement from './plugin'
 import { definePresenters } from './presenters'
 
-export { testManagementId } from '@hcengineering/test-management/src/index'
+export { testManagementId } from '@velcode/test-management/src/index'
 
 function defineApplication (builder: Builder): void {
   builder.createDoc(

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Attribute, Class, Ref, Status, StatusCategory } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation, { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
-  import { ProjectType, TaskType, calculateStatuses, createState } from '@hcengineering/task'
+  import core, { Attribute, Class, Ref, Status, StatusCategory } from '@velcode/core'
+  import { Asset, getEmbeddedLabel } from '@velcode/platform'
+  import presentation, { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
+  import { ProjectType, TaskType, calculateStatuses, createState } from '@velcode/task'
   import {
     Component,
     ButtonIcon,
@@ -34,10 +34,10 @@
     getPlatformColorDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import { ColorsPopup, statusStore } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view-resources/src/plugin'
-  import emojiPlugin from '@hcengineering/emoji'
+  } from '@velcode/ui'
+  import { ColorsPopup, statusStore } from '@velcode/view-resources'
+  import view from '@velcode/view-resources/src/plugin'
+  import emojiPlugin from '@velcode/emoji'
   import { taskTypeStore, typeStore } from '../..'
   import task from '../../plugin'
   import ApproveStatusRenamePopup from './ApproveStatusRenamePopup.svelte'
@@ -372,7 +372,7 @@
       />
     {/if}
   </svelte:fragment>
-  <div class="hulyModal-content__titleGroup">
+  <div class="velcodeModal-content__titleGroup">
     <ModernEditbox bind:value label={task.string.StatusName} size={'large'} kind={'ghost'} disabled={readonly} />
     <TextArea
       placeholder={task.string.Description}
@@ -384,8 +384,8 @@
       bind:value={description}
     />
   </div>
-  <div class="hulyModal-content__settingsSet">
-    <div class="hulyModal-content__settingsSet-line">
+  <div class="velcodeModal-content__settingsSet">
+    <div class="velcodeModal-content__settingsSet-line">
       <span class="label"><Label label={getEmbeddedLabel('Status Category')} /></span>
       <ButtonMenu
         items={categories}
@@ -401,9 +401,9 @@
       />
     </div>
   </div>
-  <div class="hulyModal-content__settingsSet table">
-    <div class="hulyTableAttr-container">
-      <div class="hulyTableAttr-header font-medium-12 withButton">
+  <div class="velcodeModal-content__settingsSet table">
+    <div class="velcodeTableAttr-container">
+      <div class="velcodeTableAttr-header font-medium-12 withButton">
         <ButtonMenu
           {items}
           {selected}
@@ -425,7 +425,7 @@
           <IconWithEmoji icon={color ?? 0} size={'medium'} />
         {/if}
       </div>
-      <div class="hulyTableAttr-content">
+      <div class="velcodeTableAttr-content">
         {#if selected === 0}
           <ColorsPopup
             selected={getPlatformColorDef(color ?? 0, $themeStore.dark).name}

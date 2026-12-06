@@ -3,13 +3,13 @@
 -->
 
 <script lang="ts">
-  import { Class, Ref } from '@hcengineering/core'
-  import { Panel } from '@hcengineering/panel'
-  import { ActionContext, createQuery } from '@hcengineering/presentation'
-  import { Button, IconMoreH, type IModeSelector, navigate, rawLocation } from '@hcengineering/ui'
-  import view, { type Action } from '@hcengineering/view'
-  import { ActionButton, showMenu } from '@hcengineering/view-resources'
-  import { type Training } from '@hcengineering/training'
+  import { Class, Ref } from '@velcode/core'
+  import { Panel } from '@velcode/panel'
+  import { ActionContext, createQuery } from '@velcode/presentation'
+  import { Button, IconMoreH, type IModeSelector, navigate, rawLocation } from '@velcode/ui'
+  import view, { type Action } from '@velcode/view'
+  import { ActionButton, showMenu } from '@velcode/view-resources'
+  import { type Training } from '@velcode/training'
   import training from '../plugin'
   import { myTrainingsRoute } from '../routing/routes/myTrainingsRoute'
   import { trainingRoute, TrainingRouteTab } from '../routing/routes/trainingRoute'

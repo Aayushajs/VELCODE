@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Ref, Space } from '@hcengineering/core'
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
+import type { Ref, Space } from '@velcode/core'
+import type { Issue, IssueRelation } from '@velcode/tracker'
 import { UndoManager, type UndoEntry, type UndoApplyClient } from '../undo-manager'
 
 const space = 'space-1' as Ref<Space>

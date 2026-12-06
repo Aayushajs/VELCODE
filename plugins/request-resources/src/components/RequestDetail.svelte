@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Person } from '@hcengineering/contact'
-  import { getPersonRefsByPersonIdsCb, PersonRefPresenter } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
-  import { createQuery, MessageViewer } from '@hcengineering/presentation'
-  import { Request, RequestDecisionComment } from '@hcengineering/request'
-  import { BooleanIcon, Label, ShowMore } from '@hcengineering/ui'
+  import contact, { Person } from '@velcode/contact'
+  import { getPersonRefsByPersonIdsCb, PersonRefPresenter } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
+  import { createQuery, MessageViewer } from '@velcode/presentation'
+  import { Request, RequestDecisionComment } from '@velcode/request'
+  import { BooleanIcon, Label, ShowMore } from '@velcode/ui'
   import request from '../plugin'
 
   export let value: Request

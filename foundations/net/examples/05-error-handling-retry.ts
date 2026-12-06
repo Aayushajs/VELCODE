@@ -15,16 +15,16 @@
  * // cd examples && rushx run:retry
  */
 
-import { AgentImpl, TickManagerImpl, NetworkImpl } from '@hcengineering/network-core'
-import { NetworkServer } from '@hcengineering/network-server'
-import { createNetworkClient, NetworkAgentServer } from '@hcengineering/network-client'
+import { AgentImpl, TickManagerImpl, NetworkImpl } from '@velcode/network-core'
+import { NetworkServer } from '@velcode/network-server'
+import { createNetworkClient, NetworkAgentServer } from '@velcode/network-client'
 import type { 
   Container, 
   ContainerUuid, 
   ClientUuid,
   ContainerKind,
   GetOptions
-} from '@hcengineering/network-core'
+} from '@velcode/network-core'
 
 class UnreliableServiceContainer implements Container {
   private callCount = 0

@@ -11,9 +11,9 @@
 
 ```
 docker run \
-  -e FRONT_URL="https://huly.app" \
+  -e FRONT_URL="https://velcode.example" \
   -v /path/to/export:/data \
-  hardcoreeng/import-tool:latest \
+  velcode/import-tool:latest \
   -- bundle.js import-clickup-tasks /data/tasks.csv \
   --user your.email@company.com \
   --password yourpassword \

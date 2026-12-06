@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import { Label } from '@hcengineering/ui'
+  import type { IntlString } from '@velcode/platform'
+  import { Label } from '@velcode/ui'
 
   export let label: IntlString
   export let embedded: boolean = false

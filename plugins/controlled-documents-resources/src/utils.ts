@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import chunter from '@hcengineering/chunter'
-import contact, { type Employee, type Person, getCurrentEmployee } from '@hcengineering/contact'
+import chunter from '@velcode/chunter'
+import contact, { type Employee, type Person, getCurrentEmployee } from '@velcode/contact'
 import documents, {
   type ControlledDocument,
   type Document,
@@ -38,7 +38,7 @@ import documents, {
   getDocumentName,
   getFirstRank,
   transferDocuments
-} from '@hcengineering/controlled-documents'
+} from '@velcode/controlled-documents'
 import core, {
   type Class,
   type Client,
@@ -58,19 +58,19 @@ import core, {
   checkPermission,
   getCurrentAccount,
   notEmpty
-} from '@hcengineering/core'
-import { type IntlString, translate } from '@hcengineering/platform'
-import { createQuery, getClient, MessageBox } from '@hcengineering/presentation'
-import request, { type Request, RequestStatus } from '@hcengineering/request'
-import { isEmptyMarkup } from '@hcengineering/text'
-import { type Location, getUserTimezone, showPopup } from '@hcengineering/ui'
-import { type KeyFilter, type ReferenceVersion } from '@hcengineering/view'
+} from '@velcode/core'
+import { type IntlString, translate } from '@velcode/platform'
+import { createQuery, getClient, MessageBox } from '@velcode/presentation'
+import request, { type Request, RequestStatus } from '@velcode/request'
+import { isEmptyMarkup } from '@velcode/text'
+import { type Location, getUserTimezone, showPopup } from '@velcode/ui'
+import { type KeyFilter, type ReferenceVersion } from '@velcode/view'
 
-import { makeRank } from '@hcengineering/rank'
+import { makeRank } from '@velcode/rank'
 import { getProjectDocumentLink } from './navigation'
 import documentsResources from './plugin'
 import { wizardOpened } from './stores/wizards/create-document'
-import { getPersonRefByPersonId, getPersonRefsByPersonIds } from '@hcengineering/contact-resources'
+import { getPersonRefByPersonId, getPersonRefsByPersonIds } from '@velcode/contact-resources'
 
 export type TranslatedDocumentStates = Readonly<Record<DocumentState, string>>
 

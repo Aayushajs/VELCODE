@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole, Doc, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { Scroller, SearchEdit, Label, ButtonIcon, IconAdd, showPopup, Menu } from '@hcengineering/ui'
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import { SpecialNavModel } from '@hcengineering/workbench'
-  import { NavLink } from '@hcengineering/view-resources'
-  import { TreeSeparator, NavFooter } from '@hcengineering/workbench-resources'
-  import { getResource } from '@hcengineering/platform'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
+  import { AccountRole, Doc, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { Scroller, SearchEdit, Label, ButtonIcon, IconAdd, showPopup, Menu } from '@velcode/ui'
+  import { DocNotifyContext } from '@velcode/notification'
+  import { SpecialNavModel } from '@velcode/workbench'
+  import { NavLink } from '@velcode/view-resources'
+  import { TreeSeparator, NavFooter } from '@velcode/workbench-resources'
+  import { getResource } from '@velcode/platform'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
 
   import chunter from '../../../plugin'
   import ChatNavGroup from './ChatNavGroup.svelte'
@@ -73,7 +73,7 @@
   }
 </script>
 
-<div class="hulyNavPanel-header" class:withButton={hasAccountRole(getCurrentAccount(), AccountRole.User)}>
+<div class="velcodeNavPanel-header" class:withButton={hasAccountRole(getCurrentAccount(), AccountRole.User)}>
   <span class="overflow-label">
     <Label label={chunter.string.Chat} />
   </span>

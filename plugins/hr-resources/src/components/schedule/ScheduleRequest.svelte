@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import hr, { Request, RequestType } from '@hcengineering/hr'
-  import { getClient } from '@hcengineering/presentation'
-  import { jsonToText, markupToJSON } from '@hcengineering/text'
-  import { Icon, Label, closeTooltip } from '@hcengineering/ui'
-  import { showMenu } from '@hcengineering/view-resources'
+  import hr, { Request, RequestType } from '@velcode/hr'
+  import { getClient } from '@velcode/presentation'
+  import { jsonToText, markupToJSON } from '@velcode/text'
+  import { Icon, Label, closeTooltip } from '@velcode/ui'
+  import { showMenu } from '@velcode/view-resources'
 
   export let request: Request
   export let editable: boolean = false

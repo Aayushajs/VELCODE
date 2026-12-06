@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Channel } from '@hcengineering/chunter'
-  import core, { AccountRole, setWorkspaceGuestAutoJoinRoles } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, Label, Toggle } from '@hcengineering/ui'
+  import { Channel } from '@velcode/chunter'
+  import core, { AccountRole, setWorkspaceGuestAutoJoinRoles } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, Label, Toggle } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import { ArchiveChannel } from '../index'

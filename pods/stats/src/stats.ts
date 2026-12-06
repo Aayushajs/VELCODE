@@ -2,9 +2,9 @@
 // Copyright © 2024 Hardcore Engineering Inc.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { metricsAggregate, type MeasureContext } from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
+import { Analytics } from '@velcode/analytics'
+import { metricsAggregate, type MeasureContext } from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
 import {
   getCPUInfo,
   getMemoryInfo,
@@ -12,8 +12,8 @@ import {
   type MemoryStatistics,
   type ServiceStatistics,
   type WorkspaceStatistics
-} from '@hcengineering/server-core'
-import serverToken, { decodeToken } from '@hcengineering/server-token'
+} from '@velcode/server-core'
+import serverToken, { decodeToken } from '@velcode/server-token'
 import cors from '@koa/cors'
 import type { IncomingHttpHeaders } from 'http'
 import Koa from 'koa'

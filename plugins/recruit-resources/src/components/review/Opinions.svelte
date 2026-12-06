@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Doc, Ref } from '@hcengineering/core'
-  import { Button, IconAdd, Label, showPopup } from '@hcengineering/ui'
-  import { Table } from '@hcengineering/view-resources'
+  import type { Doc, Ref } from '@velcode/core'
+  import { Button, IconAdd, Label, showPopup } from '@velcode/ui'
+  import { Table } from '@velcode/view-resources'
   import recruit from '../../plugin'
   import FileDuo from '../icons/FileDuo.svelte'
   import SectionEmpty from '../SectionEmpty.svelte'

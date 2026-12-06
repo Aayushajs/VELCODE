@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { MeasureContext, systemAccountUuid, WorkspaceUuid } from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
+import { MeasureContext, systemAccountUuid, WorkspaceUuid } from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
 import { AccessToken, EgressInfo } from 'livekit-server-sdk'
-import { getClient as getBillingClient, LiveKitSessionData } from '@hcengineering/billing-client'
+import { getClient as getBillingClient, LiveKitSessionData } from '@velcode/billing-client'
 import config from './config'
 
 interface LiveKitSession {

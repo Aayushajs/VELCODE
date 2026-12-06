@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient, KeyedAttribute } from '@hcengineering/presentation'
-  import { TagElement, TagReference } from '@hcengineering/tags'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient, KeyedAttribute } from '@velcode/presentation'
+  import { TagElement, TagReference } from '@velcode/tags'
   import tags from '../plugin'
   import TagsEditor from './TagsEditor.svelte'
 

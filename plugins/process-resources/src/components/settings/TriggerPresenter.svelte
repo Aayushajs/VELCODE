@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { parseContext, Process, Trigger } from '@hcengineering/process'
-  import { Component, Icon, IconError, Label, tooltip } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { parseContext, Process, Trigger } from '@velcode/process'
+  import { Component, Icon, IconError, Label, tooltip } from '@velcode/ui'
 
   export let value: Ref<Trigger>
   export let process: Process

@@ -11,8 +11,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type MeasureContext, type WorkspaceUuid } from '@hcengineering/core'
-import { CreateMessageEvent, MessageEventType, type SessionData } from '@hcengineering/communication-sdk-types'
+import { type MeasureContext, type WorkspaceUuid } from '@velcode/core'
+import { CreateMessageEvent, MessageEventType, type SessionData } from '@velcode/communication-sdk-types'
 import {
   type AccountUuid,
   CardID,
@@ -22,7 +22,7 @@ import {
   MessageID,
   MessageType,
   type SocialID
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 
 import { BaseMiddleware } from '../../middleware/base'
 import { type Enriched, type Middleware, type MiddlewareContext } from '../../types'
@@ -84,7 +84,7 @@ describe('BaseMiddleware', () => {
       workspace,
       metadata: {
         accountsUrl: 'http://accounts',
-        hulylakeUrl: 'http://hulylake',
+        velcodelakeUrl: 'http://velcodelake',
         secret: 'secret',
         messagesPerBlob: 100
       },

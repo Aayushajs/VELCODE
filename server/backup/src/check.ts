@@ -22,8 +22,8 @@ import {
   type Blob,
   type LowLevelStorage,
   type WorkspaceIds
-} from '@hcengineering/core'
-import { BackupClientOps, createDummyStorageAdapter, type Pipeline } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { BackupClientOps, createDummyStorageAdapter, type Pipeline } from '@velcode/server-core'
 import { gunzipSync } from 'zlib'
 import { BackupStorage } from './storage'
 import type { BackupDocId, BackupInfo, BackupSnapshot } from './types'

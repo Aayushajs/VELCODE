@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type Ref, type Space } from '@hcengineering/core'
+import { type Ref, type Space } from '@velcode/core'
 
 /**
  * Returns a copy of action props with `props.space` set to the space the user currently works in,

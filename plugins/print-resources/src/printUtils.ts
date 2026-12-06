@@ -11,16 +11,16 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import type { Class, Client, Doc, Ref } from '@hcengineering/core'
-import type { Location } from '@hcengineering/ui'
-import { Analytics } from '@hcengineering/analytics'
-import guest, { type PublicLink, createPublicLink } from '@hcengineering/guest'
-import view from '@hcengineering/view'
-import { getDocTitle, getObjectLinkFragment } from '@hcengineering/view-resources'
-import { getMetadata } from '@hcengineering/platform'
-import presentation, { getFileUrl } from '@hcengineering/presentation'
-import { printToPDF } from '@hcengineering/print'
-import { signPDF } from '@hcengineering/sign'
+import type { Class, Client, Doc, Ref } from '@velcode/core'
+import type { Location } from '@velcode/ui'
+import { Analytics } from '@velcode/analytics'
+import guest, { type PublicLink, createPublicLink } from '@velcode/guest'
+import view from '@velcode/view'
+import { getDocTitle, getObjectLinkFragment } from '@velcode/view-resources'
+import { getMetadata } from '@velcode/platform'
+import presentation, { getFileUrl } from '@velcode/presentation'
+import { printToPDF } from '@velcode/print'
+import { signPDF } from '@velcode/sign'
 
 export interface PdfResult {
   blobId: string

@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc, DocumentQuery, Ref, Space, WithLookup } from '@hcengineering/core'
-  import core from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { AnyComponent, Component, Loading } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference, ViewOptions } from '@hcengineering/view'
-  import { FilterBar } from '@hcengineering/view-resources'
+  import type { Class, Doc, DocumentQuery, Ref, Space, WithLookup } from '@velcode/core'
+  import core from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { AnyComponent, Component, Loading } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference, ViewOptions } from '@velcode/view'
+  import { FilterBar } from '@velcode/view-resources'
 
   export let _class: Ref<Class<Doc>>
   export let space: Ref<Space>

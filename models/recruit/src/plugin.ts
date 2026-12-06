@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { type DocUpdateMessageViewlet } from '@hcengineering/activity'
-import { type ChatMessageViewlet } from '@hcengineering/chunter'
-import type { Client, Doc, Ref, Status } from '@hcengineering/core'
-import { type NotificationGroup, type NotificationType } from '@hcengineering/notification'
-import type { IntlString, Status as OperationStatus, Resource } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import { recruitId } from '@hcengineering/recruit'
-import recruit from '@hcengineering/recruit-resources/src/plugin'
-import { type ProjectType, type TaskTypeDescriptor } from '@hcengineering/task'
-import type { AnyComponent, Location } from '@hcengineering/ui/src/types'
+import { type DocUpdateMessageViewlet } from '@velcode/activity'
+import { type ChatMessageViewlet } from '@velcode/chunter'
+import type { Client, Doc, Ref, Status } from '@velcode/core'
+import { type NotificationGroup, type NotificationType } from '@velcode/notification'
+import type { IntlString, Status as OperationStatus, Resource } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import { recruitId } from '@velcode/recruit'
+import recruit from '@velcode/recruit-resources/src/plugin'
+import { type ProjectType, type TaskTypeDescriptor } from '@velcode/task'
+import type { AnyComponent, Location } from '@velcode/ui/src/types'
 import type {
   Action,
   ActionCategory,
@@ -31,7 +31,7 @@ import type {
   ViewQueryAction,
   Viewlet,
   ViewletViewAction
-} from '@hcengineering/view'
+} from '@velcode/view'
 
 export default mergeIds(recruitId, recruit, {
   action: {

@@ -24,10 +24,10 @@ import {
   type Ref,
   type SessionData,
   DOMAIN_MODEL
-} from '@hcengineering/core'
-import { PlatformError, unknownError } from '@hcengineering/platform'
-import type { DBAdapterManager, Middleware, PipelineContext, ServerFindOptions } from '@hcengineering/server-core'
-import { BaseMiddleware, emptyFindResult } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { PlatformError, unknownError } from '@velcode/platform'
+import type { DBAdapterManager, Middleware, PipelineContext, ServerFindOptions } from '@velcode/server-core'
+import { BaseMiddleware, emptyFindResult } from '@velcode/server-core'
 
 /**
  * Will perform a find inside adapters

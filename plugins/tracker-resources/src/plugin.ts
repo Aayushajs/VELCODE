@@ -12,13 +12,13 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { type StatusCategory, type Client, type Doc, type Ref, type Space } from '@hcengineering/core'
-import type { Asset, IntlString, Metadata, Resource } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import type { ObjectSearchCategory, ObjectSearchFactory } from '@hcengineering/presentation/src/types'
-import { type ProjectType, type TaskType } from '@hcengineering/task'
-import tracker, { trackerId, type IssueDraft, type Issue } from '@hcengineering/tracker'
-import { type AnyComponent, type Location } from '@hcengineering/ui/src/types'
+import { type StatusCategory, type Client, type Doc, type Ref, type Space } from '@velcode/core'
+import type { Asset, IntlString, Metadata, Resource } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import type { ObjectSearchCategory, ObjectSearchFactory } from '@velcode/presentation/src/types'
+import { type ProjectType, type TaskType } from '@velcode/task'
+import tracker, { trackerId, type IssueDraft, type Issue } from '@velcode/tracker'
+import { type AnyComponent, type Location } from '@velcode/ui/src/types'
 import {
   type CreateAggregationManagerFunc,
   type GetAllValuesFunc,
@@ -28,8 +28,8 @@ import {
   type ViewQueryAction,
   type Viewlet,
   type ViewletDescriptor
-} from '@hcengineering/view'
-import type { ValueFormatter } from '@hcengineering/converter'
+} from '@velcode/view'
+import type { ValueFormatter } from '@velcode/converter'
 
 export default mergeIds(trackerId, tracker, {
   viewlet: {

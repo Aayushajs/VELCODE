@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { Ref, Class, Data } from '@hcengineering/core'
-import { Preference } from '@hcengineering/preference'
-import { NotificationPreferencesGroup } from '@hcengineering/notification'
-import type { Asset, IntlString, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { AnyComponent } from '@hcengineering/ui'
+import { Ref, Class, Data } from '@velcode/core'
+import { Preference } from '@velcode/preference'
+import { NotificationPreferencesGroup } from '@velcode/notification'
+import type { Asset, IntlString, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { AnyComponent } from '@velcode/ui'
 
 /**
  * @public

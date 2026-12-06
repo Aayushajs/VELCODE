@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type Message } from '@hcengineering/communication-types'
+import { type Message } from '@velcode/communication-types'
 
 export interface MessagesGroup {
   day: number

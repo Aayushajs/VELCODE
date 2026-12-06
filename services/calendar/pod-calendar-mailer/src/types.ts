@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { Event } from '@hcengineering/calendar'
-import { Data, PersonId } from '@hcengineering/core'
-import { Meeting } from '@hcengineering/love'
+import { Event } from '@velcode/calendar'
+import { Data, PersonId } from '@velcode/core'
+import { Meeting } from '@velcode/love'
 
 export interface EventCUDMessage {
   action: 'create' | 'update' | 'delete' | 'mixin'

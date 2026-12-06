@@ -1,0 +1,32 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Minimum permissions for the main Velcode window. Every grant is explained in docs/tauri-security-model.md.",
+  "windows": [
+    "main"
+  ],
+  "platforms": [
+    "windows",
+    "macOS",
+    "linux"
+  ],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "allow-get-main-config",
+    "allow-get-host",
+    "allow-set-combined-config",
+    "allow-set-title",
+    "allow-set-badge",
+    "allow-request-attention",
+    "allow-send-notification",
+    "allow-window-minimize",
+    "allow-window-maximize",
+    "allow-window-close",
+    "allow-is-dark-theme",
+    "allow-menu-action",
+    "allow-get-minimize-to-tray",
+    "allow-get-auto-launch",
+    "allow-open-external"
+  ]
+}

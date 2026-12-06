@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card, FavoriteCard } from '@hcengineering/card'
-  import { Asset } from '@hcengineering/platform'
-  import { AnySvelteComponent } from '@hcengineering/ui'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { Ref, WithLookup } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
+  import { Card, FavoriteCard } from '@velcode/card'
+  import { Asset } from '@velcode/platform'
+  import { AnySvelteComponent } from '@velcode/ui'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { Ref, WithLookup } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
 
   import card from '../plugin'
   import CardPresenter from './CardPresenter.svelte'

@@ -27,17 +27,17 @@ import {
   Timestamp,
   toIdMap,
   TxOperations
-} from '@hcengineering/core'
+} from '@velcode/core'
 import { LexoDecimal, LexoNumeralSystem36, LexoRank } from 'lexorank'
 import LexoRankBucket from 'lexorank/lib/lexoRank/lexoRankBucket'
 
 import documents from './plugin'
 
-import attachment, { Attachment } from '@hcengineering/attachment'
-import chunter, { ChatMessage } from '@hcengineering/chunter'
-import { Employee, getCurrentEmployee, Person } from '@hcengineering/contact'
-import { makeRank } from '@hcengineering/rank'
-import tags, { TagReference } from '@hcengineering/tags'
+import attachment, { Attachment } from '@velcode/attachment'
+import chunter, { ChatMessage } from '@velcode/chunter'
+import { Employee, getCurrentEmployee, Person } from '@velcode/contact'
+import { makeRank } from '@velcode/rank'
+import tags, { TagReference } from '@velcode/tags'
 import {
   ChangeControl,
   ControlledDocument,

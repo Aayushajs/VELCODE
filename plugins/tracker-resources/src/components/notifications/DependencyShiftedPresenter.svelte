@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import type { DependencyShiftedNotification } from '@hcengineering/tracker'
-  import { Label } from '@hcengineering/ui'
+  import type { DependencyShiftedNotification } from '@velcode/tracker'
+  import { Label } from '@velcode/ui'
   import tracker from '../../plugin'
 
   /**

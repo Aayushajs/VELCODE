@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import chunter, { ChatMessage } from '@hcengineering/chunter'
-  import { DocumentQuery, SortingOrder } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label, Scroller, SearchEdit } from '@hcengineering/ui'
-  import { FilterBar } from '@hcengineering/view-resources'
-  import { ActivityMessagePresenter } from '@hcengineering/activity-resources'
+  import chunter, { ChatMessage } from '@velcode/chunter'
+  import { DocumentQuery, SortingOrder } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Label, Scroller, SearchEdit } from '@velcode/ui'
+  import { FilterBar } from '@velcode/view-resources'
+  import { ActivityMessagePresenter } from '@velcode/activity-resources'
 
   import plugin from '../../../plugin'
   import { openMessageFromSpecial } from '../../../navigation'

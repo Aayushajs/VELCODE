@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Issue } from '@hcengineering/tracker'
-  import { DueDatePresenter } from '@hcengineering/ui'
+  import { WithLookup } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Issue } from '@velcode/tracker'
+  import { DueDatePresenter } from '@velcode/ui'
 
   export let value: WithLookup<Issue>
   export let width: string | undefined = undefined

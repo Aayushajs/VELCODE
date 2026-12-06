@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment } from '@hcengineering/attachment'
-  import { AttachmentGroup } from '@hcengineering/attachment-resources'
-  import { formatName } from '@hcengineering/contact'
-  import { WithLookup } from '@hcengineering/core'
-  import { HTMLViewer } from '@hcengineering/presentation'
-  import type { SharedTelegramMessage } from '@hcengineering/telegram'
-  import { CheckBox, getPlatformColorForText, themeStore } from '@hcengineering/ui'
+  import { Attachment } from '@velcode/attachment'
+  import { AttachmentGroup } from '@velcode/attachment-resources'
+  import { formatName } from '@velcode/contact'
+  import { WithLookup } from '@velcode/core'
+  import { HTMLViewer } from '@velcode/presentation'
+  import type { SharedTelegramMessage } from '@velcode/telegram'
+  import { CheckBox, getPlatformColorForText, themeStore } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   export let message: WithLookup<SharedTelegramMessage>

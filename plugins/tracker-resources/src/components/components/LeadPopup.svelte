@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee } from '@hcengineering/contact'
-  import { Avatar } from '@hcengineering/contact-resources'
-  import { Label } from '@hcengineering/ui'
+  import { Employee } from '@velcode/contact'
+  import { Avatar } from '@velcode/contact-resources'
+  import { Label } from '@velcode/ui'
   import tracker from '../../plugin'
 
   export let lead: Employee

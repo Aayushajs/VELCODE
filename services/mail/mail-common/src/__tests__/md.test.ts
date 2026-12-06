@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { MeasureContext } from '@hcengineering/core'
+import { MeasureContext } from '@velcode/core'
 import fs from 'fs'
 import path from 'path'
 

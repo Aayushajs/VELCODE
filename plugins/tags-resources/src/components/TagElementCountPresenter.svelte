@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import { TagElement } from '@hcengineering/tags'
-  import { AnySvelteComponent, Icon } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import { TagElement } from '@velcode/tags'
+  import { AnySvelteComponent, Icon } from '@velcode/ui'
   import tags from '../plugin'
 
   export let value: TagElement

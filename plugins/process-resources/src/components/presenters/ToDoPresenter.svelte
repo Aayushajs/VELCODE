@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Process, ProcessToDo, Step, parseContext } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  import core from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Process, ProcessToDo, Step, parseContext } from '@velcode/process'
+  import { Label } from '@velcode/ui'
   import plugin from '../../plugin'
   import { getContext } from '../../utils'
   import ContextValuePresenter from '../attributeEditors/ContextValuePresenter.svelte'

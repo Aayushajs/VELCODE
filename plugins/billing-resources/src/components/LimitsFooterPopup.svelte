@@ -14,7 +14,7 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Button, Label } from '@hcengineering/ui'
+  import { Button, Label } from '@velcode/ui'
   import billing from '../plugin'
   import { restrictionStore } from '../stores/restriction'
   import { subscriptionStore } from '../stores/subscription'

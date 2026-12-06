@@ -4,20 +4,12 @@
 //
 -->
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, Ref, Space, WithLookup } from '@hcengineering/core'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import { translateCB } from '@hcengineering/platform'
-  import {
-    Breadcrumb,
-    Header,
-    HeaderAdaptive,
-    IModeSelector,
-    ModeSelector,
-    SearchInput,
-    themeStore
-  } from '@hcengineering/ui'
-  import view, { ViewOptions, Viewlet, ViewletPreference, type ViewletViewAction } from '@hcengineering/view'
-  import { ComponentExtensions, getClient } from '@hcengineering/presentation'
+  import { Class, Doc, DocumentQuery, Ref, Space, WithLookup } from '@velcode/core'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import { translateCB } from '@velcode/platform'
+  import { Breadcrumb, Header, HeaderAdaptive, IModeSelector, ModeSelector, SearchInput, themeStore } from '@velcode/ui'
+  import view, { ViewOptions, Viewlet, ViewletPreference, type ViewletViewAction } from '@velcode/view'
+  import { ComponentExtensions, getClient } from '@velcode/presentation'
   import { getViewletSpecialActions } from '../viewletUtils'
 
   import FilterBar from './filter/FilterBar.svelte'

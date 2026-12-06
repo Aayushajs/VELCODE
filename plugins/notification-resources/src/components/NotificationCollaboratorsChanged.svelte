@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentAccount } from '@hcengineering/core'
-  import contact from '@hcengineering/contact'
-  import { DisplayDocUpdateMessage } from '@hcengineering/activity'
-  import notification from '@hcengineering/notification'
-  import { BaseMessagePreview } from '@hcengineering/activity-resources'
-  import { Action, Icon, Label } from '@hcengineering/ui'
+  import { getCurrentAccount } from '@velcode/core'
+  import contact from '@velcode/contact'
+  import { DisplayDocUpdateMessage } from '@velcode/activity'
+  import notification from '@velcode/notification'
+  import { BaseMessagePreview } from '@velcode/activity-resources'
+  import { Action, Icon, Label } from '@velcode/ui'
 
   export let message: DisplayDocUpdateMessage
   export let actions: Action[] = []

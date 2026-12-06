@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Association, Class, Data, Doc, Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel, IntlString } from '@hcengineering/platform'
-  import presentation, { getClient } from '@hcengineering/presentation'
+  import core, { Association, Class, Data, Doc, Ref } from '@velcode/core'
+  import { getEmbeddedLabel, IntlString } from '@velcode/platform'
+  import presentation, { getClient } from '@velcode/presentation'
   import {
     Button,
     ButtonKind,
@@ -26,9 +26,9 @@
     Label,
     NestedDropdown,
     Toggle
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import card from '@hcengineering/card'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import card from '@velcode/card'
   import { createEventDispatcher } from 'svelte'
   import setting from '../plugin'
 

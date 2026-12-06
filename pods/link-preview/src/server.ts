@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { MeasureContext, metricsAggregate } from '@hcengineering/core'
-import { getCPUInfo, getMemoryInfo } from '@hcengineering/server-core'
-import { decodeToken, TokenError } from '@hcengineering/server-token'
+import { Analytics } from '@velcode/analytics'
+import { MeasureContext, metricsAggregate } from '@velcode/core'
+import { getCPUInfo, getMemoryInfo } from '@velcode/server-core'
+import { decodeToken, TokenError } from '@velcode/server-token'
 
 import cors from 'cors'
 import express, { type Express, type NextFunction, type Response } from 'express'
@@ -133,8 +133,8 @@ export async function createServer (ctx: MeasureContext, config: Config): Promis
 
   app.get('/', (_req, res) => {
     res.send(`
-      Huly&reg; Link Preview Service&trade; <a href="https://huly.io">https://huly.io</a>
-      &copy; 2026 <a href="https://hulylabs.com">Huly Labs</a>
+      Velcode&reg; Link Preview Service&trade; <a href="https://velcode.example">https://velcode.example</a>
+      &copy; 2026 Velcode
     `)
   })
 

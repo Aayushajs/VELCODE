@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { AccountUuid, Doc, MarkupBlobRef, Rank, Ref, TypedSpace } from '@hcengineering/core'
-import { IconProps } from '@hcengineering/view'
+import { AccountUuid, Doc, MarkupBlobRef, Rank, Ref, TypedSpace } from '@velcode/core'
+import { IconProps } from '@velcode/view'
 
 /** @public */
 export interface Teamspace extends TypedSpace, IconProps {}

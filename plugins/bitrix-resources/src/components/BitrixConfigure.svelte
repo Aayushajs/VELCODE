@@ -15,22 +15,16 @@
 //
 -->
 <script lang="ts">
-  import presentation, { Card, createQuery, getClient } from '@hcengineering/presentation'
-  import { Integration } from '@hcengineering/setting'
+  import presentation, { Card, createQuery, getClient } from '@velcode/presentation'
+  import { Integration } from '@velcode/setting'
   import { createEventDispatcher, onMount } from 'svelte'
   import bitrix from '../plugin'
 
-  import {
-    BitrixClient,
-    BitrixEntityMapping,
-    BitrixFieldMapping,
-    BitrixProfile,
-    StatusValue
-  } from '@hcengineering/bitrix'
-  import { Button, eventToHTMLElement, IconAdd, showPopup } from '@hcengineering/ui'
+  import { BitrixClient, BitrixEntityMapping, BitrixFieldMapping, BitrixProfile, StatusValue } from '@velcode/bitrix'
+  import { Button, eventToHTMLElement, IconAdd, showPopup } from '@velcode/ui'
 
-  import { Data, Doc, Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { Data, Doc, Ref } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
   import { bitrixQueue } from '../queue'
   import CreateMapping from './CreateMapping.svelte'
   import EntityMapping from './EntityMapping.svelte'

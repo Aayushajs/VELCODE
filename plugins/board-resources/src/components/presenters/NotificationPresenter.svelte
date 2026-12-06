@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import notification from '@hcengineering/notification'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { Icon, IconSize } from '@hcengineering/ui'
+  import { Doc } from '@velcode/core'
+  import notification from '@velcode/notification'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { Icon, IconSize } from '@velcode/ui'
 
   export let object: Doc
   export let size: IconSize = 'small'

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import notification, { DocNotifyContext } from '@hcengineering/notification'
-  import { Component, Icon, IconSize } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import { classIcon } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view'
-  import { Doc } from '@hcengineering/core'
+  import notification, { DocNotifyContext } from '@velcode/notification'
+  import { Component, Icon, IconSize } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import { classIcon } from '@velcode/view-resources'
+  import view from '@velcode/view'
+  import { Doc } from '@velcode/core'
 
   import NotifyMarker from './NotifyMarker.svelte'
 

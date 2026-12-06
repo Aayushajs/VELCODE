@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Mixin } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
+  import { Doc, Mixin } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting'
 
   import ClassAttributeBar from './ClassAttributeBar.svelte'
-  import notification from '@hcengineering/notification'
+  import notification from '@velcode/notification'
 
   export let object: Doc
   export let mixins: Array<Mixin<Doc>> = []

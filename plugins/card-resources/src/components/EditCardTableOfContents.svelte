@@ -14,17 +14,17 @@
 -->
 
 <script lang="ts">
-  import card, { Card, CardSection, CardViewDefaults } from '@hcengineering/card'
-  import communication from '@hcengineering/communication'
-  import { NotificationContext } from '@hcengineering/communication-types'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Heading } from '@hcengineering/text-editor'
-  import { TableOfContents } from '@hcengineering/text-editor-resources'
-  import { Component, Loading, ModernButton, Scroller } from '@hcengineering/ui'
+  import card, { Card, CardSection, CardViewDefaults } from '@velcode/card'
+  import communication from '@velcode/communication'
+  import { NotificationContext } from '@velcode/communication-types'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Heading } from '@velcode/text-editor'
+  import { TableOfContents } from '@velcode/text-editor-resources'
+  import { Component, Loading, ModernButton, Scroller } from '@velcode/ui'
   import { SvelteComponent, tick } from 'svelte'
 
-  import { getMetadata } from '@hcengineering/platform'
+  import { getMetadata } from '@velcode/platform'
   import { getCardSections, getCardToc } from '../card'
   import { CardSectionAction } from '../types'
 
@@ -226,13 +226,13 @@
   const bottomPadding = getMetadata(communication.metadata.Enabled) === true ? 'var(--spacing-3)' : undefined
 </script>
 
-<div class="hulyComponent-content__container columns relative">
+<div class="velcodeComponent-content__container columns relative">
   {#if showOverlay}
     <div class="overlay">
       <Loading />
     </div>
   {/if}
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     <div class="toc-container" class:hidden={showOverlay}>
       <div class="toc">
         <TableOfContents
@@ -254,7 +254,7 @@
       bind:divScroll={scrollDiv}
       onScroll={handleScroll}
     >
-      <div class="hulyComponent-content withoutMaxWidth" class:gap={renderTopSections}>
+      <div class="velcodeComponent-content withoutMaxWidth" class:gap={renderTopSections}>
         {#each sections as section (section._id)}
           <div id={section._id} bind:this={sectionElement[section._id]} class="section">
             <Component

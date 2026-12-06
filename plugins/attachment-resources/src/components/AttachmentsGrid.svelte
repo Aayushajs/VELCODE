@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment } from '@hcengineering/attachment'
-  import { Loading, updatePopup, Scroller } from '@hcengineering/ui'
-  import { ListSelectionProvider } from '@hcengineering/view-resources'
+  import { Attachment } from '@velcode/attachment'
+  import { Loading, updatePopup, Scroller } from '@velcode/ui'
+  import { ListSelectionProvider } from '@velcode/view-resources'
   import AttachmentPresenter from './AttachmentPresenter.svelte'
   import AttachmentPreview from './AttachmentPreview.svelte'
 

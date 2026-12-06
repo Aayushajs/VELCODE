@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { State, Transition } from '@hcengineering/process'
-  import { getCurrentLocation, navigate, ButtonIcon, IconDescription, NavItem, Separator } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { State, Transition } from '@velcode/process'
+  import { getCurrentLocation, navigate, ButtonIcon, IconDescription, NavItem, Separator } from '@velcode/ui'
   import TransitionPresenter from './TransitionPresenter.svelte'
   import process from '../../plugin'
 
@@ -32,7 +32,7 @@
 </script>
 
 {#if visibleSecondNav}
-  <div class="hulyComponent-content__column pt-4">
+  <div class="velcodeComponent-content__column pt-4">
     {#each states as state (state._id)}
       <div class="state">
         {state.title}

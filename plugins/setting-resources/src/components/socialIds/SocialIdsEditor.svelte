@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { getCurrentAccount, loginSocialTypes, notEmpty, SocialIdType } from '@hcengineering/core'
-  import { getClient, hasResource } from '@hcengineering/presentation'
-  import { Action, Button, createFocusManager, FocusHandler, Label, Menu, Scroller, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import contact from '@velcode/contact'
+  import { getCurrentAccount, loginSocialTypes, notEmpty, SocialIdType } from '@velcode/core'
+  import { getClient, hasResource } from '@velcode/presentation'
+  import { Action, Button, createFocusManager, FocusHandler, Label, Menu, Scroller, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
 
-  import type { PersonRating } from '@hcengineering/rating'
-  import ratingPlugin from '@hcengineering/rating'
+  import type { PersonRating } from '@velcode/rating'
+  import ratingPlugin from '@velcode/rating'
   import setting from '../../plugin'
   import SocialIdRow from './SocialIdRow.svelte'
 
@@ -57,7 +57,7 @@
     showPopup(Menu, { actions: addActions }, ev.target as HTMLElement)
   }
 
-  $: onlyHuly = socialIds.filter((it) => it.type === SocialIdType.HULY).length === 1
+  $: onlyVelcode = socialIds.filter((it) => it.type === SocialIdType.VELCODE).length === 1
   $: onlyLogin = socialIds.filter((it) => loginSocialTypes.includes(it.type)).length === 1
 
   function handleAccountUpdated (): void {
@@ -81,12 +81,12 @@
       {#each socialIds as socialId}
         {@const socialIdProvider = socialIdProviders.get(socialId.type)}
         {@const canRelease =
-          socialId.type === SocialIdType.HULY
-            ? !onlyHuly
+          socialId.type === SocialIdType.VELCODE
+            ? !onlyVelcode
             : loginSocialTypes.includes(socialId.type)
               ? !onlyLogin
               : true}
-        {#if socialIdProvider != null && socialId.type !== SocialIdType.HULY}
+        {#if socialIdProvider != null && socialId.type !== SocialIdType.VELCODE}
           {@const socialIdRating =
             rating != null && hasResource(ratingPlugin.component.RatingRing)
               ? rating.socialIds?.[socialId?._id]

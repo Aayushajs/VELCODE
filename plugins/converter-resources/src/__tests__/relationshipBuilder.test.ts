@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import type { AttributeModel } from '@hcengineering/view'
-import type { IntlString } from '@hcengineering/platform'
-import type { Class, Client, Doc, Hierarchy, Ref } from '@hcengineering/core'
+import type { AttributeModel } from '@velcode/view'
+import type { IntlString } from '@velcode/platform'
+import type { Class, Client, Doc, Hierarchy, Ref } from '@velcode/core'
 import { rebuildRelationshipTableViewModel } from '../data/relationshipBuilder'
 
-jest.mock('@hcengineering/view-resources', () => ({
+jest.mock('@velcode/view-resources', () => ({
   buildConfigAssociation: jest.fn(() => []),
   buildConfigLookup: jest.fn(() => ({}))
 }))

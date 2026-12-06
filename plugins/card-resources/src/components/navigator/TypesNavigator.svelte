@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { FavoriteType, MasterTag } from '@hcengineering/card'
-  import core, { Class, Doc, getCurrentAccount, Ref, Space } from '@hcengineering/core'
-  import preference from '@hcengineering/preference'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Action, getCurrentLocation, location as locationStore, navigate } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { setFilters, TreeNode } from '@hcengineering/view-resources'
-  import { GroupsNavModel } from '@hcengineering/workbench'
+  import { FavoriteType, MasterTag } from '@velcode/card'
+  import core, { Class, Doc, getCurrentAccount, Ref, Space } from '@velcode/core'
+  import preference from '@velcode/preference'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Action, getCurrentLocation, location as locationStore, navigate } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { setFilters, TreeNode } from '@velcode/view-resources'
+  import { GroupsNavModel } from '@velcode/workbench'
   import card from '../../plugin'
   import TagHierarchy from './TagHierarchy.svelte'
 

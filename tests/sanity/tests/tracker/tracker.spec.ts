@@ -360,7 +360,7 @@ test.describe('Tracker tests', () => {
     // frees space on the right, so the in-viewport checks below are unaffected.
     const workbenchSidebarContent = page.locator('#sidebar .sidebar-content')
     if (await workbenchSidebarContent.isVisible()) {
-      await page.locator('#sidebar .sidebar-content .hulyHeader-container button.iconOnly').last().click()
+      await page.locator('#sidebar .sidebar-content .velcodeHeader-container button.iconOnly').last().click()
       await expect(workbenchSidebarContent).toBeHidden()
     }
 

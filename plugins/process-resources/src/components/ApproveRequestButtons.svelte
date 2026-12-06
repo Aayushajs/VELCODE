@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { ApproveRequest } from '@hcengineering/process'
-  import { Button, eventToHTMLElement, showPopup } from '@hcengineering/ui'
+  import { Card } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { ApproveRequest } from '@velcode/process'
+  import { Button, eventToHTMLElement, showPopup } from '@velcode/ui'
   import SignatureDialog from './SignatureDialog.svelte'
   import process from '../plugin'
 

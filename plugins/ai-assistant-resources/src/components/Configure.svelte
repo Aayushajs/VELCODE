@@ -16,16 +16,16 @@
   import { createEventDispatcher, onMount } from 'svelte'
   import { fade } from 'svelte/transition'
 
-  import presentation, { Card, getCurrentWorkspaceUuid } from '@hcengineering/presentation'
-  import { Label, Loading } from '@hcengineering/ui'
-  import { type Integration } from '@hcengineering/account-client'
-  import { isWorkspaceIntegration } from '@hcengineering/integration-client'
-  import { Analytics } from '@hcengineering/analytics'
+  import presentation, { Card, getCurrentWorkspaceUuid } from '@velcode/presentation'
+  import { Label, Loading } from '@velcode/ui'
+  import { type Integration } from '@velcode/account-client'
+  import { isWorkspaceIntegration } from '@velcode/integration-client'
+  import { Analytics } from '@velcode/analytics'
 
   import { getIntegrationClient, getAccountClient } from '../utils'
   import aiAssistant from '../plugin'
-  import { buildSocialIdString, getCurrentAccount, SocialIdType, type PersonId } from '@hcengineering/core'
-  import HulyAssistant from './icons/HulyAssistant.svelte'
+  import { buildSocialIdString, getCurrentAccount, SocialIdType, type PersonId } from '@velcode/core'
+  import VelcodeAssistant from './icons/VelcodeAssistant.svelte'
 
   export let integration: Integration | undefined = undefined
 
@@ -38,13 +38,13 @@
     try {
       let socialId = await getSocialId()
       if (socialId == null) {
-        socialId = await accountClient.addHulyAssistantSocialId()
+        socialId = await accountClient.addVelcodeAssistantSocialId()
       }
 
       const integrationClient = await getIntegrationClient()
       if (integration === undefined) {
         integration = await integrationClient.connect(socialId)
-        await accountClient.refreshHulyAssistantToken()
+        await accountClient.refreshVelcodeAssistantToken()
       }
 
       integration = isWorkspaceIntegration(integration)
@@ -55,14 +55,14 @@
       dispatch('close')
     } catch (err: any) {
       isLoading = false
-      console.error('Failed to find/create huly assistant social id/integration:', err)
+      console.error('Failed to find/create velcode assistant social id/integration:', err)
       Analytics.handleError(err)
     }
   })
 
   async function getSocialId (): Promise<PersonId | undefined> {
     const socialKey = buildSocialIdString({
-      type: SocialIdType.HULY_ASSISTANT,
+      type: SocialIdType.VELCODE_ASSISTANT,
       value: account.uuid
     })
     return await accountClient.findSocialIdBySocialKey(socialKey)
@@ -84,7 +84,7 @@
 >
   <svelte:fragment slot="title">
     <div class="flex-row-center gap-2">
-      <HulyAssistant size="medium" />
+      <VelcodeAssistant size="medium" />
       <span class="text-normal">
         <Label label={aiAssistant.string.Configure} />
       </span>

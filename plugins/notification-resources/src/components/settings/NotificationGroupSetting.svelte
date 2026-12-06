@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { IdMap, Ref, toIdMap } from '@hcengineering/core'
+  import core, { IdMap, Ref, toIdMap } from '@velcode/core'
   import {
     NotificationType,
     NotificationProvider,
@@ -21,10 +21,10 @@
     NotificationTypeSetting,
     NotificationProviderDefaults,
     NotificationProviderSetting
-  } from '@hcengineering/notification'
-  import { getResource, IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Grid, Label, ModernToggle } from '@hcengineering/ui'
+  } from '@velcode/notification'
+  import { getResource, IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Grid, Label, ModernToggle } from '@velcode/ui'
 
   import notification from '../../plugin'
   import { providersSettings } from '../../utils'

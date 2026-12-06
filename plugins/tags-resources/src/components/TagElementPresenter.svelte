@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Asset } from '@hcengineering/platform'
-  import { TagElement } from '@hcengineering/tags'
-  import { AnySvelteComponent, eventToHTMLElement, showPopup } from '@hcengineering/ui'
+  import { Asset } from '@velcode/platform'
+  import { TagElement } from '@velcode/tags'
+  import { AnySvelteComponent, eventToHTMLElement, showPopup } from '@velcode/ui'
   import EditTagElement from './EditTagElement.svelte'
   import TagItem from './TagItem.svelte'
 

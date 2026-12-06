@@ -16,7 +16,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
     await allure.description(
       'Requirement\nUser is not a part of space members and cannot see or edit any document from that space'
     )
-    await allure.tms('TESTS-389', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-389')
+    await allure.tms('TESTS-389', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-389')
     await test.step('2. check if non member can kick user from space', async () => {
       const documentContentPage = new DocumentContentPage(page)
       await documentContentPage.clickContacts()

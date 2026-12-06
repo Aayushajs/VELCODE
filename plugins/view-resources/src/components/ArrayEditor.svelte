@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Button, eventToHTMLElement, Icon, Label, showPopup } from '@hcengineering/ui'
-  import { Ref, Doc, ArrOf, RefTo } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
+  import { Button, eventToHTMLElement, Icon, Label, showPopup } from '@velcode/ui'
+  import { Ref, Doc, ArrOf, RefTo } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
 
   import ArrayEditorPopup from './ArrayEditorPopup.svelte'
-  import { getClient } from '@hcengineering/presentation'
+  import { getClient } from '@velcode/presentation'
 
   export let object: Doc
   export let label: IntlString

@@ -12,9 +12,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { type Class, type Doc, type Ref, type Space } from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
+import { type Class, type Doc, type Ref, type Space } from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
 import {
   CodeExtension,
   codeOptions,
@@ -29,8 +29,8 @@ import {
   Paragraph,
   Subscript,
   Superscript
-} from '@hcengineering/text'
-import textEditor, { type ActionContext, type ExtensionCreator, type TextEditorMode } from '@hcengineering/text-editor'
+} from '@velcode/text'
+import textEditor, { type ActionContext, type ExtensionCreator, type TextEditorMode } from '@velcode/text-editor'
 import { type AnyExtension, Extension } from '@tiptap/core'
 import TableHeader from '@tiptap/extension-table-header'
 import 'prosemirror-codemark/dist/codemark.css'

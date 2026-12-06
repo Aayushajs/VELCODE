@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, DocumentQuery, FindOptions, Ref } from '@hcengineering/core'
-  import recruit, { Vacancy } from '@hcengineering/recruit'
-  import { Table } from '@hcengineering/view-resources'
+  import { Doc, DocumentQuery, FindOptions, Ref } from '@velcode/core'
+  import recruit, { Vacancy } from '@velcode/recruit'
+  import { Table } from '@velcode/view-resources'
 
   export let value: Ref<Vacancy>[]
   export let resultQuery: DocumentQuery<Doc>

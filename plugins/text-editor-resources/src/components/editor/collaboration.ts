@@ -14,8 +14,8 @@
 //
 
 import { type DecorationAttrs } from '@tiptap/pm/view'
-import { getPlatformColor, showTooltip } from '@hcengineering/ui'
-import { type CollaborationUser } from '@hcengineering/text-editor'
+import { getPlatformColor, showTooltip } from '@velcode/ui'
+import { type CollaborationUser } from '@velcode/text-editor'
 
 import CollaborationUserPopup from '../CollaborationUserPopup.svelte'
 

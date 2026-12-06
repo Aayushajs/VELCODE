@@ -14,15 +14,15 @@
 // limitations under the License.
 //
 
-import { type Doc, type Ref } from '@hcengineering/core'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { type SettingsCategory } from '@hcengineering/setting'
-import { templatesId } from '@hcengineering/templates'
-import templates from '@hcengineering/templates-resources/src/plugin'
+import { type Doc, type Ref } from '@velcode/core'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { type SettingsCategory } from '@velcode/setting'
+import { templatesId } from '@velcode/templates'
+import templates from '@velcode/templates-resources/src/plugin'
 
-import { type RefInputAction, type RefInputActionItem } from '@hcengineering/model-text-editor'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action, type ActionCategory } from '@hcengineering/view'
+import { type RefInputAction, type RefInputActionItem } from '@velcode/model-text-editor'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import { type Action, type ActionCategory } from '@velcode/view'
 
 export default mergeIds(templatesId, templates, {
   ids: {

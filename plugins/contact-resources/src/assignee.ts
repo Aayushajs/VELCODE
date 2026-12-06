@@ -1,6 +1,6 @@
-import { type Person } from '@hcengineering/contact'
-import { type Ref } from '@hcengineering/core'
-import { type IntlString } from '@hcengineering/platform'
+import { type Person } from '@velcode/contact'
+import { type Ref } from '@velcode/core'
+import { type IntlString } from '@velcode/platform'
 
 /**
  * @public

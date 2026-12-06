@@ -13,16 +13,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag, Tag } from '@hcengineering/card'
-  import core, { AnyAttribute, Ref } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { Context, Process, ProcessFunction } from '@hcengineering/process'
-  import ui, { AnySvelteComponent, DropdownIntlItem, DropdownLabelsIntl } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { MasterTag, Tag } from '@velcode/card'
+  import core, { AnyAttribute, Ref } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { Context, Process, ProcessFunction } from '@velcode/process'
+  import ui, { AnySvelteComponent, DropdownIntlItem, DropdownLabelsIntl } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import ProcessAttribute from '../ProcessAttribute.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let func: ProcessFunction
   export let process: Process

@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type CamState } from '@hcengineering/media'
-  import { Icon, tooltip } from '@hcengineering/ui'
+  import { type CamState } from '@velcode/media'
+  import { Icon, tooltip } from '@velcode/ui'
 
   import media from '../plugin'
 
@@ -27,7 +27,7 @@
 
 {#if state != null}
   <button
-    class="hulyStatusBarButton mini positive {state.enabled ? 'positiveContent' : 'negativeContent'}"
+    class="velcodeStatusBarButton mini positive {state.enabled ? 'positiveContent' : 'negativeContent'}"
     use:tooltip={{ label: state.enabled ? media.string.TurnOffCam : media.string.TurnOnCam, direction: 'bottom' }}
     on:click={toggleCamState}
   >

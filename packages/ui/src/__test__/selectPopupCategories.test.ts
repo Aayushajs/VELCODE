@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { IntlString } from '@hcengineering/platform'
+import type { IntlString } from '@velcode/platform'
 import { buildSelectPopupRows, loadCollapsedCategories, saveCollapsedCategories } from '../selectPopupCategories'
 import type { SelectPopupValueType } from '../types'
 

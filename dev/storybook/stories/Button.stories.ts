@@ -1,6 +1,6 @@
 import type { StoryObj } from '@storybook/svelte';
-import { Button } from '@hcengineering/ui';
-import uiPlugin from '@hcengineering/ui';
+import { Button } from '@velcode/ui';
+import uiPlugin from '@velcode/ui';
 
 const meta = {
   title: 'UI/Button',

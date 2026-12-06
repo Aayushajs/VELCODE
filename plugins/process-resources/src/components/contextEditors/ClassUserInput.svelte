@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { TypeSelector } from '@hcengineering/card-resources'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
+  import { TypeSelector } from '@velcode/card-resources'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   export let _class: Ref<Class<Doc>>

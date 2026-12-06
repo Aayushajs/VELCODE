@@ -25,10 +25,10 @@ import core, {
   type Ref,
   type TxCUD,
   type TxCreateDoc
-} from '@hcengineering/core'
-import type { IntlString } from '@hcengineering/platform'
+} from '@velcode/core'
+import type { IntlString } from '@velcode/platform'
 import processPlugin from '../plugin'
-import card from '@hcengineering/card'
+import card from '@velcode/card'
 
 export const txFactory = new TxFactory(core.account.System)
 

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Person } from '@hcengineering/contact'
-  import { PersonPresenter } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
+  import contact, { Person } from '@velcode/contact'
+  import { PersonPresenter } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
   import {
     Label,
     Scroller,
@@ -26,7 +26,7 @@
     getWeekDayName,
     isWeekend,
     resizeObserver
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
 
   export let headerHeightRem = 4.375
   const minColWidthRem = 2.5

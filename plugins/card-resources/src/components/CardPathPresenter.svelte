@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import cardPlugin, { Card } from '@hcengineering/card'
-  import { WithLookup } from '@hcengineering/core'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import cardPlugin, { Card } from '@velcode/card'
+  import { WithLookup } from '@velcode/core'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { getEmbeddedLabel } from '@velcode/platform'
   import TagDivider from './TagDivider.svelte'
 
   import { openCardInSidebar } from '../utils'

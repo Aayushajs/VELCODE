@@ -3,26 +3,26 @@
 //
 
 // Add this to the VERY top of the first file loaded in your app
-import { Analytics } from '@hcengineering/analytics'
-import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import contactPlugin from '@hcengineering/contact'
-import { newMetrics, setOperationLogProfiling } from '@hcengineering/core'
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { setMetadata } from '@hcengineering/platform'
-import { setDBExtraOptions } from '@hcengineering/postgres'
-import { serverConfigFromEnv } from '@hcengineering/server'
-import serverAiBot from '@hcengineering/server-ai-bot'
-import serverCalendar from '@hcengineering/server-calendar'
-import serverCard from '@hcengineering/server-card'
+import { Analytics } from '@velcode/analytics'
+import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import contactPlugin from '@velcode/contact'
+import { newMetrics, setOperationLogProfiling } from '@velcode/core'
+import { getPlatformQueue } from '@velcode/kafka'
+import { setMetadata } from '@velcode/platform'
+import { setDBExtraOptions } from '@velcode/postgres'
+import { serverConfigFromEnv } from '@velcode/server'
+import serverAiBot from '@velcode/server-ai-bot'
+import serverCalendar from '@velcode/server-calendar'
+import serverCard from '@velcode/server-card'
 import serverCore, {
   initStatisticsContext,
   loadBrandingMap,
   type StorageConfiguration,
   type WorkspaceStatistics
-} from '@hcengineering/server-core'
-import serverNotification from '@hcengineering/server-notification'
-import { storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken from '@hcengineering/server-token'
+} from '@velcode/server-core'
+import serverNotification from '@velcode/server-notification'
+import { storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken from '@velcode/server-token'
 import { join } from 'path'
 import { start } from '.'
 import { profileStart, profileStop } from './profiler'

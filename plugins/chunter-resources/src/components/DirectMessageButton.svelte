@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ModernButton, getCurrentLocation } from '@hcengineering/ui'
-  import view, { decodeObjectURI } from '@hcengineering/view'
-  import { Employee } from '@hcengineering/contact'
+  import { ModernButton, getCurrentLocation } from '@velcode/ui'
+  import view, { decodeObjectURI } from '@velcode/view'
+  import { Employee } from '@velcode/contact'
 
   import chunter from '../plugin'
   import { createDirect } from '../utils'
   import { openChannelInSidebar } from '../navigation'
-  import { Asset } from '@hcengineering/platform'
+  import { Asset } from '@velcode/platform'
 
   export let employee: Employee
   export let kind: 'primary' | 'secondary' | 'tertiary' | 'negative' = 'secondary'

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import view from '@hcengineering/view'
-  import { AnySvelteComponent, Component, Icon, IconSize } from '@hcengineering/ui'
-  import type { Doc } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
+  import view from '@velcode/view'
+  import { AnySvelteComponent, Component, Icon, IconSize } from '@velcode/ui'
+  import type { Doc } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
 
   import { classIcon } from '../utils'
-  import { Asset } from '@hcengineering/platform'
+  import { Asset } from '@velcode/platform'
 
   export let value: Doc
   export let size: IconSize = 'small'

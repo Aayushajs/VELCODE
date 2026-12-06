@@ -23,10 +23,10 @@ import {
   type MeasureContext,
   type Ref,
   type StorageIterator
-} from '@hcengineering/core'
-import { PlatformError, unknownStatus } from '@hcengineering/platform'
-import type { Middleware, PipelineContext } from '@hcengineering/server-core'
-import { BaseMiddleware } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { PlatformError, unknownStatus } from '@velcode/platform'
+import type { Middleware, PipelineContext } from '@velcode/server-core'
+import { BaseMiddleware } from '@velcode/server-core'
 
 /**
  * Will perform a find inside adapters

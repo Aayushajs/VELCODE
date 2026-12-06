@@ -16,10 +16,10 @@
 -->
 
 <script lang="ts">
-  import { TestCase, TestPlanItem } from '@hcengineering/test-management'
-  import { WithLookup } from '@hcengineering/core'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { TestCase, TestPlanItem } from '@velcode/test-management'
+  import { WithLookup } from '@velcode/core'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
 
   import testManagement from '../../plugin'
 

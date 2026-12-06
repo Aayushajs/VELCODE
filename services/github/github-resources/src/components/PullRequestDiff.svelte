@@ -3,13 +3,13 @@
 //
 -->
 <script lang="ts">
-  import { createQuery, getClient, getFileUrl } from '@hcengineering/presentation'
-  import { Button, Chevron, Component, ExpandCollapse, Label } from '@hcengineering/ui'
-  import diffview from '@hcengineering/diffview'
-  import { GithubPatch, GithubPullRequest, GithubPullRequestReview } from '@hcengineering/github'
+  import { createQuery, getClient, getFileUrl } from '@velcode/presentation'
+  import { Button, Chevron, Component, ExpandCollapse, Label } from '@velcode/ui'
+  import diffview from '@velcode/diffview'
+  import { GithubPatch, GithubPullRequest, GithubPullRequestReview } from '@velcode/github'
 
   import github from '../plugin'
-  import { getCurrentEmployee } from '@hcengineering/contact'
+  import { getCurrentEmployee } from '@velcode/contact'
 
   export let pullRequest: GithubPullRequest
 

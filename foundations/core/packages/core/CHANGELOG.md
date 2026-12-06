@@ -1,4 +1,4 @@
-# Change Log - @hcengineering/core
+# Change Log - @velcode/core
 
 This log was last generated on Sun, 22 Feb 2026 06:34:18 GMT and should not be manually modified.
 

@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
+import type { Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
 
-export { DOMAIN_PREFERENCE } from '@hcengineering/preference'
+export { DOMAIN_PREFERENCE } from '@velcode/preference'
 
 /**
  * @public

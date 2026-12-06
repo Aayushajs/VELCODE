@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient, MultipleDraftController } from '@hcengineering/presentation'
-  import { HeaderButton, showPopup } from '@hcengineering/ui'
+  import { getClient, MultipleDraftController } from '@velcode/presentation'
+  import { HeaderButton, showPopup } from '@velcode/ui'
   import { onDestroy } from 'svelte'
   import recruit from '../plugin'
   import CreateCandidate from './CreateCandidate.svelte'
-  import { Analytics } from '@hcengineering/analytics'
-  import { RecruitEvents } from '@hcengineering/recruit'
-  import view from '@hcengineering/view'
-  import { AccountRole } from '@hcengineering/core'
+  import { Analytics } from '@velcode/analytics'
+  import { RecruitEvents } from '@velcode/recruit'
+  import view from '@velcode/view'
+  import { AccountRole } from '@velcode/core'
 
   let draftExists = false
 

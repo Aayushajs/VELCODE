@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { AssigneeBox } from '@hcengineering/contact-resources'
-  import { Issue } from '@hcengineering/tracker'
-  import { ListView, deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
-  import { FixedColumn, ListSelectionProvider, showMenu } from '@hcengineering/view-resources'
+  import contact from '@velcode/contact'
+  import { AssigneeBox } from '@velcode/contact-resources'
+  import { Issue } from '@velcode/tracker'
+  import { ListView, deviceOptionsStore as deviceInfo } from '@velcode/ui'
+  import { FixedColumn, ListSelectionProvider, showMenu } from '@velcode/view-resources'
   import tracker from '../../../plugin'
   import EstimationEditor from './EstimationEditor.svelte'
 

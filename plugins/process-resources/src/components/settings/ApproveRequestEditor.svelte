@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import core, { AnyAttribute } from '@hcengineering/core'
-  import { getAttributeEditor, getAttributePresenterClass, getClient } from '@hcengineering/presentation'
-  import { ApproveRequest, parseContext, Process, Step } from '@hcengineering/process'
-  import { AnySvelteComponent, Label, Toggle } from '@hcengineering/ui'
+  import contact from '@velcode/contact'
+  import core, { AnyAttribute } from '@velcode/core'
+  import { getAttributeEditor, getAttributePresenterClass, getClient } from '@velcode/presentation'
+  import { ApproveRequest, parseContext, Process, Step } from '@velcode/process'
+  import { AnySvelteComponent, Label, Toggle } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
   import { getContext, getMockAttribute } from '../../utils'

@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import { type Doc, type Ref, notEmpty } from '@hcengineering/core'
-  import { type Person, formatName, getCurrentEmployee } from '@hcengineering/contact'
-  import { Avatar, getPersonsByPersonRefs } from '@hcengineering/contact-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { IconSize, tooltip, deviceOptionsStore as deviceInfo, checkAdaptiveMatching } from '@hcengineering/ui'
+  import { type Doc, type Ref, notEmpty } from '@velcode/core'
+  import { type Person, formatName, getCurrentEmployee } from '@velcode/contact'
+  import { Avatar, getPersonsByPersonRefs } from '@velcode/contact-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { IconSize, tooltip, deviceOptionsStore as deviceInfo, checkAdaptiveMatching } from '@velcode/ui'
 
   import PresenceList from './PresenceList.svelte'
   import { presence } from '../presence'
@@ -64,12 +64,12 @@
   {#if persons.length > 0}
     {#if adaptive}
       <div
-        class="hulyCombineAvatars-container"
+        class="velcodeCombineAvatars-container"
         use:tooltip={{ component: PresenceList, props: { persons, size }, direction: 'bottom' }}
       >
         {#each persons.slice(0, limit) as person, i}
           <div
-            class="hulyCombineAvatar tiny"
+            class="velcodeCombineAvatar tiny"
             data-over={i === limit - 1 && overLimit ? `+${persons.length - limit + 1}` : undefined}
           >
             <Avatar name={person.name} {size} {person} />

@@ -14,7 +14,7 @@
 // limitations under the License.
 //
 
-import type { Asset, IntlString, Plugin } from '@hcengineering/platform'
+import type { Asset, IntlString, Plugin } from '@velcode/platform'
 import { Tx } from '.'
 import type { DocumentQuery } from './storage'
 import { type WorkspaceDataId, type WorkspaceUuid } from './utils'
@@ -1005,9 +1005,9 @@ export enum SocialIdType {
   GOOGLE = 'google',
   PHONE = 'phone',
   OIDC = 'oidc',
-  HULY = 'huly',
+  VELCODE = 'velcode',
   TELEGRAM = 'telegram',
-  HULY_ASSISTANT = 'huly-assistant'
+  VELCODE_ASSISTANT = 'velcode-assistant'
 }
 
 export interface SocialId {

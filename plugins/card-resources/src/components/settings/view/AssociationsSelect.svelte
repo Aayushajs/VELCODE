@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag, Tag } from '@hcengineering/card'
-  import core, { Association, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  import { MasterTag, Tag } from '@velcode/card'
+  import core, { Association, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { ObjectBox } from '@velcode/view-resources'
 
   import card from '../../../plugin'
 

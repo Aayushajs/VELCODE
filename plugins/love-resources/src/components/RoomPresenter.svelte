@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import love, { Room } from '@hcengineering/love'
-  import { WithLookup } from '@hcengineering/core'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
-  import { tooltip, Icon } from '@hcengineering/ui'
+  import love, { Room } from '@velcode/love'
+  import { WithLookup } from '@velcode/core'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
+  import { tooltip, Icon } from '@velcode/ui'
 
   import { getRoomName } from '../utils'
 

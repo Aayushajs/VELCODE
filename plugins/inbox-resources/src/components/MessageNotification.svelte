@@ -14,8 +14,8 @@
 -->
 
 <script lang="ts">
-  import { Notification } from '@hcengineering/communication-types'
-  import { Card } from '@hcengineering/card'
+  import { Notification } from '@velcode/communication-types'
+  import { Card } from '@velcode/card'
 
   import NotificationPreview from './preview/NotificationPreview.svelte'
 

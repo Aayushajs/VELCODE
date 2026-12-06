@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Employee } from '@hcengineering/contact'
-  import { AnyAttribute, Ref, Space } from '@hcengineering/core'
-  import { ButtonKind, IconSize } from '@hcengineering/ui'
+  import { Employee } from '@velcode/contact'
+  import { AnyAttribute, Ref, Space } from '@velcode/core'
+  import { ButtonKind, IconSize } from '@velcode/ui'
   import { PersonLabelTooltip } from '..'
   import EmployeeAttributePresenter from './EmployeeAttributePresenter.svelte'
 

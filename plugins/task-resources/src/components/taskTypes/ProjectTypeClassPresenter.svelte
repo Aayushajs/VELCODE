@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Class } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Project } from '@hcengineering/task'
+  import { Class } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Project } from '@velcode/task'
   import { typeStore } from '../..'
   import task from '../../plugin'
 

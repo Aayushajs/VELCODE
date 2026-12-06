@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { ProductVersionState } from '@hcengineering/products'
-import { type IntlString } from '@hcengineering/platform'
+import { ProductVersionState } from '@velcode/products'
+import { type IntlString } from '@velcode/platform'
 
 import products from './plugin'
 

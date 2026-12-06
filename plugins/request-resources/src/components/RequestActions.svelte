@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachmentRefInput } from '@hcengineering/attachment-resources'
-  import chunter, { ChatMessage } from '@hcengineering/chunter'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { AttachedData, getCurrentAccount, Markup } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Request, RequestStatus } from '@hcengineering/request'
-  import { EmptyMarkup, isEmptyMarkup } from '@hcengineering/text'
-  import { type RefAction } from '@hcengineering/text-editor'
-  import { Button } from '@hcengineering/ui'
+  import { AttachmentRefInput } from '@velcode/attachment-resources'
+  import chunter, { ChatMessage } from '@velcode/chunter'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { AttachedData, getCurrentAccount, Markup } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Request, RequestStatus } from '@velcode/request'
+  import { EmptyMarkup, isEmptyMarkup } from '@velcode/text'
+  import { type RefAction } from '@velcode/text-editor'
+  import { Button } from '@velcode/ui'
 
   import request from '../plugin'
   import Comments from './icons/Comments.svelte'

@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachmentsPresenter } from '@hcengineering/attachment-resources'
+  import { AttachmentsPresenter } from '@velcode/attachment-resources'
   import {
     CategoryType,
     Class,
@@ -26,14 +26,14 @@
     mergeQueries,
     Ref,
     WithLookup
-  } from '@hcengineering/core'
-  import { Item, Kanban as KanbanUI } from '@hcengineering/kanban'
-  import notification from '@hcengineering/notification'
-  import { ActionContext, createQuery, getClient } from '@hcengineering/presentation'
-  import tags from '@hcengineering/tags'
-  import { DocWithRank, getStates } from '@hcengineering/task'
-  import { getTaskKanbanResultQuery, typeStore, updateTaskKanbanCategories } from '@hcengineering/task-resources'
-  import { Issue, IssuesGrouping, IssuesOrdering, Project } from '@hcengineering/tracker'
+  } from '@velcode/core'
+  import { Item, Kanban as KanbanUI } from '@velcode/kanban'
+  import notification from '@velcode/notification'
+  import { ActionContext, createQuery, getClient } from '@velcode/presentation'
+  import tags from '@velcode/tags'
+  import { DocWithRank, getStates } from '@velcode/task'
+  import { getTaskKanbanResultQuery, typeStore, updateTaskKanbanCategories } from '@velcode/task-resources'
+  import { Issue, IssuesGrouping, IssuesOrdering, Project } from '@velcode/tracker'
   import {
     Button,
     ColorDefinition,
@@ -45,8 +45,8 @@
     Loading,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view, { AttributeModel, BuildModelKey, Viewlet, ViewOptionModel, ViewOptions } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view, { AttributeModel, BuildModelKey, Viewlet, ViewOptionModel, ViewOptions } from '@velcode/view'
   import {
     enabledConfig,
     focusStore,
@@ -67,8 +67,8 @@
     setGroupByValues,
     showMenu,
     statusStore
-  } from '@hcengineering/view-resources'
-  import { ChatMessagesPresenter } from '@hcengineering/chunter-resources'
+  } from '@velcode/view-resources'
+  import { ChatMessagesPresenter } from '@velcode/chunter-resources'
   import { onDestroy, onMount } from 'svelte'
 
   import tracker from '../../plugin'

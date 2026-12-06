@@ -13,16 +13,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { UserInfo, getPersonByPersonRef } from '@hcengineering/contact-resources'
-  import { Class, Doc, Ref } from '@hcengineering/core'
+  import { Person } from '@velcode/contact'
+  import { UserInfo, getPersonByPersonRef } from '@velcode/contact-resources'
+  import { Class, Doc, Ref } from '@velcode/core'
 
-  import { IconArrowLeft, Location, ModernButton, Scroller, location, navigate, panelstore } from '@hcengineering/ui'
+  import { IconArrowLeft, Location, ModernButton, Scroller, location, navigate, panelstore } from '@velcode/ui'
 
-  import { MeetingMinutes, ParticipantInfo, Room, loveId } from '@hcengineering/love'
-  import { getClient } from '@hcengineering/presentation'
-  import view from '@hcengineering/view'
-  import { getObjectLinkFragment } from '@hcengineering/view-resources'
+  import { MeetingMinutes, ParticipantInfo, Room, loveId } from '@velcode/love'
+  import { getClient } from '@velcode/presentation'
+  import view from '@velcode/view'
+  import { getObjectLinkFragment } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import love from '../plugin'
   import { currentMeetingMinutes, infos, myInfo } from '../stores'

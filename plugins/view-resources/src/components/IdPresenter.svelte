@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AnyAttribute, Doc, VersionableDoc } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { LabelAndProps, tooltip } from '@hcengineering/ui'
+  import core, { AnyAttribute, Doc, VersionableDoc } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { LabelAndProps, tooltip } from '@velcode/ui'
   import DocNavLink from './DocNavLink.svelte'
 
   export let value: string | undefined

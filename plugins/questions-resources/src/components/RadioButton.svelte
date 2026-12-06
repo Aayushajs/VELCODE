@@ -3,7 +3,7 @@
 -->
 
 <script lang="ts">
-  import { RadioButton } from '@hcengineering/ui'
+  import { RadioButton } from '@velcode/ui'
   import type { ComponentProps } from 'svelte'
 
   /**

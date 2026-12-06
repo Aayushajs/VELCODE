@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { Issue } from '@hcengineering/tracker'
-  import { ButtonSize, Icon, Label } from '@hcengineering/ui'
-  import { GithubPullRequest, GithubPullRequestState } from '@hcengineering/github'
+  import { getClient } from '@velcode/presentation'
+  import { Issue } from '@velcode/tracker'
+  import { ButtonSize, Icon, Label } from '@velcode/ui'
+  import { GithubPullRequest, GithubPullRequestState } from '@velcode/github'
   import github from '../plugin'
   import PullRequestReviewDecisionValuePresenter from './presenters/PullRequestReviewDecisionValuePresenter.svelte'
 

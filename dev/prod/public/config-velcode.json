@@ -1,0 +1,23 @@
+{
+  "ACCOUNTS_URL": "https://account.velcode.example/",
+  "UPLOAD_URL": "/files",
+  "FILES_URL": "/files/:workspace/:filename?file=:blobId&workspace=:workspace",
+  "REKONI_URL": "https://rekoni.velcode.example",
+  "TELEGRAM_URL": "https://telegram.velcode.example",
+  "GMAIL_URL": "https://gmail.velcode.example/",
+  "CALENDAR_URL": "https://calendar.velcode.example/",
+  "COLLABORATOR_URL": "wss://collaborator.velcode.example",
+  "BRANDING_URL": "https://velcode.example/velcode-branding_v2.json",
+  "GITHUB_APP": "",
+  "GITHUB_CLIENTID": "",
+  "INTERCOM_APP_ID": "",
+  "INTERCOM_API_URL": "",
+  "GITHUB_URL": "https://github.velcode.example",
+  "LIVEKIT_WS": "",
+  "LOVE_ENDPOINT": "https://love.velcode.example/",
+  "SIGN_URL": "https://sign.velcode.example",
+  "PRINT_URL": "https://print.velcode.example",
+  "DESKTOP_UPDATES_CHANNEL": "velcode",
+  "TELEGRAM_BOT_URL": "https://telegram-bot.velcode.example",
+  "STATS_URL": "https://stats.velcode.example"
+}

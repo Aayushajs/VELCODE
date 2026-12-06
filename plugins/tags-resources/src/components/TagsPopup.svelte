@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import presentation, { createQuery, getClient } from '@hcengineering/presentation'
-  import { TagCategory, TagElement, findTagCategory } from '@hcengineering/tags'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import presentation, { createQuery, getClient } from '@velcode/presentation'
+  import { TagCategory, TagElement, findTagCategory } from '@velcode/tags'
   import {
     Button,
     EditWithIcon,
@@ -30,7 +30,7 @@
     resizeObserver,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tags from '../plugin'
   import { createTagElement } from '../utils'

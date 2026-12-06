@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { getClient as getAccountClient } from '@hcengineering/account-client'
-import client, { clientId } from '@hcengineering/client'
+import { getClient as getAccountClient } from '@velcode/account-client'
+import client, { clientId } from '@velcode/client'
 import {
   type Account,
   type Class,
@@ -39,8 +39,8 @@ import {
   WorkspaceUuid,
   generateId,
   pickPrimarySocialId
-} from '@hcengineering/core'
-import { addLocation, getResource } from '@hcengineering/platform'
+} from '@velcode/core'
+import { addLocation, getResource } from '@velcode/platform'
 
 import { type ServerConfig, loadServerConfig } from './config'
 import {
@@ -94,9 +94,9 @@ async function createClient (
     // for browser/bundler environments.
     if (typeof window === 'undefined') {
       // eslint-disable-next-line @typescript-eslint/no-var-requires
-      return Promise.resolve(require('@hcengineering/client-resources'))
+      return Promise.resolve(require('@velcode/client-resources'))
     }
-    return import(/* webpackChunkName: "client" */ '@hcengineering/client-resources')
+    return import(/* webpackChunkName: "client" */ '@velcode/client-resources')
   })
 
   const { socketFactory, connectionTimeout } = options

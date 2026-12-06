@@ -4,8 +4,8 @@ import {
   type Metrics,
   metricsAggregate,
   type MetricsData
-} from '@hcengineering/core'
-import { type SessionManager } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { type SessionManager } from '@velcode/server-core'
 import os from 'node:os'
 
 /**

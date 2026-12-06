@@ -12,10 +12,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import contact, { type Person } from '@hcengineering/contact'
-import { SocialIdType, buildSocialIdString, type Ref, type Timestamp, type TxOperations } from '@hcengineering/core'
-import { MarkupNodeType, traverseNode, type MarkupNode } from '@hcengineering/text'
-import tracker from '@hcengineering/tracker'
+import contact, { type Person } from '@velcode/contact'
+import { SocialIdType, buildSocialIdString, type Ref, type Timestamp, type TxOperations } from '@velcode/core'
+import { MarkupNodeType, traverseNode, type MarkupNode } from '@velcode/text'
+import tracker from '@velcode/tracker'
 import csv from 'csvtojson'
 import { download } from '../importer/dowloader'
 import {
@@ -274,16 +274,16 @@ class ClickupImporter {
 
   private convertChecklistsToMarkdown (clickup: string): string {
     const checklists = JSON.parse(clickup) as ClickupChecklist
-    let huly: string = '\n'
+    let velcode: string = '\n'
     for (const [key, values] of Object.entries(checklists)) {
-      huly += `**${key}**\n`
+      velcode += `**${key}**\n`
       for (const value of values) {
         // no way to check if item is checked, this info doesn't exported from ClickUp 🤯
-        huly += `* [ ] ${value} \n`
+        velcode += `* [ ] ${value} \n`
       }
-      huly += '\n'
+      velcode += '\n'
     }
-    return huly
+    return velcode
   }
 
   private async fillPersonsByNames (): Promise<void> {

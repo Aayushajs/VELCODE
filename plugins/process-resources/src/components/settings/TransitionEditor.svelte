@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Process, State, Step, Transition } from '@hcengineering/process'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
+  import { Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Process, State, Step, Transition } from '@velcode/process'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
   import {
     Button,
     ButtonIcon,
@@ -30,8 +30,8 @@
     navigate,
     Scroller,
     showPopup
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view-resources/src/plugin'
+  } from '@velcode/ui'
+  import view from '@velcode/view-resources/src/plugin'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
   import { initState } from '../../utils'
@@ -41,7 +41,7 @@
   import Navigator from './Navigator.svelte'
   import TransitionPresenter from './TransitionPresenter.svelte'
   import TriggerPresenter from './TriggerPresenter.svelte'
-  import { SortableList } from '@hcengineering/view-resources'
+  import { SortableList } from '@velcode/view-resources'
 
   export let _id: Ref<Transition>
   export let visibleSecondNav: boolean = true
@@ -144,12 +144,12 @@
   }
 </script>
 
-<div class="hulyComponent-content__container columns">
+<div class="velcodeComponent-content__container columns">
   <Navigator {visibleSecondNav} {states} {transitions} />
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     {#if value && process}
       <Scroller align="center" padding="var(--spacing-3)" bottomPadding="var(--spacing-3)">
-        <div class="hulyComponent-content gap">
+        <div class="velcodeComponent-content gap">
           <div class="header flex-between">
             <TransitionPresenter transition={value} />
             <ButtonIcon
@@ -160,8 +160,8 @@
               on:click={handleDelete}
             />
           </div>
-          <div class="hulyComponent-content flex-col-center flex-gap-4">
-            <div class="hulyTableAttr-container flex-col-center box">
+          <div class="velcodeComponent-content flex-col-center flex-gap-4">
+            <div class="velcodeTableAttr-container flex-col-center box">
               <div class="label w-full p-4">
                 <Label label={plugin.string.Trigger} />
               </div>
@@ -171,7 +171,7 @@
                 </svelte:fragment>
               </Button>
             </div>
-            <div class="hulyTableAttr-container flex-col-center box">
+            <div class="velcodeTableAttr-container flex-col-center box">
               <div class="label w-full p-4">
                 <Label label={plugin.string.Actions} />
               </div>

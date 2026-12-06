@@ -20,9 +20,9 @@
     SelectPopupValueType,
     eventToHTMLElement,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import { ToDoPriority } from '@hcengineering/time'
+  import { ToDoPriority } from '@velcode/time'
   import { defaultToDoPriorities, todoPriorities } from '../utils'
   import Priority from './icons/Priority.svelte'
   import time from '../plugin'

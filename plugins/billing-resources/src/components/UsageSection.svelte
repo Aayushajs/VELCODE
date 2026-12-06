@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Tier } from '@hcengineering/billing'
-  import { UsageStatus } from '@hcengineering/core'
-  import { Label } from '@hcengineering/ui'
+  import { Tier } from '@velcode/billing'
+  import { UsageStatus } from '@velcode/core'
+  import { Label } from '@velcode/ui'
   import plugin from '../plugin'
   import UsageProgress from './UsageProgress.svelte'
   import { calculateLimits } from '../utils'

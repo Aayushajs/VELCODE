@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { fromTzDate, Request, tzDateEqual } from '@hcengineering/hr'
-  import { getClient } from '@hcengineering/presentation'
-  import { DateRangePresenter, Label } from '@hcengineering/ui'
+  import { fromTzDate, Request, tzDateEqual } from '@velcode/hr'
+  import { getClient } from '@velcode/presentation'
+  import { DateRangePresenter, Label } from '@velcode/ui'
 
   export let value: Request | null | undefined
   export let noShift: boolean = false

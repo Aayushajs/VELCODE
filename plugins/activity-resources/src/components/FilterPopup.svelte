@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, onMount } from 'svelte'
-  import { IntlString } from '@hcengineering/platform'
-  import { CheckBox, Label, MiniToggle, resizeObserver } from '@hcengineering/ui'
-  import { Ref } from '@hcengineering/core'
-  import { ActivityMessagesFilter } from '@hcengineering/activity'
+  import { IntlString } from '@velcode/platform'
+  import { CheckBox, Label, MiniToggle, resizeObserver } from '@velcode/ui'
+  import { Ref } from '@velcode/core'
+  import { ActivityMessagesFilter } from '@velcode/activity'
 
   import activity from '../plugin'
   import { getActivityNewestFirst } from '../utils'

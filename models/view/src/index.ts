@@ -28,18 +28,13 @@ import {
   type Domain,
   type Ref,
   type Space
-} from '@hcengineering/core'
-import { type Builder, Mixin, Model, Prop, TypeRecord, TypeRef, TypeString, UX } from '@hcengineering/model'
-import core, { TClass, TDoc } from '@hcengineering/model-core'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import presentation from '@hcengineering/model-presentation'
-import { type Asset, getEmbeddedLabel, type IntlString, type Resource, type Status } from '@hcengineering/platform'
-import {
-  type AnyComponent,
-  type ComponentExtensionId,
-  type LabelAndProps,
-  type Location
-} from '@hcengineering/ui/src/types'
+} from '@velcode/core'
+import { type Builder, Mixin, Model, Prop, TypeRecord, TypeRef, TypeString, UX } from '@velcode/model'
+import core, { TClass, TDoc } from '@velcode/model-core'
+import preference, { TPreference } from '@velcode/model-preference'
+import presentation from '@velcode/model-presentation'
+import { type Asset, getEmbeddedLabel, type IntlString, type Resource, type Status } from '@velcode/platform'
+import { type AnyComponent, type ComponentExtensionId, type LabelAndProps, type Location } from '@velcode/ui/src/types'
 import {
   type TypeEditor,
   type Action,
@@ -108,12 +103,12 @@ import {
   type ViewletDescriptor,
   type ViewletPreference,
   type ViewletViewAction
-} from '@hcengineering/view'
+} from '@velcode/view'
 
 import view from './plugin'
 import { classPresenter, createAction } from './utils'
 
-export { viewId } from '@hcengineering/view'
+export { viewId } from '@velcode/view'
 export { viewOperation } from './migration'
 export type { ViewAction, Viewlet }
 

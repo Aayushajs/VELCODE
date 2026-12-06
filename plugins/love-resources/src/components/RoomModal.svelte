@@ -14,9 +14,9 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import presentation from '@hcengineering/presentation'
-  import { Modal } from '@hcengineering/ui'
-  import { RoomType } from '@hcengineering/love'
+  import presentation from '@velcode/presentation'
+  import { Modal } from '@velcode/ui'
+  import { RoomType } from '@velcode/love'
 
   import { currentRoom } from '../stores'
   import RoomComponent from './Room.svelte'

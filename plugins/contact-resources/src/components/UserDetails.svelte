@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { IconSize } from '@hcengineering/ui'
-  import { Person, getName } from '@hcengineering/contact'
+  import { getClient } from '@velcode/presentation'
+  import { IconSize } from '@velcode/ui'
+  import { Person, getName } from '@velcode/contact'
 
   import Avatar from './Avatar.svelte'
 

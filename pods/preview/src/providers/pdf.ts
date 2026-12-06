@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { MeasureContext, WorkspaceUuid } from '@hcengineering/core'
-import type { StorageAdapter } from '@hcengineering/server-core'
+import type { MeasureContext, WorkspaceUuid } from '@velcode/core'
+import type { StorageAdapter } from '@velcode/server-core'
 
 import { createWriteStream } from 'fs'
 import { pipeline } from 'stream/promises'

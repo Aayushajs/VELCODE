@@ -6,10 +6,10 @@ import {
   type QuestionInitFunction,
   type QuestionInitFunctionResult,
   type MultipleChoiceQuestion
-} from '@hcengineering/questions'
-import { type Hierarchy } from '@hcengineering/core'
-import { translate } from '@hcengineering/platform'
-import type { ThemeOptions } from '@hcengineering/theme'
+} from '@velcode/questions'
+import { type Hierarchy } from '@velcode/core'
+import { translate } from '@velcode/platform'
+import type { ThemeOptions } from '@velcode/theme'
 import questions from '../plugin'
 
 export const MultipleChoiceQuestionInit: QuestionInitFunction<MultipleChoiceQuestion> = async (

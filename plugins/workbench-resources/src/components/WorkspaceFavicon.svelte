@@ -1,7 +1,7 @@
 <!-- Copyright © 2026 Huly Contributors. Licensed under the Eclipse Public License, Version 2.0. -->
 <script lang="ts">
-  import { createQuery, createWorkspaceFavicon, getFileUrl } from '@hcengineering/presentation'
-  import setting, { type WorkspaceSetting } from '@hcengineering/setting'
+  import { createQuery, createWorkspaceFavicon, getFileUrl } from '@velcode/presentation'
+  import setting, { type WorkspaceSetting } from '@velcode/setting'
   import { onMount } from 'svelte'
 
   let workspaceSetting: WorkspaceSetting | undefined

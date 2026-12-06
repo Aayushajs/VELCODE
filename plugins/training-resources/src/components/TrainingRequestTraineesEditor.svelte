@@ -16,11 +16,11 @@
 -->
 
 <script lang="ts">
-  import { Employee } from '@hcengineering/contact'
-  import { Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import { UserBoxList } from '@hcengineering/contact-resources'
+  import { Employee } from '@velcode/contact'
+  import { Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
+  import { UserBoxList } from '@velcode/contact-resources'
   import training from '../plugin'
 
   export let value: Ref<Employee>[]

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import type { Vacancy } from '@hcengineering/recruit'
-  import { ActionIcon, Icon, IconEdit } from '@hcengineering/ui'
-  import { openDoc } from '@hcengineering/view-resources'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import type { Vacancy } from '@velcode/recruit'
+  import { ActionIcon, Icon, IconEdit } from '@velcode/ui'
+  import { openDoc } from '@velcode/view-resources'
   import recruit from '../plugin'
 
   export let value: Vacancy

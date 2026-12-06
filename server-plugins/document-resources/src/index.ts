@@ -3,11 +3,11 @@
 //
 //
 
-import { Class, Doc, DocumentQuery, FindOptions, FindResult, Hierarchy, Ref, concatLink } from '@hcengineering/core'
-import document, { Document, documentId } from '@hcengineering/document'
-import { getMetadata } from '@hcengineering/platform'
-import { workbenchId } from '@hcengineering/workbench'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
+import { Class, Doc, DocumentQuery, FindOptions, FindResult, Hierarchy, Ref, concatLink } from '@velcode/core'
+import document, { Document, documentId } from '@velcode/document'
+import { getMetadata } from '@velcode/platform'
+import { workbenchId } from '@velcode/workbench'
+import serverCore, { TriggerControl } from '@velcode/server-core'
 import slugify from 'slugify'
 
 function getDocumentId (doc: Document): string {

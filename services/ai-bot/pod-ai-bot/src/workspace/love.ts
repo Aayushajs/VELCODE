@@ -12,9 +12,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { ConnectMeetingRequest } from '@hcengineering/ai-bot'
-import chunter from '@hcengineering/chunter'
-import contact, { Person } from '@hcengineering/contact'
+import { ConnectMeetingRequest } from '@velcode/ai-bot'
+import chunter from '@velcode/chunter'
+import contact, { Person } from '@velcode/contact'
 import core, {
   concatLink,
   Doc,
@@ -30,7 +30,7 @@ import core, {
   WorkspaceUuid,
   pickPrimarySocialId,
   AccountUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import love, {
   getFreeRoomPlace,
   MeetingMinutes,
@@ -39,8 +39,8 @@ import love, {
   Room,
   RoomLanguage,
   TranscriptionStatus
-} from '@hcengineering/love'
-import { jsonToMarkup, MarkupNodeType } from '@hcengineering/text'
+} from '@velcode/love'
+import { jsonToMarkup, MarkupNodeType } from '@velcode/text'
 
 import config from '../config'
 

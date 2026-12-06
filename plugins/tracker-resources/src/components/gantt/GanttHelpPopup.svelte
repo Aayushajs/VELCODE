@@ -4,8 +4,8 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, onMount } from 'svelte'
-  import type { IntlString } from '@hcengineering/platform'
-  import { Label } from '@hcengineering/ui'
+  import type { IntlString } from '@velcode/platform'
+  import { Label } from '@velcode/ui'
   import tracker from '../../plugin'
 
   /**

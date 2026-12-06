@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedData } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Issue, IssueDraft, IssuePriority, IssueTemplateData, TrackerEvents } from '@hcengineering/tracker'
-  import { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import { AttachedData } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Issue, IssueDraft, IssuePriority, IssueTemplateData, TrackerEvents } from '@velcode/tracker'
+  import { ButtonKind, ButtonSize } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   import PriorityInlineEditor from './PriorityInlineEditor.svelte'
 

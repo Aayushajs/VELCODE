@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="velcode-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0EA5A4"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14.08" fill="url(#velcode-g)"/>
+  <path d="M12.8 15.36L22.72 15.36L32 38.4L41.28 15.36L51.2 15.36L36.8 49.92L27.2 49.92Z" fill="#fff"/>
+</svg>

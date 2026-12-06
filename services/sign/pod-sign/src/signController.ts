@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { systemAccountUuid, WorkspaceUuid, type Client } from '@hcengineering/core'
-import { generateToken, type Token } from '@hcengineering/server-token'
+import { systemAccountUuid, WorkspaceUuid, type Client } from '@velcode/core'
+import { generateToken, type Token } from '@velcode/server-token'
 
-import { createClient, getTransactorEndpoint } from '@hcengineering/server-client'
+import { createClient, getTransactorEndpoint } from '@velcode/server-client'
 
 export class SignController {
   private readonly clients: Map<string, Client> = new Map<string, Client>()

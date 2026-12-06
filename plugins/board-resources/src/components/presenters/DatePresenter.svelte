@@ -1,7 +1,7 @@
 <script lang="ts">
-  import type { Card } from '@hcengineering/board'
-  import { DateRangeMode } from '@hcengineering/core'
-  import { DatePresenter } from '@hcengineering/ui'
+  import type { Card } from '@velcode/board'
+  import { DateRangeMode } from '@velcode/core'
+  import { DatePresenter } from '@velcode/ui'
 
   export let value: Card
   export let size: 'x-small' | 'small' = 'small'

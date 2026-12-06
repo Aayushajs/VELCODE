@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { MeasureContext, Ref, Space } from '@hcengineering/core'
-import { type KeyValueClient } from '@hcengineering/kvs-client'
-import { Card } from '@hcengineering/card'
+import { MeasureContext, Ref, Space } from '@velcode/core'
+import { type KeyValueClient } from '@velcode/kvs-client'
+import { Card } from '@velcode/card'
 
 export interface ThreadInfo {
   threadId: Ref<Card>

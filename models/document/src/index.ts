@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
+import activity from '@velcode/activity'
 import type {
   ClassCollaborators,
   CollectionSize,
@@ -23,9 +23,9 @@ import type {
   Ref,
   Role,
   RolesAssignment
-} from '@hcengineering/core'
-import { AccountRole, AccountUuid, IndexKind } from '@hcengineering/core'
-import { type Document, type DocumentSnapshot, type Teamspace, documentId } from '@hcengineering/document'
+} from '@velcode/core'
+import { AccountRole, AccountUuid, IndexKind } from '@velcode/core'
+import { type Document, type DocumentSnapshot, type Teamspace, documentId } from '@velcode/document'
 import {
   type Builder,
   Collection,
@@ -42,24 +42,24 @@ import {
   TypeRef,
   TypeString,
   UX
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import chunter from '@hcengineering/model-chunter'
-import core, { TDoc, TTypedSpace } from '@hcengineering/model-core'
-import { createPublicLinkAction } from '@hcengineering/model-guest'
-import { generateClassNotificationTypes } from '@hcengineering/model-notification'
-import presentation from '@hcengineering/model-presentation'
-import tracker from '@hcengineering/model-tracker'
-import view, { actionTemplates, createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import notification from '@hcengineering/notification'
-import { type Asset, getEmbeddedLabel } from '@hcengineering/platform'
-import tags from '@hcengineering/tags'
-import time, { type ToDo, type Todoable } from '@hcengineering/time'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import chunter from '@velcode/model-chunter'
+import core, { TDoc, TTypedSpace } from '@velcode/model-core'
+import { createPublicLinkAction } from '@velcode/model-guest'
+import { generateClassNotificationTypes } from '@velcode/model-notification'
+import presentation from '@velcode/model-presentation'
+import tracker from '@velcode/model-tracker'
+import view, { actionTemplates, createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import notification from '@velcode/notification'
+import { type Asset, getEmbeddedLabel } from '@velcode/platform'
+import tags from '@velcode/tags'
+import time, { type ToDo, type Todoable } from '@velcode/time'
 import { definePermissions } from './permissions'
 import document from './plugin'
 
-export { documentId } from '@hcengineering/document'
+export { documentId } from '@velcode/document'
 
 export { documentOperation } from './migration'
 export { document as default }

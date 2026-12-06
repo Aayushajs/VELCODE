@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { BreadcrumbsElement } from '@hcengineering/presentation'
-  import { ScrollerBar } from '@hcengineering/ui'
+  import { BreadcrumbsElement } from '@velcode/presentation'
+  import { ScrollerBar } from '@velcode/ui'
 
   import { type TestRunStats } from '../../testRunUtils'
 

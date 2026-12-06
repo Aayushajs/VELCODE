@@ -14,18 +14,18 @@
 // limitations under the License.
 //
 
-import { type BrandingMap, type MeasureContext, type Tx, type WorkspaceIds } from '@hcengineering/core'
-import { buildStorageFromConfig } from '@hcengineering/server-storage'
+import { type BrandingMap, type MeasureContext, type Tx, type WorkspaceIds } from '@velcode/core'
+import { buildStorageFromConfig } from '@velcode/server-storage'
 
-import { startSessionManager } from '@hcengineering/server'
+import { startSessionManager } from '@velcode/server'
 import {
   type CommunicationCallbacks,
   type PlatformQueue,
   type SessionManager,
   type StorageConfiguration
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 
-import { Api as CommunicationApi } from '@hcengineering/communication-server'
+import { Api as CommunicationApi } from '@velcode/communication-server'
 import {
   createServerPipeline,
   isAdapterSecurity,
@@ -35,24 +35,24 @@ import {
   registerStringLoaders,
   registerTxAdapterFactory,
   setAdapterSecurity
-} from '@hcengineering/server-pipeline'
+} from '@velcode/server-pipeline'
 
 import {
   createMongoAdapter,
   createMongoDestroyAdapter,
   createMongoTxAdapter,
   shutdownMongo
-} from '@hcengineering/mongo'
+} from '@velcode/mongo'
 import {
   createPostgreeDestroyAdapter,
   createPostgresAdapter,
   createPostgresTxAdapter,
   setDBExtraOptions,
   shutdownPostgres
-} from '@hcengineering/postgres'
+} from '@velcode/postgres'
 import { readFileSync } from 'node:fs'
 import { startHttpServer } from './server_http'
-import type { ServerApi } from '@hcengineering/communication-sdk-types'
+import type { ServerApi } from '@velcode/communication-sdk-types'
 const model = JSON.parse(readFileSync(process.env.MODEL_JSON ?? 'model.json').toString()) as Tx[]
 
 registerStringLoaders()

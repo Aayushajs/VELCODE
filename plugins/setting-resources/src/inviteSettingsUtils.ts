@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { AccountRole } from '@hcengineering/core'
-import { getMetadata, type Metadata } from '@hcengineering/platform'
-import setting, { type InviteSettings } from '@hcengineering/setting'
+import { AccountRole } from '@velcode/core'
+import { getMetadata, type Metadata } from '@velcode/platform'
+import setting, { type InviteSettings } from '@velcode/setting'
 
 const settingInviteMetadata = setting.metadata as unknown as {
   DefaultInviteRole: Metadata<string | undefined>

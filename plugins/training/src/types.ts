@@ -1,5 +1,5 @@
-import type { Attachment } from '@hcengineering/attachment'
-import type { Employee } from '@hcengineering/contact'
+import type { Attachment } from '@velcode/attachment'
+import type { Employee } from '@velcode/contact'
 import {
   type AttachedDoc,
   type CollectionSize,
@@ -8,8 +8,8 @@ import {
   type Ref,
   type Timestamp,
   type TypedSpace
-} from '@hcengineering/core'
-import type { Answer, Percentage, Question } from '@hcengineering/questions'
+} from '@velcode/core'
+import type { Answer, Percentage, Question } from '@velcode/questions'
 
 export const trainingPrefix = 'TR'
 

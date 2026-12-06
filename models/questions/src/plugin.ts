@@ -2,11 +2,11 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import { questionsId } from '@hcengineering/questions'
-import questions from '@hcengineering/questions-resources/src/plugin'
-import type { Ref } from '@hcengineering/core'
-import { mergeIds } from '@hcengineering/platform'
-import type { ActionCategory } from '@hcengineering/view'
+import { questionsId } from '@velcode/questions'
+import questions from '@velcode/questions-resources/src/plugin'
+import type { Ref } from '@velcode/core'
+import { mergeIds } from '@velcode/platform'
+import type { ActionCategory } from '@velcode/view'
 
 export default mergeIds(questionsId, questions, {
   actionCategory: {

@@ -15,7 +15,7 @@
 const findOne = jest.fn()
 const setAccessDenied = jest.fn()
 
-jest.mock('@hcengineering/controlled-documents', () => ({
+jest.mock('@velcode/controlled-documents', () => ({
   __esModule: true,
   default: {
     class: {
@@ -26,10 +26,10 @@ jest.mock('@hcengineering/controlled-documents', () => ({
   },
   documentsId: 'documents'
 }))
-jest.mock('@hcengineering/presentation', () => ({ getClient: () => ({ findOne }) }))
-jest.mock('@hcengineering/ui', () => ({ getCurrentResolvedLocation: jest.fn(), getPanelURI: jest.fn() }))
-jest.mock('@hcengineering/view', () => ({ __esModule: true, default: { mixin: {}, component: {} } }))
-jest.mock('@hcengineering/view-resources', () => ({ accessDeniedStore: { set: setAccessDenied } }))
+jest.mock('@velcode/presentation', () => ({ getClient: () => ({ findOne }) }))
+jest.mock('@velcode/ui', () => ({ getCurrentResolvedLocation: jest.fn(), getPanelURI: jest.fn() }))
+jest.mock('@velcode/view', () => ({ __esModule: true, default: { mixin: {}, component: {} } }))
+jest.mock('@velcode/view-resources', () => ({ accessDeniedStore: { set: setAccessDenied } }))
 jest.mock('slugify', () => jest.fn())
 
 // eslint-disable-next-line import/first

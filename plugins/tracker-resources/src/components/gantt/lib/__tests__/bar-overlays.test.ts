@@ -2,8 +2,8 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { Ref } from '@hcengineering/core'
-import type { Issue, IssueStatus } from '@hcengineering/tracker'
+import type { Ref } from '@velcode/core'
+import type { Issue, IssueStatus } from '@velcode/tracker'
 import { isPastDue, isBlocked } from '../bar-overlays'
 
 const baseIssue = (overrides: Partial<Issue> = {}): Issue =>

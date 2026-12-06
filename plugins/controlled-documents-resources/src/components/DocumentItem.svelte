@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { DocumentMeta } from '@hcengineering/controlled-documents'
+  import { WithLookup } from '@velcode/core'
+  import { DocumentMeta } from '@velcode/controlled-documents'
 
   import DocumentIcon from './icons/DocumentIcon.svelte'
 

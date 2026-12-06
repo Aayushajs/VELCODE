@@ -12,9 +12,9 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { AccountUuid, PersonUuid } from '@hcengineering/core'
-  import { Avatar, employeeByAccountStore } from '@hcengineering/contact-resources'
-  import { Person } from '@hcengineering/contact'
+  import { AccountUuid, PersonUuid } from '@velcode/core'
+  import { Avatar, employeeByAccountStore } from '@velcode/contact-resources'
+  import { Person } from '@velcode/contact'
 
   export let persons: Record<PersonUuid, number> = {}
 

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { EditBox, ModernButton } from '@hcengineering/ui'
-  import { Room, isOffice, type ParticipantInfo } from '@hcengineering/love'
+  import { EditBox, ModernButton } from '@velcode/ui'
+  import { Room, isOffice, type ParticipantInfo } from '@velcode/love'
   import { createEventDispatcher, onMount } from 'svelte'
-  import { IntlString } from '@hcengineering/platform'
+  import { IntlString } from '@velcode/platform'
 
   import love from '../plugin'
   import { getRoomName } from '../utils'

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DrawingCmd } from '@hcengineering/presentation'
-  import textEditor from '@hcengineering/text-editor'
-  import { Dialog } from '@hcengineering/ui'
+  import { DrawingCmd } from '@velcode/presentation'
+  import textEditor from '@velcode/text-editor'
+  import { Dialog } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { Array as YArray, Map as YMap, Doc as YDoc } from 'yjs'
   import DrawingBoardEditor from './DrawingBoardEditor.svelte'

@@ -1,12 +1,12 @@
-import type { PersonId, WorkspaceUuid } from '@hcengineering/core'
+import type { PersonId, WorkspaceUuid } from '@velcode/core'
 
-jest.mock('@hcengineering/analytics', () => ({
+jest.mock('@velcode/analytics', () => ({
   Analytics: {
     handleError: jest.fn()
   }
 }))
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import {
   getInstallationLogContext,
   getOAuthCallbackLogContext,

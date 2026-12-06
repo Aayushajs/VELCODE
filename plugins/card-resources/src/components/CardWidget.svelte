@@ -13,18 +13,18 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { closeWidget } from '@hcengineering/workbench-resources'
-  import { Widget, WidgetTab } from '@hcengineering/workbench'
-  import { createQuery, createNotificationContextsQuery, getClient } from '@hcengineering/presentation'
-  import { NotificationContext } from '@hcengineering/communication-types'
+  import { closeWidget } from '@velcode/workbench-resources'
+  import { Widget, WidgetTab } from '@velcode/workbench'
+  import { createQuery, createNotificationContextsQuery, getClient } from '@velcode/presentation'
+  import { NotificationContext } from '@velcode/communication-types'
   import { createEventDispatcher } from 'svelte'
-  import { Card } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { Button, EditBox, Header, IconClose, IconMoreH } from '@hcengineering/ui'
+  import { Card } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { Button, EditBox, Header, IconClose, IconMoreH } from '@velcode/ui'
 
   import card from '../plugin'
   import EditCardNewContent from './EditCardNewContent.svelte'
-  import { showMenu } from '@hcengineering/view-resources'
+  import { showMenu } from '@velcode/view-resources'
   import TagsEditor from './TagsEditor.svelte'
   import ParentNamesPresenter from './ParentNamesPresenter.svelte'
 

@@ -13,18 +13,18 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { UserBox } from '@hcengineering/contact-resources'
-  import { Ref, Space, WithLookup } from '@hcengineering/core'
-  import { Project, TimeReportDayType, TimeSpendReport } from '@hcengineering/tracker'
+  import contact from '@velcode/contact'
+  import { UserBox } from '@velcode/contact-resources'
+  import { Ref, Space, WithLookup } from '@velcode/core'
+  import { Project, TimeReportDayType, TimeSpendReport } from '@velcode/tracker'
   import {
     DatePresenter,
     ListView,
     deviceOptionsStore as deviceInfo,
     eventToHTMLElement,
     showPopup
-  } from '@hcengineering/ui'
-  import { FixedColumn, ListSelectionProvider, showMenu } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { FixedColumn, ListSelectionProvider, showMenu } from '@velcode/view-resources'
   import tracker from '../../../plugin'
   import { activeProjects } from '../../../utils'
   import TimePresenter from './TimePresenter.svelte'

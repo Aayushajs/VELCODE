@@ -1,4 +1,4 @@
-import { TickManagerImpl } from '@hcengineering/network-core'
+import { TickManagerImpl } from '@velcode/network-core'
 
 // Create tick manager
 export const tickManager = new TickManagerImpl(2)

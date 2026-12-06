@@ -14,8 +14,8 @@
 // limitations under the License.
 //
 
-import { Class, Doc, MeasureMetricsContext, PersonId, Ref, Space, WorkspaceUuid } from '@hcengineering/core'
-import type { FullTextAdapter, IndexedDoc } from '@hcengineering/server-core'
+import { Class, Doc, MeasureMetricsContext, PersonId, Ref, Space, WorkspaceUuid } from '@velcode/core'
+import type { FullTextAdapter, IndexedDoc } from '@velcode/server-core'
 
 import { createElasticAdapter } from '../adapter'
 

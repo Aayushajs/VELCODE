@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Class, DocumentQuery, Ref, Space } from '@hcengineering/core'
-  import type { IntlString, Asset } from '@hcengineering/platform'
-  import { IModeSelector, resolvedLocationStore } from '@hcengineering/ui'
-  import { type Document, DocumentState } from '@hcengineering/controlled-documents'
+  import { Class, DocumentQuery, Ref, Space } from '@velcode/core'
+  import type { IntlString, Asset } from '@velcode/platform'
+  import { IModeSelector, resolvedLocationStore } from '@velcode/ui'
+  import { type Document, DocumentState } from '@velcode/controlled-documents'
 
   import Documents from './Documents.svelte'
   import document from '../plugin'

@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import textEditor from '@hcengineering/text-editor'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Card } from '@hcengineering/presentation'
-  import { EditBox } from '@hcengineering/ui'
+  import textEditor from '@velcode/text-editor'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Card } from '@velcode/presentation'
+  import { EditBox } from '@velcode/ui'
   import { canParseUrl } from './url'
 
   export let link = ''

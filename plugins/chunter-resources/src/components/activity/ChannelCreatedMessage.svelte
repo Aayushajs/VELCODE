@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { DocUpdateMessage } from '@hcengineering/activity'
-  import chunter, { Channel } from '@hcengineering/chunter'
-  import { Label } from '@hcengineering/ui'
+  import { DocUpdateMessage } from '@velcode/activity'
+  import chunter, { Channel } from '@velcode/chunter'
+  import { Label } from '@velcode/ui'
 
   import ChannelIcon from '../ChannelIcon.svelte'
 

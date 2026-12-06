@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment, { Attachment } from '@hcengineering/attachment'
-  import documents, { DocumentState } from '@hcengineering/controlled-documents'
-  import { type Blob, type Ref, generateId } from '@hcengineering/core'
-  import { getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Editor, Heading } from '@hcengineering/text-editor'
+  import attachment, { Attachment } from '@velcode/attachment'
+  import documents, { DocumentState } from '@velcode/controlled-documents'
+  import { type Blob, type Ref, generateId } from '@velcode/core'
+  import { getResource, setPlatformStatus, unknownError } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Editor, Heading } from '@velcode/text-editor'
   import {
     CollaboratorEditor,
     NodeHighlightType,
@@ -27,12 +27,12 @@
     getNodeElement,
     highlightUpdateCommand,
     selectNode
-  } from '@hcengineering/text-editor-resources'
-  import { Component, EditBox, Label, Scroller } from '@hcengineering/ui'
-  import { getCollaborationUser } from '@hcengineering/view-resources'
+  } from '@velcode/text-editor-resources'
+  import { Component, EditBox, Label, Scroller } from '@velcode/ui'
+  import { getCollaborationUser } from '@velcode/view-resources'
   import { merge } from 'effector'
   import { createEventDispatcher, onDestroy, tick } from 'svelte'
-  import activity from '@hcengineering/activity'
+  import activity from '@velcode/activity'
   import plugin from '../../plugin'
 
   import {

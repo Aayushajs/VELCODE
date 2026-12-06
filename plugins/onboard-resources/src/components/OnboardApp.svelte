@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import login from '@hcengineering/login'
-  import { getAccount } from '@hcengineering/login-resources'
-  import { getMetadata, setMetadata } from '@hcengineering/platform'
-  import presentation from '@hcengineering/presentation'
+  import login from '@velcode/login'
+  import { getAccount } from '@velcode/login-resources'
+  import { getMetadata, setMetadata } from '@velcode/platform'
+  import presentation from '@velcode/presentation'
   import {
     Location,
     Popup,
@@ -27,8 +27,8 @@
     location,
     setMetadataLocalStorage,
     themeStore
-  } from '@hcengineering/ui'
-  import workbench from '@hcengineering/workbench'
+  } from '@velcode/ui'
+  import workbench from '@velcode/workbench'
   import { onDestroy, onMount } from 'svelte'
 
   import Auth from './Auth.svelte'

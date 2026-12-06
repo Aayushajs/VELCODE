@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { DropdownLabels, EditBox, Label, RadioGroup } from '@hcengineering/ui'
-  import core, { type AttachedData, type Data } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import { DropdownLabels, EditBox, Label, RadioGroup } from '@velcode/ui'
+  import core, { type AttachedData, type Data } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
   import {
     type Document,
     type ChangeControl,
@@ -26,7 +26,7 @@
     type DocumentTemplate,
     getDocumentId,
     TEMPLATE_PREFIX
-  } from '@hcengineering/controlled-documents'
+  } from '@velcode/controlled-documents'
 
   import IconWarning from '../../icons/IconWarning.svelte'
   import { $infoStep as infoStep, infoStepUpdated } from '../../../stores/wizards/create-document'

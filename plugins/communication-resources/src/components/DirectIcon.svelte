@@ -12,13 +12,13 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Direct } from '@hcengineering/communication'
-  import { Icon, IconSize } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import contact, { Employee, getCurrentEmployee, Person } from '@hcengineering/contact'
-  import { classIcon } from '@hcengineering/view-resources'
-  import { Ref } from '@hcengineering/core'
-  import { Avatar, employeeByIdStore, getPersonByPersonRef } from '@hcengineering/contact-resources'
+  import { Direct } from '@velcode/communication'
+  import { Icon, IconSize } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import contact, { Employee, getCurrentEmployee, Person } from '@velcode/contact'
+  import { classIcon } from '@velcode/view-resources'
+  import { Ref } from '@velcode/core'
+  import { Avatar, employeeByIdStore, getPersonByPersonRef } from '@velcode/contact-resources'
 
   import communication from '../plugin'
 

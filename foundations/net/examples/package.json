@@ -1,7 +1,7 @@
 {
-  "name": "@hcengineering/network-examples",
+  "name": "@velcode/network-examples",
   "version": "0.7.10",
-  "description": "Examples for Huly Virtual Network",
+  "description": "Examples for Velcode Virtual Network",
   "private": true,
   "main": "index.js",
   "scripts": {
@@ -14,16 +14,16 @@
     "run:ha": "ts-node ha-stateless-container-example.ts"
   },
   "keywords": [
-    "huly",
+    "velcode",
     "network",
     "examples"
   ],
   "author": "Hardcore Engineering Inc.",
   "license": "EPL-2.0",
   "dependencies": {
-    "@hcengineering/network-client": "workspace:^0.7.10",
-    "@hcengineering/network-core": "workspace:^0.7.10",
-    "@hcengineering/network-server": "workspace:^0.7.10"
+    "@velcode/network-client": "workspace:^0.7.10",
+    "@velcode/network-core": "workspace:^0.7.10",
+    "@velcode/network-server": "workspace:^0.7.10"
   },
   "devDependencies": {
     "@types/node": "^22.18.1",

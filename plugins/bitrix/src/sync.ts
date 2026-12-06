@@ -1,5 +1,5 @@
-import attachment, { Attachment } from '@hcengineering/attachment'
-import contact, { Channel, Contact, Employee } from '@hcengineering/contact'
+import attachment, { Attachment } from '@velcode/attachment'
+import contact, { Channel, Contact, Employee } from '@velcode/contact'
 import core, {
   PersonId,
   ApplyOperations,
@@ -22,10 +22,10 @@ import core, {
   TxProcessor,
   WithLookup,
   type Blob as PlatformBlob
-} from '@hcengineering/core'
-import gmail, { Message } from '@hcengineering/gmail'
-import recruit from '@hcengineering/recruit'
-import tags, { TagElement } from '@hcengineering/tags'
+} from '@velcode/core'
+import gmail, { Message } from '@velcode/gmail'
+import recruit from '@velcode/recruit'
+import tags, { TagElement } from '@velcode/tags'
 import { deepEqual } from 'fast-equals'
 import { BitrixClient } from './client'
 import bitrix from './index'
@@ -40,7 +40,7 @@ import {
   LoginInfo
 } from './types'
 import { convert, ConvertResult } from './utils'
-import chunter, { ChatMessage } from '@hcengineering/chunter'
+import chunter, { ChatMessage } from '@velcode/chunter'
 
 async function updateDoc (client: ApplyOperations, doc: Doc, raw: Doc | Data<Doc>, date: Timestamp): Promise<Doc> {
   // We need to update fields if they are different.

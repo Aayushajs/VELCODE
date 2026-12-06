@@ -1,7 +1,7 @@
-import { Organization } from '@hcengineering/contact'
-import core, { PersonId, Client, Data, Doc, Ref, Status, TxOperations, generateId } from '@hcengineering/core'
-import recruit, { Applicant, Vacancy } from '@hcengineering/recruit'
-import task, { ProjectType } from '@hcengineering/task'
+import { Organization } from '@velcode/contact'
+import core, { PersonId, Client, Data, Doc, Ref, Status, TxOperations, generateId } from '@velcode/core'
+import recruit, { Applicant, Vacancy } from '@velcode/recruit'
+import task, { ProjectType } from '@velcode/task'
 
 export async function createVacancy (
   rawClient: Client,

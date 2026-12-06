@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import rating from '@hcengineering/rating'
-import { loadMetadata } from '@hcengineering/platform'
+import rating from '@velcode/rating'
+import { loadMetadata } from '@velcode/platform'
 
 const ratingIcon = require('../assets/icon.svg') as string // eslint-disable-line
 loadMetadata(rating.icon, {

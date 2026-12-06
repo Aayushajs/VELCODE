@@ -35,11 +35,11 @@ import core, {
   type Tx,
   type TxResult,
   type WithLookup
-} from '@hcengineering/core'
-import { getMetadata, type IntlString, type Resources } from '@hcengineering/platform'
-import { addTxListener } from '@hcengineering/presentation'
-import type { ClientHook } from '@hcengineering/presentation/src/plugin'
-import { testing } from '@hcengineering/ui'
+} from '@velcode/core'
+import { getMetadata, type IntlString, type Resources } from '@velcode/platform'
+import { addTxListener } from '@velcode/presentation'
+import type { ClientHook } from '@velcode/presentation/src/plugin'
+import { testing } from '@velcode/ui'
 import devmodel from './plugin'
 
 export interface TxWitHResult {

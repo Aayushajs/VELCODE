@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { MarkupNode, jsonToMarkup, markupToJSON, htmlToJSON } from '@hcengineering/text'
-import { MarkdownParser, storeNodes, storeMarks, MarkdownState } from '@hcengineering/text-markdown'
+import { MarkupNode, jsonToMarkup, markupToJSON, htmlToJSON } from '@velcode/text'
+import { MarkdownParser, storeNodes, storeMarks, MarkdownState } from '@velcode/text-markdown'
 import { GithubKit } from './extensions'
-import { hasHulyLink, hasHulyLinkText } from '../sync/guest'
+import { hasVelcodeLink, hasVelcodeLinkText } from '../sync/guest'
 
 /**
  * @public
@@ -30,8 +30,8 @@ export function parseMessageMarkdown (
   const extensions = [
     GithubKit.configure({
       sub: {
-        hasHulyText: hasHulyLinkText,
-        hasHulyLink: (href) => hasHulyLink(href, guestUrl)
+        hasVelcodeText: hasVelcodeLinkText,
+        hasVelcodeLink: (href) => hasVelcodeLink(href, guestUrl)
       }
     })
   ]

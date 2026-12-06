@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import { translateCB } from '@hcengineering/platform'
-  import { copyTextToClipboard } from '@hcengineering/presentation'
-  import { Button, IconArrowRight, IconBlueCheck, IconClose, IconCopy, Label, themeStore } from '@hcengineering/ui'
+  import type { IntlString } from '@velcode/platform'
+  import { translateCB } from '@velcode/platform'
+  import { copyTextToClipboard } from '@velcode/presentation'
+  import { Button, IconArrowRight, IconBlueCheck, IconClose, IconCopy, Label, themeStore } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
   import view from '../plugin'
 

@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getEmbeddedLabel, translate } from '@hcengineering/platform'
-  import { themeStore, tooltip } from '@hcengineering/ui'
+  import { getEmbeddedLabel, translate } from '@velcode/platform'
+  import { themeStore, tooltip } from '@velcode/ui'
   import tracker from '../../../plugin'
 
   export let id: string | undefined = undefined

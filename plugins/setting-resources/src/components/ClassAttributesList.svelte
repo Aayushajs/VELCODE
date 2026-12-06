@@ -14,20 +14,9 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import core, {
-    AnyAttribute,
-    ArrOf,
-    AttachedDoc,
-    Class,
-    Collection,
-    Doc,
-    Rank,
-    Ref,
-    RefTo,
-    Type
-  } from '@hcengineering/core'
-  import { IntlString, getResource } from '@hcengineering/platform'
-  import presentation, { MessageBox, createQuery, getClient } from '@hcengineering/presentation'
+  import core, { AnyAttribute, ArrOf, AttachedDoc, Class, Collection, Doc, Rank, Ref, RefTo, Type } from '@velcode/core'
+  import { IntlString, getResource } from '@velcode/platform'
+  import presentation, { MessageBox, createQuery, getClient } from '@velcode/presentation'
   import {
     Action,
     AnySvelteComponent,
@@ -37,14 +26,14 @@
     Menu,
     getEventPositionElement,
     showPopup
-  } from '@hcengineering/ui'
-  import { getContextActions, SortableList } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { getContextActions, SortableList } from '@velcode/view-resources'
   import settings from '../plugin'
   import { isAttributeUsed } from '../attributeUsage'
   import ClassAttributeRow from './ClassAttributeRow.svelte'
-  import { makeRank } from '@hcengineering/rank'
+  import { makeRank } from '@velcode/rank'
   import EditAttribute from './EditAttribute.svelte'
-  import { TypeIdentifier } from '@hcengineering/model'
+  import { TypeIdentifier } from '@velcode/model'
 
   export let _class: Ref<Class<Doc>>
   export let ofClass: Ref<Class<Doc>> | undefined = undefined

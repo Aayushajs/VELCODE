@@ -13,22 +13,11 @@
 // limitations under the License.
 //
 
-import core, {
-  type MeasureContext,
-  type Tx,
-  systemAccountUuid,
-  type SessionData,
-  type TxApplyIf
-} from '@hcengineering/core'
-import platform, { PlatformError, Severity, Status } from '@hcengineering/platform'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type TxMiddlewareResult,
-  type PipelineContext
-} from '@hcengineering/server-core'
+import core, { type MeasureContext, type Tx, systemAccountUuid, type SessionData, type TxApplyIf } from '@velcode/core'
+import platform, { PlatformError, Severity, Status } from '@velcode/platform'
+import { BaseMiddleware, type Middleware, type TxMiddlewareResult, type PipelineContext } from '@velcode/server-core'
 
-export const aiBotAccountEmail = 'huly.ai.bot@hc.engineering'
+export const aiBotAccountEmail = 'velcode.ai.bot@velcode.example'
 
 /**
  * @public

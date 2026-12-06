@@ -1,9 +1,9 @@
-import notification from '@hcengineering/notification'
-import core, { type ClassCollaborators } from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
+import notification from '@velcode/notification'
+import core, { type ClassCollaborators } from '@velcode/core'
+import { type Builder } from '@velcode/model'
 
 import activity from './plugin'
-import { type ActivityMessage, type DocUpdateMessage } from '@hcengineering/activity'
+import { type ActivityMessage, type DocUpdateMessage } from '@velcode/activity'
 
 export function buildNotifications (builder: Builder): void {
   builder.createDoc(

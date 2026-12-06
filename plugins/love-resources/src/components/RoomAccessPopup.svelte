@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { RadioGroup, RadioItem } from '@hcengineering/ui'
-  import { Room, RoomAccess, isOffice, roomAccessLabel } from '@hcengineering/love'
+  import { getClient } from '@velcode/presentation'
+  import { RadioGroup, RadioItem } from '@velcode/ui'
+  import { Room, RoomAccess, isOffice, roomAccessLabel } from '@velcode/love'
   import { createEventDispatcher } from 'svelte'
 
   export let room: Room

@@ -2,11 +2,11 @@
 // Copyright © 2024 Hardcore Engineering Inc.
 //
 
-import { setMetadata } from '@hcengineering/platform'
-import serverClient from '@hcengineering/server-client'
-import { loadBrandingMap } from '@hcengineering/server-core'
-import { storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken from '@hcengineering/server-token'
+import { setMetadata } from '@velcode/platform'
+import serverClient from '@velcode/server-client'
+import { loadBrandingMap } from '@velcode/server-core'
+import { storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken from '@velcode/server-token'
 
 import config from './config'
 import { createServer, listen } from './server'

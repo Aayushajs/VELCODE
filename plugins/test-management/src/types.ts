@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { Attachment } from '@hcengineering/attachment'
-import { Employee } from '@hcengineering/contact'
+import { Attachment } from '@velcode/attachment'
+import { Employee } from '@velcode/contact'
 import {
   Doc,
   type CollectionSize,
@@ -24,8 +24,8 @@ import {
   MarkupBlobRef,
   AttachedDoc,
   Timestamp
-} from '@hcengineering/core'
-import { IconProps } from '@hcengineering/view'
+} from '@velcode/core'
+import { IconProps } from '@velcode/view'
 
 /** @public */
 export enum TestCaseType {

@@ -14,13 +14,13 @@
 // limitations under the License.
 //
 
-import { setMetadata } from '@hcengineering/platform'
-import serverToken from '@hcengineering/server-token'
+import { setMetadata } from '@velcode/platform'
+import serverToken from '@velcode/server-token'
 
-import type { MeasureContext } from '@hcengineering/core'
-import serverClient from '@hcengineering/server-client'
-import type { StorageConfiguration } from '@hcengineering/server-core'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
+import type { MeasureContext } from '@velcode/core'
+import serverClient from '@velcode/server-client'
+import type { StorageConfiguration } from '@velcode/server-core'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
 import config from './config'
 import { start } from './server'
 

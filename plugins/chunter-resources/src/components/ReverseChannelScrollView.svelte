@@ -13,21 +13,21 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity, { ActivityMessage } from '@hcengineering/activity'
+  import activity, { ActivityMessage } from '@velcode/activity'
   import {
     ActivityMessagePresenter,
     canGroupMessages,
     messageInFocus,
     editingMessageStore,
     clearMessageInLocation
-  } from '@hcengineering/activity-resources'
-  import core, { Doc, generateId, getCurrentAccount, Ref, Space, Timestamp, Tx, TxCUD } from '@hcengineering/core'
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { addTxListener, getClient, removeTxListener } from '@hcengineering/presentation'
-  import { ModernButton, Scroller } from '@hcengineering/ui'
+  } from '@velcode/activity-resources'
+  import core, { Doc, generateId, getCurrentAccount, Ref, Space, Timestamp, Tx, TxCUD } from '@velcode/core'
+  import { DocNotifyContext } from '@velcode/notification'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { addTxListener, getClient, removeTxListener } from '@velcode/presentation'
+  import { ModernButton, Scroller } from '@velcode/ui'
   import { afterUpdate, onDestroy, onMount, tick } from 'svelte'
-  import { ChatMessage } from '@hcengineering/chunter'
+  import { ChatMessage } from '@velcode/chunter'
 
   import { ChannelDataProvider, MessageMetadata } from '../channelDataProvider'
   import chunter from '../plugin'

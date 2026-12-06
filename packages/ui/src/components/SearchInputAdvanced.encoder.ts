@@ -28,7 +28,7 @@
  * a prefix is only aliased (transformation 1), never wrapped (transformation
  * 2). This matches user intent — they specified a field explicitly.
  */
-import * as core from '@hcengineering/core'
+import * as core from '@velcode/core'
 
 // Keep standalone package checks independent of generated dependency declarations.
 // Both exports are part of the current core source and runtime bundle, while an
@@ -51,7 +51,7 @@ const PREFIX_ALIAS: Record<string, string> = {
  * Allowed native full-text fields users may type directly.
  *
  * Derived from the shared {@link fullTextSearchFields} constant in
- * `@hcengineering/core` — the single source of truth also consumed by the
+ * `@velcode/core` — the single source of truth also consumed by the
  * server-side full-text adapter (elastic/src/adapter.ts KNOWN_FIELD_RE). The
  * client only routes a `field:value` clause to a field-targeted query when the
  * adapter recognises the same field, so deriving both from one list means the
@@ -119,7 +119,7 @@ function escapeForQueryString (s: string): string {
  * preserve readable, raw values for the common cases. Specifically:
  *
  * - `-` is omitted: ES treats `-` mid-term or at end-of-term as literal text
- *   (identifier-style values like `HULY-51` work without escaping; the only
+ *   (identifier-style values like `VELCODE-51` work without escaping; the only
  *   problematic position is the very start of a clause where `-` is the NOT
  *   operator, but a token starting with `-` would already be lexed as a
  *   bare term, never landing here as a field value).
@@ -324,7 +324,7 @@ function renderToken (tok: Token): string {
           // Leading '-' on a field-targeted value would be parsed by ES
           // query_string as the Lucene NOT operator (NOT foo), not as
           // literal text. Wrap+escape so the minus stays literal. Mid-
-          // token hyphens (HULY-51, bug-fix) are unaffected — they only
+          // token hyphens (VELCODE-51, bug-fix) are unaffected — they only
           // hit this branch when value.raw does NOT start with '-'.
           if (value.raw.startsWith('-')) {
             return `${field}:(${escapeForQueryString(value.raw)})`

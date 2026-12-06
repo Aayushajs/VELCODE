@@ -14,12 +14,12 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Ref } from '@hcengineering/core'
-  import { Department } from '@hcengineering/hr'
-  import { getResource } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Action, IconEdit } from '@hcengineering/ui'
-  import { getActions as getContributedActions, TreeElement } from '@hcengineering/view-resources'
+  import { Ref } from '@velcode/core'
+  import { Department } from '@velcode/hr'
+  import { getResource } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Action, IconEdit } from '@velcode/ui'
+  import { getActions as getContributedActions, TreeElement } from '@velcode/view-resources'
   import hr from '../../plugin'
 
   export let departments: Ref<Department>[]

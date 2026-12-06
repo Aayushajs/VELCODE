@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import type { Process, SelectedConst } from '@hcengineering/process'
-  import { AnyComponent, Component } from '@hcengineering/ui'
-  import { findAttributePresenter } from '@hcengineering/view-resources'
+  import core from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import type { Process, SelectedConst } from '@velcode/process'
+  import { AnyComponent, Component } from '@velcode/ui'
+  import { findAttributePresenter } from '@velcode/view-resources'
   import { readonly } from 'svelte/store'
 
   export let contextValue: SelectedConst

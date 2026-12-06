@@ -1,4 +1,4 @@
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import type {
   Doc,
   Domain,
@@ -8,8 +8,8 @@ import type {
   MeasureContext,
   ModelDb,
   WorkspaceUuid
-} from '@hcengineering/core'
-import core, { DOMAIN_BENCHMARK, DOMAIN_MODEL, IndexKind, IndexOrder } from '@hcengineering/core'
+} from '@velcode/core'
+import core, { DOMAIN_BENCHMARK, DOMAIN_MODEL, IndexKind, IndexOrder } from '@velcode/core'
 import { deepEqual } from 'fast-equals'
 import type { DomainHelper, DomainHelperOperations } from './adapter'
 

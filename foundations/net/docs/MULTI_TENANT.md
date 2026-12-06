@@ -1,6 +1,6 @@
-# Multi-Tenant Architectures with Huly Network
+# Multi-Tenant Architectures with Velcode Network
 
-Building secure, scalable multi-tenant applications using Huly Virtual Network.
+Building secure, scalable multi-tenant applications using Velcode Virtual Network.
 
 ## Table of Contents
 
@@ -16,7 +16,7 @@ Building secure, scalable multi-tenant applications using Huly Virtual Network.
 
 ## Introduction
 
-Multi-tenancy allows multiple customers (tenants) to share the same infrastructure while maintaining complete data and security isolation. Huly Network provides natural multi-tenancy through container kinds, labels, and reference management.
+Multi-tenancy allows multiple customers (tenants) to share the same infrastructure while maintaining complete data and security isolation. Velcode Network provides natural multi-tenancy through container kinds, labels, and reference management.
 
 ### Benefits of Multi-Tenant Architecture
 
@@ -107,7 +107,7 @@ const workspace = await client.get('workspace' as ContainerKind, {
 ```typescript
 // Agent factory with tenant-aware containers
 // Note: For production code, use serveAgent() on the client
-import { createNetworkClient } from '@hcengineering/network-client'
+import { createNetworkClient } from '@velcode/network-client'
 
 const client = createNetworkClient('localhost:3737')
 await client.waitConnection(5000)
@@ -553,8 +553,8 @@ export class MeteredContainer implements Container {
 ```typescript
 // See examples/03-multi-tenant.ts for complete working example
 
-import { AgentImpl } from '@hcengineering/network-core'
-import type { GetOptions, ContainerUuid } from '@hcengineering/network-core'
+import { AgentImpl } from '@velcode/network-core'
+import type { GetOptions, ContainerUuid } from '@velcode/network-core'
 
 // Define tenant workspace container
 class SaaSTenantContainer implements Container {

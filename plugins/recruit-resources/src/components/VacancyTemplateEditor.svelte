@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttributesBar, getClient } from '@hcengineering/presentation'
-  import { ProjectType } from '@hcengineering/task'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import tracker from '@hcengineering/tracker'
-  import { Button, Component, Icon, IconAdd, Label, showPopup } from '@hcengineering/ui'
-  import { getFiltredKeys } from '@hcengineering/view-resources'
+  import { AttributesBar, getClient } from '@velcode/presentation'
+  import { ProjectType } from '@velcode/task'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import tracker from '@velcode/tracker'
+  import { Button, Component, Icon, IconAdd, Label, showPopup } from '@velcode/ui'
+  import { getFiltredKeys } from '@velcode/view-resources'
   import recruit from '../plugin'
 
   export let type: ProjectType

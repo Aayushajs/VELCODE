@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Velcode</title>
+  <desc id="desc">Velcode: the all-in-one workspace for modern teams</desc>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C5CFF"/>
+      <stop offset="0.55" stop-color="#5B4CF5"/>
+      <stop offset="1" stop-color="#22B8CF"/>
+    </linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="vbig" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset="0.45" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#4F46E5" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#07060F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22B8CF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#07060F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.1"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1280" height="420" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="#07060F"/>
+    <rect width="1280" height="420" fill="url(#grid)"/>
+    <circle cx="1030" cy="200" r="300" fill="url(#glow)"/>
+    <circle cx="1210" cy="380" r="220" fill="url(#glow2)"/>
+    <circle cx="120" cy="40" r="200" fill="url(#glow2)"/>
+
+    <!-- logo tile -->
+    <rect x="80" y="84" width="112" height="112" rx="26" fill="url(#brand)"/>
+    <polygon fill="#FFFFFF" points="102.4,110.9 119.8,110.9 136,151.2 152.2,110.9 169.6,110.9 144.4,171.4 127.6,171.4"/>
+
+    <!-- wordmark -->
+    <text x="216" y="166" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="78" font-weight="700" fill="#FFFFFF" letter-spacing="-1">Vel<tspan fill="url(#word)">code</tspan></text>
+
+    <text x="82" y="258" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="600" fill="#F4F3FF">The all-in-one workspace for modern teams</text>
+    <text x="82" y="294" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="19" fill="#A5A3C8">Projects · Documents · Chat · Meetings · CRM · HR, self-hosted and open source</text>
+
+    <!-- chips -->
+    <g font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#E9E7FF">
+      <rect x="82" y="326" width="222" height="40" rx="20" fill="#16142A" stroke="#3B3470"/>
+      <circle cx="104" cy="346" r="5" fill="#22D3EE"/>
+      <text x="118" y="351">Real-time collaboration</text>
+      <rect x="316" y="326" width="138" height="40" rx="20" fill="#16142A" stroke="#3B3470"/>
+      <circle cx="338" cy="346" r="5" fill="#A78BFA"/>
+      <text x="352" y="351">Self-hosted</text>
+      <rect x="466" y="326" width="196" height="40" rx="20" fill="#16142A" stroke="#3B3470"/>
+      <circle cx="488" cy="346" r="5" fill="#34D399"/>
+      <text x="502" y="351">Desktop · Tauri v2</text>
+      <rect x="674" y="326" width="118" height="40" rx="20" fill="#16142A" stroke="#3B3470"/>
+      <circle cx="696" cy="346" r="5" fill="#F472B6"/>
+      <text x="710" y="351">EPL-2.0</text>
+    </g>
+
+    <!-- hero mark -->
+    <ellipse cx="1030" cy="286" rx="190" ry="36" fill="#120F2A"/>
+    <ellipse cx="1030" cy="286" rx="190" ry="36" fill="none" stroke="url(#ring)" stroke-width="3"/>
+    <ellipse cx="1030" cy="282" rx="120" ry="20" fill="#22D3EE" fill-opacity="0.18" filter="url(#blur)"/>
+    <polygon fill="#8B5CF6" opacity="0.65" filter="url(#blur)" points="940,92 986.5,92 1030,200 1073.5,92 1120,92 1052.5,254 1007.5,254"/>
+    <polygon fill="url(#vbig)" points="940,92 986.5,92 1030,200 1073.5,92 1120,92 1052.5,254 1007.5,254"/>
+    <polygon fill="#FFFFFF" fill-opacity="0.22" points="940,92 986.5,92 1030,200 1020,224"/>
+    <ellipse cx="1030" cy="190" rx="215" ry="62" fill="none" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="2" transform="rotate(-12 1030 190)"/>
+
+    <!-- floating tiles -->
+    <g fill="#141130" stroke="#4C3F99" stroke-width="1.5">
+      <rect x="820" y="60" width="72" height="62" rx="14"/>
+      <rect x="1168" y="150" width="70" height="62" rx="14"/>
+      <rect x="1166" y="236" width="56" height="50" rx="12"/>
+    </g>
+    <path d="M846 82l-10 9 10 9M866 82l10 9-10 9M860 79l-8 24" fill="none" stroke="#A78BFA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1189 192h28a10 10 0 0 0-2-20 14 14 0 0 0-26 4 8 8 0 0 0 0 16z" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="#8B5CF6">
+      <rect x="1180" y="264" width="6" height="12" rx="2"/>
+      <rect x="1191" y="256" width="6" height="20" rx="2"/>
+      <rect x="1202" y="248" width="6" height="28" rx="2"/>
+    </g>
+  </g>
+</svg>

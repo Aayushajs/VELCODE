@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import { type Channel } from '@hcengineering/contact'
-import { type Class, type Domain, IndexKind, type Ref, type Timestamp, type Type } from '@hcengineering/core'
+import activity from '@velcode/activity'
+import { type Channel } from '@velcode/contact'
+import { type Class, type Domain, IndexKind, type Ref, type Timestamp, type Type } from '@velcode/core'
 import {
   type Message,
   type NewMessage,
   type SharedMessage,
   type SharedMessages,
   gmailIntegrationKind
-} from '@hcengineering/gmail'
+} from '@velcode/gmail'
 import {
   ArrOf,
   type Builder,
@@ -34,17 +34,17 @@ import {
   TypeString,
   TypeTimestamp,
   UX
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import contact from '@hcengineering/model-contact'
-import core, { TAttachedDoc, TDoc } from '@hcengineering/model-core'
-import view, { createAction } from '@hcengineering/model-view'
-import setting from '@hcengineering/setting'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import contact from '@velcode/model-contact'
+import core, { TAttachedDoc, TDoc } from '@velcode/model-core'
+import view, { createAction } from '@velcode/model-view'
+import setting from '@velcode/setting'
 
 import gmail from './plugin'
 import { defineNotifications } from './notification'
 
-export { gmailId } from '@hcengineering/gmail'
+export { gmailId } from '@velcode/gmail'
 export { gmailOperation } from './migration'
 export { default } from './plugin'
 

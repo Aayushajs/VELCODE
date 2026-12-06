@@ -3,9 +3,9 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Ref } from '@hcengineering/core'
-import type { Issue } from '@hcengineering/tracker'
-import { IssuePriority } from '@hcengineering/tracker'
+import type { Ref } from '@velcode/core'
+import type { Issue } from '@velcode/tracker'
+import { IssuePriority } from '@velcode/tracker'
 import { cycleSort, comparatorFor, parseSortState, NO_SORT, type GanttSortState } from '../sidebar-sort'
 
 interface IssueOverrides {

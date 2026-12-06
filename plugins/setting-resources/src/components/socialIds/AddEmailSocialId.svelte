@@ -14,17 +14,17 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import contact, { getCurrentEmployee, SocialIdentityProvider, SocialIdentityRef } from '@hcengineering/contact'
-  import { EditBox, Label, Button, CodeForm, TimeLeft, Status as StatusControl } from '@hcengineering/ui'
-  import { OtpInfo } from '@hcengineering/account-client'
-  import { buildSocialIdString, getCurrentAccount, setCurrentAccount, SocialId, Timestamp } from '@hcengineering/core'
-  import { OK, PlatformError, Severity, Status, unknownError } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
+  import contact, { getCurrentEmployee, SocialIdentityProvider, SocialIdentityRef } from '@velcode/contact'
+  import { EditBox, Label, Button, CodeForm, TimeLeft, Status as StatusControl } from '@velcode/ui'
+  import { OtpInfo } from '@velcode/account-client'
+  import { buildSocialIdString, getCurrentAccount, setCurrentAccount, SocialId, Timestamp } from '@velcode/core'
+  import { OK, PlatformError, Severity, Status, unknownError } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
 
   import AddSocialId from './AddSocialId.svelte'
   import setting from '../../plugin'
   import { getAccountClient } from '../../utils'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let provider: SocialIdentityProvider
   export let onAdded: (socialId: SocialId) => void | Promise<void>

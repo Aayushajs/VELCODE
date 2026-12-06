@@ -6,7 +6,7 @@ import type {
   AnswerDataAssessFunction,
   MultipleChoiceAssessment,
   MultipleChoiceAssessmentAnswer
-} from '@hcengineering/questions'
+} from '@velcode/questions'
 
 /** @public */
 export const MultipleChoiceAssessmentAssess: AnswerDataAssessFunction<

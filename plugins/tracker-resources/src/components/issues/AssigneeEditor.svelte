@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee, Person } from '@hcengineering/contact'
-  import { AssigneeBox, AssigneePopup, employeeRefByAccountUuidStore } from '@hcengineering/contact-resources'
-  import { AssigneeCategory } from '@hcengineering/contact-resources/src/assignee'
-  import { Doc, DocumentQuery, notEmpty, Ref, Space } from '@hcengineering/core'
-  import { RuleApplyResult, getClient, getDocRules } from '@hcengineering/presentation'
-  import { Component, Issue, TrackerEvents } from '@hcengineering/tracker'
-  import { ButtonKind, ButtonSize, IconSize, TooltipAlignment } from '@hcengineering/ui'
-  import { Analytics } from '@hcengineering/analytics'
+  import contact, { Employee, Person } from '@velcode/contact'
+  import { AssigneeBox, AssigneePopup, employeeRefByAccountUuidStore } from '@velcode/contact-resources'
+  import { AssigneeCategory } from '@velcode/contact-resources/src/assignee'
+  import { Doc, DocumentQuery, notEmpty, Ref, Space } from '@velcode/core'
+  import { RuleApplyResult, getClient, getDocRules } from '@velcode/presentation'
+  import { Component, Issue, TrackerEvents } from '@velcode/tracker'
+  import { ButtonKind, ButtonSize, IconSize, TooltipAlignment } from '@velcode/ui'
+  import { Analytics } from '@velcode/analytics'
   import { createEventDispatcher } from 'svelte'
 
   import tracker from '../../plugin'

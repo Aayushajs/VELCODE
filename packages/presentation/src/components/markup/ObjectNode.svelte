@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { Component, Icon, Label, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import contact from '@hcengineering/contact'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { Component, Icon, Label, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
+  import contact from '@velcode/contact'
 
   import { createQuery, getClient } from '../../utils'
   import MessageBox from '../MessageBox.svelte'

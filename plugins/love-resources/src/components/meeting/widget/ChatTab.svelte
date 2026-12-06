@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import love, { MeetingMinutes } from '@hcengineering/love'
-  import { ChannelEmbeddedContent } from '@hcengineering/chunter-resources'
-  import { ActivityMessage } from '@hcengineering/activity'
-  import { updateTabData, WidgetState } from '@hcengineering/workbench-resources'
+  import love, { MeetingMinutes } from '@velcode/love'
+  import { ChannelEmbeddedContent } from '@velcode/chunter-resources'
+  import { ActivityMessage } from '@velcode/activity'
+  import { updateTabData, WidgetState } from '@velcode/workbench-resources'
 
   export let widgetState: WidgetState
   export let meetingMinutes: MeetingMinutes

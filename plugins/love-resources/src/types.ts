@@ -1,5 +1,5 @@
-import { type DefSeparators } from '@hcengineering/ui'
-import { type RoomLanguage } from '@hcengineering/love'
+import { type DefSeparators } from '@velcode/ui'
+import { type RoomLanguage } from '@velcode/love'
 
 export interface ResizeInitParams {
   x: number

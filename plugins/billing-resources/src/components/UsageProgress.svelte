@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { IntlString } from '@hcengineering/platform'
-  import { Label, PaletteColorIndexes, Progress, humanReadableFileSize } from '@hcengineering/ui'
+  import { IntlString } from '@velcode/platform'
+  import { Label, PaletteColorIndexes, Progress, humanReadableFileSize } from '@velcode/ui'
   import plugin from '../plugin'
 
   export let label: IntlString

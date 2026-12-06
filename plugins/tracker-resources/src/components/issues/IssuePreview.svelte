@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment from '@hcengineering/attachment'
-  import { AttachmentDocList } from '@hcengineering/attachment-resources'
-  import { ChatMessagePopup } from '@hcengineering/chunter-resources'
-  import { Ref } from '@hcengineering/core'
-  import { IconForward, createQuery, getClient } from '@hcengineering/presentation'
-  import { CollaborativeTextEditor } from '@hcengineering/text-editor-resources'
-  import { Issue } from '@hcengineering/tracker'
-  import { Label, Scroller, resizeObserver } from '@hcengineering/ui'
-  import { getCollaborationUser } from '@hcengineering/view-resources'
+  import attachment from '@velcode/attachment'
+  import { AttachmentDocList } from '@velcode/attachment-resources'
+  import { ChatMessagePopup } from '@velcode/chunter-resources'
+  import { Ref } from '@velcode/core'
+  import { IconForward, createQuery, getClient } from '@velcode/presentation'
+  import { CollaborativeTextEditor } from '@velcode/text-editor-resources'
+  import { Issue } from '@velcode/tracker'
+  import { Label, Scroller, resizeObserver } from '@velcode/ui'
+  import { getCollaborationUser } from '@velcode/view-resources'
 
   import tracker from '../../plugin'
   import AssigneeEditor from './AssigneeEditor.svelte'

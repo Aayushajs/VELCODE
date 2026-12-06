@@ -2,9 +2,9 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import { focusActionWithAvailability } from '@hcengineering/questions-resources'
-import type { TrainingRequest } from '@hcengineering/training'
-import { getClient } from '@hcengineering/presentation'
+import { focusActionWithAvailability } from '@velcode/questions-resources'
+import type { TrainingRequest } from '@velcode/training'
+import { getClient } from '@velcode/presentation'
 import { canCancelTrainingRequest, getCurrentEmployeeRef } from '../utils'
 
 export const trainingRequestCancelAction = focusActionWithAvailability<TrainingRequest>(

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { SelectPopup } from '@hcengineering/ui'
-  import view, { Filter, FilterMode } from '@hcengineering/view'
-  import { FilterQuery } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { SelectPopup } from '@velcode/ui'
+  import view, { Filter, FilterMode } from '@velcode/view'
+  import { FilterQuery } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import recruit from '../plugin'
 

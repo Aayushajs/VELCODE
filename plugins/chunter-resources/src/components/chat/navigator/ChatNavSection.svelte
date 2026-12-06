@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { statusByUserStore } from '@hcengineering/contact-resources'
-  import { Doc, reduceCalls, Ref } from '@hcengineering/core'
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import { getResource, IntlString, translate } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import ui, { Action, AnySvelteComponent, IconSize, ModernButton, NavGroup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { getDocTitle } from '@hcengineering/view-resources'
+  import contact from '@velcode/contact'
+  import { statusByUserStore } from '@velcode/contact-resources'
+  import { Doc, reduceCalls, Ref } from '@velcode/core'
+  import { DocNotifyContext } from '@velcode/notification'
+  import { getResource, IntlString, translate } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import ui, { Action, AnySvelteComponent, IconSize, ModernButton, NavGroup } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { getDocTitle } from '@velcode/view-resources'
 
   import { createEventDispatcher } from 'svelte'
   import chunter from '../../../plugin'

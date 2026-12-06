@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedData } from '@hcengineering/core'
+  import { AttachedData } from '@velcode/core'
 
-  import { getClient } from '@hcengineering/presentation'
-  import { Issue, IssueDraft } from '@hcengineering/tracker'
-  import { Button, ButtonKind, ButtonSize, eventToHTMLElement, showPopup } from '@hcengineering/ui'
-  import { EditBoxPopup, FixedColumn } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { Issue, IssueDraft } from '@velcode/tracker'
+  import { Button, ButtonKind, ButtonSize, eventToHTMLElement, showPopup } from '@velcode/ui'
+  import { EditBoxPopup, FixedColumn } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../../../plugin'
   import EstimationPopup from './EstimationPopup.svelte'

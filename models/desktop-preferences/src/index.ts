@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { AccountRole } from '@hcengineering/core'
-import { Model, type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import notification from '@hcengineering/notification'
+import { AccountRole } from '@velcode/core'
+import { Model, type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import preference, { TPreference } from '@velcode/model-preference'
+import notification from '@velcode/notification'
 
-import desktopPreferences, { type DesktopNotificationPreference } from '@hcengineering/desktop-preferences'
+import desktopPreferences, { type DesktopNotificationPreference } from '@velcode/desktop-preferences'
 
-export { desktopPreferencesId } from '@hcengineering/desktop-preferences'
+export { desktopPreferencesId } from '@velcode/desktop-preferences'
 
 @Model(desktopPreferences.class.DesktopNotificationPreference, preference.class.Preference)
 export class TDesktopNotificationPreference extends TPreference implements DesktopNotificationPreference {

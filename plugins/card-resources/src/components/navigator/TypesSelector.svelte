@@ -20,11 +20,11 @@
     getEventPositionElement,
     NestedSelectPopup,
     type NestedSelectItem
-  } from '@hcengineering/ui'
-  import { Ref, ClassifierKind, type Class, type Doc } from '@hcengineering/core'
-  import { MasterTag } from '@hcengineering/card'
-  import { getClient, IconWithEmoji } from '@hcengineering/presentation'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { Ref, ClassifierKind, type Class, type Doc } from '@velcode/core'
+  import { MasterTag } from '@velcode/card'
+  import { getClient, IconWithEmoji } from '@velcode/presentation'
+  import view from '@velcode/view'
   import card from '../../plugin'
 
   export let value: Ref<MasterTag>[]

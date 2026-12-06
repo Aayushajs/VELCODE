@@ -15,22 +15,22 @@
 //
 -->
 <script lang="ts">
-  import { Schedule } from '@hcengineering/calendar'
-  import { getCurrentEmployee } from '@hcengineering/contact'
+  import { Schedule } from '@velcode/calendar'
+  import { getCurrentEmployee } from '@velcode/contact'
   import presentation, {
     copyTextToClipboard,
     createQuery,
     getClient,
     getCurrentWorkspaceUrl,
     MessageBox
-  } from '@hcengineering/presentation'
-  import { Action, ButtonIcon, IconAdd, IconDelete, IconLink, NavItem, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { TreeElement } from '@hcengineering/view-resources'
+  } from '@velcode/presentation'
+  import { Action, ButtonIcon, IconAdd, IconDelete, IconLink, NavItem, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { TreeElement } from '@velcode/view-resources'
   import ScheduleEditor from './ScheduleEditor.svelte'
   import calendar from '../plugin'
-  import { SortingOrder } from '@hcengineering/core'
-  import { getMetadata } from '@hcengineering/platform'
+  import { SortingOrder } from '@velcode/core'
+  import { getMetadata } from '@velcode/platform'
 
   const currentUser = getCurrentEmployee()
   const scheduleUrl = getMetadata(calendar.metadata.PublicScheduleURL)

@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import type { Contact, Employee } from '@hcengineering/contact'
-import type { Arr, AttachedDoc, Class, Doc, Markup, Mixin, Ref, Type } from '@hcengineering/core'
-import { NotificationType } from '@hcengineering/notification'
-import type { Asset, IntlString, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { Viewlet } from '@hcengineering/view'
+import type { Contact, Employee } from '@velcode/contact'
+import type { Arr, AttachedDoc, Class, Doc, Markup, Mixin, Ref, Type } from '@velcode/core'
+import { NotificationType } from '@velcode/notification'
+import type { Asset, IntlString, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { Viewlet } from '@velcode/view'
 
 /**
  * @public

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import presentation, { getClient, MessageBox } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { clearSettingsStore } from '@hcengineering/setting-resources'
-  import { Button, IconDelete, Label, Modal, ModernEditbox, showPopup } from '@hcengineering/ui'
-  import view, { Viewlet } from '@hcengineering/view'
+  import presentation, { getClient, MessageBox } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { clearSettingsStore } from '@velcode/setting-resources'
+  import { Button, IconDelete, Label, Modal, ModernEditbox, showPopup } from '@velcode/ui'
+  import view, { Viewlet } from '@velcode/view'
 
-  import { AttributeConfig, Config } from '@hcengineering/view-resources'
+  import { AttributeConfig, Config } from '@velcode/view-resources'
   import card from '../../../plugin'
   import DescriptorBox from './DescriptorBox.svelte'
   import { updateViewletConfig } from './utils'
@@ -71,11 +71,11 @@
   <svelte:fragment slot="actions">
     <Button icon={IconDelete} kind={'dangerous'} on:click={remove} />
   </svelte:fragment>
-  <div class="hulyModal-content__titleGroup">
+  <div class="velcodeModal-content__titleGroup">
     <ModernEditbox bind:value={title} label={view.string.Title} size={'large'} kind={'ghost'} />
   </div>
-  <div class="hulyModal-content__settingsSet">
-    <div class="hulyModal-content__settingsSet-line">
+  <div class="velcodeModal-content__settingsSet">
+    <div class="velcodeModal-content__settingsSet-line">
       <span class="label">
         <Label label={view.string.Type} />
       </span>
@@ -83,7 +83,7 @@
         <DescriptorBox label={card.string.SelectViewType} bind:value={type} />
       </div>
     </div>
-    <div class="hulyModal-content__settingsSet-line">
+    <div class="velcodeModal-content__settingsSet-line">
       <span class="label">
         <Label label={setting.string.Settings} />
       </span>

@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { type Person } from '@hcengineering/contact'
-import type { AttachedDoc, Class, Doc, Mixin, Ref, Timestamp, Tx } from '@hcengineering/core'
-import type { Asset, IntlString, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { AnyComponent } from '@hcengineering/ui'
-import { ChatMessage } from '@hcengineering/chunter'
+import { type Person } from '@velcode/contact'
+import type { AttachedDoc, Class, Doc, Mixin, Ref, Timestamp, Tx } from '@velcode/core'
+import type { Asset, IntlString, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { AnyComponent } from '@velcode/ui'
+import { ChatMessage } from '@velcode/chunter'
 
 /**
  * @public

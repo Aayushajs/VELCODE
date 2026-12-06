@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole, Class, Doc, DocumentQuery, Ref, Space, getCurrentAccount } from '@hcengineering/core'
-  import { getClient, reduceCalls } from '@hcengineering/presentation'
-  import { Button, IconAdd, IconClose, eventToHTMLElement, getCurrentLocation, showPopup } from '@hcengineering/ui'
-  import { Filter, FilterMode, FilteredView, ViewOptions, Viewlet } from '@hcengineering/view'
+  import { AccountRole, Class, Doc, DocumentQuery, Ref, Space, getCurrentAccount } from '@velcode/core'
+  import { getClient, reduceCalls } from '@velcode/presentation'
+  import { Button, IconAdd, IconClose, eventToHTMLElement, getCurrentLocation, showPopup } from '@velcode/ui'
+  import { Filter, FilterMode, FilteredView, ViewOptions, Viewlet } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { filterStore, removeFilter, selectedFilterStore, setFilters, updateFilter } from '../../filter'
   import { makeFilterQuery } from '../../filter/query-builder'

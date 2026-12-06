@@ -14,8 +14,8 @@
 // limitations under the License.
 //
 
-import card from '@hcengineering/card'
-import chunter from '@hcengineering/chunter'
+import card from '@velcode/card'
+import chunter from '@velcode/chunter'
 import contact, {
   Channel,
   Contact,
@@ -30,7 +30,7 @@ import contact, {
   Person,
   PersonSpace,
   type UserProfile
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import core, {
   AccountRole,
   AccountUuid,
@@ -53,12 +53,12 @@ import core, {
   TypedSpace,
   TxFactory,
   PermissionsGrant
-} from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import { makeRank } from '@hcengineering/rank'
-import { getAccountBySocialId, getCurrentPerson } from '@hcengineering/server-contact'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import { makeRank } from '@velcode/rank'
+import { getAccountBySocialId, getCurrentPerson } from '@velcode/server-contact'
+import serverCore, { TriggerControl } from '@velcode/server-core'
+import { workbenchId } from '@velcode/workbench'
 
 export async function OnSpaceTypeMembers (txes: Tx[], control: TriggerControl): Promise<Tx[]> {
   const result: Tx[] = []

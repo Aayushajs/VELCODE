@@ -15,11 +15,11 @@
 //
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import core, { Doc, Mixin, Ref } from '@hcengineering/core'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { DropdownLabelsIntl, Label, Toggle } from '@hcengineering/ui'
+  import { MasterTag } from '@velcode/card'
+  import core, { Doc, Mixin, Ref } from '@velcode/core'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { DropdownLabelsIntl, Label, Toggle } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import card from '../../plugin'
 

@@ -14,13 +14,13 @@
 // limitations under the License.
 //
 
-import { DOMAIN_TX, type WorkspaceDataId, type MeasureContext, type Ref, type WorkspaceIds } from '@hcengineering/core'
-import { DOMAIN_ATTACHMENT } from '@hcengineering/model-attachment'
-import contact, { DOMAIN_CHANNEL } from '@hcengineering/model-contact'
-import { DOMAIN_TELEGRAM } from '@hcengineering/model-telegram'
-import { getMongoClient, getWorkspaceMongoDB } from '@hcengineering/mongo'
-import { type StorageAdapter } from '@hcengineering/server-core'
-import telegram, { type SharedTelegramMessage, type SharedTelegramMessages } from '@hcengineering/telegram'
+import { DOMAIN_TX, type WorkspaceDataId, type MeasureContext, type Ref, type WorkspaceIds } from '@velcode/core'
+import { DOMAIN_ATTACHMENT } from '@velcode/model-attachment'
+import contact, { DOMAIN_CHANNEL } from '@velcode/model-contact'
+import { DOMAIN_TELEGRAM } from '@velcode/model-telegram'
+import { getMongoClient, getWorkspaceMongoDB } from '@velcode/mongo'
+import { type StorageAdapter } from '@velcode/server-core'
+import telegram, { type SharedTelegramMessage, type SharedTelegramMessages } from '@velcode/telegram'
 import { type Document, type UpdateFilter } from 'mongodb'
 
 const LastMessages = 'last-msgs'

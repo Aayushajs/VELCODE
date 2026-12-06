@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { BitrixEntityMapping, BitrixFieldMapping, Fields, MappingOperation } from '@hcengineering/bitrix'
-  import { AnyAttribute } from '@hcengineering/core'
-  import presentation, { Card } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
+  import { BitrixEntityMapping, BitrixFieldMapping, Fields, MappingOperation } from '@velcode/bitrix'
+  import { AnyAttribute } from '@velcode/core'
+  import presentation, { Card } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
   import bitrix from '../plugin'
   import CopyMapping from './mappings/CopyMapping.svelte'
   import CreateAttachedDocMapping from './mappings/CreateHRApplicationMapping.svelte'

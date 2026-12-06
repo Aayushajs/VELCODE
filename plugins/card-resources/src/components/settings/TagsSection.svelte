@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import { Class, ClassifierKind, Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { ClassHierarchy } from '@hcengineering/setting-resources'
-  import { ButtonIcon, getCurrentLocation, Icon, IconAdd, Label, navigate, showPopup } from '@hcengineering/ui'
+  import { MasterTag } from '@velcode/card'
+  import { Class, ClassifierKind, Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { ClassHierarchy } from '@velcode/setting-resources'
+  import { ButtonIcon, getCurrentLocation, Icon, IconAdd, Label, navigate, showPopup } from '@velcode/ui'
   import card from '../../plugin'
   import CreateTag from '../CreateTag.svelte'
   import TagsHierarchy from './TagsHierarchy.svelte'
@@ -55,7 +55,7 @@
   }
 </script>
 
-<div class="hulyTableAttr-header font-medium-12">
+<div class="velcodeTableAttr-header font-medium-12">
   <Icon icon={card.icon.Tag} size="small" />
   <span><Label label={card.string.Tags} /></span>
   <ButtonIcon
@@ -72,7 +72,7 @@
   />
 </div>
 {#if descendants.length}
-  <div class="hulyTableAttr-content task">
+  <div class="velcodeTableAttr-content task">
     <TagsHierarchy
       kind={ClassifierKind.MIXIN}
       classes={descendants}

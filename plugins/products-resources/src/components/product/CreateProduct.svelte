@@ -19,11 +19,11 @@
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher } from 'svelte'
 
-  import { type DocumentSpaceType } from '@hcengineering/controlled-documents'
-  import { type Product, ProductVersionState } from '@hcengineering/products'
-  import { type Attachment } from '@hcengineering/attachment'
-  import { AttachmentPresenter, AttachmentStyledBox } from '@hcengineering/attachment-resources'
-  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@hcengineering/contact-resources'
+  import { type DocumentSpaceType } from '@velcode/controlled-documents'
+  import { type Product, ProductVersionState } from '@velcode/products'
+  import { type Attachment } from '@velcode/attachment'
+  import { AttachmentPresenter, AttachmentStyledBox } from '@velcode/attachment-resources'
+  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@velcode/contact-resources'
   import core, {
     AccountUuid,
     Data,
@@ -36,9 +36,9 @@
     generateId,
     getCurrentAccount,
     notEmpty
-  } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Card, MessageBox, IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Card, MessageBox, IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
   import {
     Button,
     DropdownLabelsIntl,
@@ -49,9 +49,9 @@
     getPlatformColorDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { IconPicker, SpaceTypeSelector } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { IconPicker, SpaceTypeSelector } from '@velcode/view-resources'
 
   import products from '../../plugin'
 

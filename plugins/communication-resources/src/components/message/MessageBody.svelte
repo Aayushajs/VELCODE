@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import { PersonPreviewProvider, Avatar } from '@hcengineering/contact-resources'
-  import { formatName, Person } from '@hcengineering/contact'
-  import { Message } from '@hcengineering/communication-types'
-  import { Card } from '@hcengineering/card'
-  import { Label } from '@hcengineering/ui'
+  import { PersonPreviewProvider, Avatar } from '@velcode/contact-resources'
+  import { formatName, Person } from '@velcode/contact'
+  import { Message } from '@velcode/communication-types'
+  import { Card } from '@velcode/card'
+  import { Label } from '@velcode/ui'
 
   import communication from '../../plugin'
   import MessageInput from '../input/MessageInput.svelte'

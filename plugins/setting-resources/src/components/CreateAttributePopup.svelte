@@ -13,19 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, {
-    AnyAttribute,
-    Class,
-    Data,
-    Doc,
-    generateId,
-    IndexKind,
-    PropertyType,
-    Ref,
-    Type
-  } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation, { getClient, Card } from '@hcengineering/presentation'
+  import core, { AnyAttribute, Class, Data, Doc, generateId, IndexKind, PropertyType, Ref, Type } from '@velcode/core'
+  import { Asset, getEmbeddedLabel } from '@velcode/platform'
+  import presentation, { getClient, Card } from '@velcode/presentation'
   import {
     AnyComponent,
     Component,
@@ -35,12 +25,12 @@
     showPopup,
     ButtonIcon,
     Toggle
-  } from '@hcengineering/ui'
-  import { DropdownIntlItem } from '@hcengineering/ui/src/types'
+  } from '@velcode/ui'
+  import { DropdownIntlItem } from '@velcode/ui/src/types'
   import setting from '../plugin'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
-  import { IconPicker } from '@hcengineering/view-resources'
+  import { IconPicker } from '@velcode/view-resources'
 
   export let _class: Ref<Class<Doc>>
   export let isCard: boolean = false
@@ -143,8 +133,8 @@
   on:close
   canSave={!(type === undefined || name === undefined || name.trim().length === 0)}
 >
-  <div class="hulyModal-container">
-    <div class="hulyModal-content__titleGroup">
+  <div class="velcodeModal-container">
+    <div class="velcodeModal-content__titleGroup">
       <div class="flex items-center">
         <ButtonIcon
           icon={icon ?? setting.icon.Enums}

@@ -2,7 +2,7 @@
 // Copyright © 2024 Hardcore Engineering Inc.
 //
 
-import core from '@hcengineering/core'
+import core from '@velcode/core'
 
 import documents from './plugin'
 

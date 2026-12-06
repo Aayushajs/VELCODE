@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import type { Doc, Hierarchy } from '@hcengineering/core'
-import { concatLink } from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
-import { getObjectLinkFragment } from '@hcengineering/view-resources'
-import { locationToUrl } from '@hcengineering/ui'
-import view from '@hcengineering/view'
+import type { Doc, Hierarchy } from '@velcode/core'
+import { concatLink } from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
+import { getObjectLinkFragment } from '@velcode/view-resources'
+import { locationToUrl } from '@velcode/ui'
+import view from '@velcode/view'
 import { escapeMarkdownLinkText, escapeMarkdownLinkUrl } from './escape'
 
 /**

@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { DocumentQuery } from '@hcengineering/core'
-  import { Button, Breadcrumb, Scroller, SearchInput, showPopup, IconAdd, Header } from '@hcengineering/ui'
-  import type { Category } from '@hcengineering/inventory'
+  import core, { DocumentQuery } from '@velcode/core'
+  import { Button, Breadcrumb, Scroller, SearchInput, showPopup, IconAdd, Header } from '@velcode/ui'
+  import type { Category } from '@velcode/inventory'
   import inventory from '../plugin'
   import CreateCategory from './CreateCategory.svelte'
   import HierarchyView from './HierarchyView.svelte'
-  // import { deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
+  // import { deviceOptionsStore as deviceInfo } from '@velcode/ui'
 
   let search = ''
   let resultQuery: DocumentQuery<Category> = {}

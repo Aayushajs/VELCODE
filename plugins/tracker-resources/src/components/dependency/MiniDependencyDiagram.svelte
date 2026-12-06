@@ -4,9 +4,9 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { translate } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/ui'
-  import type { IntlString } from '@hcengineering/platform'
+  import { translate } from '@velcode/platform'
+  import { themeStore } from '@velcode/ui'
+  import type { IntlString } from '@velcode/platform'
   import tracker from '../../plugin'
   import { type DiagramKindCode, getDiagramSvgPaths } from './diagram-helpers'
 

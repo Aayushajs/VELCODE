@@ -1,0 +1,88 @@
+name: Desktop (Tauri)
+
+on:
+  push:
+    branches: [dev, main]
+    paths:
+      - 'desktop-tauri/**'
+      - 'desktop/src/ui/types.ts'
+      - '.github/workflows/desktop-tauri.yml'
+  pull_request:
+    branches: [dev, main]
+    paths:
+      - 'desktop-tauri/**'
+      - 'desktop/src/ui/types.ts'
+      - '.github/workflows/desktop-tauri.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: desktop-tauri-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: desktop-tauri
+
+jobs:
+  bridge:
+    name: Bridge typecheck and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+          cache-dependency-path: desktop-tauri/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build:bridge
+
+  windows:
+    name: Windows (fmt, clippy, test, MSI/NSIS)
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+          cache-dependency-path: desktop-tauri/package-lock.json
+      - name: Rust toolchain
+        shell: bash
+        run: |
+          rustup toolchain install stable --profile minimal --component rustfmt,clippy
+          rustup default stable
+          rustc --version
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop-tauri/src-tauri
+      - run: npm ci
+      - name: Prepare bridge and placeholder UI
+        run: npm run prepare:app
+      - name: cargo fmt
+        working-directory: desktop-tauri/src-tauri
+        run: cargo fmt --check
+      - name: cargo clippy
+        working-directory: desktop-tauri/src-tauri
+        run: cargo clippy --all-targets -- -D warnings
+      - name: cargo test
+        working-directory: desktop-tauri/src-tauri
+        run: cargo test
+      - name: Build MSI and NSIS (unsigned)
+        run: npm run tauri build
+      - name: Upload installers
+        uses: actions/upload-artifact@v7
+        with:
+          name: velcode-desktop-windows
+          path: |
+            desktop-tauri/src-tauri/target/release/bundle/msi/*.msi
+            desktop-tauri/src-tauri/target/release/bundle/nsis/*.exe
+          if-no-files-found: error
+          retention-days: 14

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import platform, { IntlString, PlatformError } from '@hcengineering/platform'
-  import ui, { Button, EditBox, IconClose, Label, IconError } from '@hcengineering/ui'
+  import platform, { IntlString, PlatformError } from '@velcode/platform'
+  import ui, { Button, EditBox, IconClose, Label, IconError } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import { type Integration } from '@hcengineering/account-client'
+  import { type Integration } from '@velcode/account-client'
   import { isValidPhoneNumber } from 'libphonenumber-js'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   import PhoneInput from './PhoneInput.svelte'
   import PinPad from './PinPad.svelte'

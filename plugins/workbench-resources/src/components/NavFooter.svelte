@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { Component, Icon, Label, navFooterExtensions, showPopup } from '@hcengineering/ui'
+  import { getMetadata } from '@velcode/platform'
+  import presentation from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { Component, Icon, Label, navFooterExtensions, showPopup } from '@velcode/ui'
   import workbench from '../plugin'
   import HelpAndSupport from './HelpAndSupport.svelte'
 

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { eventToHTMLElement, Label, ModernButton, showPopup, Icon, ButtonIcon } from '@hcengineering/ui'
+  import { eventToHTMLElement, Label, ModernButton, showPopup, Icon, ButtonIcon } from '@velcode/ui'
   import PinnedMessagesPopup from './PinnedMessagesPopup.svelte'
-  import { createQuery } from '@hcengineering/presentation'
-  import activity from '@hcengineering/activity'
-  import { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import view from '@hcengineering/view'
+  import { createQuery } from '@velcode/presentation'
+  import activity from '@velcode/activity'
+  import { Class, Doc, Ref, Space } from '@velcode/core'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
 
   import chunter from '../plugin'

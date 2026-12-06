@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { type MeasureContext, PersonId, PersonUuid, SocialIdType, WorkspaceUuid } from '@hcengineering/core'
-import { type RestClient } from '@hcengineering/api-client'
-import { createRestClient } from '@hcengineering/api-client'
+import { type MeasureContext, PersonId, PersonUuid, SocialIdType, WorkspaceUuid } from '@velcode/core'
+import { type RestClient } from '@velcode/api-client'
+import { createRestClient } from '@velcode/api-client'
 import { EmailContact } from './types'
-import { WorkspaceLoginInfo } from '@hcengineering/account-client'
+import { WorkspaceLoginInfo } from '@velcode/account-client'
 
 export interface CachedPerson {
   socialId: PersonId

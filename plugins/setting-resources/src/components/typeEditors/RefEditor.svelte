@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AnyAttribute, Class, Doc, DOMAIN_STATUS, Ref, RefTo } from '@hcengineering/core'
-  import { TypeRef } from '@hcengineering/model'
-  import { getClient } from '@hcengineering/presentation'
-  import { Component, DropdownLabelsIntl, Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view-resources/src/plugin'
-  import card from '@hcengineering/card'
+  import core, { AnyAttribute, Class, Doc, DOMAIN_STATUS, Ref, RefTo } from '@velcode/core'
+  import { TypeRef } from '@velcode/model'
+  import { getClient } from '@velcode/presentation'
+  import { Component, DropdownLabelsIntl, Label } from '@velcode/ui'
+  import view from '@velcode/view-resources/src/plugin'
+  import card from '@velcode/card'
   import { createEventDispatcher } from 'svelte'
-  import type { ButtonKind, ButtonSize, DropdownIntlItem } from '@hcengineering/ui'
-  import contactPlugin from '@hcengineering/contact'
+  import type { ButtonKind, ButtonSize, DropdownIntlItem } from '@velcode/ui'
+  import contactPlugin from '@velcode/contact'
 
   export let type: RefTo<Doc> | undefined
   export let attribute: AnyAttribute | undefined

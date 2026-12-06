@@ -14,12 +14,12 @@
 // limitations under the License.
 //
 
-import type { AttachedDoc, Blob, BlobMetadata, Class, Doc, Ref } from '@hcengineering/core'
-import type { Asset, Plugin } from '@hcengineering/platform'
-import { IntlString, plugin, Resource } from '@hcengineering/platform'
-import type { Preference } from '@hcengineering/preference'
-import { AnyComponent } from '@hcengineering/ui'
-import { Widget } from '@hcengineering/workbench'
+import type { AttachedDoc, Blob, BlobMetadata, Class, Doc, Ref } from '@velcode/core'
+import type { Asset, Plugin } from '@velcode/platform'
+import { IntlString, plugin, Resource } from '@velcode/platform'
+import type { Preference } from '@velcode/preference'
+import { AnyComponent } from '@velcode/ui'
+import { Widget } from '@velcode/workbench'
 
 export * from './analytics'
 

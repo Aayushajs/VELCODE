@@ -1,13 +1,13 @@
-import { type Doc, type Tx, type TxCreateDoc } from '@hcengineering/core'
+import { type Doc, type Tx, type TxCreateDoc } from '@velcode/core'
 
 // Imported AFTER the mocks (jest.mock is hoisted by ts-jest, so even these
 // top-level ESM imports see the mocked modules). Avoid `require()` so the file
 // passes `tsc --noEmit` (the package's tsconfig ships @types/jest).
 import { getCollaborators } from '../index'
-import coreDefault from '@hcengineering/core'
+import coreDefault from '@velcode/core'
 
 // ------------------------------------------------------------------
-// jest.mock for @hcengineering/core
+// jest.mock for @velcode/core
 //
 // getCollaborators bails immediately unless getClassCollaborators(...) returns a
 // mixin for the (parent) doc's class. That helper reads the model DB, which is
@@ -16,12 +16,12 @@ import coreDefault from '@hcengineering/core'
 // attribute. Everything else (default export `core`, TxProcessor, ...) stays
 // real so the REAL getAddCollaboratTxes builds genuine Collaborator txes.
 //
-// jest.requireActual('@hcengineering/core') cannot be spread ({...actual}) in
+// jest.requireActual('@velcode/core') cannot be spread ({...actual}) in
 // ts-jest (eager getters trip a circular-dependency crash in the compiled lib);
 // delegate through a Proxy and override ONLY the one helper.
 // ------------------------------------------------------------------
-jest.mock('@hcengineering/core', () => {
-  const actual = jest.requireActual('@hcengineering/core')
+jest.mock('@velcode/core', () => {
+  const actual = jest.requireActual('@velcode/core')
   const mockGetClassCollaborators = jest.fn(() => ({ allFields: false, fields: ['user'] }))
   return new Proxy(actual, {
     get (target: any, prop: string) {
@@ -33,7 +33,7 @@ jest.mock('@hcengineering/core', () => {
 
 // server-contact pulls a heavy dependency graph; getValueCollaborators only
 // touches it on Ref/PersonId paths, which the TypeAccountUuid fixture avoids.
-jest.mock('@hcengineering/server-contact', () => ({
+jest.mock('@velcode/server-contact', () => ({
   getAccountBySocialId: jest.fn(async () => undefined),
   getEmployeesBySocialIds: jest.fn(async () => ({}))
 }))

@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Channel, ChunterSpace } from '@hcengineering/chunter'
-  import { getCurrentAccount } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, EditBox } from '@hcengineering/ui'
+  import { Channel, ChunterSpace } from '@velcode/chunter'
+  import { getCurrentAccount } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, EditBox } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import chunter from '../plugin'
   import EditChannelDescriptionAttachments from './EditChannelDescriptionAttachments.svelte'

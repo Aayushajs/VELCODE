@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { MeasureContext } from '@hcengineering/core'
+import { MeasureContext } from '@velcode/core'
 import * as cheerio from 'cheerio'
 import { imageSize } from 'image-size'
 import oembedProviders from 'oembed-providers'
@@ -88,7 +88,7 @@ interface ImageDimensions {
 
 const DEFAULT_TIMEOUT_MS = 10_000
 const DEFAULT_MAX_IMAGE_BYTES = 10 * 1024 * 1024 // 10MB
-const OEMBED_SERVICE_NAME = 'Huly Link Preview Service/1.0'
+const OEMBED_SERVICE_NAME = 'Velcode Link Preview Service/1.0'
 
 // ============================================================================
 // Error Classes

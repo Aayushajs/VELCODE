@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { DocSyncInfo } from '@hcengineering/github'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Card, getClient } from '@velcode/presentation'
+  import { DocSyncInfo } from '@velcode/github'
 
   export let issue: DocSyncInfo
   function allowEdit (): void {

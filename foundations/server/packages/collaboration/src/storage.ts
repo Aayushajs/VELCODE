@@ -24,9 +24,9 @@ import {
   generateId,
   makeCollabJsonId,
   makeCollabYdocId
-} from '@hcengineering/core'
-import { type StorageAdapter } from '@hcengineering/server-core'
-import { yDocToMarkup } from '@hcengineering/text-ydoc'
+} from '@velcode/core'
+import { type StorageAdapter } from '@velcode/server-core'
+import { yDocToMarkup } from '@velcode/text-ydoc'
 import { Doc as YDoc } from 'yjs'
 
 import { yDocFromBuffer, yDocToBuffer } from './ydoc'

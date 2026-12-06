@@ -10,9 +10,9 @@ import type {
   Version,
   WorkspaceInfoWithStatus,
   WorkspaceUuid
-} from '@hcengineering/core'
-import core, { Hierarchy, systemAccountUuid, TxProcessor, versionToString } from '@hcengineering/core'
-import { getAccountClient, getTransactorEndpoint } from '@hcengineering/server-client'
+} from '@velcode/core'
+import core, { Hierarchy, systemAccountUuid, TxProcessor, versionToString } from '@velcode/core'
+import { getAccountClient, getTransactorEndpoint } from '@velcode/server-client'
 import {
   createContentAdapter,
   QueueTopic,
@@ -30,11 +30,11 @@ import {
   type QueueWorkspaceMessage,
   type QueueWorkspaceReindexMessage,
   type StorageAdapter
-} from '@hcengineering/server-core'
-import { type QueueSourced, type FulltextDBConfiguration } from '@hcengineering/server-indexer'
-import { generateToken } from '@hcengineering/server-token'
-import { type Event } from '@hcengineering/communication-sdk-types'
-import { getWorkspaceClient as getHulylakeClient } from '@hcengineering/hulylake-client'
+} from '@velcode/server-core'
+import { type QueueSourced, type FulltextDBConfiguration } from '@velcode/server-indexer'
+import { generateToken } from '@velcode/server-token'
+import { type Event } from '@velcode/communication-sdk-types'
+import { getWorkspaceClient as getVelcodelakeClient } from '@velcode/velcodelake-client'
 
 import { WorkspaceIndexer } from './workspace'
 
@@ -58,7 +58,7 @@ export class WorkspaceManager {
     private readonly opt: {
       queue: PlatformQueue
       dbURL: string
-      hulylakeUrl: string
+      velcodelakeUrl: string
       config: FulltextDBConfiguration
       externalStorage: StorageAdapter
       elasticIndexName: string
@@ -350,7 +350,7 @@ export class WorkspaceManager {
         this.opt.externalStorage,
         this.fulltextAdapter,
         this.contentAdapter,
-        getHulylakeClient(this.opt.hulylakeUrl, workspace, token ?? ''),
+        getVelcodelakeClient(this.opt.velcodelakeUrl, workspace, token ?? ''),
         (token) => this.getTransactorAPIEndpoint(token),
         this.opt.listener
       )

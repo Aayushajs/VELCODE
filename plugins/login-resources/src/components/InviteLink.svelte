@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole, getCurrentAccount, hasAccountRole, Timestamp } from '@hcengineering/core'
-  import { copyTextToClipboard, createQuery } from '@hcengineering/presentation'
-  import setting, { RoleCapability } from '@hcengineering/setting'
-  import { getDefaultInviteRole, resolveInviteSettings } from '@hcengineering/setting-resources'
-  import { getResource } from '@hcengineering/platform'
-  import { AnySvelteComponent, Button, EditBox, Grid, Label, Loading, MiniToggle, ticker } from '@hcengineering/ui'
+  import { AccountRole, getCurrentAccount, hasAccountRole, Timestamp } from '@velcode/core'
+  import { copyTextToClipboard, createQuery } from '@velcode/presentation'
+  import setting, { RoleCapability } from '@velcode/setting'
+  import { getDefaultInviteRole, resolveInviteSettings } from '@velcode/setting-resources'
+  import { getResource } from '@velcode/platform'
+  import { AnySvelteComponent, Button, EditBox, Grid, Label, Loading, MiniToggle, ticker } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import login from '../plugin'

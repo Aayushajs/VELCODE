@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Contact, Employee, Person, getName } from '@hcengineering/contact'
-  import { Class, DocumentQuery, FindOptions, Ref } from '@hcengineering/core'
-  import { IntlString, getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation, { getClient, reduceCalls } from '@hcengineering/presentation'
+  import contact, { Contact, Employee, Person, getName } from '@velcode/contact'
+  import { Class, DocumentQuery, FindOptions, Ref } from '@velcode/core'
+  import { IntlString, getEmbeddedLabel } from '@velcode/platform'
+  import presentation, { getClient, reduceCalls } from '@velcode/presentation'
   import {
     ActionIcon,
     Button,
@@ -30,9 +30,9 @@
     getFocusManager,
     showPopup,
     tooltip
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { openDoc } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { openDoc } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import { PersonLabelTooltip, getPersonByPersonRefStore } from '..'
   import { AssigneeCategory } from '../assignee'

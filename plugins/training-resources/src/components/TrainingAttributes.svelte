@@ -3,10 +3,10 @@
 -->
 
 <script lang="ts">
-  import type { Training } from '@hcengineering/training'
-  import type { Class } from '@hcengineering/core'
-  import { AttributeBarEditor, getClient } from '@hcengineering/presentation'
-  import { Button, Label } from '@hcengineering/ui'
+  import type { Training } from '@velcode/training'
+  import type { Class } from '@velcode/core'
+  import { AttributeBarEditor, getClient } from '@velcode/presentation'
+  import { Button, Label } from '@velcode/ui'
   import training from '../plugin'
   import TrainingPassingScorePresenter from './TrainingPassingScorePresenter.svelte'
 

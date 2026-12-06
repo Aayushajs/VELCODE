@@ -1,5 +1,5 @@
-import { MeasureMetricsContext, type WorkspaceUuid } from '@hcengineering/core'
-import { getPlatformQueue } from '@hcengineering/kafka'
+import { MeasureMetricsContext, type WorkspaceUuid } from '@velcode/core'
+import { getPlatformQueue } from '@velcode/kafka'
 import config from './config'
 
 export async function SendTimeEvent (

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Reaction } from '@hcengineering/activity'
-  import { Ref, Space } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
+  import { Reaction } from '@velcode/activity'
+  import { Ref, Space } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
 
   import activity from '../../plugin'
 

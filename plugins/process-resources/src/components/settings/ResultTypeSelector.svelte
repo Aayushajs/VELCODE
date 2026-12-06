@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Type } from '@hcengineering/core'
-  import { Process } from '@hcengineering/process'
-  import { DropdownIntlItem, DropdownLabelsIntl, Label } from '@hcengineering/ui'
+  import { Type } from '@velcode/core'
+  import { Process } from '@velcode/process'
+  import { DropdownIntlItem, DropdownLabelsIntl, Label } from '@velcode/ui'
   import plugin from '../../plugin'
   import ResultFieldTypeEditor from './ResultFieldTypeEditor.svelte'
   import ResultTypeEditor from './ResultTypeEditor.svelte'

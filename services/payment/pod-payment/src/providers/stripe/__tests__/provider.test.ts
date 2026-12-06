@@ -1,7 +1,7 @@
 import type { Express, Request, Response } from 'express'
 import type Stripe from 'stripe'
-import type { MeasureContext } from '@hcengineering/core'
-import { AccountClient, SubscriptionType, type Subscription } from '@hcengineering/account-client'
+import type { MeasureContext } from '@velcode/core'
+import { AccountClient, SubscriptionType, type Subscription } from '@velcode/account-client'
 import { StripeProvider } from '../provider'
 import { StripeClient } from '../client'
 import { transformStripeSubscriptionToData } from '../utils'
@@ -54,7 +54,7 @@ describe('StripeProvider', () => {
   })
 
   test('createSubscription removes trailing slash from frontUrl to avoid double slashes in URLs', async () => {
-    const frontUrlWithTrailingSlash = 'https://huly.app/'
+    const frontUrlWithTrailingSlash = 'https://velcode.example/'
     const provider = new StripeProvider(
       apiKey,
       webhookSecret,
@@ -88,15 +88,17 @@ describe('StripeProvider', () => {
     const cancelUrl = (stripeClient.createCheckout as jest.Mock).mock.calls[0][1].cancelUrl
 
     expect(successUrl).toBe(
-      'https://huly.app/workbench/tup/setting/setting/billing/subscriptions?payment=success&checkout_id={CHECKOUT_SESSION_ID}'
+      'https://velcode.example/workbench/tup/setting/setting/billing/subscriptions?payment=success&checkout_id={CHECKOUT_SESSION_ID}'
     )
-    expect(cancelUrl).toBe('https://huly.app/workbench/tup/setting/setting/billing/subscriptions?payment=canceled')
+    expect(cancelUrl).toBe(
+      'https://velcode.example/workbench/tup/setting/setting/billing/subscriptions?payment=canceled'
+    )
     expect(successUrl).not.toContain('//workbench')
     expect(cancelUrl).not.toContain('//workbench')
   })
 
   test('createSubscription strips multiple trailing slashes from frontUrl', async () => {
-    const frontUrlWithMultipleSlashes = 'https://huly.app///'
+    const frontUrlWithMultipleSlashes = 'https://velcode.example///'
     const provider = new StripeProvider(
       apiKey,
       webhookSecret,
@@ -128,7 +130,7 @@ describe('StripeProvider', () => {
 
     const successUrl = (stripeClient.createCheckout as jest.Mock).mock.calls[0][1].successUrl
     expect(successUrl).toBe(
-      'https://huly.app/workbench/ws1/setting/setting/billing/subscriptions?payment=success&checkout_id={CHECKOUT_SESSION_ID}'
+      'https://velcode.example/workbench/ws1/setting/setting/billing/subscriptions?payment=success&checkout_id={CHECKOUT_SESSION_ID}'
     )
   })
 

@@ -22,7 +22,7 @@ import {
   MeasureMetricsContext,
   type Ref,
   type Space
-} from '@hcengineering/core'
+} from '@velcode/core'
 import { RelationExporter } from '../workspace/relation-exporter'
 import type { ExportState, RelationDefinition } from '../workspace/types'
 

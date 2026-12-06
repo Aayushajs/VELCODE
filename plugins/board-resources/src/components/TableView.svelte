@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Card } from '@hcengineering/board'
-  import { Class, FindOptions, Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import task, { Project, State } from '@hcengineering/task'
-  import tags from '@hcengineering/tags'
-  import { TableBrowser } from '@hcengineering/view-resources'
+  import { Card } from '@velcode/board'
+  import { Class, FindOptions, Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import task, { Project, State } from '@velcode/task'
+  import tags from '@velcode/tags'
+  import { TableBrowser } from '@velcode/view-resources'
   import board from '../plugin'
 
   export let _class: Ref<Class<Card>>

@@ -1,4 +1,4 @@
-import { getLevelInfo } from '@hcengineering/rating'
+import { getLevelInfo } from '@velcode/rating'
 
 describe('raiting to level tests', () => {
   it('check levels', () => {

@@ -1,9 +1,9 @@
 <script lang="ts">
-  import contact, { getName } from '@hcengineering/contact'
-  import core, { Space } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import recruit, { Applicant, Candidate } from '@hcengineering/recruit'
-  import { Icon, Label } from '@hcengineering/ui'
+  import contact, { getName } from '@velcode/contact'
+  import core, { Space } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import recruit, { Applicant, Candidate } from '@velcode/recruit'
+  import { Icon, Label } from '@velcode/ui'
 
   export let value: Applicant
   export let withoutSpace: boolean

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import cardPlugin, { Card, MasterTag, Tag } from '@hcengineering/card'
-  import core, { AnyAttribute, Class, Ref } from '@hcengineering/core'
-  import { Process, Step } from '@hcengineering/process'
-  import { Button, eventToHTMLElement, IconClose, Label, SelectPopup, showPopup, tooltip } from '@hcengineering/ui'
+  import cardPlugin, { Card, MasterTag, Tag } from '@velcode/card'
+  import core, { AnyAttribute, Class, Ref } from '@velcode/core'
+  import { Process, Step } from '@velcode/process'
+  import { Button, eventToHTMLElement, IconClose, Label, SelectPopup, showPopup, tooltip } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import TagSelector from './TagSelector.svelte'
-  import presentation, { getClient } from '@hcengineering/presentation'
+  import presentation, { getClient } from '@velcode/presentation'
 
   export let process: Process
   export let step: Step<Card>

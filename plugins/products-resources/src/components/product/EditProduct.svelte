@@ -16,17 +16,17 @@
 -->
 
 <script lang="ts">
-  import { AttachmentStyleBoxEditor } from '@hcengineering/attachment-resources'
-  import core, { type Class, type Doc, type Ref, getCurrentAccount } from '@hcengineering/core'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import notification from '@hcengineering/notification'
-  import { Panel } from '@hcengineering/panel'
-  import { getResource } from '@hcengineering/platform'
-  import { ActionContext, MessageViewer, IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import { Button, EditBox, IconMixin, IconMoreH, getPlatformColorDef, showPopup, themeStore } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { DocAttributeBar, IconPicker, getDocMixins, showMenu } from '@hcengineering/view-resources'
-  import type { Product } from '@hcengineering/products'
+  import { AttachmentStyleBoxEditor } from '@velcode/attachment-resources'
+  import core, { type Class, type Doc, type Ref, getCurrentAccount } from '@velcode/core'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import notification from '@velcode/notification'
+  import { Panel } from '@velcode/panel'
+  import { getResource } from '@velcode/platform'
+  import { ActionContext, MessageViewer, IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import { Button, EditBox, IconMixin, IconMoreH, getPlatformColorDef, showPopup, themeStore } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { DocAttributeBar, IconPicker, getDocMixins, showMenu } from '@velcode/view-resources'
+  import type { Product } from '@velcode/products'
   import { createEventDispatcher, onDestroy } from 'svelte'
 
   import products from '../../plugin'

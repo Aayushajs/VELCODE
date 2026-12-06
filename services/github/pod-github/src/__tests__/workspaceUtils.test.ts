@@ -1,4 +1,4 @@
-import type { MeasureContext, WorkspaceInfoWithStatus, WorkspaceUuid } from '@hcengineering/core'
+import type { MeasureContext, WorkspaceInfoWithStatus, WorkspaceUuid } from '@velcode/core'
 import { GithubWorkerWorkspaceState, getGithubWorkerState } from '../workspaceUtils'
 
 const WS = '00000000-0000-0000-0000-000000000001' as WorkspaceUuid

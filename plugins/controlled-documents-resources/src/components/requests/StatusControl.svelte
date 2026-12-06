@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import type { Status } from '@hcengineering/platform'
-  import { Severity } from '@hcengineering/platform'
+  import type { Status } from '@velcode/platform'
+  import { Severity } from '@velcode/platform'
 
-  import { Status as StatusControl } from '@hcengineering/ui'
+  import { Status as StatusControl } from '@velcode/ui'
 
   export let status: Status
 </script>

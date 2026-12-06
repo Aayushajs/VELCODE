@@ -12,13 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import {
-  NotificationType,
-  DocNotifyContext,
-  InboxNotification,
-  NotificationProvider
-} from '@hcengineering/notification'
-import { Ref } from '@hcengineering/core'
+import { NotificationType, DocNotifyContext, InboxNotification, NotificationProvider } from '@velcode/notification'
+import { Ref } from '@velcode/core'
 
 /**
  * @public

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Person } from '@hcengineering/contact'
+import type { Person } from '@velcode/contact'
 import {
   AttachedDoc,
   Attribute,
@@ -29,15 +29,15 @@ import {
   SpaceType,
   SpaceTypeDescriptor,
   TypedSpace
-} from '@hcengineering/core'
-import { NotificationType } from '@hcengineering/notification'
-import type { Asset, IntlString, Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { AnyComponent, ComponentExtensionId } from '@hcengineering/ui'
-import { Action, IconProps, ViewletDescriptor } from '@hcengineering/view'
+} from '@velcode/core'
+import { NotificationType } from '@velcode/notification'
+import type { Asset, IntlString, Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { AnyComponent, ComponentExtensionId } from '@velcode/ui'
+import { Action, IconProps, ViewletDescriptor } from '@velcode/view'
 
 export * from './utils'
-export type { Rank } from '@hcengineering/rank'
+export type { Rank } from '@velcode/rank'
 
 /** @public */
 export interface DocWithRank extends Doc {

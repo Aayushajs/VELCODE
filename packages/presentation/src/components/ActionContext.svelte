@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, generateId, Ref } from '@hcengineering/core'
-  import { ViewContext } from '@hcengineering/view'
+  import { Doc, generateId, Ref } from '@velcode/core'
+  import { ViewContext } from '@velcode/view'
   import { onDestroy } from 'svelte'
   import { ContextStore, contextStore } from '../context'
 

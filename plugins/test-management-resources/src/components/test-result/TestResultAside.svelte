@@ -15,14 +15,14 @@
 <script lang="ts">
   import { createEventDispatcher, onMount } from 'svelte'
 
-  import activity from '@hcengineering/activity'
-  import { AttachmentStyleBoxCollabEditor } from '@hcengineering/attachment-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { Doc, Mixin, WithLookup } from '@hcengineering/core'
-  import testManagement, { TestResult } from '@hcengineering/test-management'
-  import { DocAttributeBar, getDocMixins } from '@hcengineering/view-resources'
+  import activity from '@velcode/activity'
+  import { AttachmentStyleBoxCollabEditor } from '@velcode/attachment-resources'
+  import { getClient } from '@velcode/presentation'
+  import { Doc, Mixin, WithLookup } from '@velcode/core'
+  import testManagement, { TestResult } from '@velcode/test-management'
+  import { DocAttributeBar, getDocMixins } from '@velcode/view-resources'
 
-  import { Component, Label } from '@hcengineering/ui'
+  import { Component, Label } from '@velcode/ui'
   import RightHeader from './RightHeader.svelte'
 
   export let object: WithLookup<TestResult> | undefined

@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/training",
+  "name": "@velcode/training",
   "version": "0.7.0",
   "main": "lib/index.js",
   "svelte": "src/index.ts",
@@ -32,18 +32,18 @@
     "jest": "^29.7.0",
     "ts-jest": "^29.1.1",
     "@types/jest": "^29.5.5",
-    "@hcengineering/platform-rig": "workspace:^0.7.21",
+    "@velcode/platform-rig": "workspace:^0.7.21",
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@hcengineering/attachment": "workspace:^0.7.0",
-    "@hcengineering/contact": "workspace:^0.7.0",
-    "@hcengineering/core": "workspace:^0.7.26",
-    "@hcengineering/platform": "workspace:^0.7.20",
-    "@hcengineering/ui": "workspace:^0.7.0",
-    "@hcengineering/questions": "workspace:^0.7.0"
+    "@velcode/attachment": "workspace:^0.7.0",
+    "@velcode/contact": "workspace:^0.7.0",
+    "@velcode/core": "workspace:^0.7.26",
+    "@velcode/platform": "workspace:^0.7.20",
+    "@velcode/ui": "workspace:^0.7.0",
+    "@velcode/questions": "workspace:^0.7.0"
   },
   "peerDependencies": {
-    "@hcengineering/platform-rig": "*"
+    "@velcode/platform-rig": "*"
   }
 }

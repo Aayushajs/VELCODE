@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import type { Asset, IntlString, Metadata, Plugin, StatusCode } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
+import type { Asset, IntlString, Metadata, Plugin, StatusCode } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
 import type { BenchmarkDoc } from './benchmark'
 import type {
   Account,
@@ -93,7 +93,7 @@ export const coreId = 'core' as Plugin
  * @public
  */
 // TODO: consider removing email?
-export const systemAccountEmail = 'anticrm@hc.engineering'
+export const systemAccountEmail = 'system@velcode.local'
 export const systemAccountUuid = '1749089e-22e6-48de-af4e-165e18fbd2f9' as AccountUuid
 export const systemAccount: Account = {
   uuid: systemAccountUuid,

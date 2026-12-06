@@ -15,16 +15,16 @@
 
 import { buildMarkdownTableFromDocs, copyAsMarkdownTable } from '../markdown'
 import { isIntlString } from '../formatter'
-import type { Doc, Class, Ref } from '@hcengineering/core'
+import type { Doc, Class, Ref } from '@velcode/core'
 import type { CopyAsMarkdownTableProps } from '../types'
-import { getClient } from '@hcengineering/presentation'
-import { getCurrentLanguage } from '@hcengineering/theme'
-import { copyMarkdown, buildModel, getObjectLinkFragment } from '@hcengineering/view-resources'
-import core from '@hcengineering/core'
-import { type IntlString } from '@hcengineering/platform'
+import { getClient } from '@velcode/presentation'
+import { getCurrentLanguage } from '@velcode/theme'
+import { copyMarkdown, buildModel, getObjectLinkFragment } from '@velcode/view-resources'
+import core from '@velcode/core'
+import { type IntlString } from '@velcode/platform'
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     translate: jest.fn(async (str: unknown) => `translated:${String(str)}`),
@@ -37,15 +37,15 @@ jest.mock('@hcengineering/platform', () => {
   }
 })
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   getClient: jest.fn()
 }))
 
-jest.mock('@hcengineering/theme', () => ({
+jest.mock('@velcode/theme', () => ({
   getCurrentLanguage: jest.fn(() => 'en')
 }))
 
-jest.mock('@hcengineering/view-resources', () => ({
+jest.mock('@velcode/view-resources', () => ({
   copyMarkdown: jest.fn(),
   buildModel: jest.fn(),
   buildConfigLookup: jest.fn(() => ({})),
@@ -53,7 +53,7 @@ jest.mock('@hcengineering/view-resources', () => ({
   getObjectLinkFragment: jest.fn()
 }))
 
-jest.mock('@hcengineering/ui', () => ({
+jest.mock('@velcode/ui', () => ({
   addNotification: jest.fn(),
   NotificationSeverity: { Success: 'success', Error: 'error' },
   locationToUrl: jest.fn((loc: unknown) => {
@@ -65,7 +65,7 @@ jest.mock('@hcengineering/ui', () => ({
   getCurrentResolvedLocation: jest.fn(() => ({ path: ['workbench', 'w3', 'card', 'test-id'] }))
 }))
 
-jest.mock('@hcengineering/view', () => {
+jest.mock('@velcode/view', () => {
   const viewMock = {
     string: {
       Copied: 'view:string:Copied',
@@ -215,7 +215,7 @@ describe('converter-resources', () => {
       const props: CopyAsMarkdownTableProps = { cardClass: 'card:class:Card' as Ref<Class<Doc>> }
       await copyAsMarkdownTable([mockDoc], evt, props)
       expect(copyMarkdown).toHaveBeenCalled()
-      const { addNotification } = await import('@hcengineering/ui')
+      const { addNotification } = await import('@velcode/ui')
       expect(addNotification).toHaveBeenCalled()
     })
   })

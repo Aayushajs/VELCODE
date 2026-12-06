@@ -12,14 +12,14 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Action, Menu, ModernTab, showPopup } from '@hcengineering/ui'
-  import { Widget, WidgetTab } from '@hcengineering/workbench'
-  import { createNotificationsQuery, createQuery, getClient, IconWithEmoji } from '@hcengineering/presentation'
-  import { Card, MasterTag } from '@hcengineering/card'
-  import { Ref, SortingOrder } from '@hcengineering/core'
-  import { closeWidgetTab } from '@hcengineering/workbench-resources'
-  import view from '@hcengineering/view'
-  import { NotificationType } from '@hcengineering/communication-types'
+  import { Action, Menu, ModernTab, showPopup } from '@velcode/ui'
+  import { Widget, WidgetTab } from '@velcode/workbench'
+  import { createNotificationsQuery, createQuery, getClient, IconWithEmoji } from '@velcode/presentation'
+  import { Card, MasterTag } from '@velcode/card'
+  import { Ref, SortingOrder } from '@velcode/core'
+  import { closeWidgetTab } from '@velcode/workbench-resources'
+  import view from '@velcode/view'
+  import { NotificationType } from '@velcode/communication-types'
 
   import cardPlugin from '../plugin'
 

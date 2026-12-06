@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { TxOperations } from '@hcengineering/core'
-import { type TrainingState, trainingStateOrder } from '@hcengineering/training'
+import type { TxOperations } from '@velcode/core'
+import { type TrainingState, trainingStateOrder } from '@velcode/training'
 
 export async function trainingStateSort (_: TxOperations, states: TrainingState[]): Promise<TrainingState[]> {
   return states

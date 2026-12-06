@@ -14,12 +14,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedData, Ref } from '@hcengineering/core'
+  import { AttachedData, Ref } from '@velcode/core'
   import { createEventDispatcher } from 'svelte'
-  import { EditBox, Button, ScrollBox, Label } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
+  import { EditBox, Button, ScrollBox, Label } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
 
-  import { ChannelProvider, Channel } from '@hcengineering/contact'
+  import { ChannelProvider, Channel } from '@velcode/contact'
   import contact from '../plugin'
 
   export let values: Channel[]

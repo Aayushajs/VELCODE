@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Ref, SortingOrder } from '@hcengineering/core'
-  import { Card, createQuery, getClient } from '@hcengineering/presentation'
-  import { Process, State, Transition, Trigger } from '@hcengineering/process'
-  import { Component, Dropdown, DropdownIntlItem, DropdownLabelsIntl, Label, ListItem } from '@hcengineering/ui'
+  import core, { Ref, SortingOrder } from '@velcode/core'
+  import { Card, createQuery, getClient } from '@velcode/presentation'
+  import { Process, State, Transition, Trigger } from '@velcode/process'
+  import { Component, Dropdown, DropdownIntlItem, DropdownLabelsIntl, Label, ListItem } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
-  import { makeRank } from '@hcengineering/rank'
+  import { makeRank } from '@velcode/rank'
 
   export let process: Process
 

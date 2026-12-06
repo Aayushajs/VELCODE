@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { type Client, type Ref } from '@hcengineering/core'
-import { translate } from '@hcengineering/platform'
-import { getCurrentLanguage } from '@hcengineering/theme'
-import type { TrainingRequest } from '@hcengineering/training'
+import { type Client, type Ref } from '@velcode/core'
+import { translate } from '@velcode/platform'
+import { getCurrentLanguage } from '@velcode/theme'
+import type { TrainingRequest } from '@velcode/training'
 import training from '../plugin'
 
 export async function trainingRequestObjectTitleProvider (

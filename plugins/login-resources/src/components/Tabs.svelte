@@ -14,7 +14,7 @@
 -->
 
 <script lang="ts">
-  import { getCurrentLocation, Label, navigate } from '@hcengineering/ui'
+  import { getCurrentLocation, Label, navigate } from '@velcode/ui'
 
   import login from '../plugin'
 

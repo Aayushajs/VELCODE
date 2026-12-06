@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { EnumOf } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { DropdownLabels, DropdownTextItem, ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import core, { EnumOf } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { DropdownLabels, DropdownTextItem, ButtonKind, ButtonSize } from '@velcode/ui'
 
   export let label: IntlString
   export let value: string

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import request, { Request } from '@hcengineering/request'
-  import { getClient } from '@hcengineering/presentation'
-  import { Doc } from '@hcengineering/core'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
-  import { Label } from '@hcengineering/ui'
+  import request, { Request } from '@velcode/request'
+  import { getClient } from '@velcode/presentation'
+  import { Doc } from '@velcode/core'
+  import { ObjectPresenter } from '@velcode/view-resources'
+  import { Label } from '@velcode/ui'
 
   export let value: Request
 

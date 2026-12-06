@@ -15,10 +15,10 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte'
   import { fade } from 'svelte/transition'
-  import { createQuery, getCurrentWorkspaceUuid } from '@hcengineering/presentation'
-  import { type IntegrationType, IntegrationError } from '@hcengineering/setting'
-  import setting from '@hcengineering/setting'
-  import { type Integration } from '@hcengineering/account-client'
+  import { createQuery, getCurrentWorkspaceUuid } from '@velcode/presentation'
+  import { type IntegrationType, IntegrationError } from '@velcode/setting'
+  import setting from '@velcode/setting'
+  import { type Integration } from '@velcode/account-client'
   import {
     Header,
     Breadcrumb,
@@ -28,15 +28,15 @@
     TabItem,
     Switcher,
     Loading
-  } from '@hcengineering/ui'
-  import { translate } from '@hcengineering/platform'
-  import { onIntegrationEvent } from '@hcengineering/integration-client'
+  } from '@velcode/ui'
+  import { translate } from '@velcode/platform'
+  import { onIntegrationEvent } from '@velcode/integration-client'
 
   import IntegrationCard from './IntegrationCard.svelte'
   import IntegrationErrorNotification from './IntegrationErrorNotification.svelte'
   import { getAccountClient } from '../../utils'
-  import { Analytics } from '@hcengineering/analytics'
-  import { IntegrationKind } from '@hcengineering/core'
+  import { Analytics } from '@velcode/analytics'
+  import { IntegrationKind } from '@velcode/core'
 
   const typeQuery = createQuery()
 
@@ -59,7 +59,7 @@
   ]
   let mode: 'all' | 'connected' | 'available' = 'all'
 
-  typeQuery.query(setting.class.IntegrationType, { kind: { $ne: 'huly-mail' as IntegrationKind } }, (res) => {
+  typeQuery.query(setting.class.IntegrationType, { kind: { $ne: 'velcode-mail' as IntegrationKind } }, (res) => {
     integrationTypes = res
   })
 
@@ -247,7 +247,7 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={setting.icon.Integrations} label={setting.string.Integrations} size={'large'} isCurrent />
     <svelte:fragment slot="extra">

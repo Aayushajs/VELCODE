@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import { Icon, IconInfo, Label, Toggle, tooltip } from '@hcengineering/ui'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import { Icon, IconInfo, Label, Toggle, tooltip } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import presentation from '../plugin'

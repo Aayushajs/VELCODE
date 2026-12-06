@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import { Request } from '@hcengineering/hr'
-  import { getClient } from '@hcengineering/presentation'
-  import { StyledTextArea } from '@hcengineering/text-editor-resources'
-  import { createFocusManager, FocusHandler } from '@hcengineering/ui'
+  import core from '@velcode/core'
+  import { Request } from '@velcode/hr'
+  import { getClient } from '@velcode/presentation'
+  import { StyledTextArea } from '@velcode/text-editor-resources'
+  import { createFocusManager, FocusHandler } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
 
   export let object: Request

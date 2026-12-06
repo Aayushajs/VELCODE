@@ -1,12 +1,12 @@
 <script lang="ts">
-  import calendar from '@hcengineering/calendar'
-  import { ScheduleNavSection } from '@hcengineering/calendar-resources'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { Ref, getCurrentAccount } from '@hcengineering/core'
-  import { Asset, getMetadata, getResource, IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { NavFooter } from '@hcengineering/workbench-resources'
-  import tagsPlugin, { TagElement as TagElementType } from '@hcengineering/tags'
+  import calendar from '@velcode/calendar'
+  import { ScheduleNavSection } from '@velcode/calendar-resources'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { Ref, getCurrentAccount } from '@velcode/core'
+  import { Asset, getMetadata, getResource, IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { NavFooter } from '@velcode/workbench-resources'
+  import tagsPlugin, { TagElement as TagElementType } from '@velcode/tags'
   import ui, {
     Label,
     Separator,
@@ -23,7 +23,7 @@
     IconMoreV,
     IconLink,
     Action
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { ToDosMode } from '..'
   import time from '../plugin'
 
@@ -142,8 +142,8 @@
   class="antiPanel-navigator {$deviceInfo.navigator.direction === 'horizontal' ? 'portrait' : 'landscape'} border-left"
   class:fly={$deviceInfo.navigator.float}
 >
-  <div class="antiPanel-wrap__content hulyNavPanel-container">
-    <div class="hulyNavPanel-header">
+  <div class="antiPanel-wrap__content velcodeNavPanel-container">
+    <div class="velcodeNavPanel-header">
       <Label label={time.string.Planner} />
       {#if actions.length > 0}
         <ButtonIcon icon={IconMoreV} hasMenu {pressed} kind="tertiary" size="small" on:click={menuButtonClicked} />
@@ -168,7 +168,7 @@
       {/each}
       <div class="min-h-3 flex-no-shrink" />
 
-      <div class="hulyAccordionItem-container border" class:noBorder={tags.length === 0}>
+      <div class="velcodeAccordionItem-container border" class:noBorder={tags.length === 0}>
         <Month
           currentDate={mode === 'date' ? currentDate : null}
           on:update={(event) => {

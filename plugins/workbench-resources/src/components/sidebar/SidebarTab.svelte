@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Action, Menu, ModernTab, showPopup } from '@hcengineering/ui'
-  import { Widget, WidgetTab } from '@hcengineering/workbench'
-  import { getResource } from '@hcengineering/platform'
+  import { Action, Menu, ModernTab, showPopup } from '@velcode/ui'
+  import { Widget, WidgetTab } from '@velcode/workbench'
+  import { getResource } from '@velcode/platform'
 
   export let tab: WidgetTab
   export let widget: Widget

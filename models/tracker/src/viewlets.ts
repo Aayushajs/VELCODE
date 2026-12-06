@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import contact from '@hcengineering/contact'
-import { SortingOrder } from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import task from '@hcengineering/model-task'
-import view, { showColorsViewOption } from '@hcengineering/model-view'
-import tags from '@hcengineering/tags'
-import { type ViewOptionModel, type BuildModelKey, type ViewOptionsModel } from '@hcengineering/view'
+import contact from '@velcode/contact'
+import { SortingOrder } from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import task from '@velcode/model-task'
+import view, { showColorsViewOption } from '@velcode/model-view'
+import tags from '@velcode/tags'
+import { type ViewOptionModel, type BuildModelKey, type ViewOptionsModel } from '@velcode/view'
 import tracker from './plugin'
 
 // Shared Customize-View knobs reused by both `issuesOptions()`

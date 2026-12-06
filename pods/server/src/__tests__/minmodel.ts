@@ -30,9 +30,9 @@ import core, {
   type TxCUD,
   type TxCreateDoc,
   type AccountUuid
-} from '@hcengineering/core'
-import type { IntlString, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
+} from '@velcode/core'
+import type { IntlString, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
 
 export const txFactory = new TxFactory(core.account.System)
 

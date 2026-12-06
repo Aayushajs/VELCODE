@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { getClient as getAccountClientRaw, type AccountClient } from '@hcengineering/account-client'
-import { getMetadata } from '@hcengineering/platform'
+import { getClient as getAccountClientRaw, type AccountClient } from '@velcode/account-client'
+import { getMetadata } from '@velcode/platform'
 
 import plugin from './plugin'
 

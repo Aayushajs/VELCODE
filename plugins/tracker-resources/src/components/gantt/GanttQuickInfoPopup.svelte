@@ -4,9 +4,9 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { WithLookup } from '@hcengineering/core'
-  import { Button, Label } from '@hcengineering/ui'
-  import { type Issue } from '@hcengineering/tracker'
+  import { WithLookup } from '@velcode/core'
+  import { Button, Label } from '@velcode/ui'
+  import { type Issue } from '@velcode/tracker'
   import tracker from '../../plugin'
   import StatusEditor from '../issues/StatusEditor.svelte'
   import PriorityEditor from '../issues/PriorityEditor.svelte'

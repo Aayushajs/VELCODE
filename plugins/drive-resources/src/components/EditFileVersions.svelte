@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { FindOptions, SortingOrder } from '@hcengineering/core'
-  import { type File, type FileVersion } from '@hcengineering/drive'
-  import { Scroller, Section } from '@hcengineering/ui'
-  import { Table } from '@hcengineering/view-resources'
+  import { FindOptions, SortingOrder } from '@velcode/core'
+  import { type File, type FileVersion } from '@velcode/drive'
+  import { Scroller, Section } from '@velcode/ui'
+  import { Table } from '@velcode/view-resources'
 
   import drive from '../plugin'
 

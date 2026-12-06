@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ChunterSpace } from '@hcengineering/chunter'
-  import type { Class, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { SpaceMembers } from '@hcengineering/contact-resources'
-  import { Label, Panel, Scroller } from '@hcengineering/ui'
+  import { ChunterSpace } from '@velcode/chunter'
+  import type { Class, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { SpaceMembers } from '@velcode/contact-resources'
+  import { Label, Panel, Scroller } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import chunter from '../plugin'

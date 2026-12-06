@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment, { type Attachment, type Drawing } from '@hcengineering/attachment'
-  import core, { SortingOrder } from '@hcengineering/core'
-  import { DrawingData, FilePreviewPopup, getClient } from '@hcengineering/presentation'
+  import attachment, { type Attachment, type Drawing } from '@velcode/attachment'
+  import core, { SortingOrder } from '@velcode/core'
+  import { DrawingData, FilePreviewPopup, getClient } from '@velcode/presentation'
   import { isAttachment } from '../utils'
 
   export let value: Attachment

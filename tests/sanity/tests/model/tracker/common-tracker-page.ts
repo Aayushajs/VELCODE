@@ -26,7 +26,7 @@ export class CommonTrackerPage extends CalendarPage {
     this.page.locator('form[id="tracker:string:MoveIssues"] input[type="checkbox"]')
 
   buttonMoreActions = (): Locator =>
-    this.page.locator('.popupPanel > .hulyHeader-container button[data-id="btnMoreActions"]')
+    this.page.locator('.popupPanel > .velcodeHeader-container button[data-id="btnMoreActions"]')
 
   textActivityContent = (): Locator => this.page.locator('div.activityMessage div.content')
   linkInActivity = (): Locator => this.page.locator('div[id="activity:string:Activity"] a')
@@ -88,7 +88,7 @@ export class CommonTrackerPage extends CalendarPage {
   // cluster: the cluster is the header row's shrink target and reaches
   // clientWidth 0 on a phone-width panel, where a trigger inside it would be
   // clipped and parked outside the viewport.
-  ganttToolbarOverflowButton = (): Locator => this.page.locator('.hulyHeader-buttonsGroup.extra .gantt-tb-overflow-btn')
+  ganttToolbarOverflowButton = (): Locator => this.page.locator('.velcodeHeader-buttonsGroup.extra .gantt-tb-overflow-btn')
 
   ganttToolbarOverflowPopup = (): Locator => this.page.locator('.gantt-tb-overflow-popup')
 
@@ -100,24 +100,24 @@ export class CommonTrackerPage extends CalendarPage {
     this.page.locator('.selectPopup button.menu-item', { hasText: label })
 
   ganttFullscreenButton = (): Locator =>
-    this.page.locator('.hulyHeader-buttonsGroup.extra button[aria-label="Toggle fullscreen"]')
+    this.page.locator('.velcodeHeader-buttonsGroup.extra button[aria-label="Toggle fullscreen"]')
 
   ganttMoreActionsButton = (): Locator =>
-    this.page.locator('.hulyHeader-buttonsGroup.extra button[aria-label="More actions"]')
+    this.page.locator('.velcodeHeader-buttonsGroup.extra button[aria-label="More actions"]')
 
   ganttDrawerToggle = (): Locator =>
-    this.page.locator('.hulyHeader-buttonsGroup.extra button[aria-label="Open issue list"]')
+    this.page.locator('.velcodeHeader-buttonsGroup.extra button[aria-label="Open issue list"]')
 
   header = (): Locator =>
-    this.page.locator('button.hulyBreadcrumb-container > span.hulyBreadcrumb-label', { hasText: 'Issues' })
+    this.page.locator('button.velcodeBreadcrumb-container > span.velcodeBreadcrumb-label', { hasText: 'Issues' })
 
-  view = (): Locator => this.page.locator('.hulyHeader-buttonsGroup > button[data-id="btn-viewOptions"]')
-  showMore = (): Locator => this.page.locator('.hulyHeader-buttonsGroup > button[data-id="btn-viewSetting"]')
-  task1 = (): Locator => this.page.getByRole('link', { name: 'Welcome to Huly! 🌟' })
+  view = (): Locator => this.page.locator('.velcodeHeader-buttonsGroup > button[data-id="btn-viewOptions"]')
+  showMore = (): Locator => this.page.locator('.velcodeHeader-buttonsGroup > button[data-id="btn-viewSetting"]')
+  task1 = (): Locator => this.page.getByRole('link', { name: 'Welcome to Velcode! 🌟' })
   task2 = (): Locator => this.page.getByRole('link', { name: 'Create your first Project 📌' })
   task3 = (): Locator => this.page.getByRole('link', { name: 'Create your first Issue 📝' })
   task4 = (): Locator => this.page.getByRole('link', { name: 'Schedule your first Todo 📆' })
-  task5 = (): Locator => this.page.getByRole('link', { name: 'Explore all Huly has to offer' })
+  task5 = (): Locator => this.page.getByRole('link', { name: 'Explore all Velcode has to offer' })
 
   // Actions
   async selectPanelAndViewlet (panel: string, viewletSelector: string): Promise<void> {

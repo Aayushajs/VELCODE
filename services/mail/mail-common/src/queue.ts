@@ -1,7 +1,7 @@
 import { Kafka, Producer } from 'kafkajs'
-import { parseQueueConfig } from '@hcengineering/kafka'
+import { parseQueueConfig } from '@velcode/kafka'
 import { BaseConfig } from './types'
-import { MeasureContext } from '@hcengineering/core'
+import { MeasureContext } from '@velcode/core'
 
 let queueRegistry: KafkaQueueRegistry | undefined
 

@@ -30,8 +30,8 @@ import core, {
   systemAccountUuid,
   type WithLookup,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { type DomainHelperOperations } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { type DomainHelperOperations } from '@velcode/server-core'
 import type postgres from 'postgres'
 import { type ParameterOrJSON } from 'postgres'
 import {
@@ -45,7 +45,7 @@ import {
   type SchemaAndFields,
   translateDomain
 } from './schemas'
-import { retryTxn, type DBClient } from '@hcengineering/postgres-base'
+import { retryTxn, type DBClient } from '@velcode/postgres-base'
 
 const loadedDomains = new Set<string>()
 

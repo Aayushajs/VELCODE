@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import core from '@hcengineering/core'
-  import { TypeNumber } from '@hcengineering/model'
-  import { getEmbeddedLabel, translateCB } from '@hcengineering/platform'
-  import { getClient, IconDownload, IconWithEmoji, MessageBox } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
+  import { MasterTag } from '@velcode/card'
+  import core from '@velcode/core'
+  import { TypeNumber } from '@velcode/model'
+  import { getEmbeddedLabel, translateCB } from '@velcode/platform'
+  import { getClient, IconDownload, IconWithEmoji, MessageBox } from '@velcode/presentation'
+  import setting from '@velcode/setting'
   import {
     ButtonIcon,
     type ColorDefinition,
@@ -34,9 +34,9 @@
     themeStore,
     Toggle,
     ToggleWithLabel
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { ColorsPopup, IconPicker } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { ColorsPopup, IconPicker } from '@velcode/view-resources'
   import { exportModule } from '../../exporter'
   import card from '../../plugin'
   import { deleteMasterTag } from '../../utils'
@@ -167,8 +167,8 @@
     .some((it) => it !== masterTag._id && !h.isMixin(it) && h.getClass(it).extends === masterTag._id)
 </script>
 
-<div class="hulyComponent-content__column-group">
-  <div class="hulyComponent-content__header items-center">
+<div class="velcodeComponent-content__column-group">
+  <div class="velcodeComponent-content__header items-center">
     <div class="flex items-center flex-grow">
       <ButtonIcon
         icon={masterTag.icon === view.ids.IconWithEmoji ? IconWithEmoji : (masterTag.icon ?? card.icon.MasterTag)}

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Ref } from '@hcengineering/core'
-  import { Label, Scroller } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import documents, { type ChangeControl } from '@hcengineering/controlled-documents'
-  import { getCurrentEmployee } from '@hcengineering/contact'
+  import { type Ref } from '@velcode/core'
+  import { Label, Scroller } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import documents, { type ChangeControl } from '@velcode/controlled-documents'
+  import { getCurrentEmployee } from '@velcode/contact'
 
   import documentsRes from '../../plugin'
   import {

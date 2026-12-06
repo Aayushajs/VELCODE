@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref, TxCUD } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Component, resizeObserver } from '@hcengineering/ui'
-  import { DocNavLink, ObjectPresenter } from '@hcengineering/view-resources'
-  import { ItemPresenter } from '@hcengineering/time'
+  import { Doc, Ref, TxCUD } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Component, resizeObserver } from '@velcode/ui'
+  import { DocNavLink, ObjectPresenter } from '@velcode/view-resources'
+  import { ItemPresenter } from '@velcode/time'
   import { createEventDispatcher } from 'svelte'
   import time from '../../../plugin'
 

@@ -1,7 +1,7 @@
-import board, { type Board, type CommonBoardPreference } from '@hcengineering/board'
-import core, { getCurrentAccount, type Ref, type TxOperations } from '@hcengineering/core'
-import { createQuery, getClient } from '@hcengineering/presentation'
-import type { ProjectType } from '@hcengineering/task'
+import board, { type Board, type CommonBoardPreference } from '@velcode/board'
+import core, { getCurrentAccount, type Ref, type TxOperations } from '@velcode/core'
+import { createQuery, getClient } from '@velcode/presentation'
+import type { ProjectType } from '@velcode/task'
 import {
   EastSideColor,
   FeijoaColor,
@@ -13,7 +13,7 @@ import {
   SalmonColor,
   SeaBuckthornColor,
   SeagullColor
-} from '@hcengineering/ui'
+} from '@velcode/ui'
 import { readable } from 'svelte/store'
 
 export async function createBoard (

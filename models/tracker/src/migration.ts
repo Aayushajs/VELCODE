@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import activity, { type DocUpdateMessage } from '@hcengineering/activity'
+import activity, { type DocUpdateMessage } from '@velcode/activity'
 import core, {
   DOMAIN_MODEL_TX,
   DOMAIN_TX,
@@ -24,7 +24,7 @@ import core, {
   TxOperations,
   generateId,
   toIdMap
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   type MigrateOperation,
   type MigrationClient,
@@ -33,12 +33,12 @@ import {
   createOrUpdate,
   tryMigrate,
   tryUpgrade
-} from '@hcengineering/model'
-import { DOMAIN_ACTIVITY } from '@hcengineering/model-activity'
-import { DOMAIN_SPACE } from '@hcengineering/model-core'
-import { DOMAIN_TASK, migrateDefaultStatusesBase } from '@hcengineering/model-task'
-import tags from '@hcengineering/tags'
-import task from '@hcengineering/task'
+} from '@velcode/model'
+import { DOMAIN_ACTIVITY } from '@velcode/model-activity'
+import { DOMAIN_SPACE } from '@velcode/model-core'
+import { DOMAIN_TASK, migrateDefaultStatusesBase } from '@velcode/model-task'
+import tags from '@velcode/tags'
+import task from '@velcode/task'
 import {
   type Issue,
   type IssueRelation,
@@ -46,8 +46,8 @@ import {
   type Project,
   TimeReportDayType,
   trackerId
-} from '@hcengineering/tracker'
-import view, { type ViewOptionModel } from '@hcengineering/view'
+} from '@velcode/tracker'
+import view, { type ViewOptionModel } from '@velcode/view'
 
 import { classicIssueTaskStatuses } from '.'
 import tracker from './plugin'

@@ -2,8 +2,8 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import { type Ref } from '@hcengineering/core'
-import { type Department, type PublicHoliday } from '@hcengineering/hr'
+import { type Ref } from '@velcode/core'
+import { type Department, type PublicHoliday } from '@velcode/hr'
 import { resolveHolidayScope, resolveHrHolidays, tzDateToUtcMidnight } from '../hr-holidays'
 
 // The company-root department id. Passed as a parameter (the resolver never

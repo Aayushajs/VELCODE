@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ThreadMessage } from '@hcengineering/chunter'
+  import { ThreadMessage } from '@velcode/chunter'
   import ThreadMessagePreview from '../threads/ThreadMessagePreview.svelte'
-  import { ActivityMessagePreviewType } from '@hcengineering/activity'
+  import { ActivityMessagePreviewType } from '@velcode/activity'
 
   export let message: ThreadMessage
   export let type: ActivityMessagePreviewType = 'full'

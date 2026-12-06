@@ -21,7 +21,7 @@
     eventToHTMLElement,
     getTimeZoneName,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import calendar from '../plugin'
 
   export let timeZone: string

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type Contact, type Employee } from '@hcengineering/contact'
+import { type Contact, type Employee } from '@velcode/contact'
 import {
   AccountRole,
   DOMAIN_MODEL,
@@ -24,7 +24,7 @@ import {
   type Markup,
   type Ref,
   type Type
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   hrId,
   type Department,
@@ -33,7 +33,7 @@ import {
   type RequestType,
   type Staff,
   type TzDate
-} from '@hcengineering/hr'
+} from '@velcode/hr'
 import {
   ArrOf,
   Collection,
@@ -48,20 +48,20 @@ import {
   TypeString,
   UX,
   type Builder
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import calendar from '@hcengineering/model-calendar'
-import chunter from '@hcengineering/model-chunter'
-import contact, { TEmployee } from '@hcengineering/model-contact'
-import core, { TAttachedDoc, TDoc, TType } from '@hcengineering/model-core'
-import view, { classPresenter, createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import notification from '@hcengineering/notification'
-import { type Asset, type IntlString } from '@hcengineering/platform'
-import { PaletteColorIndexes } from '@hcengineering/ui/src/colors'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import calendar from '@velcode/model-calendar'
+import chunter from '@velcode/model-chunter'
+import contact, { TEmployee } from '@velcode/model-contact'
+import core, { TAttachedDoc, TDoc, TType } from '@velcode/model-core'
+import view, { classPresenter, createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import notification from '@velcode/notification'
+import { type Asset, type IntlString } from '@velcode/platform'
+import { PaletteColorIndexes } from '@velcode/ui/src/colors'
 import hr from './plugin'
 
-export { hrId } from '@hcengineering/hr'
+export { hrId } from '@velcode/hr'
 export { hrOperation } from './migration'
 export { default } from './plugin'
 

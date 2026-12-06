@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag, Role, Tag } from '@hcengineering/card'
-  import core, { Ref } from '@hcengineering/core'
-  import { ObjectPopup } from '@hcengineering/presentation'
+  import { MasterTag, Role, Tag } from '@velcode/card'
+  import core, { Ref } from '@velcode/core'
+  import { ObjectPopup } from '@velcode/presentation'
   import card from '../../plugin'
 
   export let masterTag: MasterTag | Tag

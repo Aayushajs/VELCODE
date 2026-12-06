@@ -12,10 +12,10 @@
 // limitations under the License.
 //
 
-import type { Client, Doc } from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import converter from '@hcengineering/converter'
-import { type BuildMarkdownTableMetadata, type TableMetadata } from '@hcengineering/view'
+import type { Client, Doc } from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import converter from '@velcode/converter'
+import { type BuildMarkdownTableMetadata, type TableMetadata } from '@velcode/view'
 
 /**
  * Build markdown table string from documents and metadata

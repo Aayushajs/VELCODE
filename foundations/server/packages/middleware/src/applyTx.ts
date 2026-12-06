@@ -13,15 +13,9 @@
 // limitations under the License.
 //
 
-import core, {
-  type MeasureContext,
-  type Tx,
-  type TxApplyIf,
-  type TxApplyResult,
-  type TxResult
-} from '@hcengineering/core'
-import type { Middleware, PipelineContext, TxMiddlewareResult } from '@hcengineering/server-core'
-import { BaseMiddleware } from '@hcengineering/server-core'
+import core, { type MeasureContext, type Tx, type TxApplyIf, type TxApplyResult, type TxResult } from '@velcode/core'
+import type { Middleware, PipelineContext, TxMiddlewareResult } from '@velcode/server-core'
+import { BaseMiddleware } from '@velcode/server-core'
 
 /**
  * Will support apply tx

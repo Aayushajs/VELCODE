@@ -13,23 +13,23 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import calendar, { Calendar } from '@hcengineering/calendar'
-  import type { Organization, Person } from '@hcengineering/contact'
-  import contact, { getCurrentEmployee } from '@hcengineering/contact'
-  import core, { Class, Client, DateRangeMode, Doc, generateId, Markup, PersonId, Ref } from '@hcengineering/core'
-  import { getResource, OK, Resource, Severity, Status } from '@hcengineering/platform'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { UserBox, UserBoxList } from '@hcengineering/contact-resources'
-  import { Applicant, Candidate, RecruitEvents, Review } from '@hcengineering/recruit'
-  import { EmptyMarkup } from '@hcengineering/text'
-  import { StyledTextArea } from '@hcengineering/text-editor-resources'
-  import { DateRangePresenter, EditBox, Status as StatusControl } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { ObjectSearchBox } from '@hcengineering/view-resources'
+  import calendar, { Calendar } from '@velcode/calendar'
+  import type { Organization, Person } from '@velcode/contact'
+  import contact, { getCurrentEmployee } from '@velcode/contact'
+  import core, { Class, Client, DateRangeMode, Doc, generateId, Markup, PersonId, Ref } from '@velcode/core'
+  import { getResource, OK, Resource, Severity, Status } from '@velcode/platform'
+  import { Card, getClient } from '@velcode/presentation'
+  import { UserBox, UserBoxList } from '@velcode/contact-resources'
+  import { Applicant, Candidate, RecruitEvents, Review } from '@velcode/recruit'
+  import { EmptyMarkup } from '@velcode/text'
+  import { StyledTextArea } from '@velcode/text-editor-resources'
+  import { DateRangePresenter, EditBox, Status as StatusControl } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { ObjectSearchBox } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import recruit from '../../plugin'
   import IconCompany from '../icons/Company.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   // export let space: Ref<Project>
   export let candidate: Ref<Person>

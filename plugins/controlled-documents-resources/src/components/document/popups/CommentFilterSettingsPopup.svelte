@@ -14,15 +14,15 @@
 -->
 
 <script lang="ts">
-  import { DropdownIntlItem, DropdownLabelsIntl, Label, Toggle } from '@hcengineering/ui'
-  import documents, { type DocumentComment } from '@hcengineering/controlled-documents'
+  import { DropdownIntlItem, DropdownLabelsIntl, Label, Toggle } from '@velcode/ui'
+  import documents, { type DocumentComment } from '@velcode/controlled-documents'
   import {
     $documentCommentsFilter as documentCommentsFilter,
     documentCommentsShowResolvedToggled,
     documentCommentsSortByChanged,
     documentCommentsSortingAttributes
   } from '../../../stores/editors/document'
-  import { getClient } from '@hcengineering/presentation'
+  import { getClient } from '@velcode/presentation'
 
   const hierarchy = getClient().getHierarchy()
   const sortingOptions: DropdownIntlItem[] = documentCommentsSortingAttributes.map((attr) => {

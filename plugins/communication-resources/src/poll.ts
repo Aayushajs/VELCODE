@@ -19,11 +19,11 @@ import {
   type MarkupBlobRef,
   type Ref,
   type Timestamp
-} from '@hcengineering/core'
-import { type Poll, type PollAnswer } from '@hcengineering/communication'
-import { getClient, getCommunicationClient } from '@hcengineering/presentation'
-import { type Card } from '@hcengineering/card'
-import { type AppletAttachment, type MessageID } from '@hcengineering/communication-types'
+} from '@velcode/core'
+import { type Poll, type PollAnswer } from '@velcode/communication'
+import { getClient, getCommunicationClient } from '@velcode/presentation'
+import { type Card } from '@velcode/card'
+import { type AppletAttachment, type MessageID } from '@velcode/communication-types'
 
 import communication from './plugin'
 

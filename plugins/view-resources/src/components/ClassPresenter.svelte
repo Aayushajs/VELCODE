@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Component, Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import type { Class, Doc } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Component, Label } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let value: Class<Doc>
 

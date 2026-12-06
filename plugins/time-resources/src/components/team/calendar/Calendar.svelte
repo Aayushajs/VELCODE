@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Project } from '@hcengineering/task'
+  import { Project } from '@velcode/task'
   import TeamCalendar from './TeamCalendar.svelte'
   import TeamCalendarDay from './TeamCalendarDay.svelte'
-  import { Ref } from '@hcengineering/core'
+  import { Ref } from '@velcode/core'
   import Header from '../../Header.svelte'
-  import { DropdownLabels, DropdownLabelsIntl } from '@hcengineering/ui'
+  import { DropdownLabels, DropdownLabelsIntl } from '@velcode/ui'
   import time from '../../../plugin'
 
   export let space: Ref<Project>
@@ -52,7 +52,7 @@
     kind={'regular'}
     size={'medium'}
   />
-  <div class="hulyHeader-divider short" />
+  <div class="velcodeHeader-divider short" />
 </Header>
 
 {#if mode === 'week'}

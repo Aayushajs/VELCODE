@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card, MasterTag } from '@hcengineering/card'
-  import { getClient } from '@hcengineering/presentation'
-  import setting, { settingId } from '@hcengineering/setting'
+  import { Card, MasterTag } from '@velcode/card'
+  import { getClient } from '@velcode/presentation'
+  import setting, { settingId } from '@velcode/setting'
   import {
     Button,
     Chevron,
@@ -25,12 +25,12 @@
     Label,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import CardAttributes from './CardAttributes.svelte'
-  import { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
+  import { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
   import CardIcon from './CardIcon.svelte'
   import { canLockSection, canUnlockSection } from '../utils'
-  import { permissionsStore } from '@hcengineering/contact-resources'
+  import { permissionsStore } from '@velcode/contact-resources'
   import Lock from './icons/Lock.svelte'
   import Unlock from './icons/Unlock.svelte'
   import card from '../plugin'

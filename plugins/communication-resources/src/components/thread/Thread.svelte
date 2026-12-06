@@ -14,8 +14,8 @@
 -->
 
 <script lang="ts">
-  import { Thread } from '@hcengineering/communication-types'
-  import { Card } from '@hcengineering/card'
+  import { Thread } from '@velcode/communication-types'
+  import { Card } from '@velcode/card'
   import { createEventDispatcher } from 'svelte'
 
   import ThreadCollaborators from './ThreadCollaborators.svelte'

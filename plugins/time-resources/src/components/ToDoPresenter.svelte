@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import calendar from '@hcengineering/calendar'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { getCurrentAccount } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { ToDo } from '@hcengineering/time'
-  import { CheckBox, Label } from '@hcengineering/ui'
+  import calendar from '@velcode/calendar'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { getCurrentAccount } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { ToDo } from '@velcode/time'
+  import { CheckBox, Label } from '@velcode/ui'
   import time from '../plugin'
   import WorkItemPresenter from './WorkItemPresenter.svelte'
 

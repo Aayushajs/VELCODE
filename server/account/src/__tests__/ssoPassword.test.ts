@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { SocialIdType, type MeasureContext, type PersonUuid } from '@hcengineering/core'
-import platform, { getMetadata } from '@hcengineering/platform'
-import { decodeTokenVerbose, generateToken } from '@hcengineering/server-token'
+import { SocialIdType, type MeasureContext, type PersonUuid } from '@velcode/core'
+import platform, { getMetadata } from '@velcode/platform'
+import { decodeTokenVerbose, generateToken } from '@velcode/server-token'
 
 import { accountPlugin } from '../plugin'
 import { type AccountDB } from '../types'
 import { getMethods } from '../operations'
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     ...actual.default,
@@ -31,7 +31,7 @@ jest.mock('@hcengineering/platform', () => {
   }
 })
 
-jest.mock('@hcengineering/server-token', () => {
+jest.mock('@velcode/server-token', () => {
   class TokenError extends Error {
     constructor (msg: string) {
       super(msg)
@@ -109,7 +109,7 @@ describe('checkHasPassword', () => {
   })
 
   test('returns error for invalid/expired token', async () => {
-    const { TokenError } = jest.requireMock('@hcengineering/server-token')
+    const { TokenError } = jest.requireMock('@velcode/server-token')
     ;(decodeTokenVerbose as jest.Mock).mockImplementation(() => {
       throw new TokenError('invalid token')
     })

@@ -17,14 +17,14 @@ jest.mock(
   },
   { virtual: true }
 )
-jest.mock('@hcengineering/api-client', () => ({}), { virtual: true })
-jest.mock('@hcengineering/core', () => ({ newMetrics: jest.fn() }), { virtual: true })
-jest.mock('@hcengineering/server-core', () => ({ initStatisticsContext: () => mockContext }), { virtual: true })
-jest.mock('@hcengineering/server-storage', () => ({ buildStorageFromConfig: () => mockStorage }), { virtual: true })
-jest.mock('@hcengineering/server-guest-resources', () => ({}), { virtual: true })
-jest.mock('@hcengineering/analytics-service', () => ({}), { virtual: true })
+jest.mock('@velcode/api-client', () => ({}), { virtual: true })
+jest.mock('@velcode/core', () => ({ newMetrics: jest.fn() }), { virtual: true })
+jest.mock('@velcode/server-core', () => ({ initStatisticsContext: () => mockContext }), { virtual: true })
+jest.mock('@velcode/server-storage', () => ({ buildStorageFromConfig: () => mockStorage }), { virtual: true })
+jest.mock('@velcode/server-guest-resources', () => ({}), { virtual: true })
+jest.mock('@velcode/analytics-service', () => ({}), { virtual: true })
 jest.mock(
-  '@hcengineering/account-client',
+  '@velcode/account-client',
   () => ({
     getClient: (_url: string, token: string) => ({
       getLoginInfoByToken: async () =>

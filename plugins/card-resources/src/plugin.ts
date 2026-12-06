@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import card, { type Card, cardId } from '@hcengineering/card'
-import { type Client, type Permission, type Doc, type Ref } from '@hcengineering/core'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { type ObjectSearchCategory, type ObjectSearchFactory } from '@hcengineering/presentation'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import type { ViewletDescriptor, Viewlet } from '@hcengineering/view'
-import type { ValueFormatter } from '@hcengineering/converter'
+import card, { type Card, cardId } from '@velcode/card'
+import { type Client, type Permission, type Doc, type Ref } from '@velcode/core'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { type ObjectSearchCategory, type ObjectSearchFactory } from '@velcode/presentation'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import type { ViewletDescriptor, Viewlet } from '@velcode/view'
+import type { ValueFormatter } from '@velcode/converter'
 
 export default mergeIds(cardId, card, {
   component: {

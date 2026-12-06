@@ -33,7 +33,7 @@ import core, {
   type Tx,
   type TxCreateDoc,
   type TxResult
-} from '@hcengineering/core'
+} from '@velcode/core'
 import type { DbAdapter } from '../adapter'
 import { DummyDbAdapter } from '../mem'
 

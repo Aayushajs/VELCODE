@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Department } from '@hcengineering/hr'
-  import { Scroller, Separator, deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
-  import { TreeNode } from '@hcengineering/view-resources'
-  import { NavFooter, NavHeader } from '@hcengineering/workbench-resources'
+  import { Ref } from '@velcode/core'
+  import { Department } from '@velcode/hr'
+  import { Scroller, Separator, deviceOptionsStore as deviceInfo } from '@velcode/ui'
+  import { TreeNode } from '@velcode/view-resources'
+  import { NavFooter, NavHeader } from '@velcode/workbench-resources'
 
   import hr from '../../plugin'
 
@@ -34,7 +34,7 @@
   class="antiPanel-navigator {$deviceInfo.navigator.direction === 'horizontal' ? 'portrait' : 'landscape'} border-left"
   class:fly={$deviceInfo.navigator.float}
 >
-  <div class="antiPanel-wrap__content hulyNavPanel-container">
+  <div class="antiPanel-wrap__content velcodeNavPanel-container">
     <NavHeader label={hr.string.HRApplication} />
 
     <Scroller noStretch={true}>

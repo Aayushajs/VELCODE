@@ -17,9 +17,9 @@ import testManagement, {
   type TestProject,
   type TestRun,
   type TestPlan
-} from '@hcengineering/test-management'
-import { type Doc, type Ref } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
+} from '@velcode/test-management'
+import { type Doc, type Ref } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
 import {
   getCurrentResolvedLocation,
   getLocation,
@@ -27,10 +27,10 @@ import {
   type Location,
   type ResolvedLocation,
   navigate
-} from '@hcengineering/ui'
-import view, { type ObjectPanel } from '@hcengineering/view'
-import { accessDeniedStore } from '@hcengineering/view-resources'
-import { getCurrentEmployee } from '@hcengineering/contact'
+} from '@velcode/ui'
+import view, { type ObjectPanel } from '@velcode/view'
+import { accessDeniedStore } from '@velcode/view-resources'
+import { getCurrentEmployee } from '@velcode/contact'
 
 const PARENT_KEY = 'attachedTo'
 

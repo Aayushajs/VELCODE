@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import process, { ExecutionLogAction } from '@hcengineering/process'
-  import { Icon } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import process, { ExecutionLogAction } from '@velcode/process'
+  import { Icon } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let value: ExecutionLogAction
 </script>

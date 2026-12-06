@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import { pushRootBarComponent } from '@hcengineering/ui'
+  import { getMetadata } from '@velcode/platform'
+  import { pushRootBarComponent } from '@velcode/ui'
   import { onMount } from 'svelte'
 
   import recorder from '../plugin'
-  import { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
+  import { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
 
   const readonly = !hasAccountRole(getCurrentAccount(), AccountRole.Guest)
 

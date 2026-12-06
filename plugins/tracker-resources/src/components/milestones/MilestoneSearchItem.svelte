@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import type { Milestone } from '@hcengineering/tracker'
-  import { FixedColumn } from '@hcengineering/view-resources'
+  import { WithLookup } from '@velcode/core'
+  import type { Milestone } from '@velcode/tracker'
+  import { FixedColumn } from '@velcode/view-resources'
   import MilestoneStatusIcon from './MilestoneStatusIcon.svelte'
 
   export let value: WithLookup<Milestone>

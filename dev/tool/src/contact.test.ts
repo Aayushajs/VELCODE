@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import contact, { type Person } from '@hcengineering/contact'
+import contact, { type Person } from '@velcode/contact'
 import {
   type Doc,
   MeasureMetricsContext,
@@ -24,7 +24,7 @@ import {
   type PersonUuid,
   type Ref,
   type TxOperations
-} from '@hcengineering/core'
+} from '@velcode/core'
 import { ensureMissingSocialIdentities } from './contact'
 
 function personFixture (overrides: Partial<Person> = {}): Person {

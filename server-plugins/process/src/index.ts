@@ -1,8 +1,8 @@
-import { Doc, Mixin, Ref } from '@hcengineering/core'
-import type { Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { Execution, Method, ProcessFunction, Trigger } from '@hcengineering/process'
-import { TriggerFunc } from '@hcengineering/server-core'
+import { Doc, Mixin, Ref } from '@velcode/core'
+import type { Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { Execution, Method, ProcessFunction, Trigger } from '@velcode/process'
+import { TriggerFunc } from '@velcode/server-core'
 import { ExecuteFunc, ProcessControl, RollbackFunc, TransformFunc } from './types'
 
 export * from './types'

@@ -1,0 +1,10 @@
+{
+  "changes": [
+    {
+      "packageName": "@velcode/postgres",
+      "comment": "Fix ne predicate",
+      "type": "patch"
+    }
+  ],
+  "packageName": "@velcode/postgres"
+}

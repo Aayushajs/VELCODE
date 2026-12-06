@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedData } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Issue, IssueDraft } from '@hcengineering/tracker'
-  import { DatePopup } from '@hcengineering/ui'
+  import { AttachedData } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Issue, IssueDraft } from '@velcode/tracker'
+  import { DatePopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   export let value: Issue | AttachedData<Issue> | Issue[] | IssueDraft

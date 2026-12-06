@@ -13,20 +13,20 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
+  import { Event } from '@velcode/calendar'
   import {
     CalendarSelector,
     EventReminders,
     EventTimeEditor,
     VisibilityEditor,
     isReadOnly
-  } from '@hcengineering/calendar-resources'
-  import calendar from '@hcengineering/calendar-resources/src/plugin'
-  import { DocumentUpdate } from '@hcengineering/core'
-  import presentation, { createQuery, getClient } from '@hcengineering/presentation'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import { Button, EditBox, Icon, IconClose, createFocusManager, FocusHandler } from '@hcengineering/ui'
-  import { ToDo, WorkSlot } from '@hcengineering/time'
+  } from '@velcode/calendar-resources'
+  import calendar from '@velcode/calendar-resources/src/plugin'
+  import { DocumentUpdate } from '@velcode/core'
+  import presentation, { createQuery, getClient } from '@velcode/presentation'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import { Button, EditBox, Icon, IconClose, createFocusManager, FocusHandler } from '@velcode/ui'
+  import { ToDo, WorkSlot } from '@velcode/time'
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher } from 'svelte'
   import TaskSelector from './TaskSelector.svelte'

@@ -3,13 +3,13 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import { createQuery } from '@hcengineering/presentation'
-  import type { Issue, IssueRelation } from '@hcengineering/tracker'
+  import { createQuery } from '@velcode/presentation'
+  import type { Issue, IssueRelation } from '@velcode/tracker'
   import tracker from '../plugin'
   import { kindCode } from './gantt/lib/predecessor-format'
 
   /**
-   * Tiny single-line presenter for an IssueRelation, used by Huly's
+   * Tiny single-line presenter for an IssueRelation, used by Velcode's
    * activity framework (registered as the ObjectPresenter for
    * tracker.class.IssueRelation in models/tracker/src/presenters.ts).
    *

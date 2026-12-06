@@ -1,12 +1,12 @@
-# Huly Server
+# Velcode Server
 
-[![GitHub License](https://img.shields.io/github/license/hcengineering/huly.server?style=for-the-badge)](LICENSE)
+[![GitHub License](https://img.shields.io/github/license/velcode/velcode.server?style=for-the-badge)](LICENSE)
 
 ⭐️ Your star shines on us. Star us on GitHub!
 
 ## About
 
-Huly Server is a collection of server-side packages extracted from the [Huly Platform](https://github.com/hcengineering/platform). This repository contains backend infrastructure components, storage adapters, and server-side utilities that power the Huly ecosystem.
+Velcode Server is a collection of server-side packages extracted from the [Velcode Platform](https://github.com/Aayushajs/VELCODE). This repository contains backend infrastructure components, storage adapters, and server-side utilities that power the Velcode ecosystem.
 
 These packages provide essential server-side functionality including database adapters (MongoDB, PostgreSQL, Elasticsearch), storage providers (MinIO, S3), messaging infrastructure (Kafka), and collaborative editing capabilities. They are designed to be modular, scalable, and production-ready for building robust backend services.
 
@@ -16,29 +16,29 @@ This repository includes the following server packages:
 
 ### Server Core
 
-- [@hcengineering/server-core](packages/core) - Core server infrastructure, adapters, storage management, and server-side utilities
-- [@hcengineering/server](packages/server) - Main server implementation and runtime
-- [@hcengineering/server-client](packages/client) - Server-side client implementation for inter-service communication
-- [@hcengineering/middleware](packages/middleware) - Server middleware components and request processing
+- [@velcode/server-core](packages/core) - Core server infrastructure, adapters, storage management, and server-side utilities
+- [@velcode/server](packages/server) - Main server implementation and runtime
+- [@velcode/server-client](packages/client) - Server-side client implementation for inter-service communication
+- [@velcode/middleware](packages/middleware) - Server middleware components and request processing
 
 ### Database Adapters
 
-- [@hcengineering/mongo](packages/mongo) - MongoDB adapter for document storage
-- [@hcengineering/postgres](packages/postgres) - PostgreSQL adapter for relational data
-- [@hcengineering/elastic](packages/elastic) - Elasticsearch adapter for full-text search and analytics
+- [@velcode/mongo](packages/mongo) - MongoDB adapter for document storage
+- [@velcode/postgres](packages/postgres) - PostgreSQL adapter for relational data
+- [@velcode/elastic](packages/elastic) - Elasticsearch adapter for full-text search and analytics
 
 ### Storage Providers
 
-- [@hcengineering/server-storage](packages/server-storage) - Storage abstraction layer and implementations
-- [@hcengineering/minio](packages/minio) - MinIO storage provider for object storage
-- [@hcengineering/s3](packages/s3) - AWS S3 compatible storage provider
-- [@hcengineering/datalake](packages/datalake) - Data lake storage and management
-- [@hcengineering/hulylake](packages/hulylake) - Huly lake storage and management
+- [@velcode/server-storage](packages/server-storage) - Storage abstraction layer and implementations
+- [@velcode/minio](packages/minio) - MinIO storage provider for object storage
+- [@velcode/s3](packages/s3) - AWS S3 compatible storage provider
+- [@velcode/datalake](packages/datalake) - Data lake storage and management
+- [@velcode/velcodelake](packages/velcodelake) - Velcode lake storage and management
 
 ### Infrastructure
 
-- [@hcengineering/kafka](packages/kafka) - Apache Kafka integration for event streaming and messaging
-- [@hcengineering/collaboration](packages/collaboration) - Real-time collaborative editing infrastructure
+- [@velcode/kafka](packages/kafka) - Apache Kafka integration for event streaming and messaging
+- [@velcode/collaboration](packages/collaboration) - Real-time collaborative editing infrastructure
 
 ## Pre-requisites
 
@@ -202,7 +202,7 @@ Create a `.env` file in the `tests` directory with the following variables:
 
 ```env
 MONGO_URL=mongodb://localhost:27017
-POSTGRES_URL=postgresql://localhost:5432/huly
+POSTGRES_URL=postgresql://localhost:5432/velcode
 ELASTIC_URL=http://localhost:9200
 MINIO_ENDPOINT=localhost
 MINIO_PORT=9000
@@ -211,10 +211,10 @@ KAFKA_BROKERS=localhost:9092
 
 ## Related Projects
 
-- [Huly Platform](https://github.com/hcengineering/platform) - The main Huly Platform repository
-- [Huly Core](https://github.com/hcengineering/huly.core) - Core packages and client libraries
-- [Huly Self-Host](https://github.com/hcengineering/huly-selfhost) - Self-hosting solution for Huly
-- [Huly Examples](https://github.com/hcengineering/huly-examples) - API usage examples
+- [Velcode Platform](https://github.com/Aayushajs/VELCODE) - The main Velcode Platform repository
+- [Velcode Core](https://github.com/Aayushajs/VELCODE) - Core packages and client libraries
+- [Velcode Self-Host](https://github.com/Aayushajs/VELCODE/tree/main/deploy) - Self-hosting solution for Velcode
+- [Velcode Examples](https://github.com/Aayushajs/VELCODE) - API usage examples
 
 ## Contributing
 
@@ -226,8 +226,8 @@ Licensed under the [EPL-2.0](LICENSE) license.
 
 ## Additional Links
 
-- [Huly Website](https://huly.io/)
-- [Documentation](https://docs.huly.io/)
-- [Community](https://github.com/hcengineering/platform/discussions)
+- [Velcode Website](https://velcode.example/)
+- [Documentation](https://docs.velcode.example/)
+- [Community](https://github.com/Aayushajs/VELCODE/discussions)
 
 © 2025 [Hardcore Engineering Inc](https://hardcoreeng.com/).

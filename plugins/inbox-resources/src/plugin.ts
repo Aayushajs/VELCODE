@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import inbox, { inboxId } from '@hcengineering/inbox'
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import type { AnyComponent } from '@hcengineering/ui'
+import inbox, { inboxId } from '@velcode/inbox'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import type { AnyComponent } from '@velcode/ui'
 
 export default mergeIds(inboxId, inbox, {
   component: {

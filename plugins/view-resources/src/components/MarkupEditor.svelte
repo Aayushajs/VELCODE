@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import { MessageViewer } from '@hcengineering/presentation'
-  import { Button, eventToHTMLElement, Label, showPopup } from '@hcengineering/ui'
+  import type { IntlString } from '@velcode/platform'
+  import { MessageViewer } from '@velcode/presentation'
+  import { Button, eventToHTMLElement, Label, showPopup } from '@velcode/ui'
   import MarkupEditorPopup from './MarkupEditorPopup.svelte'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import type { EditorKitOptions, ImageUploadOptions } from '@hcengineering/text-editor-resources'
-  import textEditorPlugin from '@hcengineering/text-editor'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import type { EditorKitOptions, ImageUploadOptions } from '@velcode/text-editor-resources'
+  import textEditorPlugin from '@velcode/text-editor'
 
   // export let label: IntlString
   export let placeholder: IntlString = textEditorPlugin.string.EditorPlaceholder

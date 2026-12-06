@@ -1,10 +1,10 @@
-import { Class, Mixin, Ref } from '@hcengineering/core'
-import { Drive } from '@hcengineering/drive'
-import { NotificationType } from '@hcengineering/notification'
-import { Asset, IntlString, Metadata, Plugin, plugin } from '@hcengineering/platform'
-import { AnyComponent } from '@hcengineering/ui/src/types'
-import { Action, Viewlet, ViewletDescriptor } from '@hcengineering/view'
-import { Widget } from '@hcengineering/workbench'
+import { Class, Mixin, Ref } from '@velcode/core'
+import { Drive } from '@velcode/drive'
+import { NotificationType } from '@velcode/notification'
+import { Asset, IntlString, Metadata, Plugin, plugin } from '@velcode/platform'
+import { AnyComponent } from '@velcode/ui/src/types'
+import { Action, Viewlet, ViewletDescriptor } from '@velcode/view'
+import { Widget } from '@velcode/workbench'
 import {
   DevicesPreference,
   Floor,

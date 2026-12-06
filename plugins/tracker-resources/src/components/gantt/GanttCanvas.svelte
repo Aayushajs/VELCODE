@@ -3,8 +3,8 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { translateCB } from '@hcengineering/platform'
-  import { themeStore, ThrottledCaller } from '@hcengineering/ui'
+  import { translateCB } from '@velcode/platform'
+  import { themeStore, ThrottledCaller } from '@velcode/ui'
   import tracker from '../../plugin'
 
   let unscheduledLabel = ''
@@ -16,8 +16,8 @@
     setDatesLabel = text
   })
   import { writable, type Writable } from 'svelte/store'
-  import type { Ref } from '@hcengineering/core'
-  import type { Issue, IssueRelation, Milestone } from '@hcengineering/tracker'
+  import type { Ref } from '@velcode/core'
+  import type { Issue, IssueRelation, Milestone } from '@velcode/tracker'
   import { type DragState, type DragTarget, type LayoutRow, type MilestoneMarker, type SummaryRange } from './lib/types'
   import {
     type LayoutMode,
@@ -28,7 +28,7 @@
     nonWorkingDaysInRange,
     snapToUtcMidnight,
     type ZoomLevel
-  } from '@hcengineering/gantt'
+  } from '@velcode/gantt'
   import { type BarLabelSlot } from './lib/bar-labels'
   import { filterVisibleRows } from './lib/layout'
   import GanttBar from './GanttBar.svelte'
@@ -734,7 +734,7 @@
   .gantt-canvas {
     display: block;
     /* Lighter than --theme-bg-color so the canvas reads as a distinct
-       workspace surface against the rest of the Huly chrome. In light
+       workspace surface against the rest of the Velcode chrome. In light
        theme: ~#FBFBFC (nearly white). In dark theme: #1E2024
        (slightly lifted off the page background). */
     background: var(--theme-comp-header-color);

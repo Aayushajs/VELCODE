@@ -39,7 +39,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-123. Create a document', async ({ page }) => {
     await allure.description('Requirement\nUsers need to create a new document')
-    await allure.tms('TESTS-123', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-123')
+    await allure.tms('TESTS-123', 'https://front.velcode.example/workbench/platform/tracker/TESTS-123')
     const newDocument: NewDocument = {
       template: 'HR (HR)',
       title: `New Document-${generateId()}`,
@@ -57,7 +57,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-124. Edit document', async ({ page }) => {
     await allure.description('Requirement\nUsers need to edit the created document')
-    await allure.tms('TESTS-124', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-124')
+    await allure.tms('TESTS-124', 'https://front.velcode.example/workbench/platform/tracker/TESTS-124')
     const editDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Edit Document-${generateId()}`,
@@ -81,7 +81,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-127. Delete Document', async ({ page }) => {
     await allure.description('Requirement\nUsers need to delete the document')
-    await allure.tms('TESTS-127', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-127')
+    await allure.tms('TESTS-127', 'https://front.velcode.example/workbench/platform/tracker/TESTS-127')
     const deleteDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Delete Document-${generateId()}`,
@@ -105,7 +105,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-125. Create child document', async ({ page }) => {
     await allure.description('Requirement\nUsers need to create a new child document')
-    await allure.tms('TESTS-125', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-125')
+    await allure.tms('TESTS-125', 'https://front.velcode.example/workbench/platform/tracker/TESTS-125')
     const parentDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Parent Document-${generateId()}`,
@@ -135,7 +135,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-126. Change document author', async ({ page }) => {
     await allure.description('Requirement\nUsers need to change document author')
-    await allure.tms('TESTS-126', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-126')
+    await allure.tms('TESTS-126', 'https://front.velcode.example/workbench/platform/tracker/TESTS-126')
     const changeDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Change document author Document-${generateId()}`,
@@ -170,7 +170,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-134. Send for review document', async ({ page }) => {
     await allure.description('Requirement\nUsers need to send the document for review')
-    await allure.tms('TESTS-134', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-134')
+    await allure.tms('TESTS-134', 'https://front.velcode.example/workbench/platform/tracker/TESTS-134')
     const sendForReviewDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Send for review document-${generateId()}`,
@@ -209,7 +209,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-135. Send for approval document', async ({ page }) => {
     await allure.description('Requirement\nUsers need to send the document for approval')
-    await allure.tms('TESTS-135', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-135')
+    await allure.tms('TESTS-135', 'https://front.velcode.example/workbench/platform/tracker/TESTS-135')
     const changeDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Send for approval document-${generateId()}`,
@@ -248,7 +248,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-136. Add and resolve Comments', async ({ page }) => {
     await allure.description('Requirement\nUsers need to create new comments and resolve them')
-    await allure.tms('TESTS-136', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-136')
+    await allure.tms('TESTS-136', 'https://front.velcode.example/workbench/platform/tracker/TESTS-136')
     const commentsDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Add and Done Comments document-${generateId()}`,
@@ -328,7 +328,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-137. Approve document', async ({ page }) => {
     await allure.description('Requirement\nUsers need to approve the document')
-    await allure.tms('TESTS-137', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-137')
+    await allure.tms('TESTS-137', 'https://front.velcode.example/workbench/platform/tracker/TESTS-137')
     const approveDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Approve document-${generateId()}`,
@@ -378,7 +378,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-138. Reject document', async ({ page }) => {
     await allure.description('Requirement\nUsers need to reject the document')
-    await allure.tms('TESTS-138', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-138')
+    await allure.tms('TESTS-138', 'https://front.velcode.example/workbench/platform/tracker/TESTS-138')
     const rejectionReason = `Test rejection-${generateId()}`
     const rejectDocument: NewDocument = {
       template: 'HR (HR)',
@@ -427,7 +427,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-139. Make Review', async ({ page }) => {
     await allure.description('Requirement\nUsers need to make a review for the document')
-    await allure.tms('TESTS-139', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-139')
+    await allure.tms('TESTS-139', 'https://front.velcode.example/workbench/platform/tracker/TESTS-139')
     const makeReviewDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Make Review document-${generateId()}`,
@@ -513,7 +513,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-140. Comparing several document versions', async ({ page }) => {
     await allure.description('Requirement\nUsers need to compare several document versions')
-    await allure.tms('TESTS-140', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-140')
+    await allure.tms('TESTS-140', 'https://front.velcode.example/workbench/platform/tracker/TESTS-140')
     const makeReviewDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Comparing document versions-${generateId()}`,
@@ -583,7 +583,7 @@ test.describe('QMS. Documents tests', () => {
 
   test.skip('TESTS-162. Approve document with delayed release', async ({ page }) => {
     await allure.description('Requirement\nUsers need to create document with delayed release')
-    await allure.tms('TESTS-162', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-162')
+    await allure.tms('TESTS-162', 'https://front.velcode.example/workbench/platform/tracker/TESTS-162')
     const approveDelayedDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Approve document with delayed release-${generateId()}`,
@@ -641,7 +641,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-161. Check elements in the popup with the new Comment', async ({ page }) => {
     await allure.description('Requirement\nUsers need the popup with the new Comment to work correctly')
-    await allure.tms('TESTS-161', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-161')
+    await allure.tms('TESTS-161', 'https://front.velcode.example/workbench/platform/tracker/TESTS-161')
     const checkPopupDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Check comment popup elements document-${generateId()}`,
@@ -686,7 +686,7 @@ test.describe('QMS. Documents tests', () => {
     browser
   }) => {
     await allure.description('Requirement\nQARA manager needs to change the document owner')
-    await allure.tms('TESTS-155', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-155')
+    await allure.tms('TESTS-155', 'https://front.velcode.example/workbench/platform/tracker/TESTS-155')
     const qaraManagerPage = await getQaraManagerPage(browser)
     const newDocumentOwner = 'Dirak Kainin'
     const changeQaraDocument: NewDocument = {
@@ -766,7 +766,7 @@ test.describe('QMS. Documents tests', () => {
 
   test('TESTS-205. Test Reason & Impact sections', async ({ page, browser }) => {
     await allure.description('Requirement\nUsers need to add the Reason and Impact information')
-    await allure.tms('TESTS-205', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-205')
+    await allure.tms('TESTS-205', 'https://front.velcode.example/workbench/platform/tracker/TESTS-205')
     const reasonAndImpactDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Test Reason and Impact section-${generateId()}`,
@@ -822,7 +822,7 @@ test.describe('QMS. Documents tests', () => {
     await allure.description(
       'Requirement\nUsers need to make a resolve all comments and done documents for the Effective status'
     )
-    await allure.tms('TESTS-206', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-206')
+    await allure.tms('TESTS-206', 'https://front.velcode.example/workbench/platform/tracker/TESTS-206')
     const userSecondPage = await getSecondPage(browser)
     const completeDocument: NewDocument = {
       template: 'HR (HR)',
@@ -1004,7 +1004,7 @@ test.describe('QMS. Documents tests', () => {
     const folderName = faker.word.words(1)
     const documentTitle = faker.word.words(2)
     await allure.description('Requirement\nUsers need to create a new document')
-    await allure.tms('TESTS-352', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-352')
+    await allure.tms('TESTS-352', 'https://front.velcode.example/workbench/platform/tracker/TESTS-352')
 
     const documentContentPage = new DocumentContentPage(page)
     await documentContentPage.clickAddFolderButton()
@@ -1027,7 +1027,7 @@ test.describe('QMS. Documents tests', () => {
     const documentTitle = generateId(5)
     const reason = generateId(5)
     await allure.description('Requirement\nUsers need to create a new document')
-    await allure.tms('TESTS-380', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-380')
+    await allure.tms('TESTS-380', 'https://front.velcode.example/workbench/platform/tracker/TESTS-380')
 
     const documentContentPage = new DocumentContentPage(page)
     await documentContentPage.clickAddFolderButton()
@@ -1055,7 +1055,7 @@ test.describe('QMS. Documents tests', () => {
     await allure.description(
       'Requirement\nAs a user, I want to open my previously created document and see all its content'
     )
-    await allure.tms('TESTS-214', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-214')
+    await allure.tms('TESTS-214', 'https://front.velcode.example/workbench/platform/tracker/TESTS-214')
     const existDocument: NewDocument = {
       template: 'HR (HR)',
       title: 'Existing document',

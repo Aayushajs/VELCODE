@@ -22,7 +22,7 @@ import core, {
   type Ref,
   type Space,
   type Status
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   createOrUpdate,
   migrateSpace,
@@ -32,13 +32,13 @@ import {
   type MigrationClient,
   type MigrationUpgradeClient,
   type ModelLogger
-} from '@hcengineering/model'
-import tags, { type TagCategory } from '@hcengineering/model-tags'
-import task, { createSequence, DOMAIN_TASK, migrateDefaultStatusesBase } from '@hcengineering/model-task'
-import { recruitId, type Applicant } from '@hcengineering/recruit'
+} from '@velcode/model'
+import tags, { type TagCategory } from '@velcode/model-tags'
+import task, { createSequence, DOMAIN_TASK, migrateDefaultStatusesBase } from '@velcode/model-task'
+import { recruitId, type Applicant } from '@velcode/recruit'
 
-import { DOMAIN_CALENDAR } from '@hcengineering/model-calendar'
-import { DOMAIN_SPACE } from '@hcengineering/model-core'
+import { DOMAIN_CALENDAR } from '@velcode/model-calendar'
+import { DOMAIN_SPACE } from '@velcode/model-core'
 import recruit from './plugin'
 import { defaultApplicantStatuses } from './spaceType'
 

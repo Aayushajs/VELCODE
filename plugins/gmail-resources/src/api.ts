@@ -12,15 +12,15 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { getMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
-import login from '@hcengineering/login'
-import { type GmailSyncState, gmailIntegrationKind } from '@hcengineering/gmail'
+import { getMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
+import login from '@velcode/login'
+import { type GmailSyncState, gmailIntegrationKind } from '@velcode/gmail'
 import {
   getIntegrationClient as getIntegrationClientRaw,
   type IntegrationClient,
   request as httpRequest
-} from '@hcengineering/integration-client'
+} from '@velcode/integration-client'
 
 import gmail from './plugin'
 

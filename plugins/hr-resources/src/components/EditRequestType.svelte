@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Request, RequestType } from '@hcengineering/hr'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { DropdownLabelsIntl, Label } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { Request, RequestType } from '@velcode/hr'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { DropdownLabelsIntl, Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import hr from '../plugin'
 

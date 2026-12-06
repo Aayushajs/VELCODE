@@ -14,15 +14,15 @@
 -->
 
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { employeeByPersonIdStore, getPersonByPersonId } from '@hcengineering/contact-resources'
-  import { Card } from '@hcengineering/card'
-  import { getEventPositionElement, showPopup, Action, Menu } from '@hcengineering/ui'
-  import type { SocialID } from '@hcengineering/communication-types'
-  import { Message, MessageType } from '@hcengineering/communication-types'
-  import { getResource } from '@hcengineering/platform'
-  import { MessageAction } from '@hcengineering/communication'
-  import { Ref } from '@hcengineering/core'
+  import { Person } from '@velcode/contact'
+  import { employeeByPersonIdStore, getPersonByPersonId } from '@velcode/contact-resources'
+  import { Card } from '@velcode/card'
+  import { getEventPositionElement, showPopup, Action, Menu } from '@velcode/ui'
+  import type { SocialID } from '@velcode/communication-types'
+  import { Message, MessageType } from '@velcode/communication-types'
+  import { getResource } from '@velcode/platform'
+  import { MessageAction } from '@velcode/communication'
+  import { Ref } from '@velcode/core'
 
   import MessageActionsPanel from './MessageActionsPanel.svelte'
   import MessageBody from './MessageBody.svelte'

@@ -14,18 +14,12 @@
 -->
 <script lang="ts">
   /* eslint-disable @typescript-eslint/no-unused-vars */
-  import core, { type WithLookup } from '@hcengineering/core'
-  import { type Resource } from '@hcengineering/drive'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, IconMoreH } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import {
-    ObjectPresenter,
-    TimestampPresenter,
-    PersonIdPresenter,
-    openDoc,
-    showMenu
-  } from '@hcengineering/view-resources'
+  import core, { type WithLookup } from '@velcode/core'
+  import { type Resource } from '@velcode/drive'
+  import { getClient } from '@velcode/presentation'
+  import { Button, IconMoreH } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { ObjectPresenter, TimestampPresenter, PersonIdPresenter, openDoc, showMenu } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   import FileSizePresenter from './FileSizePresenter.svelte'

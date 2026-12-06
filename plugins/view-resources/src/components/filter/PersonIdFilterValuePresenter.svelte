@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { PersonId, Ref } from '@hcengineering/core'
-  import { Component } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import contact, { getPersonRefsBySocialIds, Person } from '@hcengineering/contact'
+  import { PersonId, Ref } from '@velcode/core'
+  import { Component } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import contact, { getPersonRefsBySocialIds, Person } from '@velcode/contact'
 
   export let value: PersonId[]
 

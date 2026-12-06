@@ -1,4 +1,4 @@
-import { EmojiNode, type EmojiNodeOptions } from '@hcengineering/text'
+import { EmojiNode, type EmojiNodeOptions } from '@velcode/text'
 import {
   emoticonRegex,
   emoticonBeforeSpaceRegex,
@@ -9,8 +9,8 @@ import {
   emojiGlobalRegex,
   type ExtendedEmoji,
   isCustomEmoji
-} from '@hcengineering/emoji'
-import emojiPlugin from '@hcengineering/emoji'
+} from '@velcode/emoji'
+import emojiPlugin from '@velcode/emoji'
 import { type ResolvedPos } from '@tiptap/pm/model'
 import {
   type ExtendedRegExpMatchArray,
@@ -21,8 +21,8 @@ import {
   PasteRule
 } from '@tiptap/core'
 import { type EditorState, PluginKey } from '@tiptap/pm/state'
-import { getBlobRef } from '@hcengineering/presentation'
-import { getResource } from '@hcengineering/platform'
+import { getBlobRef } from '@velcode/presentation'
+import { getResource } from '@velcode/platform'
 import Suggestion, { type SuggestionKeyDownProps, type SuggestionProps } from './suggestion'
 import { SvelteRenderer } from '../node-view'
 import EmojiSuggestionList from '../EmojiSuggestionList.svelte'

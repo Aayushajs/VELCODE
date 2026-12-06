@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentEmployee, Person } from '@hcengineering/contact'
-  import { AccountRole, Doc, getCurrentAccount, PersonId, Ref, uniqueNotEmpty } from '@hcengineering/core'
-  import { Card, isAdminUser } from '@hcengineering/presentation'
-  import ui, { Button, Label } from '@hcengineering/ui'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view-resources/src/plugin'
+  import { getCurrentEmployee, Person } from '@velcode/contact'
+  import { AccountRole, Doc, getCurrentAccount, PersonId, Ref, uniqueNotEmpty } from '@velcode/core'
+  import { Card, isAdminUser } from '@velcode/presentation'
+  import ui, { Button, Label } from '@velcode/ui'
+  import { ObjectPresenter } from '@velcode/view-resources'
+  import view from '@velcode/view-resources/src/plugin'
   import { createEventDispatcher } from 'svelte'
-  import { IntlString } from '@hcengineering/platform'
+  import { IntlString } from '@velcode/platform'
 
   import { getPersonRefsByPersonIdsCb, PersonRefPresenter } from '..'
 

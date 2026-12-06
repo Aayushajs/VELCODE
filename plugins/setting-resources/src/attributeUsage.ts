@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { AnyAttribute, Client } from '@hcengineering/core'
+import type { AnyAttribute, Client } from '@velcode/core'
 
 /**
  * Check whether any document has a value for the attribute.

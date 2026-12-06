@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import chunter from '@hcengineering/chunter'
-import contact, { type Employee, type Person } from '@hcengineering/contact'
+import chunter from '@velcode/chunter'
+import contact, { type Employee, type Person } from '@velcode/contact'
 import {
   DOMAIN_MODEL,
   DateRangeMode,
@@ -30,7 +30,7 @@ import {
   type Role,
   type CollectionSize,
   type AccountUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   ArrOf,
   Collection,
@@ -48,14 +48,14 @@ import {
   TypeRef,
   TypeString,
   UX
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import core, { TAttachedDoc, TDoc, TStatus, TType } from '@hcengineering/model-core'
-import notification, { TCommonInboxNotification } from '@hcengineering/model-notification'
-import task, { TTask, TProject as TTaskProject } from '@hcengineering/model-task'
-import { getEmbeddedLabel, type IntlString } from '@hcengineering/platform'
-import tags, { type TagElement } from '@hcengineering/tags'
-import time, { type ToDo } from '@hcengineering/time'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import core, { TAttachedDoc, TDoc, TStatus, TType } from '@velcode/model-core'
+import notification, { TCommonInboxNotification } from '@velcode/model-notification'
+import task, { TTask, TProject as TTaskProject } from '@velcode/model-task'
+import { getEmbeddedLabel, type IntlString } from '@velcode/platform'
+import tags, { type TagElement } from '@velcode/tags'
+import time, { type ToDo } from '@velcode/time'
 import {
   type ProjectTargetPreference,
   type Component,
@@ -80,11 +80,11 @@ import {
   type TimeReportDayType,
   type TimeSpendReport,
   type WorkingDaysConfig
-} from '@hcengineering/tracker'
+} from '@velcode/tracker'
 import tracker from './plugin'
-import { type TaskType } from '@hcengineering/task'
+import { type TaskType } from '@velcode/task'
 
-import preference, { TPreference } from '@hcengineering/model-preference'
+import preference, { TPreference } from '@velcode/model-preference'
 
 export const DOMAIN_TRACKER = 'tracker' as Domain
 

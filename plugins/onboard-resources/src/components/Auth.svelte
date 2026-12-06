@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { LoginInfo, WorkspaceLoginInfo } from '@hcengineering/login'
-  import { getLoginInfoFromQuery, navigateToWorkspace } from '@hcengineering/login-resources'
-  import { Loading } from '@hcengineering/ui'
-  import { logIn } from '@hcengineering/workbench'
+  import { LoginInfo, WorkspaceLoginInfo } from '@velcode/login'
+  import { getLoginInfoFromQuery, navigateToWorkspace } from '@velcode/login-resources'
+  import { Loading } from '@velcode/ui'
+  import { logIn } from '@velcode/workbench'
   import { onMount } from 'svelte'
   import { afterConfirm, goToLogin } from '../utils'
 

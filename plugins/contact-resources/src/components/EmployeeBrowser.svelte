@@ -1,8 +1,8 @@
 <script lang="ts">
-  import contact, { Employee } from '@hcengineering/contact'
-  import { DocumentQuery, SortingOrder } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Scroller } from '@hcengineering/ui'
+  import contact, { Employee } from '@velcode/contact'
+  import { DocumentQuery, SortingOrder } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Scroller } from '@velcode/ui'
   import EmployeePresenter from './EmployeePresenter.svelte'
 
   export let search: string = ''

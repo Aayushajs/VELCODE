@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Issue, IssueRelation, DependencyKind } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+import type { Issue, IssueRelation, DependencyKind } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 import {
   formatPredecessorEntry,
   sortPredecessorsByIdentifier,

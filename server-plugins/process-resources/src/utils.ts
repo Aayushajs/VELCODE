@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import core, { ArrOf, checkMixinKey, Doc, getObjectValue, RefTo } from '@hcengineering/core'
-import { getEmbeddedLabel, getResource } from '@hcengineering/platform'
+import core, { ArrOf, checkMixinKey, Doc, getObjectValue, RefTo } from '@velcode/core'
+import { getEmbeddedLabel, getResource } from '@velcode/platform'
 import process, {
   Execution,
   parseContext,
@@ -28,8 +28,8 @@ import process, {
   SelectedNested,
   SelectedRelation,
   SelectedUserRequest
-} from '@hcengineering/process'
-import serverProcess, { ProcessControl } from '@hcengineering/server-process'
+} from '@velcode/process'
+import serverProcess, { ProcessControl } from '@velcode/server-process'
 
 export async function getContextValue (value: any, control: ProcessControl, execution: Execution): Promise<any> {
   const context = parseContext(value)

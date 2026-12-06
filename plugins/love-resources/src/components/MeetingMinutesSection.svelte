@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Label, Section, Scroller } from '@hcengineering/ui'
-  import { Table, ViewletsSettingButton } from '@hcengineering/view-resources'
-  import { Viewlet, ViewletPreference } from '@hcengineering/view'
+  import type { Class, Doc, Ref, Space } from '@velcode/core'
+  import { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Label, Section, Scroller } from '@velcode/ui'
+  import { Table, ViewletsSettingButton } from '@velcode/view-resources'
+  import { Viewlet, ViewletPreference } from '@velcode/view'
 
   import love from '../plugin'
 

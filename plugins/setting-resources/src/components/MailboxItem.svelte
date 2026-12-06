@@ -22,14 +22,14 @@
     ModernPopup,
     eventToHTMLElement,
     showPopup
-  } from '@hcengineering/ui'
-  import setting from '@hcengineering/setting'
-  import { MailboxInfo } from '@hcengineering/account-client'
-  import { getClient, MessageBox } from '@hcengineering/presentation'
+  } from '@velcode/ui'
+  import setting from '@velcode/setting'
+  import { MailboxInfo } from '@velcode/account-client'
+  import { getClient, MessageBox } from '@velcode/presentation'
   import { getAccountClient } from '../utils'
-  import contact, { getCurrentEmployee } from '@hcengineering/contact'
-  import { buildSocialIdString, SocialIdType } from '@hcengineering/core'
-  import { Analytics } from '@hcengineering/analytics'
+  import contact, { getCurrentEmployee } from '@velcode/contact'
+  import { buildSocialIdString, SocialIdType } from '@velcode/core'
+  import { Analytics } from '@velcode/analytics'
 
   export let mailbox: MailboxInfo
   export let mailboxIdx: number
@@ -121,8 +121,8 @@
   }
 </script>
 
-<div class="hulyTableAttr-container" class:mt-6={mailboxIdx > 0}>
-  <div class="hulyTableAttr-header heading-medium-16" style="text-transform: unset">
+<div class="velcodeTableAttr-container" class:mt-6={mailboxIdx > 0}>
+  <div class="velcodeTableAttr-header heading-medium-16" style="text-transform: unset">
     <Icon icon={setting.icon.Mailbox} size="small" />
     <span style="user-select: text">{mailbox.mailbox}</span>
     <div class="buttons-group tertiary-textColor">
@@ -138,14 +138,14 @@
     </div>
   </div>
   <!-- TODO
-  <div class="hulyTableAttr-content withTitle">
+  <div class="velcodeTableAttr-content withTitle">
     <div class="flex-col column">
-      <div class="hulyTableAttr-content__title">
+      <div class="velcodeTableAttr-content__title">
         <span class="pl-2">
           Aliases
         </span>
       </div>
-      <div class="hulyTableAttr-content__wrapper flex-gap-1">
+      <div class="velcodeTableAttr-content__wrapper flex-gap-1">
         {#each mailbox.aliases ?? [] as alias}
           <NavItem
             title={alias}
@@ -174,12 +174,12 @@
       </div>
     </div>
     <div class="flex-col column">
-      <div class="hulyTableAttr-content__title">
+      <div class="velcodeTableAttr-content__title">
         <span class="pl-2">
           App passwords
         </span>
       </div>
-      <div class="hulyTableAttr-content__wrapper flex-gap-1">
+      <div class="velcodeTableAttr-content__wrapper flex-gap-1">
         {#each mailbox.appPasswords ?? [] as app}
           <NavItem
             title={app}

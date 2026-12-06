@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { showPopup } from '@hcengineering/ui'
+import { showPopup } from '@velcode/ui'
 import { Extension } from '@tiptap/core'
 
 import { hideTextEditorToolbar } from '../toolbar/toolbar'

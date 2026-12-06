@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref } from '@hcengineering/core'
-  import presentation from '@hcengineering/presentation'
-  import { Button, Icon, IconAdd, Label, Scroller, showPopup } from '@hcengineering/ui'
-  import view, { BuildModelKey } from '@hcengineering/view'
-  import { Table } from '@hcengineering/view-resources'
+  import { Doc, Ref } from '@velcode/core'
+  import presentation from '@velcode/presentation'
+  import { Button, Icon, IconAdd, Label, Scroller, showPopup } from '@velcode/ui'
+  import view, { BuildModelKey } from '@velcode/view'
+  import { Table } from '@velcode/view-resources'
   import recruit from '../plugin'
   import CreateVacancy from './CreateVacancy.svelte'
   import FileDuo from './icons/FileDuo.svelte'

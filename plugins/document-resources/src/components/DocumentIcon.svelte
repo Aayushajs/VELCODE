@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Asset } from '@hcengineering/platform'
-  import { AnySvelteComponent, Icon, IconSize, getPlatformColorDef, themeStore } from '@hcengineering/ui'
-  import { IconWithEmoji } from '@hcengineering/presentation'
-  import view, { IconProps } from '@hcengineering/view'
-  import document from '@hcengineering/document'
+  import { Asset } from '@velcode/platform'
+  import { AnySvelteComponent, Icon, IconSize, getPlatformColorDef, themeStore } from '@velcode/ui'
+  import { IconWithEmoji } from '@velcode/presentation'
+  import view, { IconProps } from '@velcode/view'
+  import document from '@velcode/document'
 
   import { ComponentType } from 'svelte'
 

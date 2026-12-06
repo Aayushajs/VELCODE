@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { IconSize } from '@hcengineering/ui'
+  import { Person } from '@velcode/contact'
+  import { IconSize } from '@velcode/ui'
   import Avatar from './Avatar.svelte'
 
   export let value: Person | undefined

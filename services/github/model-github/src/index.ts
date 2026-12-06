@@ -22,8 +22,8 @@ import {
   TypeString,
   UX,
   type Builder
-} from '@hcengineering/model'
-import core, { TAttachedDoc, TDoc } from '@hcengineering/model-core'
+} from '@velcode/model'
+import core, { TAttachedDoc, TDoc } from '@velcode/model-core'
 import github from './plugin'
 
 import {
@@ -40,9 +40,9 @@ import {
   type PersonId,
   type Ref,
   type Timestamp
-} from '@hcengineering/core'
+} from '@velcode/core'
 
-import { type Person } from '@hcengineering/contact'
+import { type Person } from '@velcode/contact'
 import {
   type DocSyncInfo,
   type GithubAuthentication,
@@ -69,30 +69,30 @@ import {
   type MinimizeReason,
   type PullRequestMergeable,
   githubIntegrationKind
-} from '@hcengineering/github'
-import contact, { TPerson } from '@hcengineering/model-contact'
-import presentation from '@hcengineering/model-presentation'
-import tracker, { TComponent, TIssue, TProject, issuesOptions } from '@hcengineering/model-tracker'
-import view, { classPresenter } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import { getEmbeddedLabel } from '@hcengineering/platform'
-import setting from '@hcengineering/setting'
-import tags from '@hcengineering/tags'
-import task from '@hcengineering/task'
+} from '@velcode/github'
+import contact, { TPerson } from '@velcode/model-contact'
+import presentation from '@velcode/model-presentation'
+import tracker, { TComponent, TIssue, TProject, issuesOptions } from '@velcode/model-tracker'
+import view, { classPresenter } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import { getEmbeddedLabel } from '@velcode/platform'
+import setting from '@velcode/setting'
+import tags from '@velcode/tags'
+import task from '@velcode/task'
 
-import { generateClassNotificationTypes } from '@hcengineering/model-notification'
+import { generateClassNotificationTypes } from '@velcode/model-notification'
 
-import { type ActivityMessageControl } from '@hcengineering/activity'
-import activity, { TActivityMessage } from '@hcengineering/model-activity'
-import attachment, { TAttachment } from '@hcengineering/model-attachment'
-import chunter from '@hcengineering/model-chunter'
-import { TPreference } from '@hcengineering/model-preference'
-import { TToDo } from '@hcengineering/model-time'
-import notification from '@hcengineering/notification'
-import { DOMAIN_PREFERENCE } from '@hcengineering/preference'
-import time from '@hcengineering/time'
+import { type ActivityMessageControl } from '@velcode/activity'
+import activity, { TActivityMessage } from '@velcode/model-activity'
+import attachment, { TAttachment } from '@velcode/model-attachment'
+import chunter from '@velcode/model-chunter'
+import { TPreference } from '@velcode/model-preference'
+import { TToDo } from '@velcode/model-time'
+import notification from '@velcode/notification'
+import { DOMAIN_PREFERENCE } from '@velcode/preference'
+import time from '@velcode/time'
 
-export { githubId } from '@hcengineering/github'
+export { githubId } from '@velcode/github'
 export { githubOperation, githubOperationPreTime } from './migration'
 export { default } from './plugin'
 export const DOMAIN_GITHUB = 'github' as Domain

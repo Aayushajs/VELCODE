@@ -15,7 +15,7 @@
 
 import { isIntlString, extractObjectTitleOrName } from '../formatter/utils'
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   getClient: jest.fn(() => ({
     getModel: jest.fn(() => ({
       findObject: jest.fn()
@@ -24,8 +24,8 @@ jest.mock('@hcengineering/presentation', () => ({
   }))
 }))
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     plugin: jest.fn((_id: string, def: unknown) => def),

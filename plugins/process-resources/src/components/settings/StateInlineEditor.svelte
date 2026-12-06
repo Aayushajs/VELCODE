@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { State } from '@hcengineering/process'
-  import { ButtonIcon, EditBox, IconDelete } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { getClient } from '@velcode/presentation'
+  import { State } from '@velcode/process'
+  import { ButtonIcon, EditBox, IconDelete } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let value: State
   const client = getClient()

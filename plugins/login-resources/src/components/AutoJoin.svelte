@@ -14,14 +14,14 @@
 -->
 <script lang="ts">
   import { onMount } from 'svelte'
-  import { Analytics } from '@hcengineering/analytics'
-  import { logIn } from '@hcengineering/workbench'
-  import { setMetadata, translate } from '@hcengineering/platform'
-  import { Loading, Label, getCurrentLocation, navigate } from '@hcengineering/ui'
-  import { type LoginInfo } from '@hcengineering/account-client'
-  import { loginId } from '@hcengineering/login'
-  import { themeStore } from '@hcengineering/theme'
-  import presentation from '@hcengineering/presentation'
+  import { Analytics } from '@velcode/analytics'
+  import { logIn } from '@velcode/workbench'
+  import { setMetadata, translate } from '@velcode/platform'
+  import { Loading, Label, getCurrentLocation, navigate } from '@velcode/ui'
+  import { type LoginInfo } from '@velcode/account-client'
+  import { loginId } from '@velcode/login'
+  import { themeStore } from '@velcode/theme'
+  import presentation from '@velcode/presentation'
 
   import { checkAutoJoin, isWorkspaceLoginInfo, navigateToWorkspace } from '../utils'
   import login from '../plugin'

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocumentQuery, WithLookup } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { isCreateAllowed } from '@hcengineering/presentation'
-  import { Component } from '@hcengineering/tracker'
-  import { Button, IconAdd, Breadcrumbs, SearchInput, showPopup, Header } from '@hcengineering/ui'
-  import { ViewOptions, Viewlet } from '@hcengineering/view'
-  import { FilterBar, FilterButton, ViewletSelector, ViewletSettingButton } from '@hcengineering/view-resources'
+  import { DocumentQuery, WithLookup } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { isCreateAllowed } from '@velcode/presentation'
+  import { Component } from '@velcode/tracker'
+  import { Button, IconAdd, Breadcrumbs, SearchInput, showPopup, Header } from '@velcode/ui'
+  import { ViewOptions, Viewlet } from '@velcode/view'
+  import { FilterBar, FilterButton, ViewletSelector, ViewletSettingButton } from '@velcode/view-resources'
   import tracker from '../../plugin'
   import { ComponentsFilterMode, activeProjects, componentsTitleMap } from '../../utils'
   import ComponentsContent from './ComponentsContent.svelte'

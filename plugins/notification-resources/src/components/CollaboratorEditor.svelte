@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountArrayEditor } from '@hcengineering/contact-resources'
-  import core, { AccountUuid, Collaborator, Doc } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import { AccountArrayEditor } from '@velcode/contact-resources'
+  import core, { AccountUuid, Collaborator, Doc } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
   import notification from '../plugin'
 
   export let object: Doc

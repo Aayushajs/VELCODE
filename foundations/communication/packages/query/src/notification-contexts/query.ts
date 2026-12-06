@@ -23,7 +23,7 @@ import {
   MessagesDoc,
   type NotificationContext,
   SortingOrder
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 import {
   CardEventType,
   CreateMessageEvent,
@@ -40,13 +40,13 @@ import {
   RemoveNotificationsEvent,
   UpdateNotificationContextEvent,
   UpdateNotificationEvent
-} from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-sdk-types'
 import {
   MessageProcessor,
   NotificationContextProcessor,
   NotificationProcessor
-} from '@hcengineering/communication-shared'
-import { type HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+} from '@velcode/communication-shared'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 import { defaultQueryParams, NotificationContextQueryOptions, type PagedQuery, type QueryId } from '../types'
 import { QueryResult } from '../result'
@@ -65,7 +65,7 @@ export class NotificationContextsQuery implements PagedQuery<NotificationContext
 
   constructor (
     private readonly client: FindClient,
-    private readonly hulylake: HulylakeWorkspaceClient,
+    private readonly velcodelake: VelcodelakeWorkspaceClient,
     public readonly id: QueryId,
     public readonly params: FindNotificationContextParams,
     public readonly options: NotificationContextQueryOptions | undefined,
@@ -280,7 +280,7 @@ export class NotificationContextsQuery implements PagedQuery<NotificationContext
       return fromBuffer
     }
 
-    return (await loadMessages(this.hulylake, cardId, blobId, { cardId, id: messageId }, { attachments: true }))[0]
+    return (await loadMessages(this.velcodelake, cardId, blobId, { cardId, id: messageId }, { attachments: true }))[0]
   }
 
   async loadMessages (contexts: NotificationContext[]): Promise<NotificationContext[]> {
@@ -293,7 +293,7 @@ export class NotificationContextsQuery implements PagedQuery<NotificationContext
           notifications.map(async (notification) => {
             const message = (
               await loadMessages(
-                this.hulylake,
+                this.velcodelake,
                 context.cardId,
                 notification.blobId,
                 { cardId: context.cardId, id: notification.messageId },

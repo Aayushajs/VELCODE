@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc, Ref } from '@hcengineering/core'
-  import { AnySvelteComponent } from '@hcengineering/ui'
+  import type { Class, Doc, Ref } from '@velcode/core'
+  import { AnySvelteComponent } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { getAttribute, KeyedAttribute, updateAttribute } from '../attributes'
   import { getAttributeEditor, getClient } from '../utils'

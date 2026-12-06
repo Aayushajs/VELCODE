@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { type Person } from '@hcengineering/contact'
+  import contact, { type Person } from '@velcode/contact'
   import {
     DrawingBoardToolbar,
     DrawingCmd,
@@ -26,10 +26,10 @@
     ThemeAwareColor,
     ColorsList,
     ColorMetaNameOrHex
-  } from '@hcengineering/presentation'
-  import presence from '@hcengineering/presence'
-  import { getResource } from '@hcengineering/platform'
-  import { Loading, Component, themeStore } from '@hcengineering/ui'
+  } from '@velcode/presentation'
+  import presence from '@velcode/presence'
+  import { getResource } from '@velcode/platform'
+  import { Loading, Component, themeStore } from '@velcode/ui'
   import { onMount, onDestroy } from 'svelte'
   import { Array as YArray, Map as YMap, Doc as YDoc } from 'yjs'
 

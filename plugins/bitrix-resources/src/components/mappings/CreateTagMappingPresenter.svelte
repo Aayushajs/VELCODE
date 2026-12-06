@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { BitrixEntityMapping, BitrixFieldMapping, CreateTagOperation } from '@hcengineering/bitrix'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import tags from '@hcengineering/tags'
-  import { Button } from '@hcengineering/ui'
+  import { BitrixEntityMapping, BitrixFieldMapping, CreateTagOperation } from '@velcode/bitrix'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import tags from '@velcode/tags'
+  import { Button } from '@velcode/ui'
 
   export let mapping: BitrixEntityMapping
   export let value: BitrixFieldMapping

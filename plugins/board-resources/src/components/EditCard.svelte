@@ -14,14 +14,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachments } from '@hcengineering/attachment-resources'
-  import type { Card } from '@hcengineering/board'
-  import core, { Class, Doc, Mixin, Ref, Space } from '@hcengineering/core'
-  import { Panel } from '@hcengineering/panel'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import { Button, EditBox, IconMoreH } from '@hcengineering/ui'
-  import { DocAttributeBar, ParentsNavigator, invokeAction, showMenu } from '@hcengineering/view-resources'
+  import { Attachments } from '@velcode/attachment-resources'
+  import type { Card } from '@velcode/board'
+  import core, { Class, Doc, Mixin, Ref, Space } from '@velcode/core'
+  import { Panel } from '@velcode/panel'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import { Button, EditBox, IconMoreH } from '@velcode/ui'
+  import { DocAttributeBar, ParentsNavigator, invokeAction, showMenu } from '@velcode/view-resources'
   import { createEventDispatcher, onMount } from 'svelte'
   import board from '../plugin'
   import { getCardActions } from '../utils/CardActionUtils'

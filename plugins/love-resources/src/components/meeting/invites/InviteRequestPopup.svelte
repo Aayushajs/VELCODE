@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Person } from '@hcengineering/contact'
-  import { CombineAvatars } from '@hcengineering/contact-resources'
-  import { Button, Label } from '@hcengineering/ui'
+  import contact, { Person } from '@velcode/contact'
+  import { CombineAvatars } from '@velcode/contact-resources'
+  import { Button, Label } from '@velcode/ui'
   import love from '../../../plugin'
-  import { Ref } from '@hcengineering/core'
+  import { Ref } from '@velcode/core'
   import { onMount } from 'svelte'
   import {
     cancelInvites,

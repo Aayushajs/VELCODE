@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Button, IconError, IconInfo, showPopup } from '@hcengineering/ui'
+  import { Button, IconError, IconInfo, showPopup } from '@velcode/ui'
   import billing from '../plugin'
   import { restrictionStore } from '../stores/restriction'
   import LimitsFooterPopup from './LimitsFooterPopup.svelte'

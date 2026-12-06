@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { getClient as getAccountClient } from '@hcengineering/account-client'
+import { getClient as getAccountClient } from '@velcode/account-client'
 import {
   DOMAIN_BLOB,
   getBranding,
@@ -29,40 +29,31 @@ import {
   type WorkspaceInfoWithStatus,
   type WorkspaceUpdateEvent,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { type MigrateOperation, type ModelLogger } from '@hcengineering/model'
-import {
-  getTransactorEndpoint,
-  withRetryConnUntilSuccess,
-  withRetryConnUntilTimeout
-} from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
-import { FileModelLogger, prepareTools } from '@hcengineering/server-tool'
+} from '@velcode/core'
+import { type MigrateOperation, type ModelLogger } from '@velcode/model'
+import { getTransactorEndpoint, withRetryConnUntilSuccess, withRetryConnUntilTimeout } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
+import { FileModelLogger, prepareTools } from '@velcode/server-tool'
 import { randomUUID } from 'crypto'
 import path from 'path'
 
-import { Analytics } from '@hcengineering/analytics'
-import {
-  createMongoAdapter,
-  createMongoDestroyAdapter,
-  createMongoTxAdapter,
-  shutdownMongo
-} from '@hcengineering/mongo'
+import { Analytics } from '@velcode/analytics'
+import { createMongoAdapter, createMongoDestroyAdapter, createMongoTxAdapter, shutdownMongo } from '@velcode/mongo'
 import {
   createPostgreeDestroyAdapter,
   createPostgresAdapter,
   createPostgresTxAdapter,
   setDBExtraOptions,
   shutdownPostgres
-} from '@hcengineering/postgres'
-import { doBackupWorkspace, doRestoreWorkspace } from '@hcengineering/server-backup'
+} from '@velcode/postgres'
+import { doBackupWorkspace, doRestoreWorkspace } from '@velcode/server-backup'
 import {
   workspaceEvents,
   type PipelineFactory,
   type PlatformQueueProducer,
   type QueueWorkspaceMessage,
   type StorageAdapter
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import {
   createBackupPipeline,
   getConfig,
@@ -73,8 +64,8 @@ import {
   registerStringLoaders,
   registerTxAdapterFactory,
   setAdapterSecurity
-} from '@hcengineering/server-pipeline'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
+} from '@velcode/server-pipeline'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
 import { createWorkspace, upgradeWorkspace } from './ws-operations'
 
 export interface WorkspaceOptions {

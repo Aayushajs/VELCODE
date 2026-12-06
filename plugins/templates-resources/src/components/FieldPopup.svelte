@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocumentQuery, FindOptions, IdMap, toIdMap } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import presentation, { createQuery, ObjectPopup } from '@hcengineering/presentation'
-  import { TemplateField, TemplateFieldCategory } from '@hcengineering/templates'
-  import { Label } from '@hcengineering/ui'
+  import { DocumentQuery, FindOptions, IdMap, toIdMap } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import presentation, { createQuery, ObjectPopup } from '@velcode/presentation'
+  import { TemplateField, TemplateFieldCategory } from '@velcode/templates'
+  import { Label } from '@velcode/ui'
   import templates from '../plugin'
 
   export let options: FindOptions<TemplateField> | undefined = undefined

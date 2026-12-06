@@ -14,10 +14,10 @@
 // limitations under the License.
 //
 
-import attachment, { attachmentId } from '@hcengineering/attachment'
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import { type ViewAction } from '@hcengineering/view'
+import attachment, { attachmentId } from '@velcode/attachment'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import { type ViewAction } from '@velcode/view'
 
 export default mergeIds(attachmentId, attachment, {
   string: {

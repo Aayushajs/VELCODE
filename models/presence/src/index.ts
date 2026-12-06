@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import presentation from '@hcengineering/model-presentation'
-import workbench from '@hcengineering/model-workbench'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import presentation from '@velcode/model-presentation'
+import workbench from '@velcode/model-workbench'
 
 import presence from './plugin'
 
-export { presenceId } from '@hcengineering/presence'
+export { presenceId } from '@velcode/presence'
 export { presence as default }
 
 export function createModel (builder: Builder): void {

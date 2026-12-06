@@ -14,11 +14,11 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { MasterTag } from '@hcengineering/card'
-  import { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import { IconWithEmoji, getClient } from '@hcengineering/presentation'
-  import { Action, ButtonIcon, NavItem, getCurrentLocation, navigate } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { MasterTag } from '@velcode/card'
+  import { Class, Doc, Ref, Space } from '@velcode/core'
+  import { IconWithEmoji, getClient } from '@velcode/presentation'
+  import { Action, ButtonIcon, NavItem, getCurrentLocation, navigate } from '@velcode/ui'
+  import view from '@velcode/view'
   import card from '../../plugin'
 
   export let space: Ref<Space> | undefined

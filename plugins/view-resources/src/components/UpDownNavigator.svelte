@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, IconDownOutline, IconUpOutline, navigate } from '@hcengineering/ui'
+  import { Doc } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, IconDownOutline, IconUpOutline, navigate } from '@velcode/ui'
   import { tick } from 'svelte'
   import { select } from '../actionImpl'
   import view from '../plugin'

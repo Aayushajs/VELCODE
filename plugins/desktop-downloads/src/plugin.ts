@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
+import type { Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
 import { type DownloadItem } from './types'
 
 /** @public */

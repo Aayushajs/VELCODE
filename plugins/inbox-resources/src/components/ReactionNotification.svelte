@@ -12,12 +12,12 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Message, Notification, ReactionNotificationContent, SocialID } from '@hcengineering/communication-types'
-  import { EmojiPresenter } from '@hcengineering/emoji-resources'
-  import { Card } from '@hcengineering/card'
-  import { Label } from '@hcengineering/ui'
-  import { Person } from '@hcengineering/contact'
-  import { employeeByPersonIdStore, getPersonByPersonId } from '@hcengineering/contact-resources'
+  import { Message, Notification, ReactionNotificationContent, SocialID } from '@velcode/communication-types'
+  import { EmojiPresenter } from '@velcode/emoji-resources'
+  import { Card } from '@velcode/card'
+  import { Label } from '@velcode/ui'
+  import { Person } from '@velcode/contact'
+  import { employeeByPersonIdStore, getPersonByPersonId } from '@velcode/contact-resources'
 
   import NotificationPreview from './preview/NotificationPreview.svelte'
   import PreviewTemplate from './preview/PreviewTemplate.svelte'

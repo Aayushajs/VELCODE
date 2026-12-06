@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { startCollaborator } from '@hcengineering/collaborator'
-import { newMetrics } from '@hcengineering/core'
-import { initStatisticsContext } from '@hcengineering/server-core'
+import { Analytics } from '@velcode/analytics'
+import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { startCollaborator } from '@velcode/collaborator'
+import { newMetrics } from '@velcode/core'
+import { initStatisticsContext } from '@velcode/server-core'
 import { join } from 'path'
 
 configureAnalytics('collaborator', process.env.VERSION ?? '0.7.0')

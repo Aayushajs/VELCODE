@@ -17,7 +17,7 @@
  * Environment variable the import tool reads an API token from when no credentials are given on the command line.
  * Preferred over --token, because command line arguments are visible to other processes.
  */
-export const API_TOKEN_ENV = 'HULY_API_TOKEN'
+export const API_TOKEN_ENV = 'VELCODE_API_TOKEN'
 
 export type ImportCredentials = { kind: 'token', token: string } | { kind: 'password', user: string, password: string }
 
@@ -32,7 +32,7 @@ function isSet (value: string | undefined): value is string {
 }
 
 /**
- * Picks the credentials the import tool signs in with: an API token (--token, or the HULY_API_TOKEN environment
+ * Picks the credentials the import tool signs in with: an API token (--token, or the VELCODE_API_TOKEN environment
  * variable) or an email and password (--user and --password). Credentials given on the command line take precedence
  * over the environment variable.
  * @throws Error with a message for the user when the credentials are missing or ambiguous

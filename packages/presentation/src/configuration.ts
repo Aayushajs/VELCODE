@@ -21,8 +21,8 @@ import core, {
   toIdMap,
   type Tx,
   type TxUpdateDoc
-} from '@hcengineering/core'
-import { getResourcePlugin, type Plugin, type Resource } from '@hcengineering/platform'
+} from '@velcode/core'
+import { getResourcePlugin, type Plugin, type Resource } from '@velcode/platform'
 import { writable } from 'svelte/store'
 import { addTxListener, createQuery } from '.'
 

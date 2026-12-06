@@ -4,8 +4,8 @@
   // Licensed under the Eclipse Public License v2.0 (SPDX: EPL-2.0).
   //
   import { createEventDispatcher } from 'svelte'
-  import { Label, closeTooltip, ModernCheckbox } from '@hcengineering/ui'
-  import { Emoji } from '@hcengineering/emoji'
+  import { Label, closeTooltip, ModernCheckbox } from '@velcode/ui'
+  import { Emoji } from '@velcode/emoji'
   import { skinTones } from '../types'
   import { getEmojiSkins } from '../utils'
 
@@ -19,13 +19,13 @@
   const skins: Emoji.Emoji[] = emojiSkins !== undefined ? [emoji, ...emojiSkins] : []
 </script>
 
-<div class="hulyPopup-container noPadding">
-  <div class="hulyPopup-group">
+<div class="velcodePopup-container noPadding">
+  <div class="velcodePopup-group">
     {#each skins as skin, index}
       {@const disabled = selected === index}
       {@const label = skinTones.get(index)}
       <button
-        class="hulyPopup-row withKeys"
+        class="velcodePopup-row withKeys"
         class:noHover={disabled}
         on:click={() => {
           if (disabled) return undefined
@@ -33,8 +33,8 @@
         }}
       >
         <span style:font-size={'1.5rem'} class="emoji">{skin.emoji}</span>
-        {#if label}<span class="hulyPopup-row__label"><Label {label} /></span>{/if}
-        {#if disabled}<span class="hulyPopup-row__keys"><ModernCheckbox checked disabled /></span>{/if}
+        {#if label}<span class="velcodePopup-row__label"><Label {label} /></span>{/if}
+        {#if disabled}<span class="velcodePopup-row__keys"><ModernCheckbox checked disabled /></span>{/if}
       </button>
     {/each}
   </div>

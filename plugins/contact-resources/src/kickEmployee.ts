@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { Person } from '@hcengineering/contact'
-import type { AccountUuid, Ref } from '@hcengineering/core'
+import type { Person } from '@velcode/contact'
+import type { AccountUuid, Ref } from '@velcode/core'
 
 /**
  * Returns true if the given person is the currently logged in user.

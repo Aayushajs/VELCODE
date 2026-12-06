@@ -3,9 +3,9 @@
 -->
 
 <script lang="ts">
-  import type { TrainingRequest } from '@hcengineering/training'
-  import type { WithLookup } from '@hcengineering/core'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import type { TrainingRequest } from '@velcode/training'
+  import type { WithLookup } from '@velcode/core'
+  import { DocNavLink } from '@velcode/view-resources'
 
   export let value: WithLookup<TrainingRequest>
   export let disabled: boolean = false

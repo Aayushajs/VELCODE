@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Contact, getCurrentEmployee, Person } from '@hcengineering/contact'
-  import { DocumentQuery, FindOptions, Ref } from '@hcengineering/core'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import presentation, { createQuery } from '@hcengineering/presentation'
+  import { Contact, getCurrentEmployee, Person } from '@velcode/contact'
+  import { DocumentQuery, FindOptions, Ref } from '@velcode/core'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import presentation, { createQuery } from '@velcode/presentation'
   import {
     AnySvelteComponent,
     EditWithIcon,
@@ -31,7 +31,7 @@
     deviceOptionsStore,
     resizeObserver,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { AssigneeCategory } from '../assignee'
   import contact from '../plugin'

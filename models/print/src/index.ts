@@ -2,14 +2,14 @@
 // Copyright © 2024 Hardcore Engineering Inc.
 //
 
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import view, { createAction } from '@hcengineering/model-view'
-import presentation from '@hcengineering/model-presentation'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import view, { createAction } from '@velcode/model-view'
+import presentation from '@velcode/model-presentation'
 
 import print from './plugin'
 
-export { printId } from '@hcengineering/print'
+export { printId } from '@velcode/print'
 export * from './migration'
 export default print
 

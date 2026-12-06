@@ -26,17 +26,17 @@ import core, {
   Space,
   TxFactory,
   WorkspaceUuid
-} from '@hcengineering/core'
-import notification from '@hcengineering/notification'
-import chunter, { ChatMessage, ChunterSpace, ThreadMessage } from '@hcengineering/chunter'
-import contact, { Person } from '@hcengineering/contact'
-import { getTransactorEndpoint } from '@hcengineering/server-client'
-import activity, { ActivityMessage } from '@hcengineering/activity'
-import attachment, { Attachment } from '@hcengineering/attachment'
-import { StorageAdapter } from '@hcengineering/server-core'
-import { createRestClient, RestClient } from '@hcengineering/api-client'
-import { isEmptyMarkup } from '@hcengineering/text'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import notification from '@velcode/notification'
+import chunter, { ChatMessage, ChunterSpace, ThreadMessage } from '@velcode/chunter'
+import contact, { Person } from '@velcode/contact'
+import { getTransactorEndpoint } from '@velcode/server-client'
+import activity, { ActivityMessage } from '@velcode/activity'
+import attachment, { Attachment } from '@velcode/attachment'
+import { StorageAdapter } from '@velcode/server-core'
+import { createRestClient, RestClient } from '@velcode/api-client'
+import { isEmptyMarkup } from '@velcode/text'
+import { generateToken } from '@velcode/server-token'
 
 import { ChannelRecord, MessageRecord, PlatformFileInfo, TelegramFileInfo } from './types'
 

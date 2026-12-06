@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { PluginConfiguration, systemAccountUuid } from '@hcengineering/core'
+  import { PluginConfiguration, systemAccountUuid } from '@velcode/core'
   import {
     createQuery,
     getClient,
@@ -21,9 +21,9 @@
     hasResource,
     isDisabled,
     PluginConfigurationCard
-  } from '@hcengineering/presentation'
-  import ratingPlugin, { getRaiting, type PersonRating } from '@hcengineering/rating'
-  import { Breadcrumb, Header, Label, Scroller } from '@hcengineering/ui'
+  } from '@velcode/presentation'
+  import ratingPlugin, { getRaiting, type PersonRating } from '@velcode/rating'
+  import { Breadcrumb, Header, Label, Scroller } from '@velcode/ui'
   import setting from '../plugin'
 
   const client = getClient()
@@ -48,11 +48,11 @@
   )
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={setting.icon.Setting} label={setting.string.Configuration} size={'large'} isCurrent />
   </Header>
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     <div class="flex-row-center flex-wrap m-4 px-4">
       <Label label={setting.string.BetaWarning} />
     </div>

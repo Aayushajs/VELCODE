@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { BitrixEntityMapping, BitrixFieldMapping, CopyValueOperation } from '@hcengineering/bitrix'
+  import { BitrixEntityMapping, BitrixFieldMapping, CopyValueOperation } from '@velcode/bitrix'
 
   export let mapping: BitrixEntityMapping
   export let value: BitrixFieldMapping

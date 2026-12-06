@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import { MarkupMark, MarkupMarkType } from '@hcengineering/text'
-  import uiPlugin, { navigate, parseLocation } from '@hcengineering/ui'
+  import { getMetadata } from '@velcode/platform'
+  import { MarkupMark, MarkupMarkType } from '@velcode/text'
+  import uiPlugin, { navigate, parseLocation } from '@velcode/ui'
 
   import presentation from '../../plugin'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let mark: MarkupMark
 

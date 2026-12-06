@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Execution, ProcessToDo } from '@hcengineering/process'
-  import time from '@hcengineering/time'
-  import { Component } from '@hcengineering/ui'
+  import contact from '@velcode/contact'
+  import { createQuery } from '@velcode/presentation'
+  import { Execution, ProcessToDo } from '@velcode/process'
+  import time from '@velcode/time'
+  import { Component } from '@velcode/ui'
   import plugin from '../plugin'
 
   export let value: Execution

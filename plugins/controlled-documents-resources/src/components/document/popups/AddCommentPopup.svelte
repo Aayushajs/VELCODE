@@ -1,10 +1,10 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
 
-  import chunter, { type ChatMessage } from '@hcengineering/chunter'
-  import { Ref, generateId } from '@hcengineering/core'
-  import { ReferenceInput } from '@hcengineering/text-editor-resources'
-  import { popupstore as popups } from '@hcengineering/ui'
+  import chunter, { type ChatMessage } from '@velcode/chunter'
+  import { Ref, generateId } from '@velcode/core'
+  import { ReferenceInput } from '@velcode/text-editor-resources'
+  import { popupstore as popups } from '@velcode/ui'
 
   import { addDocumentCommentFx } from '../../../stores/editors/document'
 

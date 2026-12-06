@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Organization } from '@hcengineering/contact'
-  import { CreateOrganization } from '@hcengineering/contact-resources'
-  import { Ref, TxOperations } from '@hcengineering/core'
-  import { Analytics } from '@hcengineering/analytics'
-  import { RecruitEvents } from '@hcengineering/recruit'
+  import contact, { Organization } from '@velcode/contact'
+  import { CreateOrganization } from '@velcode/contact-resources'
+  import { Ref, TxOperations } from '@velcode/core'
+  import { Analytics } from '@velcode/analytics'
+  import { RecruitEvents } from '@velcode/recruit'
 
   import recruit from '../plugin'
 

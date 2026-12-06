@@ -14,17 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { TaskType } from '@hcengineering/task'
-  import { IconWithEmoji } from '@hcengineering/presentation'
-  import {
-    ColorDefinition,
-    Icon,
-    IconSize,
-    getColorNumberByText,
-    getPlatformColorDef,
-    themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { TaskType } from '@velcode/task'
+  import { IconWithEmoji } from '@velcode/presentation'
+  import { ColorDefinition, Icon, IconSize, getColorNumberByText, getPlatformColorDef, themeStore } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher, onMount } from 'svelte'
 
   export let value: TaskType | undefined

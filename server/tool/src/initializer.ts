@@ -1,4 +1,4 @@
-import { saveCollabJson } from '@hcengineering/collaboration'
+import { saveCollabJson } from '@velcode/collaboration'
 import core, {
   type AttachedDoc,
   type Class,
@@ -17,13 +17,13 @@ import core, {
   type PersonInfo,
   type WorkspaceIds,
   buildSocialIdString
-} from '@hcengineering/core'
-import { type ModelLogger } from '@hcengineering/model'
-import { makeRank } from '@hcengineering/rank'
-import { HulyFormatImporter, StorageFileUploader } from '@hcengineering/importer'
-import type { StorageAdapter } from '@hcengineering/server-core'
-import { jsonToMarkup } from '@hcengineering/text'
-import { markdownToMarkup } from '@hcengineering/text-markdown'
+} from '@velcode/core'
+import { type ModelLogger } from '@velcode/model'
+import { makeRank } from '@velcode/rank'
+import { VelcodeFormatImporter, StorageFileUploader } from '@velcode/importer'
+import type { StorageAdapter } from '@velcode/server-core'
+import { jsonToMarkup } from '@velcode/text'
+import { markdownToMarkup } from '@velcode/text-markdown'
 import { v4 as uuid } from 'uuid'
 import path from 'path'
 
@@ -205,7 +205,7 @@ export class WorkspaceInitializer {
     try {
       const uploader = new StorageFileUploader(this.ctx, this.storageAdapter, this.wsIds)
       const initPath = path.resolve(this.initRepoDir, step.path)
-      const importer = new HulyFormatImporter(this.client, uploader, logger, vars)
+      const importer = new VelcodeFormatImporter(this.client, uploader, logger, vars)
       await importer.importFolder(initPath)
     } catch (error) {
       logger.error('Import failed', error)

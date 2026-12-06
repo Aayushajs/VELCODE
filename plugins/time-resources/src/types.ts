@@ -1,9 +1,9 @@
-import type { WorkSlot, ToDo } from '@hcengineering/time'
-import type { IntlString } from '@hcengineering/platform'
-import type { Person } from '@hcengineering/contact'
-import type { Event } from '@hcengineering/calendar'
-import type { Ref } from '@hcengineering/core'
-import { ToDoPriority } from '@hcengineering/time'
+import type { WorkSlot, ToDo } from '@velcode/time'
+import type { IntlString } from '@velcode/platform'
+import type { Person } from '@velcode/contact'
+import type { Event } from '@velcode/calendar'
+import type { Ref } from '@velcode/core'
+import { ToDoPriority } from '@velcode/time'
 import time from './plugin'
 
 /**

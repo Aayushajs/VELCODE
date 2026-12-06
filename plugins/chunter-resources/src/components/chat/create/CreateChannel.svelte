@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { ModernEditbox, ButtonMenu, Label, Modal, TextArea, Toggle } from '@hcengineering/ui'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import core, { AccountRole, getCurrentAccount, setWorkspaceGuestAutoJoinRoles } from '@hcengineering/core'
-  import contact, { getCurrentEmployee } from '@hcengineering/contact'
+  import { ModernEditbox, ButtonMenu, Label, Modal, TextArea, Toggle } from '@velcode/ui'
+  import presentation, { getClient } from '@velcode/presentation'
+  import core, { AccountRole, getCurrentAccount, setWorkspaceGuestAutoJoinRoles } from '@velcode/core'
+  import contact, { getCurrentEmployee } from '@velcode/contact'
 
   import Lock from '../../icons/Lock.svelte'
   import chunter from '../../../plugin'
@@ -95,7 +95,7 @@
   onCancel={handleCancel}
   on:close
 >
-  <div class="hulyModal-content__titleGroup" style="padding: 0">
+  <div class="velcodeModal-content__titleGroup" style="padding: 0">
     <ModernEditbox bind:value={channelName} label={chunter.string.NewChannel} size="large" kind="ghost" />
     <TextArea
       placeholder={chunter.string.TopicOptional}
@@ -106,8 +106,8 @@
       bind:value={topic}
     />
   </div>
-  <div class="hulyModal-content__settingsSet">
-    <div class="hulyModal-content__settingsSet-line">
+  <div class="velcodeModal-content__settingsSet">
+    <div class="velcodeModal-content__settingsSet-line">
       <span class="label"><Label label={chunter.string.Visibility} /></span>
       <ButtonMenu
         items={visibilityOptions}
@@ -121,14 +121,14 @@
         }}
       />
     </div>
-    <div class="hulyModal-content__settingsSet-line create-channel-join-line flex-col items-start w-full">
+    <div class="velcodeModal-content__settingsSet-line create-channel-join-line flex-col items-start w-full">
       <div class="flex-row-center gap-2 w-full justify-start">
         <span class="label"><Label label={core.string.AutoJoin} /></span>
         <Toggle data-id="channel-auto-join-toggle" bind:on={autoJoin} />
       </div>
       <span class="text-sm content-dark-color text-left w-full"><Label label={core.string.AutoJoinDescr} /></span>
     </div>
-    <div class="hulyModal-content__settingsSet-line create-channel-join-line flex-col items-start w-full">
+    <div class="velcodeModal-content__settingsSet-line create-channel-join-line flex-col items-start w-full">
       <div class="flex-row-center gap-2 w-full justify-start">
         <span class="label"><Label label={core.string.AutoJoinGuests} /></span>
         <Toggle
@@ -145,7 +145,7 @@
 </Modal>
 
 <style lang="scss">
-  .create-channel-join-line:global(.hulyModal-content__settingsSet-line) {
+  .create-channel-join-line:global(.velcodeModal-content__settingsSet-line) {
     justify-content: flex-start;
     align-items: flex-start;
   }

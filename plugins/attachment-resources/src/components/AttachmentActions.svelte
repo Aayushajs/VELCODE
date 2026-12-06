@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Attachment } from '@hcengineering/attachment'
-  import type { BlobType, WithLookup } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import presentation, { canPreviewFile, getFileUrl, previewTypes } from '@hcengineering/presentation'
-  import { IconMoreH, Menu, Action as UIAction, showPopup, tooltip } from '@hcengineering/ui'
-  import view, { Action } from '@hcengineering/view'
-  import workbench from '@hcengineering/workbench'
+  import { type Attachment } from '@velcode/attachment'
+  import type { BlobType, WithLookup } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import presentation, { canPreviewFile, getFileUrl, previewTypes } from '@velcode/presentation'
+  import { IconMoreH, Menu, Action as UIAction, showPopup, tooltip } from '@velcode/ui'
+  import view, { Action } from '@velcode/view'
+  import workbench from '@velcode/workbench'
 
   import AttachmentAction from './AttachmentAction.svelte'
   import FileDownload from './icons/FileDownload.svelte'

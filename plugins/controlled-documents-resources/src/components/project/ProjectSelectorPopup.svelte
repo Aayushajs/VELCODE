@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, SortingOrder } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Label, Scroller } from '@hcengineering/ui'
-  import { NavLink } from '@hcengineering/view-resources'
-  import { DocumentSpace, Project } from '@hcengineering/controlled-documents'
+  import { Ref, SortingOrder } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Label, Scroller } from '@velcode/ui'
+  import { NavLink } from '@velcode/view-resources'
+  import { DocumentSpace, Project } from '@velcode/controlled-documents'
   import { createEventDispatcher } from 'svelte'
 
   import documents from '../../plugin'
@@ -53,7 +53,7 @@
   }
 </script>
 
-<div class="hulyPopup-container">
+<div class="velcodePopup-container">
   <div class="header flex-between">
     <div class="header__label">
       <Label label={documents.string.Projects} />

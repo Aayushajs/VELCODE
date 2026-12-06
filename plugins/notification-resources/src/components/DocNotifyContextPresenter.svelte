@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import { Doc } from '@hcengineering/core'
-  import { getDocLinkTitle, getDocTitle } from '@hcengineering/view-resources'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import chunter from '@hcengineering/chunter'
+  import { DocNotifyContext } from '@velcode/notification'
+  import { Doc } from '@velcode/core'
+  import { getDocLinkTitle, getDocTitle } from '@velcode/view-resources'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import chunter from '@velcode/chunter'
   import NotifyContextIcon from './NotifyContextIcon.svelte'
 
   export let value: DocNotifyContext

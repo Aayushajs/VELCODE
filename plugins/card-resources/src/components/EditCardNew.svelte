@@ -15,16 +15,11 @@
 //
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { NotificationContext } from '@hcengineering/communication-types'
-  import { Ref, WithLookup } from '@hcengineering/core'
-  import presence from '@hcengineering/presence'
-  import {
-    ComponentExtensions,
-    createNotificationContextsQuery,
-    createQuery,
-    getClient
-  } from '@hcengineering/presentation'
+  import { Card } from '@velcode/card'
+  import { NotificationContext } from '@velcode/communication-types'
+  import { Ref, WithLookup } from '@velcode/core'
+  import presence from '@velcode/presence'
+  import { ComponentExtensions, createNotificationContextsQuery, createQuery, getClient } from '@velcode/presentation'
   import {
     Button,
     Component,
@@ -43,11 +38,11 @@
     navigate,
     Panel,
     showPopup
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { canChangeDoc, showMenu } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { canChangeDoc, showMenu } from '@velcode/view-resources'
 
-  import { permissionsStore } from '@hcengineering/contact-resources'
+  import { permissionsStore } from '@velcode/contact-resources'
   import { afterUpdate } from 'svelte'
   import card from '../plugin'
   import { openCardInSidebar, setViewMode, viewStore } from '../utils'
@@ -153,8 +148,8 @@
 
   afterUpdate(() => {
     if (element !== undefined) {
-      titleEl = element.querySelector('.hulyHeader-titleGroup')
-      extraEl = element.querySelector('.hulyHeader-buttonsGroup.extra')
+      titleEl = element.querySelector('.velcodeHeader-titleGroup')
+      extraEl = element.querySelector('.velcodeHeader-buttonsGroup.extra')
     }
   })
 

@@ -1,10 +1,10 @@
 <script lang="ts">
-  import calendar, { AccessLevel, Calendar, Event, generateEventId, getAllEvents } from '@hcengineering/calendar'
-  import { DayCalendar, calendarByIdStore, hidePrivateEvents } from '@hcengineering/calendar-resources'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { Ref, SortingOrder, Timestamp, getCurrentAccount } from '@hcengineering/core'
-  import { IntlString, getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
+  import calendar, { AccessLevel, Calendar, Event, generateEventId, getAllEvents } from '@velcode/calendar'
+  import { DayCalendar, calendarByIdStore, hidePrivateEvents } from '@velcode/calendar-resources'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { Ref, SortingOrder, Timestamp, getCurrentAccount } from '@velcode/core'
+  import { IntlString, getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
   import {
     AnyComponent,
     ButtonBase,
@@ -19,8 +19,8 @@
     getFormattedDate,
     resizeObserver,
     deviceOptionsStore as deviceInfo
-  } from '@hcengineering/ui'
-  import { ToDo, WorkSlot } from '@hcengineering/time'
+  } from '@velcode/ui'
+  import { ToDo, WorkSlot } from '@velcode/time'
   import time from '../plugin'
   import IconSun from './icons/Sun.svelte'
 
@@ -177,7 +177,7 @@
 </script>
 
 <div
-  class="hulyComponent modal"
+  class="velcodeComponent modal"
   bind:this={element}
   use:resizeObserver={(element) => {
     showLabel = showLabel ? element.clientWidth > rem(3.5) + 399 : element.clientWidth > rem(3.5) + 400
@@ -220,7 +220,7 @@
       />
     </svelte:fragment>
   </Header>
-  <div class="hulyComponent-content__container">
+  <div class="velcodeComponent-content__container">
     <DayCalendar
       bind:this={dayCalendar}
       events={objects}

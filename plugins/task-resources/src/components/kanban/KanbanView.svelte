@@ -25,14 +25,14 @@
     Lookup,
     mergeQueries,
     Ref
-  } from '@hcengineering/core'
-  import { DocWithRank, Item, Kanban as KanbanUI } from '@hcengineering/kanban'
-  import { getResource } from '@hcengineering/platform'
-  import { ActionContext, createQuery, getClient } from '@hcengineering/presentation'
-  import tags from '@hcengineering/tags'
-  import { Project, Task, TaskOrdering } from '@hcengineering/task'
-  import { ColorDefinition, defaultBackground, Label, themeStore } from '@hcengineering/ui'
-  import view, { AttributeModel, BuildModelKey, Viewlet, ViewOptionModel, ViewOptions } from '@hcengineering/view'
+  } from '@velcode/core'
+  import { DocWithRank, Item, Kanban as KanbanUI } from '@velcode/kanban'
+  import { getResource } from '@velcode/platform'
+  import { ActionContext, createQuery, getClient } from '@velcode/presentation'
+  import tags from '@velcode/tags'
+  import { Project, Task, TaskOrdering } from '@velcode/task'
+  import { ColorDefinition, defaultBackground, Label, themeStore } from '@velcode/ui'
+  import view, { AttributeModel, BuildModelKey, Viewlet, ViewOptionModel, ViewOptions } from '@velcode/view'
   import {
     focusStore,
     getCategoryQueryNoLookup,
@@ -47,7 +47,7 @@
     SelectDirection,
     setGroupByValues,
     showMenu
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import { onMount } from 'svelte'
   import task from '../../plugin'
   import { getTaskKanbanResultQuery, updateTaskKanbanCategories } from '../../utils'

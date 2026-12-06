@@ -24,13 +24,13 @@
     DocumentState,
     copyProjectDocuments,
     deleteProjectDrafts
-  } from '@hcengineering/controlled-documents'
-  import { Product, ProductVersion, ProductVersionState } from '@hcengineering/products'
-  import { Data, Ref, SortingOrder, generateId } from '@hcengineering/core'
-  import { Card, MessageBox, SpaceSelector, createQuery, getClient } from '@hcengineering/presentation'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import { DropdownLabelsIntl, EditBox, FocusHandler, createFocusManager, showPopup } from '@hcengineering/ui'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  } from '@velcode/controlled-documents'
+  import { Product, ProductVersion, ProductVersionState } from '@velcode/products'
+  import { Data, Ref, SortingOrder, generateId } from '@velcode/core'
+  import { Card, MessageBox, SpaceSelector, createQuery, getClient } from '@velcode/presentation'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import { DropdownLabelsIntl, EditBox, FocusHandler, createFocusManager, showPopup } from '@velcode/ui'
+  import { ObjectBox } from '@velcode/view-resources'
 
   import products from '../../plugin'
 

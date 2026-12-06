@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Breadcrumbs, Header } from '@hcengineering/ui'
-  import { IntlString } from '@hcengineering/platform'
+  import { Breadcrumbs, Header } from '@velcode/ui'
+  import { IntlString } from '@velcode/platform'
 
   import { CalendarMode } from '../index'
   import CalendarNavigation from './CalendarNavigation.svelte'

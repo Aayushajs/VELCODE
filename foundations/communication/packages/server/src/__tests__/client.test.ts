@@ -11,10 +11,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { MeasureContext, WorkspaceUuid, PersonUuid, Account } from '@hcengineering/core'
-import { HulylakeWorkspaceClient, getWorkspaceClient } from '@hcengineering/hulylake-client'
-import { getClient as getAccountClient } from '@hcengineering/account-client'
-import { loadMessages } from '@hcengineering/communication-shared'
+import { MeasureContext, WorkspaceUuid, PersonUuid, Account } from '@velcode/core'
+import { VelcodelakeWorkspaceClient, getWorkspaceClient } from '@velcode/velcodelake-client'
+import { getClient as getAccountClient } from '@velcode/account-client'
+import { loadMessages } from '@velcode/communication-shared'
 import {
   CardID,
   MessageID,
@@ -23,17 +23,17 @@ import {
   SocialID,
   FindMessagesOptions,
   BlobID
-} from '@hcengineering/communication-types'
-import { DbAdapter } from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-types'
+import { DbAdapter } from '@velcode/communication-sdk-types'
 import { LowLevelClient } from '../client'
 import { Blob } from '../blob'
 import { Metadata } from '../types'
 
 // Mock dependencies
-jest.mock('@hcengineering/hulylake-client')
-jest.mock('@hcengineering/account-client')
-jest.mock('@hcengineering/communication-shared')
-jest.mock('@hcengineering/server-token', () => ({
+jest.mock('@velcode/velcodelake-client')
+jest.mock('@velcode/account-client')
+jest.mock('@velcode/communication-shared')
+jest.mock('@velcode/server-token', () => ({
   generateToken: jest.fn(() => 'mock-token')
 }))
 
@@ -42,7 +42,7 @@ describe('LowLevelClient', () => {
   let mockDbAdapter: jest.Mocked<DbAdapter>
   let mockBlob: jest.Mocked<Blob>
   let mockMetadata: Metadata
-  let mockLakeClient: jest.Mocked<HulylakeWorkspaceClient>
+  let mockLakeClient: jest.Mocked<VelcodelakeWorkspaceClient>
   let mockAccountClient: any
   let mockCtx: jest.Mocked<MeasureContext>
   let mockAccount: Account
@@ -70,12 +70,12 @@ describe('LowLevelClient', () => {
     // Mock Metadata
     mockMetadata = {
       accountsUrl: 'http://accounts-url',
-      hulylakeUrl: 'http://hulylake-url',
+      velcodelakeUrl: 'http://velcodelake-url',
       secret: 'test-secret',
       messagesPerBlob: 100
     }
 
-    // Mock HulylakeWorkspaceClient
+    // Mock VelcodelakeWorkspaceClient
     mockLakeClient = {
       find: jest.fn(),
       update: jest.fn()
@@ -114,7 +114,7 @@ describe('LowLevelClient', () => {
     it('should initialize LowLevelClient with correct parameters', () => {
       expect(client.db).toBe(mockDbAdapter)
       expect(client.blob).toBe(mockBlob)
-      expect(getWorkspaceClient).toHaveBeenCalledWith(mockMetadata.hulylakeUrl, workspace, 'mock-token')
+      expect(getWorkspaceClient).toHaveBeenCalledWith(mockMetadata.velcodelakeUrl, workspace, 'mock-token')
     })
   })
 

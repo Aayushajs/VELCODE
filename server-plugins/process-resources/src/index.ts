@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import cardPlugin, { Card } from '@hcengineering/card'
+import cardPlugin, { Card } from '@velcode/card'
 import core, {
   ArrOf,
   Doc,
@@ -30,7 +30,7 @@ import core, {
   TxProcessor,
   TxRemoveDoc,
   TxUpdateDoc
-} from '@hcengineering/core'
+} from '@velcode/core'
 import process, {
   ApproveRequest,
   ContextId,
@@ -49,10 +49,10 @@ import process, {
   Step,
   Transition,
   Trigger
-} from '@hcengineering/process'
-import { QueueTopic, TriggerControl } from '@hcengineering/server-core'
-import { ProcessMessage } from '@hcengineering/server-process'
-import time from '@hcengineering/time'
+} from '@velcode/process'
+import { QueueTopic, TriggerControl } from '@velcode/server-core'
+import { ProcessMessage } from '@velcode/server-process'
+import time from '@velcode/time'
 import {
   AddRelation,
   AddTag,

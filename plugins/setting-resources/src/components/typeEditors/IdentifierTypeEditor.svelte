@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Attribute, CustomSequence, IndexKind, Ref, Type, TypeIdentifier as TypeId } from '@hcengineering/core'
-  import { TypeIdentifier } from '@hcengineering/model'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { EditBox, Label, Toggle, Button, ButtonIcon } from '@hcengineering/ui'
+  import core, { Attribute, CustomSequence, IndexKind, Ref, Type, TypeIdentifier as TypeId } from '@velcode/core'
+  import { TypeIdentifier } from '@velcode/model'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { EditBox, Label, Toggle, Button, ButtonIcon } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import setting from '../../plugin'
 

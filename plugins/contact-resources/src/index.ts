@@ -22,7 +22,7 @@ import {
   type Channel,
   type Contact,
   type Person
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import {
   AccountRole,
   SocialIdType,
@@ -35,10 +35,10 @@ import {
   type RelatedDocument,
   type WithLookup,
   getCurrentAccount
-} from '@hcengineering/core'
-import login from '@hcengineering/login'
-import { getResource, type IntlString, type Resources } from '@hcengineering/platform'
-import { MessageBox, getBlobRef, getClient, type ObjectSearchResult } from '@hcengineering/presentation'
+} from '@velcode/core'
+import login from '@velcode/login'
+import { getResource, type IntlString, type Resources } from '@velcode/platform'
+import { MessageBox, getBlobRef, getClient, type ObjectSearchResult } from '@velcode/presentation'
 import {
   getPlatformAvatarColorByName,
   getPlatformAvatarColorForTextDef,
@@ -51,8 +51,8 @@ import {
   type AnySvelteComponent,
   type ColorDefinition,
   type TooltipAlignment
-} from '@hcengineering/ui'
-import { AggregationManager } from '@hcengineering/view-resources'
+} from '@velcode/ui'
+import { AggregationManager } from '@velcode/view-resources'
 import { getChannelProviderUrl } from './channelUrl'
 import PersonIdArrayEditor from './components/PersonIdArrayEditor.svelte'
 import AccountArrayEditor from './components/AccountArrayEditor.svelte'

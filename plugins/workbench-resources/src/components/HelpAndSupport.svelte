@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Asset, getMetadata, IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import setting, { settingId } from '@hcengineering/setting'
-  import support from '@hcengineering/support'
+  import { Asset, getMetadata, IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import setting, { settingId } from '@velcode/setting'
+  import support from '@velcode/support'
   import {
     AnySvelteComponent,
     Button,
@@ -31,14 +31,14 @@
     getCurrentResolvedLocation,
     navigate,
     topSP
-  } from '@hcengineering/ui'
-  import view, { Action, ActionCategory } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view, { Action, ActionCategory } from '@velcode/view'
   import workbench from '../plugin'
   import RightArrowIcon from './icons/Collapsed.svelte'
   import DocumentationIcon from './icons/Documentation.svelte'
   import KeyboardIcon from './icons/Keyboard.svelte'
-  import { WorkbenchEvents } from '@hcengineering/workbench'
-  import { Analytics } from '@hcengineering/analytics'
+  import { WorkbenchEvents } from '@velcode/workbench'
+  import { Analytics } from '@velcode/analytics'
 
   let shortcuts = false
   let actions: Action[] = []

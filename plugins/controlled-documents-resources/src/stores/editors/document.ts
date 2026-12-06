@@ -1,7 +1,7 @@
 import { attach, sample } from 'effector'
-import { type Ref } from '@hcengineering/core'
-import { type ChatMessage } from '@hcengineering/chunter'
-import { type EditorMode, DocumentState } from '@hcengineering/controlled-documents'
+import { type Ref } from '@velcode/core'
+import { type ChatMessage } from '@velcode/chunter'
+import { type EditorMode, DocumentState } from '@velcode/controlled-documents'
 import { isDocumentCommentAttachedTo } from '../../utils'
 import {
   RightPanelTab,

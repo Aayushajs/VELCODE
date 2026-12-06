@@ -12,11 +12,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountArrayEditor, getAccountClient } from '@hcengineering/contact-resources'
-  import { AccountUuid } from '@hcengineering/core'
-  import { Analytics } from '@hcengineering/analytics'
-  import { IntlString } from '@hcengineering/platform'
-  import { Label, Loading } from '@hcengineering/ui'
+  import { AccountArrayEditor, getAccountClient } from '@velcode/contact-resources'
+  import { AccountUuid } from '@velcode/core'
+  import { Analytics } from '@velcode/analytics'
+  import { IntlString } from '@velcode/platform'
+  import { Label, Loading } from '@velcode/ui'
   import { onMount } from 'svelte'
 
   import settingsRes from '../plugin'

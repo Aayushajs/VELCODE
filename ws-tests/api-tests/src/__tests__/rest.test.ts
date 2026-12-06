@@ -21,7 +21,7 @@ import {
   type RestClient,
   type ServerConfig,
   type WorkspaceToken
-} from '@hcengineering/api-client'
+} from '@velcode/api-client'
 import core, {
   buildSocialIdString,
   concatLink,
@@ -38,13 +38,13 @@ import core, {
   type TxCreateDoc,
   type TxOperations,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import platform from '@hcengineering/platform'
-import { RPCHandler } from '@hcengineering/rpc'
-import { type AccountClient, getClient as getAccountClient } from '@hcengineering/account-client'
-import chunter from '@hcengineering/chunter'
-import contact, { ensureEmployee, type SocialIdentityRef, type Person } from '@hcengineering/contact'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import platform from '@velcode/platform'
+import { RPCHandler } from '@velcode/rpc'
+import { type AccountClient, getClient as getAccountClient } from '@velcode/account-client'
+import chunter from '@velcode/chunter'
+import contact, { ensureEmployee, type SocialIdentityRef, type Person } from '@velcode/contact'
+import { generateToken } from '@velcode/server-token'
 import WebSocket from 'ws'
 
 describe('rest-api-server', () => {
@@ -57,11 +57,11 @@ describe('rest-api-server', () => {
   let adminAccountClient: AccountClient
 
   beforeAll(async () => {
-    serverConfig = await loadServerConfig('http://huly.local:8083')
+    serverConfig = await loadServerConfig('http://velcode.local:8083')
     const config = serverConfig
 
     apiWorkspace1 = await getWorkspaceToken(
-      'http://huly.local:8083',
+      'http://velcode.local:8083',
       {
         email: 'user1',
         password: '1234',
@@ -71,7 +71,7 @@ describe('rest-api-server', () => {
     )
 
     apiWorkspace2 = await getWorkspaceToken(
-      'http://huly.local:8083',
+      'http://velcode.local:8083',
       {
         email: 'user1',
         password: '1234',

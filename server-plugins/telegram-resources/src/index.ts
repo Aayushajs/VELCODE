@@ -12,9 +12,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import activity, { ActivityMessage } from '@hcengineering/activity'
-import chunter, { ChatMessage } from '@hcengineering/chunter'
-import contact, { Channel, Person } from '@hcengineering/contact'
+import activity, { ActivityMessage } from '@velcode/activity'
+import chunter, { ChatMessage } from '@velcode/chunter'
+import contact, { Channel, Person } from '@velcode/contact'
 import core, {
   PersonId,
   Class,
@@ -29,31 +29,31 @@ import core, {
   TxProcessor,
   TxCUD,
   TxUpdateDoc
-} from '@hcengineering/core'
+} from '@velcode/core'
 import notification, {
   ActivityInboxNotification,
   InboxNotification,
   MentionInboxNotification,
   NotificationProviderSetting,
   NotificationType
-} from '@hcengineering/notification'
-import { getResource, translate } from '@hcengineering/platform'
-import { getAccountBySocialId, getPerson } from '@hcengineering/server-contact'
-import { PlatformQueueProducer, QueueTopic, TriggerControl } from '@hcengineering/server-core'
+} from '@velcode/notification'
+import { getResource, translate } from '@velcode/platform'
+import { getAccountBySocialId, getPerson } from '@velcode/server-contact'
+import { PlatformQueueProducer, QueueTopic, TriggerControl } from '@velcode/server-core'
 import {
   getNotificationLink,
   getTextPresenter,
   getTranslatedNotificationContent,
   AvailableProvidersCache,
   AvailableProvidersCacheKey
-} from '@hcengineering/server-notification-resources'
+} from '@velcode/server-notification-resources'
 import {
   type TelegramNotificationQueueMessage,
   TelegramQueueMessageType,
   TelegramQueueMessage
-} from '@hcengineering/server-telegram'
-import telegram, { TelegramMessage } from '@hcengineering/telegram'
-import { jsonToHTML, markupToJSON } from '@hcengineering/text'
+} from '@velcode/server-telegram'
+import telegram, { TelegramMessage } from '@velcode/telegram'
+import { jsonToHTML, markupToJSON } from '@velcode/text'
 
 /**
  * @public

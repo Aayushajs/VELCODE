@@ -1,5 +1,5 @@
 /* eslint-disable import/first */
-import { PersonId } from '@hcengineering/core'
+import { PersonId } from '@velcode/core'
 import { PullRequestExternalData } from '../githubTypes'
 import type { UserInfo } from '../../types'
 

@@ -15,13 +15,13 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
 
-  import { DocumentQuery, Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { TestCase, TestProject } from '@hcengineering/test-management'
-  import { Button, Dialog, Label } from '@hcengineering/ui'
-  import { ComponentNavigator } from '@hcengineering/workbench-resources'
-  import view from '@hcengineering/view'
-  import { selectionStore } from '@hcengineering/view-resources'
+  import { DocumentQuery, Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { TestCase, TestProject } from '@velcode/test-management'
+  import { Button, Dialog, Label } from '@velcode/ui'
+  import { ComponentNavigator } from '@velcode/workbench-resources'
+  import view from '@velcode/view'
+  import { selectionStore } from '@velcode/view-resources'
 
   import TestCasesList from './TestCasesList.svelte'
   import testManagement from '../../plugin'

@@ -14,12 +14,12 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import type { Class, Doc, DocumentQuery, FindOptions, Ref } from '@hcengineering/core'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import presentation, { getClient, ObjectCreate, ObjectPopup } from '@hcengineering/presentation'
-  import { AnySvelteComponent, Label } from '@hcengineering/ui'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
-  import documents, { type Document } from '@hcengineering/controlled-documents'
+  import type { Class, Doc, DocumentQuery, FindOptions, Ref } from '@velcode/core'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import presentation, { getClient, ObjectCreate, ObjectPopup } from '@velcode/presentation'
+  import { AnySvelteComponent, Label } from '@velcode/ui'
+  import { ObjectPresenter } from '@velcode/view-resources'
+  import documents, { type Document } from '@velcode/controlled-documents'
 
   export let _class: Ref<Class<Document>>
   export let options: FindOptions<Document> | undefined = undefined

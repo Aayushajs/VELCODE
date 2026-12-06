@@ -1,0 +1,25 @@
+{
+  "name": "@velcode/desktop-tauri",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Velcode desktop client (Tauri v2, Windows first)",
+  "license": "EPL-2.0",
+  "type": "module",
+  "scripts": {
+    "build:bridge": "node scripts/build-bridge.mjs",
+    "prepare:ui": "node scripts/prepare-ui.mjs",
+    "prepare:app": "npm run build:bridge && npm run prepare:ui",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test \"src/__tests__/*.test.ts\"",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.1.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.1.0",
+    "@types/node": "^22.18.1",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.3"
+  }
+}

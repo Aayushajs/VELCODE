@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import { ThreadMessage } from '@hcengineering/chunter'
-  import { ActivityMessagePreviewType } from '@hcengineering/activity'
+  import { ThreadMessage } from '@velcode/chunter'
+  import { ActivityMessagePreviewType } from '@velcode/activity'
 
   import ChatMessagePreview from '../chat-message/ChatMessagePreview.svelte'
-  import { Action } from '@hcengineering/ui'
+  import { Action } from '@velcode/ui'
 
   export let value: ThreadMessage
   export let readonly = false

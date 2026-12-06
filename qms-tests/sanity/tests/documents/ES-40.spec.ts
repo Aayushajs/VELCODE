@@ -27,7 +27,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
     await allure.description(
       'Requirement\nUser is not a part of space members and cannot see or edit any document from that space'
     )
-    await allure.tms('TESTS-391', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-391')
+    await allure.tms('TESTS-391', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-391')
     await test.step('2. check if non member can see space', async () => {
       const folderName = faker.word.words(1)
       const documentContentPage = new DocumentContentPage(page)
@@ -49,7 +49,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
     await allure.description(
       'Requirement\nUser is not a part of space members and cannot see or edit any document from that space'
     )
-    await allure.tms('TESTS-388', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-388')
+    await allure.tms('TESTS-388', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-388')
 
     await test.step('1. login with new user so employee is created', async () => {
       const anotherPage = await getNewPage(browser)

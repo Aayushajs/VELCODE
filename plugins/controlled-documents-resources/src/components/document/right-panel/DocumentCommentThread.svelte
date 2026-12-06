@@ -4,9 +4,9 @@
 //
 -->
 <script lang="ts">
-  import documents, { DocumentComment } from '@hcengineering/controlled-documents'
-  import { ThreadView } from '@hcengineering/chunter-resources'
-  import { Button, IconCheckCircle, Label } from '@hcengineering/ui'
+  import documents, { DocumentComment } from '@velcode/controlled-documents'
+  import { ThreadView } from '@velcode/chunter-resources'
+  import { Button, IconCheckCircle, Label } from '@velcode/ui'
   import {
     $canAddDocumentCommentsFeedback as canAddDocumentCommentsFeedback,
     resolveCommentFx

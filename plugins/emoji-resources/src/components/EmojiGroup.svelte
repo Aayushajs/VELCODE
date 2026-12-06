@@ -14,12 +14,12 @@
 -->
 
 <script lang="ts">
-  import plugin, { Label, Lazy } from '@hcengineering/ui'
+  import plugin, { Label, Lazy } from '@velcode/ui'
   import EmojiGroupPalette from './EmojiGroupPalette.svelte'
-  import { EmojiWithGroup } from '@hcengineering/emoji'
+  import { EmojiWithGroup } from '@velcode/emoji'
   import { EmojiCategory } from '../types'
   import { resultEmojis } from '../store'
-  import { Ref, Blob } from '@hcengineering/core'
+  import { Ref, Blob } from '@velcode/core'
 
   export let group: EmojiCategory
   export let lazy: boolean = true
@@ -37,8 +37,8 @@
       : $resultEmojis.filter((re) => re.key === group.id)
 </script>
 
-<div class="hulyPopupEmoji-group kind-{kind}" class:lazy>
-  <div id={group.id} class="hulyPopupEmoji-group__header categoryHeader">
+<div class="velcodePopupEmoji-group kind-{kind}" class:lazy>
+  <div id={group.id} class="velcodePopupEmoji-group__header categoryHeader">
     <Label label={searching && $resultEmojis.length === 0 ? plugin.string.NoResults : group.label} />
   </div>
   {#if lazy}
@@ -51,7 +51,7 @@
 </div>
 
 <style lang="scss">
-  .hulyPopupEmoji-group {
+  .velcodePopupEmoji-group {
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
@@ -94,7 +94,7 @@
     }
 
     &.kind-default {
-      .hulyPopupEmoji-group__header {
+      .velcodePopupEmoji-group__header {
         background: var(--theme-popup-header);
 
         &::before {

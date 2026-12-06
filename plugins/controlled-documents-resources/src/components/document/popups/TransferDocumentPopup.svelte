@@ -24,11 +24,11 @@
     type DocumentSpaceType,
     type Project,
     type ProjectDocument
-  } from '@hcengineering/controlled-documents'
-  import { TypedSpace, type Doc, type Ref, type Space } from '@hcengineering/core'
-  import presentation, { getClient, SpaceSelector } from '@hcengineering/presentation'
-  import { Button, Label } from '@hcengineering/ui'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
+  } from '@velcode/controlled-documents'
+  import { TypedSpace, type Doc, type Ref, type Space } from '@velcode/core'
+  import presentation, { getClient, SpaceSelector } from '@velcode/presentation'
+  import { Button, Label } from '@velcode/ui'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
   import { createEventDispatcher } from 'svelte'
 
   import documentsRes from '../../../plugin'

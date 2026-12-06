@@ -2,10 +2,10 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 //
 
-import { getMetadata } from '@hcengineering/platform'
+import { getMetadata } from '@velcode/platform'
 import { convertForPreview, convertToHTML } from '../utils'
 
-jest.mock('@hcengineering/platform', () => ({ getMetadata: jest.fn() }), { virtual: true })
+jest.mock('@velcode/platform', () => ({ getMetadata: jest.fn() }), { virtual: true })
 jest.mock('../plugin', () => ({ __esModule: true, default: { metadata: { PrintURL: 'print-url' } } }))
 
 describe('DOCX preview conversion', () => {

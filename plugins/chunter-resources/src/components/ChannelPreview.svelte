@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { SortingOrder } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import chunter, { ChatMessage, DirectMessage } from '@hcengineering/chunter'
-  import { Label } from '@hcengineering/ui'
-  import { ActivityMessagePresenter } from '@hcengineering/activity-resources'
+  import { SortingOrder } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import chunter, { ChatMessage, DirectMessage } from '@velcode/chunter'
+  import { Label } from '@velcode/ui'
+  import { ActivityMessagePresenter } from '@velcode/activity-resources'
 
   import chunterResources from '../plugin'
   import { getChannelSpace } from '../utils'

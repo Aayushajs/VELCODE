@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccessLevel, Calendar, Event, generateEventId, getAllEvents } from '@hcengineering/calendar'
-  import { getCurrentEmployee } from '@hcengineering/contact'
+  import { AccessLevel, Calendar, Event, generateEventId, getAllEvents } from '@velcode/calendar'
+  import { getCurrentEmployee } from '@velcode/contact'
   import {
     Class,
     Doc,
@@ -24,9 +24,9 @@
     SortingOrder,
     Timestamp,
     getCurrentAccount
-  } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
   import {
     AnyComponent,
     MonthCalendar,
@@ -36,7 +36,7 @@
     showPopup,
     AnySvelteComponent,
     deviceOptionsStore as deviceInfo
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
 
   import { CalendarMode, DayCalendar, calendarByIdStore, hidePrivateEvents } from '../index'
   import calendar from '../plugin'

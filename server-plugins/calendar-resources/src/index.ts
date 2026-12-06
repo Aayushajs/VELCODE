@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import calendar, { AccessLevel, Calendar, Event, getPrimaryCalendar } from '@hcengineering/calendar'
-import contactPlugin, { Employee, Person } from '@hcengineering/contact'
+import calendar, { AccessLevel, Calendar, Event, getPrimaryCalendar } from '@velcode/calendar'
+import contactPlugin, { Employee, Person } from '@velcode/contact'
 import core, {
   AccountUuid,
   Class,
@@ -36,13 +36,13 @@ import core, {
   TxProcessor,
   TxRemoveDoc,
   TxUpdateDoc
-} from '@hcengineering/core'
-import { getMetadata, getResource } from '@hcengineering/platform'
-import serverCalendar from '@hcengineering/server-calendar'
-import { getAccountBySocialId, getPerson, getSocialIds, getSocialStrings } from '@hcengineering/server-contact'
-import { QueueTopic, TriggerControl } from '@hcengineering/server-core'
-import { getHTMLPresenter, getTextPresenter } from '@hcengineering/server-notification-resources'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import { getMetadata, getResource } from '@velcode/platform'
+import serverCalendar from '@velcode/server-calendar'
+import { getAccountBySocialId, getPerson, getSocialIds, getSocialStrings } from '@velcode/server-contact'
+import { QueueTopic, TriggerControl } from '@velcode/server-core'
+import { getHTMLPresenter, getTextPresenter } from '@velcode/server-notification-resources'
+import { generateToken } from '@velcode/server-token'
 
 const scheduledNotificationTopic = 'scheduledNotification'
 
@@ -260,7 +260,7 @@ async function createCalendar (control: TriggerControl, account: AccountUuid, so
     calendar.class.Calendar,
     calendar.space.Calendar,
     {
-      name: 'HULY',
+      name: 'VELCODE',
       hidden: false,
       visibility: 'public',
       user: socialId,

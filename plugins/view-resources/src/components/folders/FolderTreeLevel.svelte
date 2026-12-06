@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import { Doc, Ref } from '@hcengineering/core'
-  import { Action, IconEdit } from '@hcengineering/ui'
-  import { getResource } from '@hcengineering/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Doc, Ref } from '@velcode/core'
+  import { Action, IconEdit } from '@velcode/ui'
+  import { getResource } from '@velcode/platform'
 
   import { TreeItem, getActions as getContributedActions } from '../../index'
 

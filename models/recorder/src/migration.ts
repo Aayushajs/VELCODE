@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import drive from '@hcengineering/drive'
+import drive from '@velcode/drive'
 import {
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient,
   createDefaultSpace,
   tryUpgrade
-} from '@hcengineering/model'
-import { recorderId } from '@hcengineering/recorder'
+} from '@velcode/model'
+import { recorderId } from '@velcode/recorder'
 import recorder from './plugin'
 
 export const recorderOperation: MigrateOperation = {

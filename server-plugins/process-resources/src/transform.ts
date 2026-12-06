@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import cardPlugin from '@hcengineering/card'
-import contact, { Employee, Person } from '@hcengineering/contact'
-import core, { Doc, matchQuery, Ref, Timestamp } from '@hcengineering/core'
-import { Execution, parseContext } from '@hcengineering/process'
-import { ProcessControl } from '@hcengineering/server-process'
-import { markupToText } from '@hcengineering/text-core'
+import cardPlugin from '@velcode/card'
+import contact, { Employee, Person } from '@velcode/contact'
+import core, { Doc, matchQuery, Ref, Timestamp } from '@velcode/core'
+import { Execution, parseContext } from '@velcode/process'
+import { ProcessControl } from '@velcode/server-process'
+import { markupToText } from '@velcode/text-core'
 import { getContextValue } from './utils'
 
 // #region ArrayReduce

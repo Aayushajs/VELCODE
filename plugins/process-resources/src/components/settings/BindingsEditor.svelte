@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import card from '@hcengineering/card'
-  import core, { AnyAttribute, Class, Doc, Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel, IntlString } from '@hcengineering/platform'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { Process } from '@hcengineering/process'
-  import { Button, eventToHTMLElement, Label, SelectPopup, showPopup } from '@hcengineering/ui'
+  import card from '@velcode/card'
+  import core, { AnyAttribute, Class, Doc, Ref } from '@velcode/core'
+  import { getEmbeddedLabel, IntlString } from '@velcode/platform'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { Process } from '@velcode/process'
+  import { Button, eventToHTMLElement, Label, SelectPopup, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import processPlugin from '../../plugin'
   import { isTypeEqual } from '../../utils'

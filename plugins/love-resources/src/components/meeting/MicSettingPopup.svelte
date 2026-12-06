@@ -1,13 +1,13 @@
 <script lang="ts">
-  import core, { getCurrentAccount } from '@hcengineering/core'
-  import { DevicesPreference } from '@hcengineering/love'
-  import { getClient } from '@hcengineering/presentation'
-  import { Component, Label, Loading, Toggle } from '@hcengineering/ui'
+  import core, { getCurrentAccount } from '@velcode/core'
+  import { DevicesPreference } from '@velcode/love'
+  import { getClient } from '@velcode/presentation'
+  import { Component, Label, Loading, Toggle } from '@velcode/ui'
   import { isKrispNoiseFilterSupported } from '@livekit/krisp-noise-filter'
   import love from '../../plugin'
   import { myPreferences } from '../../stores'
   import { krispProcessor } from '../../utils'
-  import mediaPlugin, { getMediaDevices } from '@hcengineering/media'
+  import mediaPlugin, { getMediaDevices } from '@velcode/media'
 
   const client = getClient()
 

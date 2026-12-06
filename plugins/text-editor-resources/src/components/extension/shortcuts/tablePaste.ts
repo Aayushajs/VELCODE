@@ -12,11 +12,11 @@
 // limitations under the License.
 //
 
-import { markdownToMarkup } from '@hcengineering/text-markdown'
+import { markdownToMarkup } from '@velcode/text-markdown'
 import { Extension } from '@tiptap/core'
 import { Fragment, Node } from '@tiptap/pm/model'
 import { Plugin } from '@tiptap/pm/state'
-import type { TableMetadata } from '@hcengineering/view'
+import type { TableMetadata } from '@velcode/view'
 import { TABLE_METADATA_MIME_TYPE, TABLE_METADATA_TOKEN } from './tableMetadata'
 
 export const TableMetadataPasteExtension = Extension.create({
@@ -29,11 +29,11 @@ export const TableMetadataPasteExtension = Extension.create({
 
 /**
  * Extract metadata from HTML comments in markdown or HTML text
- * Looks for pattern: <!-- huly-table-metadata:{json} -->
+ * Looks for pattern: <!-- velcode-table-metadata:{json} -->
  * Returns both the metadata and the text with comment removed
  */
 function extractMetadataFromHtmlComments (text: string): { metadata: TableMetadata | null, cleanedText: string } {
-  // Look for HTML comment with pattern: <!-- huly-table-metadata:{json} -->
+  // Look for HTML comment with pattern: <!-- velcode-table-metadata:{json} -->
   const commentRegex = new RegExp(`<!--\\s*${TABLE_METADATA_TOKEN}(.+?)\\s*-->`, 's')
   const match = text.match(commentRegex)
   if (match?.[1] !== undefined) {

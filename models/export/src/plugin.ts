@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import { exportId } from '@hcengineering/export'
-import { type ComponentPointExtension } from '@hcengineering/presentation'
-import { type Ref } from '@hcengineering/core'
-import exportPlugin from '@hcengineering/export-resources/src/plugin'
+import { mergeIds } from '@velcode/platform'
+import { exportId } from '@velcode/export'
+import { type ComponentPointExtension } from '@velcode/presentation'
+import { type Ref } from '@velcode/core'
+import exportPlugin from '@velcode/export-resources/src/plugin'
 
 export default mergeIds(exportId, exportPlugin, {
   extensions: {

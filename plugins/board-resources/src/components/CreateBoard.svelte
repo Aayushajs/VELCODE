@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { getClient, SpaceCreateCard } from '@hcengineering/presentation'
-  import task, { ProjectType } from '@hcengineering/task'
-  import { Component, EditBox, Grid } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { getClient, SpaceCreateCard } from '@velcode/presentation'
+  import task, { ProjectType } from '@velcode/task'
+  import { Component, EditBox, Grid } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import board from '../plugin'
   import { createBoard } from '../utils/BoardUtils'

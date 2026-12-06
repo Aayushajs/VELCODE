@@ -13,21 +13,21 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Visibility } from '@hcengineering/calendar'
-  import calendar from '@hcengineering/calendar-resources/src/plugin'
-  import core, { Class, Ref, Space, getCurrentAccount, Markup } from '@hcengineering/core'
-  import { SpaceSelector, getClient, createQuery } from '@hcengineering/presentation'
-  import tags from '@hcengineering/tags'
-  import task from '@hcengineering/task'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import { ModernEditbox, CheckBox, Component, IconClose, Label, Modal, Spinner, ButtonIcon } from '@hcengineering/ui'
-  import { ToDo, ToDoPriority } from '@hcengineering/time'
+  import { Visibility } from '@velcode/calendar'
+  import calendar from '@velcode/calendar-resources/src/plugin'
+  import core, { Class, Ref, Space, getCurrentAccount, Markup } from '@velcode/core'
+  import { SpaceSelector, getClient, createQuery } from '@velcode/presentation'
+  import tags from '@velcode/tags'
+  import task from '@velcode/task'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import { ModernEditbox, CheckBox, Component, IconClose, Label, Modal, Spinner, ButtonIcon } from '@velcode/ui'
+  import { ToDo, ToDoPriority } from '@velcode/time'
   import { createEventDispatcher } from 'svelte'
   import time from '../plugin'
   import DueDateEditor from './DueDateEditor.svelte'
   import PriorityEditor from './PriorityEditor.svelte'
   import TodoWorkslots from './TodoWorkslots.svelte'
-  import { VisibilityEditor } from '@hcengineering/calendar-resources'
+  import { VisibilityEditor } from '@velcode/calendar-resources'
 
   // export let object: ToDo
   export let _id: Ref<ToDo>

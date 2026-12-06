@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@hcengineering/contact-resources'
+  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@velcode/contact-resources'
   import core, {
     AccountRole,
     AccountUuid,
@@ -23,15 +23,15 @@
     getCurrentAccount,
     notEmpty,
     setWorkspaceGuestAutoJoinRoles
-  } from '@hcengineering/core'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { EditBox, Label, Toggle } from '@hcengineering/ui'
+  } from '@velcode/core'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { EditBox, Label, Toggle } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
-  import { CardSpace, MasterTag, Role } from '@hcengineering/card'
+  import { CardSpace, MasterTag, Role } from '@velcode/card'
   import card from '../../plugin'
   import TypesSelector from './TypesSelector.svelte'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import { deepEqual } from 'fast-equals'
 
   export let space: CardSpace | undefined = undefined

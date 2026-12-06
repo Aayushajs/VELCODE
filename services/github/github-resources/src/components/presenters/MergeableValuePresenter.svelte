@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import { PullRequestMergeable } from '@hcengineering/github'
+  import { Label } from '@velcode/ui'
+  import { PullRequestMergeable } from '@velcode/github'
   import github from '../../plugin'
 
   export let value: PullRequestMergeable

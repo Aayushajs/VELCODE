@@ -14,16 +14,16 @@
 -->
 
 <script lang="ts">
-  import { TypedSpace, type Doc, type Ref, type Space } from '@hcengineering/core'
+  import { TypedSpace, type Doc, type Ref, type Space } from '@velcode/core'
   import documents, {
     type DocumentSpace,
     type DocumentSpaceType,
     type Project,
     type ProjectDocument
-  } from '@hcengineering/controlled-documents'
-  import { SpaceSelector, getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
+  } from '@velcode/controlled-documents'
+  import { SpaceSelector, getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
 
   import { $locationStep as locationStep, locationStepUpdated } from '../../../stores/wizards/create-document'
   import DocumentParentSelector from '../../hierarchy/DocumentParentSelector.svelte'

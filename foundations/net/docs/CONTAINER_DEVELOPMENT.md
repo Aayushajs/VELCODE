@@ -1,6 +1,6 @@
 # Container Development Guide
 
-Learn how to build robust containers for Huly Virtual Network.
+Learn how to build robust containers for Velcode Virtual Network.
 
 ## Table of Contents
 
@@ -17,7 +17,7 @@ Learn how to build robust containers for Huly Virtual Network.
 
 ## Introduction
 
-Containers are the core building blocks of Huly Network applications. They encapsulate business logic, manage state, and handle client requests. This guide will teach you how to build production-ready containers.
+Containers are the core building blocks of Velcode Network applications. They encapsulate business logic, manage state, and handle client requests. This guide will teach you how to build production-ready containers.
 
 ## Container Basics
 
@@ -26,7 +26,7 @@ Containers are the core building blocks of Huly Network applications. They encap
 Every container must implement the `Container` interface:
 
 ```typescript
-import type { Container, ContainerUuid, ClientUuid } from '@hcengineering/network-core'
+import type { Container, ContainerUuid, ClientUuid } from '@velcode/network-core'
 
 interface Container {
   // Handle requests from clients
@@ -124,8 +124,8 @@ export class CalculatorContainer implements Container {
 Containers are created by factory functions:
 
 ```typescript
-import type { GetOptions, ContainerUuid } from '@hcengineering/network-core'
-import { createNetworkClient } from '@hcengineering/network-client'
+import type { GetOptions, ContainerUuid } from '@velcode/network-core'
+import { createNetworkClient } from '@velcode/network-client'
 
 const client = createNetworkClient('localhost:3737')
 await client.waitConnection(5000)

@@ -14,15 +14,15 @@
 // limitations under the License.
 //
 
-import { type Builder, Mixin } from '@hcengineering/model'
+import { type Builder, Mixin } from '@velcode/model'
 
-import contact from '@hcengineering/contact'
-import core from '@hcengineering/core'
-import { TClass } from '@hcengineering/model-core'
-import { TNotificationType } from '@hcengineering/model-notification'
-import notification from '@hcengineering/notification'
-import { type Resource } from '@hcengineering/platform'
-import serverCore from '@hcengineering/server-core'
+import contact from '@velcode/contact'
+import core from '@velcode/core'
+import { TClass } from '@velcode/model-core'
+import { TNotificationType } from '@velcode/model-notification'
+import notification from '@velcode/notification'
+import { type Resource } from '@velcode/platform'
+import serverCore from '@velcode/server-core'
 import serverNotification, {
   type HTMLPresenter,
   type NotificationContentProvider,
@@ -31,9 +31,9 @@ import serverNotification, {
   type TextPresenter,
   type TypeMatch,
   type TypeMatchFunc
-} from '@hcengineering/server-notification'
+} from '@velcode/server-notification'
 
-export { serverNotificationId } from '@hcengineering/server-notification'
+export { serverNotificationId } from '@velcode/server-notification'
 
 @Mixin(serverNotification.mixin.HTMLPresenter, core.class.Class)
 export class THTMLPresenter extends TClass implements HTMLPresenter {
