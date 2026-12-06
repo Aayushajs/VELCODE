@@ -24,6 +24,7 @@ native desktop clients.
 
 <br />
 
+[Website](https://aayushajs.github.io/VELCODE/) ·
 [Overview](#overview) ·
 [Features](#features) ·
 [Architecture](#architecture) ·
@@ -568,23 +569,26 @@ Downloads: [github.com/Aayushajs/VELCODE/releases](https://github.com/Aayushajs/
 
 ## Container packages
 
-Each release publishes these images to GitHub Packages (`ghcr.io`), tagged with the
-release version and `latest`:
+Each release publishes Docker images for every Velcode service to GitHub Packages
+(`ghcr.io/aayushajs/velcode-<service>`), tagged with the release version and `latest`.
+They appear under **Packages** on the repository page.
 
-| Image | Source | Purpose |
-|---|---|---|
-| `ghcr.io/aayushajs/velcode-stream` | `foundations/stream` | Media upload, recording and transcoding |
-| `ghcr.io/aayushajs/velcode-pulse` | `foundations/velcodepulse` | Real-time presence |
-| `ghcr.io/aayushajs/velcode-lake` | `foundations/velcodelake` | Storage service |
+| Group | Images |
+|---|---|
+| Core | `velcode-front`, `velcode-account`, `velcode-transactor`, `velcode-workspace`, `velcode-collaborator`, `velcode-fulltext` |
+| Storage and media | `velcode-datalake`, `velcode-lake`, `velcode-stream`, `velcode-preview`, `velcode-print` |
+| Real-time and events | `velcode-pulse`, `velcode-events-processor`, `velcode-stats` |
+| Integrations | `velcode-github`, `velcode-gmail`, `velcode-telegram-bot`, `velcode-calendar`, `velcode-ai-bot`, and more |
+| Operations | `velcode-backup-api`, `velcode-export`, `velcode-analytics-collector` |
 
 ```bash
-docker pull ghcr.io/aayushajs/velcode-stream:latest
-docker pull ghcr.io/aayushajs/velcode-pulse:latest
-docker pull ghcr.io/aayushajs/velcode-lake:latest
+docker pull ghcr.io/aayushajs/velcode-transactor:latest
+docker pull ghcr.io/aayushajs/velcode-front:latest
 ```
 
-The Node.js services are built locally with `rush docker:build` (see
-[Getting started](#getting-started)).
+The full list for a release is on the [Packages page](https://github.com/Aayushajs?tab=packages&repo_name=VELCODE).
+Images are built by the Release workflow with `rush docker:build`; the same command builds
+them locally (see [Getting started](#getting-started)).
 
 ## Deployment
 
@@ -637,7 +641,8 @@ in a public issue.
 | **CI** | push and pull request on `dev` and `main` | workspace consistency, branding scan, `rush install/build/validate`, svelte-check, format check, unit tests |
 | **Desktop (Tauri)** | changes in `desktop-tauri/` | bridge typecheck and tests, `cargo fmt`, `clippy -D warnings`, `cargo test`, MSI/NSIS build |
 | **Secret scan** | push and pull request | gitleaks over the full history |
-| **Release** | CI success on `main`, or manual | version, notes, installers, images, GitHub Release |
+| **Release** | CI success on `main`, or manual | version, notes, installers, service images, GitHub Release |
+| **Pages** | changes in `site/` on `main` | deploys the website to GitHub Pages |
 
 Fast checks to run locally before a pull request:
 
