@@ -27,6 +27,7 @@ machine for free.
 | Cloud costs and limits | [docs/cloud-costs-and-limits.md](docs/cloud-costs-and-limits.md) |
 | Deployment | [deploy/README.md](deploy/README.md) |
 | Electron to Tauri migration | [docs/electron-to-tauri-map.md](docs/electron-to-tauri-map.md), [docs/tauri-security-model.md](docs/tauri-security-model.md) |
+| Architecture decisions | [docs/adr/](docs/adr/README.md) |
 | Backup and restore | [docs/guides/backup-restore.en.md](docs/guides/backup-restore.en.md) |
 | Contributor and agent rules | [CLAUDE.md](CLAUDE.md) |
 
