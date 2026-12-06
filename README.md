@@ -1,55 +1,102 @@
 <div align="center">
 
-<img src="docs/assets/velcode-banner.svg" alt="Velcode: the all-in-one workspace for modern teams" width="100%" />
+<img src="docs/assets/velcode-hero.png" alt="Velcode: Everything App for your Teams" width="100%" />
+
+<br />
+<br />
+
+<h3>One workspace for projects, documents, chat, meetings, CRM and HR</h3>
+
+Real-time collaboration on a single data model. Self-hosted, open source, with web and
+native desktop clients.
 
 <br />
 
-**Projects, documents, chat, meetings, CRM and HR in one real-time workspace.**
-**Self-hosted, open source, with web and native desktop clients.**
-
-<br />
-
-[![License: EPL-2.0](https://img.shields.io/badge/license-EPL--2.0-7C5CFF?style=for-the-badge)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/Aayushajs/VELCODE?style=for-the-badge&color=7C5CFF&label=release)](https://github.com/Aayushajs/VELCODE/releases)
+[![License: EPL-2.0](https://img.shields.io/badge/license-EPL--2.0-5B4CF5?style=for-the-badge)](LICENSE)
 [![Node.js 22](https://img.shields.io/badge/node-22-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](.nvmrc)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Svelte](https://img.shields.io/badge/Svelte-4-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)](https://svelte.dev/)
 <br />
+[![Svelte](https://img.shields.io/badge/Svelte-4-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)](https://svelte.dev/)
 [![Tauri v2](https://img.shields.io/badge/desktop-Tauri%20v2-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)](desktop-tauri/)
 [![Rust](https://img.shields.io/badge/Rust-services-B7410E?style=for-the-badge&logo=rust&logoColor=white)](foundations/)
-[![Rush monorepo](https://img.shields.io/badge/monorepo-Rush%20%2B%20pnpm-5B4CF5?style=for-the-badge)](rush.json)
 [![Docker](https://img.shields.io/badge/run-Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](dev/docker-compose.yaml)
 
 <br />
 
-[**Quick start**](#-quick-start) ·
-[**Architecture**](#-architecture) ·
-[**Desktop**](#-desktop-clients) ·
-[**Deploy**](#-deployment) ·
-[**Docs**](#-documentation) ·
-[**Contributing**](#-contributing)
+[Overview](#overview) ·
+[Features](#features) ·
+[Architecture](#architecture) ·
+[Getting started](#getting-started) ·
+[Desktop](#desktop-clients) ·
+[Releases](#releases-and-versioning) ·
+[Packages](#container-packages) ·
+[Deployment](#deployment) ·
+[Contributing](#contributing)
 
 </div>
 
 ---
 
-## ✨ Why Velcode
+## Table of contents
 
-Most teams juggle a tracker, a wiki, a chat app, a meeting tool and a CRM, each with its
-own login, search and notifications. Velcode puts them in **one workspace with one data
-model**, so an issue, the document that specifies it, the chat thread that discusses it
-and the meeting that decided it are linked and searchable together, and every change shows
-up for everyone in real time.
+- [Overview](#overview)
+- [Highlights](#highlights)
+- [Features](#features)
+- [Architecture](#architecture)
+  - [System overview](#system-overview)
+  - [How a change travels](#how-a-change-travels)
+  - [Plugin model](#plugin-model)
+  - [Services and ports](#services-and-ports)
+  - [Codebase at a glance](#codebase-at-a-glance)
+- [Tech stack](#tech-stack)
+- [Repository layout](#repository-layout)
+- [Getting started](#getting-started)
+- [Configuration](#configuration)
+- [Desktop clients](#desktop-clients)
+- [Releases and versioning](#releases-and-versioning)
+- [Container packages](#container-packages)
+- [Deployment](#deployment)
+- [Security](#security)
+- [Quality and CI](#quality-and-ci)
+- [Developer guide](#developer-guide)
+- [Troubleshooting and FAQ](#troubleshooting-and-faq)
+- [Roadmap](#roadmap)
+- [Documentation](#documentation)
+- [Contributing](#contributing)
+- [License](#license)
 
-| | |
+---
+
+## Overview
+
+Most teams spread their work across a tracker, a wiki, a chat app, a meeting tool, a CRM
+and an HR system. Each has its own login, search, notifications and permissions, and the
+links between them break as soon as something moves.
+
+Velcode puts all of it in **one workspace with one data model**. An issue, the document
+that specifies it, the chat thread that discusses it, the meeting that decided it and the
+customer who asked for it are linked records in the same database. Search covers all of
+them, permissions apply to all of them, and every change reaches every open client in real
+time.
+
+Velcode runs on your own machine or server with Docker Compose, so your data stays on your
+infrastructure. It ships as a web application and as native desktop apps.
+
+## Highlights
+
+| Capability | What it means |
 |---|---|
-| ⚡ **Real-time by default** | Every change is pushed over WebSocket by the transactor; documents are edited together, with live presence and cursors. |
-| 🧩 **Modular** | 60+ feature plugins on a shared model, so you enable what your team needs. |
-| 🏠 **Self-hosted** | Runs on your laptop or a single server with Docker Compose. Your data stays on your infrastructure. |
-| 🖥️ **Native desktop** | A new Tauri v2 client (Windows first) with tray, notifications, deep links and strict IPC permissions. |
-| 🔐 **Secure by design** | No secrets in the repo, secret scanning in CI, deny-by-default desktop capabilities, signed-update design. |
-| 💸 **Free to run** | Free local mode, and a documented free-tier cloud MVP. No paid service is required. |
+| **Real-time by default** | Every change is broadcast over WebSocket by the transactor. Documents are co-edited with live presence and cursors. No refresh, no sync conflicts. |
+| **One data model** | Issues, documents, messages, contacts and candidates are typed records with relations, so cross-linking and search work everywhere. |
+| **Modular** | More than 60 feature plugins. Each one adds its own model, UI, server logic and translations, and can be enabled per workspace. |
+| **Self-hosted** | A single `docker compose` command starts the whole stack on a laptop or a small server. |
+| **Native desktop** | A new Tauri v2 client for Windows with tray, notifications, deep links, downloads and a strict permission model, next to the existing Electron client. |
+| **Multilingual** | The interface ships in 14 languages, including English, German, French, Spanish, Portuguese, Russian, Japanese, Korean and Chinese. |
+| **Secure by design** | No secrets in the repository, secret scanning in CI, deny-by-default desktop capabilities and a signed-update design. |
+| **Free to run** | Free local mode and a documented free-tier cloud setup. No paid service is required. |
 
-## 🧭 Product modules
+## Features
 
 ```mermaid
 mindmap
@@ -84,19 +131,60 @@ mindmap
       Import and export
 ```
 
-| Area | Modules (plugins) |
-|---|---|
-| **Work management** | Tracker, Board, Task, Process, Time, Test management |
-| **Knowledge** | Document, Controlled documents, Drive, Templates, Text editor, Print |
-| **Communication** | Chat (chunter), Inbox, Notifications, Meetings (love), Recorder, Mail, Gmail, Telegram |
-| **Business** | Lead (CRM), Recruit, HR, Products, Inventory, Survey, Questions, Training |
-| **Platform** | Workbench, Contacts, Settings, Activity, Attachments, Tags, Views, Analytics, AI assistant, Export |
+### Work management
 
-## 🏗️ Architecture
+- **Tracker.** Issues with sub-issues, priorities, labels, estimates and relations;
+  projects, components and milestones; saved views as list, board or timeline.
+- **Boards and tasks.** Kanban boards, task templates and configurable processes with
+  states and automation.
+- **Time.** Planning, time reports and work logs linked to issues.
+- **Test management.** Test cases, suites and test runs connected to the tracker.
+
+### Knowledge
+
+- **Documents.** Collaborative rich-text editing with mentions, embeds, comments and
+  version history.
+- **Controlled documents.** Review and approval workflows, versions and training for
+  regulated teams.
+- **Drive.** Files and folders with previews, shared in the same workspace.
+- **Templates.** Reusable document, message and issue templates.
+
+### Communication
+
+- **Chat.** Channels, direct messages and threads, attached to any record.
+- **Inbox.** One place for notifications, mentions and updates across all modules.
+- **Meetings.** Video meetings and recordings inside the workspace.
+- **Integrations.** Mail, Gmail and Telegram connectors and a GitHub sync service.
+
+### Business
+
+- **CRM.** Leads, customers, funnels and activity history.
+- **Recruiting.** Vacancies, candidates, applications and interview pipelines.
+- **HR.** Departments, team structure, requests and time off.
+- **Products and inventory.** Catalogues, variants and stock.
+
+### Platform
+
+- **Search.** Full-text search over every module.
+- **AI assistant.** Optional assistant and bot services, disabled until configured.
+- **Import and export.** Workspace import tools and data export.
+- **Administration.** Workspace settings, roles and permissions, invitations, backups.
+
+| Area | Plugins |
+|---|---|
+| Work management | Tracker, Board, Task, Process, Time, Test management |
+| Knowledge | Document, Controlled documents, Drive, Templates, Text editor, Print |
+| Communication | Chat (chunter), Inbox, Notifications, Meetings (love), Recorder, Mail, Gmail, Telegram |
+| Business | Lead (CRM), Recruit, HR, Products, Inventory, Survey, Questions, Training |
+| Platform | Workbench, Contacts, Settings, Activity, Attachments, Tags, Views, Analytics, AI assistant, Export |
+
+## Architecture
 
 Velcode is a TypeScript platform. Clients talk to a small set of Node.js services. Data
 lives in a PostgreSQL-protocol database, an S3-compatible object store and a Kafka-API
 event queue. A few performance-sensitive services are written in Rust and Go.
+
+### System overview
 
 ```mermaid
 flowchart LR
@@ -122,7 +210,7 @@ flowchart LR
 
     subgraph N["Native services"]
         direction TB
-        LAKE["velcodelake<br/>Rust"]
+        LAKE["velcodelake<br/>Rust · storage"]
         PULSE["velcodepulse<br/>Rust · presence"]
         STREAM["stream<br/>Go · media"]
     end
@@ -151,6 +239,18 @@ flowchart LR
     LAKE --> S3
 ```
 
+| Service | Role |
+|---|---|
+| `front` | Serves the web application, its configuration and branding |
+| `account` | Sign-up, login, tokens, workspace membership |
+| `workspace` | Creates workspaces and runs model upgrades |
+| `transactor` | Holds the live data model, applies transactions, broadcasts changes |
+| `collaborator` | Real-time co-editing of rich text (Y.js / Hocuspocus) |
+| `fulltext` | Consumes events and maintains the search index |
+| `velcodepulse` | Shared "whiteboard" for presence, typing and cursor events (REST and WebSocket) |
+| `velcodelake` | Storage service for workspace data |
+| `stream` | Media upload (TUS), recording and transcoding |
+
 ### How a change travels
 
 ```mermaid
@@ -178,9 +278,46 @@ sequenceDiagram
     K->>F: Index for search
 ```
 
+### Plugin model
+
+Every feature is built from the same five kinds of packages. Adding a feature means adding
+these packages, not changing the core.
+
+```mermaid
+flowchart LR
+    M["models/tracker<br/>data model: classes,<br/>attributes, relations"] --> P["plugins/tracker<br/>public API and ids"]
+    P --> R["plugins/tracker-resources<br/>Svelte UI components"]
+    P --> A["plugins/tracker-assets<br/>icons and 14 languages"]
+    P --> SP["server-plugins/tracker(-resources)<br/>triggers and server logic"]
+    R --> W["workbench<br/>loads plugins on demand"]
+```
+
+| Package kind | Folder | Contains |
+|---|---|---|
+| Model | `models/<feature>` | Classes, mixins, attributes and default data |
+| Plugin API | `plugins/<feature>` | Typed identifiers other plugins can depend on |
+| Resources | `plugins/<feature>-resources` | Svelte components, actions and views |
+| Assets | `plugins/<feature>-assets` | Icons and translations |
+| Server plugin | `server-plugins/<feature>*` | Triggers that run on the server when data changes |
+
+### Services and ports
+
+Default ports of the local development stack (`dev/docker-compose.yaml`):
+
+| Service | Port | Service | Port |
+|---|---|---|---|
+| front (web app) | **8087** | account | 3000 |
+| transactor | 3332 | collaborator | 3078 |
+| fulltext | 4702 | datalake | 4030 |
+| stream | 1080 | velcodepulse | 8099 |
+| velcodelake | 8096 | preview | 4040 |
+| CockroachDB SQL / console | 26257 / 8089 | MinIO API / console | 9000 / 9001 |
+| Redpanda (Kafka API) | 19092 | Redpanda console | 8000 |
+| Elasticsearch | 9200 | Jaeger tracing | 16686 |
+
 ### Codebase at a glance
 
-Counted from `rush.json` and tracked source files on the `dev` branch.
+Counted from `rush.json` and tracked source files.
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7", "pieTitleTextColor": "#A78BFA"}}}%%
@@ -198,7 +335,7 @@ pie showData
 ```
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7", "pieTitleTextColor": "#A78BFA"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7", "pieTitleTextColor": "#A78BFA"}}}%%
 pie showData
     title Source files by language
     "TypeScript (.ts)" : 2927
@@ -207,40 +344,42 @@ pie showData
     "Go (.go)" : 35
 ```
 
-## 🧰 Tech stack
+## Tech stack
 
 | Layer | Technology |
 |---|---|
 | UI | Svelte 4, TypeScript (strict), webpack 5 |
 | Real-time | WebSocket transactor, Y.js co-editing (Hocuspocus), presence service in Rust |
-| Backend | Node.js 22 services, plugin architecture, ESLint + Prettier |
+| Backend | Node.js 22 services, plugin architecture |
 | Data | CockroachDB (default) or PostgreSQL, MinIO / S3, Redpanda (Kafka API), Elasticsearch |
 | Native services | Rust (`velcodelake`, `velcodepulse`), Go (`stream`) |
-| Desktop | Tauri v2 + Rust (new, Windows first), Electron (legacy, kept until parity) |
+| Desktop | Tauri v2 + Rust (Windows first), Electron (legacy, kept until parity) |
 | Monorepo | Rush 5 + pnpm 10, phased builds, build cache |
-| Delivery | Docker Compose, GitHub Actions, gitleaks |
+| Quality | ESLint, Prettier, svelte-check, Jest, cargo clippy |
+| Delivery | Docker Compose, GitHub Actions, GitHub Releases, GitHub Packages (GHCR), gitleaks |
 
-## 📁 Repository layout
+## Repository layout
 
 ```text
 .
-├── foundations/        Core libraries (core, platform, server, net, communication) + Rust/Go services
+├── foundations/        Core libraries (core, platform, server, net, communication)
+│                       and the Rust/Go services (velcodelake, velcodepulse, stream)
 ├── packages/           Shared UI and client libraries
-├── plugins/            Feature plugins (*-resources are the UI implementations)
+├── plugins/            Feature plugins (*-resources = UI, *-assets = icons and strings)
 ├── models/             Data model definitions
 ├── server/             Server runtime packages (account, collaborator, ...)
-├── server-plugins/     Server-side plugin logic
-├── pods/  services/    Deployable services (GitHub, mail, Telegram, AI, media, ...)
+├── server-plugins/     Server-side triggers per feature
+├── pods/, services/    Deployable services (GitHub, mail, Telegram, AI, media, ...)
 ├── dev/                Local environment: docker compose files, dev web client, tools
 ├── desktop/            Electron client (legacy)
 ├── desktop-package/    Electron packaging
 ├── desktop-tauri/      Tauri v2 desktop client (Windows first)
 ├── deploy/             Deployment guide (no infrastructure is created automatically)
 ├── docs/               Architecture, branding, migration, security and infra decisions
-└── common/             Rush config and repository scripts
+└── common/             Rush configuration and repository scripts
 ```
 
-## 🚀 Quick start
+## Getting started
 
 ### Pre-requisites
 
@@ -248,41 +387,47 @@ pie showData
 |---|---|---|
 | [Node.js](https://nodejs.org/en/download/) | 22 (see `.nvmrc`) | everything |
 | [Rush](https://rushjs.io) | `npm install -g @microsoft/rush` | building |
-| [Docker](https://docs.docker.com/get-docker/) + Compose | recent | running services |
-| [Rust stable](https://rustup.rs) + [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/) | stable | Tauri desktop client only |
+| [Docker](https://docs.docker.com/get-docker/) with Compose | recent | running the services |
+| [Rust stable](https://rustup.rs) and the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/) | stable | the Tauri desktop client only |
+
+Hardware: 16 GB RAM recommended (the minimal stack runs on about 8 GB) and 35 GB of free
+disk for images and volumes.
 
 ```bash
 docker --version && docker compose version
 ```
 
-### 1 · Install and build
+### 1. Install and build
 
 ```bash
 rush install
 rush build
 ```
 
-Or run `sh ./scripts/presetup-rush.sh`.
+Or run `sh ./scripts/presetup-rush.sh`. For a one-shot setup, `sh ./scripts/fast-start.sh`.
 
-### 2 · Start the services
+### 2. Start the services
 
 ```bash
 # once: base images used by the service images
 sh ./dev/base-image/build.sh
 
-# minimal set (recommended on 8–16 GB RAM)
+# minimal set (recommended on 8 to 16 GB RAM)
 rush docker:min
 rush docker:up:min
 
-# or everything
+# or the full set
 rush docker:build
 rush docker:up
 ```
 
-### 3 · Open the app
+The minimal set leaves out preview, link-preview, search, redis, stats, payment, billing,
+print, sign, presence, backup and rating services. Add them later as needed.
 
-Add Velcode's local domain to your hosts file
-(`/etc/hosts` on macOS/Linux, `C:\Windows\System32\drivers\etc\hosts` on Windows):
+### 3. Open the app
+
+Add the local domain to your hosts file
+(`/etc/hosts` on macOS and Linux, `C:\Windows\System32\drivers\etc\hosts` on Windows):
 
 ```plain
 127.0.0.1 velcode.local
@@ -295,27 +440,34 @@ and create your first workspace.
 > [!NOTE]
 > Local mode does not send email, so password recovery and email notifications are off.
 
-## ⚙️ Configuration
+## Configuration
 
 ```bash
 cp .env.example .env
 ```
 
-`.env.example` contains no secrets. Never commit real values. Product-level settings:
+`.env.example` contains no secrets. Never commit real values.
 
 | Variable | Purpose | Default |
 |---|---|---|
 | `VELCODE_PRODUCT_NAME` | Product name in titles and emails | `Velcode` |
 | `VELCODE_APP_ID` | Desktop application id | `com.velcode.desktop` |
-| `VELCODE_PUBLIC_URL` | Public URL of your server; desktop default | `https://velcode.example` |
+| `VELCODE_PUBLIC_URL` | Public URL of your server; desktop default server | `https://velcode.example` |
 | `VELCODE_LOCAL_DOMAIN` | Local development domain | `velcode.local` |
 | `VELCODE_UPDATE_URL` | Signed desktop update feed (updates stay off until set) | empty |
 | `VELCODE_SUPPORT_EMAIL` | Support contact shown to users | empty |
+| `SERVER_SECRET` | Token signing secret, generate a long random value per server | empty |
+| `DB_URL` | Database connection (`postgresql://...`) | local CockroachDB |
+| `STORAGE_CONFIG` | Object storage (MinIO or S3) | local MinIO |
 
 Payment, AI, email, analytics and other third-party integrations stay disabled until you
-configure them. Details: [docs/branding.md](docs/branding.md).
+configure them. Full reference: [docs/branding.md](docs/branding.md) and
+[.env.example](.env.example).
 
-## 🖥️ Desktop clients
+## Desktop clients
+
+Velcode has two desktop clients that load the same desktop UI. The new Tauri client
+replaces the Electron one feature by feature.
 
 ```mermaid
 flowchart LR
@@ -329,22 +481,36 @@ flowchart LR
 |---|---|---|
 | Location | `desktop/`, `desktop-package/` | `desktop-tauri/` |
 | Node.js in the page | yes (`nodeIntegration`) | **no** |
-| IPC surface | ~40 open channels | **15 typed commands**, allowlisted per window |
+| IPC surface | about 40 open channels | **15 typed commands**, allowlisted per window |
+| DevTools | always available | debug builds only |
 | Update signatures | not verified | **mandatory** (when enabled) |
-| Installers | NSIS | **MSI + NSIS** (per-user, no admin) |
-| Platforms | Windows, macOS, Linux | Windows first; Android/iOS out of scope |
+| Installers | NSIS | **MSI and NSIS** (per user, no admin) |
+| Platforms | Windows, macOS, Linux | Windows first; Android and iOS are out of scope |
 
-**Migration progress** (MVP items in [docs/tauri-parity-checklist.md](docs/tauri-parity-checklist.md)):
+**Feature status** (MVP items in [docs/tauri-parity-checklist.md](docs/tauri-parity-checklist.md)):
+
+| Feature | Status |
+|---|---|
+| Window, server selection, login and session | implemented, awaiting Windows acceptance test |
+| Menus and keyboard shortcuts | implemented, awaiting Windows acceptance test |
+| Tray, minimize to tray, unread badge | implemented, awaiting Windows acceptance test |
+| Native notifications, taskbar attention | implemented, awaiting Windows acceptance test |
+| File picker, downloads, clipboard | implemented, awaiting Windows acceptance test |
+| Deep links (`velcode://`) and login callback | implemented, awaiting Windows acceptance test |
+| Screen sharing (standard picker) | implemented, awaiting Windows acceptance test |
+| MSI and NSIS packaging | implemented, built by the release workflow |
+| Taskbar overlay badge, notification click, cookie files | pending |
+| Signed auto-update | pending (needs signing key and feed) |
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7", "pieTitleTextColor": "#A78BFA"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7", "pieTitleTextColor": "#A78BFA"}}}%%
 pie showData
     title Tauri MVP parity (17 items)
     "Implemented, awaiting Windows test" : 13
     "Pending" : 4
 ```
 
-Run them:
+Run and build:
 
 ```bash
 # Electron
@@ -354,15 +520,73 @@ cd ../desktop-package && rushx dist-local
 # Tauri (needs Rust)
 cd desktop-tauri
 npm install
-npm test                                # bridge contract + capability tests
+npm test                                # bridge contract and capability tests
 npm run tauri dev
 npm run tauri build                     # MSI and NSIS installers
 ```
 
-Security model and signed updater design: [docs/tauri-security-model.md](docs/tauri-security-model.md).
-API mapping: [docs/electron-to-tauri-map.md](docs/electron-to-tauri-map.md).
+Point the desktop app at a server with `--server=https://your-server` or the
+`VELCODE_PUBLIC_URL` variable. Security model and the signed-updater design:
+[docs/tauri-security-model.md](docs/tauri-security-model.md). API mapping:
+[docs/electron-to-tauri-map.md](docs/electron-to-tauri-map.md).
 
-## ☁️ Deployment
+## Releases and versioning
+
+Velcode follows [Semantic Versioning](https://semver.org) and
+[Conventional Commits](https://www.conventionalcommits.org). Releases are fully automatic.
+
+```mermaid
+gitGraph
+    commit id: "baseline"
+    branch dev
+    checkout dev
+    commit id: "feat: ..."
+    commit id: "fix: ..."
+    checkout main
+    merge dev id: "merge" tag: "v0.1.0"
+    checkout dev
+    commit id: "feat: next"
+    checkout main
+    merge dev tag: "v0.2.0"
+```
+
+1. Work lands on **`dev`** through pull requests. CI runs on every push.
+2. `dev` is reviewed and merged into **`main`**.
+3. CI runs on `main`. When it passes, the **Release** workflow:
+   - computes the next version from the commits since the last tag (`cliff.toml`):
+     `feat:` raises the minor version, `fix:` the patch version, and the first release is `v0.1.0`;
+   - writes release notes grouped into Features, Bug Fixes, Documentation and more;
+   - builds the Windows installers with that version and attaches them to the release;
+   - publishes the container images to GitHub Packages;
+   - publishes the GitHub Release and marks it as latest.
+
+If there are no `feat:` or `fix:` commits since the last tag, nothing is released. A
+release can also be started by hand from the Actions tab (**Release → Run workflow**),
+optionally with an explicit version.
+
+Downloads: [github.com/Aayushajs/VELCODE/releases](https://github.com/Aayushajs/VELCODE/releases).
+
+## Container packages
+
+Each release publishes these images to GitHub Packages (`ghcr.io`), tagged with the
+release version and `latest`:
+
+| Image | Source | Purpose |
+|---|---|---|
+| `ghcr.io/aayushajs/velcode-stream` | `foundations/stream` | Media upload, recording and transcoding |
+| `ghcr.io/aayushajs/velcode-pulse` | `foundations/velcodepulse` | Real-time presence |
+| `ghcr.io/aayushajs/velcode-lake` | `foundations/velcodelake` | Storage service |
+
+```bash
+docker pull ghcr.io/aayushajs/velcode-stream:latest
+docker pull ghcr.io/aayushajs/velcode-pulse:latest
+docker pull ghcr.io/aayushajs/velcode-lake:latest
+```
+
+The Node.js services are built locally with `rush docker:build` (see
+[Getting started](#getting-started)).
+
+## Deployment
 
 ```mermaid
 flowchart TB
@@ -380,76 +604,52 @@ flowchart TB
 
 | Mode | Cost | Guide |
 |---|---|---|
-| **A · Local** | free | [deploy/README.md](deploy/README.md#1-local-mode-a) |
-| **B · Single server** | free on an always-free VM | [docs/free-tier-architecture.md](docs/free-tier-architecture.md) |
+| A · Local | free | [deploy/README.md](deploy/README.md#1-local-mode-a) |
+| B · Single server | free on an always-free VM | [docs/free-tier-architecture.md](docs/free-tier-architecture.md) |
 
-Database options (CockroachDB, Postgres, Neon) and their trade-offs:
-[docs/database-decision.md](docs/database-decision.md). Limits:
+Database options (CockroachDB, Postgres, Neon) and their trade-offs are in
+[docs/database-decision.md](docs/database-decision.md); limits and costs in
 [docs/cloud-costs-and-limits.md](docs/cloud-costs-and-limits.md).
 
 > [!IMPORTANT]
 > Nothing in this repository creates cloud resources, DNS records, OAuth apps or billing.
 > Those are deliberate, manual steps.
 
-## 🔐 Security
+## Security
 
 - **No secrets in git.** Real values live in untracked `.env` files or CI secret stores;
   `.env.example` documents names only.
-- **Secret scanning.** gitleaks runs over the full history in CI (`.gitleaks.toml`).
+- **Secret scanning.** gitleaks scans the full history on every push (`.gitleaks.toml`).
 - **Desktop least privilege.** No shell, filesystem or HTTP plugins; capabilities scoped to
-  the main window; no remote-origin IPC; CSP enabled; DevTools only in debug builds.
-- **Updates.** Desktop auto-update stays off until a signing key, a feed and a code-signing
-  certificate exist.
+  the main window; no IPC for remote origins; Content Security Policy; DevTools only in
+  debug builds.
+- **External links.** Only `http`, `https` and `mailto` open outside the app.
+- **Updates.** Desktop auto-update stays off until a signing key, a feed and a
+  code-signing certificate exist.
 
-Found a vulnerability? Report it privately as described in [SECURITY.md](SECURITY.md), not in a public issue.
+Found a vulnerability? Report it privately as described in [SECURITY.md](SECURITY.md), not
+in a public issue.
 
-## 🧪 Quality and CI
+## Quality and CI
 
-| Workflow | What it checks |
-|---|---|
-| `CI` | workspace consistency, branding scan, `rush install/build/validate`, svelte-check, format, unit tests |
-| `Desktop (Tauri)` | bridge typecheck and tests, `cargo fmt`, `clippy -D warnings`, `cargo test`, MSI/NSIS build |
-| `Secret scan` | gitleaks over the full history |
+| Workflow | Trigger | What it does |
+|---|---|---|
+| **CI** | push and pull request on `dev` and `main` | workspace consistency, branding scan, `rush install/build/validate`, svelte-check, format check, unit tests |
+| **Desktop (Tauri)** | changes in `desktop-tauri/` | bridge typecheck and tests, `cargo fmt`, `clippy -D warnings`, `cargo test`, MSI/NSIS build |
+| **Secret scan** | push and pull request | gitleaks over the full history |
+| **Release** | CI success on `main`, or manual | version, notes, installers, images, GitHub Release |
 
-Run the fast checks locally:
+Fast checks to run locally before a pull request:
 
 ```bash
 node common/scripts/check-workspace.js   # every @velcode/* dependency and import resolves
 node common/scripts/check-branding.js    # product naming is consistent
-rush validate -t <package>               # typecheck one package and its deps
+rush validate -t <package>               # typecheck one package and its dependencies
 ```
 
-## 🗺️ Roadmap
+## Developer guide
 
-- [x] Unified `@velcode/*` package scope and product branding
-- [x] Tauri v2 client: window, menus, tray, notifications, downloads, deep links, MSI/NSIS
-- [x] CI with build, typecheck, tests, Tauri Windows build and secret scanning
-- [x] Free local mode and free-tier deployment guide
-- [ ] Windows acceptance tests for every Tauri MVP item
-- [ ] Signed desktop updates and code-signed installers
-- [ ] Taskbar badge, notification click navigation, jump list in Tauri
-- [ ] Full PostgreSQL support (communication and billing SQL)
-- [ ] Retire the Electron client after parity
-
-## 📚 Documentation
-
-| Topic | Document |
-|---|---|
-| Architecture | [ARCHITECTURE_OVERVIEW.md](ARCHITECTURE_OVERVIEW.md) |
-| Architecture decisions | [docs/adr/](docs/adr/README.md) |
-| Branding and configuration (`VELCODE_*`) | [docs/branding.md](docs/branding.md) |
-| Package names | [docs/package-rename-map.md](docs/package-rename-map.md) |
-| Free local and free-tier cloud setup | [docs/free-tier-architecture.md](docs/free-tier-architecture.md) |
-| Database choice | [docs/database-decision.md](docs/database-decision.md) |
-| Cloud costs and limits | [docs/cloud-costs-and-limits.md](docs/cloud-costs-and-limits.md) |
-| Deployment | [deploy/README.md](deploy/README.md) |
-| Electron to Tauri | [docs/electron-to-tauri-map.md](docs/electron-to-tauri-map.md) · [docs/tauri-security-model.md](docs/tauri-security-model.md) · [docs/tauri-parity-checklist.md](docs/tauri-parity-checklist.md) |
-| Backup and restore | [docs/guides/backup-restore.en.md](docs/guides/backup-restore.en.md) |
-| Contributor and agent rules | [CLAUDE.md](CLAUDE.md) |
-
-## 🛠️ Developer guide
-
-### Development mode (live reload)
+### Development mode with live reload
 
 ```bash
 cd dev/prod
@@ -467,8 +667,9 @@ rush rebuild        # build without cache
 rush bundle         # prepare bundles
 rush package        # webpack packages
 rush validate       # typecheck and generate .d.ts for ts-node
-rush svelte-check   # optional Svelte validation
-rush build:watch    # build + validate in watch mode
+rush svelte-check   # Svelte validation
+rush build:watch    # build and validate in watch mode
+rush format         # format and lint-fix all projects
 ```
 
 `rush docker:build` runs all required phases. `velcodelake`, `velcodepulse` and `stream`
@@ -476,22 +677,11 @@ are built from their sources in `foundations/` by Docker Compose. The optional
 `velcodekvs` and `velcodegun` services use prebuilt third-party images; create their local
 tags with `sh ./pods/external/bin/build.sh`.
 
-Docker volumes are created for CockroachDB, Elasticsearch and MinIO.
-
 ### After structure changes
 
 ```bash
 rush update
 rush build
-```
-
-### Troubleshooting
-
-If a build fails although the code is correct, clear the
-[build cache](https://rushjs.io/pages/maintainer/build_cache/):
-
-```bash
-rm -rf common/temp/build-cache
 ```
 
 ### Tests
@@ -585,20 +775,74 @@ appendWindowsPath = false
 
 Keeping the repository on the WSL disk is much faster.
 
-**Port conflicts.** If `rush docker:up` reports a busy port, change the mapping in
-`dev/docker-compose.yaml` and update the matching service URL.
-
 </details>
 
-## 🤝 Contributing
+## Troubleshooting and FAQ
 
-1. Branch from `dev`; open pull requests against `dev`. `main` receives reviewed merges.
-2. Keep commits small with conventional prefixes (`feat:`, `fix:`, `docs:`, `refactor:`, `ci:`).
-3. Run the [quick checks](#-quality-and-ci) and the targeted build for the packages you changed.
-4. Never commit secrets; use `.env` locally and document new variables in `.env.example`.
-5. Keep legal notices intact (see below).
+**A build fails although the code is correct.** Clear the
+[build cache](https://rushjs.io/pages/maintainer/build_cache/) and build again:
 
-## 📄 License
+```bash
+rm -rf common/temp/build-cache
+```
+
+**`rush docker:up` reports a busy port.** Change the mapping in `dev/docker-compose.yaml`
+and update the matching service URL. See [Services and ports](#services-and-ports).
+
+**The app does not open at `velcode.local`.** Check the hosts file entries and that the
+`front` container is running: `docker compose -f dev/docker-compose.yaml ps front`.
+
+**Can I use plain PostgreSQL or Neon instead of CockroachDB?** Yes for the core platform,
+with the communication API disabled. See [docs/database-decision.md](docs/database-decision.md).
+
+**Is there a mobile app?** No. The web app works in mobile browsers; native Android and iOS
+clients are out of scope.
+
+**Why does Windows warn about the installer?** The installers are not code-signed yet.
+Code signing is planned once a certificate is available.
+
+## Roadmap
+
+- [x] Unified `@velcode/*` package scope and product branding
+- [x] Tauri v2 client: window, menus, tray, notifications, downloads, deep links, MSI/NSIS
+- [x] CI with build, typecheck, tests, Tauri Windows build and secret scanning
+- [x] Automatic semantic versioning, GitHub Releases and container packages
+- [x] Free local mode and free-tier deployment guide
+- [ ] Windows acceptance tests for every Tauri MVP item
+- [ ] Signed desktop updates and code-signed installers
+- [ ] Taskbar badge, notification click navigation and jump list in Tauri
+- [ ] Full PostgreSQL support (communication and billing SQL)
+- [ ] Retire the Electron client after parity
+
+## Documentation
+
+| Topic | Document |
+|---|---|
+| Architecture | [ARCHITECTURE_OVERVIEW.md](ARCHITECTURE_OVERVIEW.md) |
+| Architecture decisions | [docs/adr/](docs/adr/README.md) |
+| Branding and configuration (`VELCODE_*`) | [docs/branding.md](docs/branding.md) |
+| Package names | [docs/package-rename-map.md](docs/package-rename-map.md) |
+| Free local and free-tier cloud setup | [docs/free-tier-architecture.md](docs/free-tier-architecture.md) |
+| Database choice | [docs/database-decision.md](docs/database-decision.md) |
+| Cloud costs and limits | [docs/cloud-costs-and-limits.md](docs/cloud-costs-and-limits.md) |
+| Deployment | [deploy/README.md](deploy/README.md) |
+| Electron to Tauri | [docs/electron-to-tauri-map.md](docs/electron-to-tauri-map.md) · [docs/tauri-security-model.md](docs/tauri-security-model.md) · [docs/tauri-parity-checklist.md](docs/tauri-parity-checklist.md) |
+| Backup and restore | [docs/guides/backup-restore.en.md](docs/guides/backup-restore.en.md) |
+| Changelog | [GitHub Releases](https://github.com/Aayushajs/VELCODE/releases) |
+| Contributor and agent rules | [CLAUDE.md](CLAUDE.md) |
+
+## Contributing
+
+1. Branch from **`dev`** and open pull requests against `dev`. `main` only receives
+   reviewed merges from `dev`.
+2. Use conventional commit prefixes (`feat:`, `fix:`, `docs:`, `refactor:`, `ci:`,
+   `chore:`). They decide the next version and the release notes.
+3. Keep commits small and focused; run the [fast checks](#quality-and-ci) and the targeted
+   build for the packages you changed.
+4. Never commit secrets. Use `.env` locally and document new variables in `.env.example`.
+5. Keep legal notices intact (see [License](#license)).
+
+## License
 
 Velcode is distributed under the **Eclipse Public License 2.0** ([LICENSE](LICENSE)). It
 contains modified EPL-2.0-origin components whose original copyright notices are preserved
