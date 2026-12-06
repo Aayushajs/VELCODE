@@ -1,8 +1,5 @@
 # Stream
 
-[![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/velcode_io?style=for-the-badge)](https://x.com/velcode_io)
-![GitHub License](https://img.shields.io/github/license/velcode/platform?style=for-the-badge)
-
 ## About
 
 The Stream is a high-performance HTTP-based transcoding service. *Stream* supports the **TUS protocol**, enabling
