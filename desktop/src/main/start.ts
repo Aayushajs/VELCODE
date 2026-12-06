@@ -63,7 +63,7 @@ function runTheApp (): void {
   const isWindows = process.platform === 'win32'
   const isDev = process.env.NODE_ENV === 'development'
 
-  const sessionPartition = !isDev ? 'persist:huly' : 'persist:huly_dev'
+  const sessionPartition = !isDev ? 'persist:velcode' : 'persist:velcode_dev'
   const iconKey = getFileInPublicBundledFolder(isWindows ? 'AppIcon.ico' : 'AppIcon.png')
   const preloadScriptPath = path.join(app.getAppPath(), 'dist', 'main', 'preload.js')
 
@@ -102,7 +102,7 @@ function runTheApp (): void {
     quitApplication()
   }
 
-  console.log('Running Huly', process.env.MODEL_VERSION, process.env.VERSION, isMac, isDev, process.env.NODE_ENV)
+  console.log('Running Velcode', process.env.MODEL_VERSION, process.env.VERSION, isMac, isDev, process.env.NODE_ENV)
 
   // Fix screen-sharing thumbnails being missing sometimes
   // See https://github.com/electron/electron/issues/44504
@@ -434,9 +434,15 @@ function runTheApp (): void {
 
     setupCookieHandler(config)
 
-    const updatesUrl = process.env.DESKTOP_UPDATES_URL ?? config.DESKTOP_UPDATES_URL ?? 'https://dist.huly.io'
+    // Updates stay disabled until a real, signed Velcode update feed is configured.
+    const updatesUrl: string =
+      process.env.VELCODE_UPDATE_URL ?? process.env.DESKTOP_UPDATES_URL ?? config.DESKTOP_UPDATES_URL ?? ''
+    if (updatesUrl.trim() === '' || updatesUrl.includes('.example')) {
+      log.info('auto-update disabled: no update URL configured')
+      return
+    }
     // NOTE: env format is: default_value;key1:value1;key2:value2...
-    const updatesChannels = (process.env.DESKTOP_UPDATES_CHANNEL ?? config.DESKTOP_UPDATES_CHANNELS ?? config.DESKTOP_UPDATES_CHANNEL ?? 'huly').split(';').map(c => c.trim().split(':'))
+    const updatesChannels = (process.env.DESKTOP_UPDATES_CHANNEL ?? config.DESKTOP_UPDATES_CHANNELS ?? config.DESKTOP_UPDATES_CHANNEL ?? 'velcode').split(';').map(c => c.trim().split(':'))
     const updateChannelsMap: Record<string, string> = {}
     for (const channelInfo of updatesChannels) {
       if (channelInfo.length === 1) {
@@ -448,7 +454,7 @@ function runTheApp (): void {
     }
 
     const updatesChannelKey = packedConfig?.updatesChannelKey ?? 'default'
-    const updatesChannel = updateChannelsMap[updatesChannelKey] ?? updateChannelsMap.default ?? 'huly'
+    const updatesChannel = updateChannelsMap[updatesChannelKey] ?? updateChannelsMap.default ?? 'velcode'
 
     log.info('updates channels', updatesChannels)
     log.info('updates channel', updatesChannelKey, updatesChannel)

@@ -95,7 +95,7 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={setting.icon.Password} label={setting.string.TwoFactorAuth} size="large" isCurrent />
   </Header>

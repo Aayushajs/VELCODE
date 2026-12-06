@@ -933,11 +933,11 @@ export function createModel (builder: Builder): void {
     contact.class.SocialIdentityProvider,
     core.space.Model,
     {
-      label: getEmbeddedLabel('Huly'),
-      icon: contact.icon.Huly,
-      type: SocialIdType.HULY
+      label: getEmbeddedLabel('Velcode'),
+      icon: contact.icon.Velcode,
+      type: SocialIdType.VELCODE
     },
-    contact.socialIdentityProvider.Huly
+    contact.socialIdentityProvider.Velcode
   )
 
   builder.createDoc(

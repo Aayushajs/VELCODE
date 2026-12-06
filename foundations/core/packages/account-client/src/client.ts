@@ -243,8 +243,8 @@ export interface AccountClient {
   mergeSpecifiedPersons: (primaryPerson: PersonUuid, secondaryPerson: PersonUuid) => Promise<void>
   mergeSpecifiedAccounts: (primaryAccount: AccountUuid, secondaryAccount: AccountUuid) => Promise<void>
   addEmailSocialId: (email: string) => Promise<OtpInfo>
-  addHulyAssistantSocialId: () => Promise<PersonId>
-  refreshHulyAssistantToken: () => Promise<void>
+  addVelcodeAssistantSocialId: () => Promise<PersonId>
+  refreshVelcodeAssistantToken: () => Promise<void>
   updatePasswordAgingRule: (days?: number) => Promise<void>
   checkPasswordAging: () => Promise<boolean>
 
@@ -1230,18 +1230,18 @@ class AccountClientImpl implements AccountClient {
     return await this.rpc(request)
   }
 
-  async addHulyAssistantSocialId (): Promise<PersonId> {
+  async addVelcodeAssistantSocialId (): Promise<PersonId> {
     const request = {
-      method: 'addHulyAssistantSocialId' as const,
+      method: 'addVelcodeAssistantSocialId' as const,
       params: {}
     }
 
     return await this.rpc(request)
   }
 
-  async refreshHulyAssistantToken (): Promise<void> {
+  async refreshVelcodeAssistantToken (): Promise<void> {
     const request = {
-      method: 'refreshHulyAssistantToken' as const,
+      method: 'refreshVelcodeAssistantToken' as const,
       params: {}
     }
 

@@ -58,8 +58,8 @@
     {/if}
   </svelte:fragment>
 </Header>
-<div class="hulyModal-container noTopIndent type-aside">
-  <div class="hulyModal-content">
+<div class="velcodeModal-container noTopIndent type-aside">
+  <div class="velcodeModal-content">
     <Scroller>
       {#each $floors as _floor}
         <FloorPreview

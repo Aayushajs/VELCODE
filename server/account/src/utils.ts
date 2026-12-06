@@ -711,8 +711,8 @@ export async function isOtpValid (db: AccountDB, socialId: PersonId, code: strin
 }
 
 /**
- * Creates an account and a Huly social id for the specified person.
- * Returns the _id of the newly created Huly social id.
+ * Creates an account and a Velcode social id for the specified person.
+ * Returns the _id of the newly created Velcode social id.
  */
 export async function createAccount (
   db: AccountDB,
@@ -721,9 +721,9 @@ export async function createAccount (
   automatic = false,
   createdOn = Date.now()
 ): Promise<PersonId> {
-  // Create Huly social id and account
+  // Create Velcode social id and account
   const socialId = await db.socialId.insertOne({
-    type: SocialIdType.HULY,
+    type: SocialIdType.VELCODE,
     value: personUuid,
     personUuid,
     ...(confirmed ? { verifiedOn: Date.now() } : {})
@@ -821,7 +821,7 @@ export async function signUpByGrant (
     await db.person.insertOne({ uuid: accountUuid, firstName, lastName: lastName ?? '' })
   }
 
-  // If there's no account there should be no Huly social id associated with the person if it existed
+  // If there's no account there should be no Velcode social id associated with the person if it existed
   // also, there should be no confirmed social ids associated
   // so we can safely proceed to account creation
 
@@ -1223,7 +1223,7 @@ export async function createWorkspaceRecord (
   dataId?: WorkspaceDataId,
   pendingConfiguration?: WorkspaceConfiguration
 ): Promise<CreateWorkspaceRecordResult> {
-  const brandingKey = branding?.key ?? 'huly'
+  const brandingKey = branding?.key ?? 'velcode'
   const regionInfo = getRegions().find((it) => it.region === region)
 
   if (regionInfo === undefined) {
@@ -1416,10 +1416,10 @@ export async function confirmEmail (
   return emailSocialId._id
 }
 
-export async function confirmHulyIds (ctx: MeasureContext, db: AccountDB, account: AccountUuid): Promise<void> {
-  const hulySocialIds = await db.socialId.find({ personUuid: account, type: SocialIdType.HULY, verifiedOn: null })
-  for (const hulySocialId of hulySocialIds) {
-    await db.socialId.update({ _id: hulySocialId._id }, { verifiedOn: Date.now() })
+export async function confirmVelcodeIds (ctx: MeasureContext, db: AccountDB, account: AccountUuid): Promise<void> {
+  const velcodeSocialIds = await db.socialId.find({ personUuid: account, type: SocialIdType.VELCODE, verifiedOn: null })
+  for (const velcodeSocialId of velcodeSocialIds) {
+    await db.socialId.update({ _id: velcodeSocialId._id }, { verifiedOn: Date.now() })
   }
 }
 
@@ -1715,7 +1715,7 @@ export async function loginOrSignUpWithProvider (
       await db.socialId.update({ key: emailSocialId.key }, { verifiedOn: Date.now() })
     }
 
-    await confirmHulyIds(ctx, db, personUuid as AccountUuid)
+    await confirmVelcodeIds(ctx, db, personUuid as AccountUuid)
     const extraToken: Record<string, string> = isAdminEmail(normalizedEmail) ? { admin: 'true' } : {}
     ctx.info('Provider login succeeded', { email, normalizedEmail, emailSocialId, socialId, ...extraToken })
 
@@ -2106,12 +2106,12 @@ export async function setTimezone (
 export const integrationServices = [
   'github',
   'telegram-bot',
-  'hulygram',
+  'velcodegram',
   'mailbox',
   'caldav',
   'gmail',
   'google-calendar',
-  'huly-mail',
+  'velcode-mail',
   'ai-assistant',
   'tool'
 ]

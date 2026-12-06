@@ -30,7 +30,7 @@ import {
   UpdateNotificationEvent
 } from '@velcode/communication-sdk-types'
 import { NotificationProcessor } from '@velcode/communication-shared'
-import { type HulylakeWorkspaceClient } from '@velcode/hulylake-client'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 import { defaultQueryParams, NotificationQueryParams, type PagedQuery, type QueryId, QueryOptions } from '../types'
 import { QueryResult } from '../result'
@@ -45,7 +45,7 @@ export class NotificationQuery implements PagedQuery<Notification, NotificationQ
 
   constructor (
     private readonly client: FindClient,
-    private readonly hulylake: HulylakeWorkspaceClient,
+    private readonly velcodelake: VelcodelakeWorkspaceClient,
     public readonly id: QueryId,
     public readonly params: NotificationQueryParams,
     public readonly options: QueryOptions | undefined,

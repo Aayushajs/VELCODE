@@ -30,7 +30,7 @@ test.describe('@PDF. QMS. PDF Download and Preview', () => {
     page
   }) => {
     await allure.description('Requirement\nUsers need to review the document and review status is displayed in PDF')
-    await allure.tms('TESTS-277', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-277')
+    await allure.tms('TESTS-277', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-277')
     const approveDocument: NewDocument = {
       template: 'HR (HR)',
       title: 'Approve document-Test',

@@ -25,7 +25,7 @@ import {
   RemoveCardEvent,
   RemoveCollaboratorsEvent
 } from '@velcode/communication-sdk-types'
-import { type HulylakeWorkspaceClient } from '@velcode/hulylake-client'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 import { QueryResult } from '../result'
 import { QueryOptions, type Query, type QueryId } from '../types'
@@ -36,7 +36,7 @@ export class CollaboratorsQuery implements Query<Collaborator, FindCollaborators
 
   constructor (
     private readonly client: FindClient,
-    private readonly hulylake: HulylakeWorkspaceClient,
+    private readonly velcodelake: VelcodelakeWorkspaceClient,
     public readonly id: QueryId,
     public readonly params: FindCollaboratorsParams,
     public readonly options: QueryOptions | undefined,

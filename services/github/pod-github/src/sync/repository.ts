@@ -383,8 +383,8 @@ export class RepositorySyncMapper implements DocSyncManager {
 
     /**
      Variants:
-     "https://api.github.com/repos/hcengineering/anticrm/issues/comments/1679316918"
-     "https://github.com/hcengineering/uberflow/pull/195"
+     "https://api.github.com/repos/<owner>/<repo>/issues/comments/<id>"
+     "https://github.com/<owner>/<repo>/pull/<number>"
      * */
     ctx.info('handle repository rename', { repo, workspace: this.provider.getWorkspaceId() })
     const update = async (): Promise<void> => {

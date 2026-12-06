@@ -28,7 +28,7 @@ import {
   type PipelineContext
 } from '@velcode/server-core'
 
-export const aiBotAccountEmail = 'huly.ai.bot@hc.engineering'
+export const aiBotAccountEmail = 'velcode.ai.bot@velcode.example'
 
 /**
  * @public

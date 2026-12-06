@@ -54,8 +54,8 @@ export class MessageManagerV2 implements IMessageManager {
     me: string,
     options?: SyncOptions
   ): Promise<void> {
-    if (isHulyMessage(message.data.payload)) {
-      this.ctx.info('Skipping Huly message', { mailId: message.data.id, me })
+    if (isVelcodeMessage(message.data.payload)) {
+      this.ctx.info('Skipping Velcode message', { mailId: message.data.id, me })
       return
     }
     const res = convertMessage(message, me)
@@ -93,13 +93,13 @@ function getHeaderValue (payload: gmail_v1.Schema$MessagePart | undefined, name:
   return headers?.find((header) => header.name?.toLowerCase() === name.toLowerCase())?.value ?? undefined
 }
 
-export function isHulyMessage (payload: gmail_v1.Schema$MessagePart | undefined): boolean {
-  const hulyHeader = getHeaderValue(payload, MailHeader.HulySent)
-  if (hulyHeader !== undefined) {
+export function isVelcodeMessage (payload: gmail_v1.Schema$MessagePart | undefined): boolean {
+  const velcodeHeader = getHeaderValue(payload, MailHeader.VelcodeSent)
+  if (velcodeHeader !== undefined) {
     return true
   }
-  const hulyMessage = getHeaderValue(payload, MailHeader.HulyMessageType)
-  return hulyMessage !== undefined
+  const velcodeMessage = getHeaderValue(payload, MailHeader.VelcodeMessageType)
+  return velcodeMessage !== undefined
 }
 
 function getPartsMessage (parts: gmail_v1.Schema$MessagePart[] | undefined, mime: string): string {

@@ -282,15 +282,15 @@ importers:
       '@velcode/hr-resources':
         specifier: workspace:^0.7.0
         version: link:../plugins/hr-resources
-      '@velcode/huly-mail':
+      '@velcode/velcode-mail':
         specifier: workspace:^0.7.0
-        version: link:../plugins/huly-mail
-      '@velcode/huly-mail-assets':
+        version: link:../plugins/velcode-mail
+      '@velcode/velcode-mail-assets':
         specifier: workspace:^0.7.0
-        version: link:../plugins/huly-mail-assets
-      '@velcode/huly-mail-resources':
+        version: link:../plugins/velcode-mail-assets
+      '@velcode/velcode-mail-resources':
         specifier: workspace:^0.7.0
-        version: link:../plugins/huly-mail-resources
+        version: link:../plugins/velcode-mail-resources
       '@velcode/image-cropper':
         specifier: workspace:^0.7.0
         version: link:../plugins/image-cropper
@@ -1336,15 +1336,15 @@ importers:
       '@velcode/hr-resources':
         specifier: workspace:^0.7.0
         version: link:../../plugins/hr-resources
-      '@velcode/huly-mail':
+      '@velcode/velcode-mail':
         specifier: workspace:^0.7.0
-        version: link:../../plugins/huly-mail
-      '@velcode/huly-mail-assets':
+        version: link:../../plugins/velcode-mail
+      '@velcode/velcode-mail-assets':
         specifier: workspace:^0.7.0
-        version: link:../../plugins/huly-mail-assets
-      '@velcode/huly-mail-resources':
+        version: link:../../plugins/velcode-mail-assets
+      '@velcode/velcode-mail-resources':
         specifier: workspace:^0.7.0
-        version: link:../../plugins/huly-mail-resources
+        version: link:../../plugins/velcode-mail-resources
       '@velcode/image-cropper':
         specifier: workspace:^0.7.0
         version: link:../../plugins/image-cropper
@@ -1958,9 +1958,9 @@ importers:
       '@velcode/elastic':
         specifier: workspace:^0.7.16
         version: link:../../foundations/server/packages/elastic
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../foundations/core/packages/hulylake-client
+        version: link:../../foundations/core/packages/velcodelake-client
       '@velcode/kafka':
         specifier: workspace:^0.7.18
         version: link:../../foundations/server/packages/kafka
@@ -2358,9 +2358,9 @@ importers:
       '@velcode/communication-types':
         specifier: workspace:^0.7.12
         version: link:../types
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../../core/packages/hulylake-client
+        version: link:../../../core/packages/velcodelake-client
       fast-equals:
         specifier: ^5.2.2
         version: 5.3.2
@@ -2486,9 +2486,9 @@ importers:
       '@velcode/communication-types':
         specifier: workspace:^0.7.12
         version: link:../types
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../../core/packages/hulylake-client
+        version: link:../../../core/packages/velcodelake-client
       fast-equals:
         specifier: ^5.2.2
         version: 5.3.2
@@ -2678,9 +2678,9 @@ importers:
       '@velcode/core':
         specifier: workspace:^0.7.26
         version: link:../../../core/packages/core
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../../core/packages/hulylake-client
+        version: link:../../../core/packages/velcodelake-client
       '@velcode/server-token':
         specifier: workspace:^0.7.18
         version: link:../../../core/packages/token
@@ -2757,9 +2757,9 @@ importers:
       '@velcode/communication-types':
         specifier: workspace:^0.7.12
         version: link:../types
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../../core/packages/hulylake-client
+        version: link:../../../core/packages/velcodelake-client
     devDependencies:
       '@velcode/platform-rig':
         specifier: workspace:^0.7.21
@@ -3366,7 +3366,7 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  ../../foundations/core/packages/hulylake-client:
+  ../../foundations/core/packages/velcodelake-client:
     dependencies:
       '@velcode/core':
         specifier: workspace:^0.7.26
@@ -4887,14 +4887,14 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  ../../foundations/server/packages/hulylake:
+  ../../foundations/server/packages/velcodelake:
     dependencies:
       '@velcode/core':
         specifier: workspace:^0.7.26
         version: link:../../../core/packages/core
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../../core/packages/hulylake-client
+        version: link:../../../core/packages/velcodelake-client
       '@velcode/platform':
         specifier: workspace:^0.7.20
         version: link:../../../core/packages/platform
@@ -5440,9 +5440,9 @@ importers:
       '@velcode/datalake':
         specifier: workspace:^0.7.18
         version: link:../datalake
-      '@velcode/hulylake':
+      '@velcode/velcodelake':
         specifier: workspace:^0.7.18
-        version: link:../hulylake
+        version: link:../velcodelake
       '@velcode/minio':
         specifier: workspace:^0.7.18
         version: link:../minio
@@ -6019,9 +6019,9 @@ importers:
       '@velcode/model-hr':
         specifier: workspace:^0.7.0
         version: link:../hr
-      '@velcode/model-huly-mail':
+      '@velcode/model-velcode-mail':
         specifier: workspace:^0.7.0
-        version: link:../huly-mail
+        version: link:../velcode-mail
       '@velcode/model-inbox':
         specifier: workspace:^0.7.0
         version: link:../inbox
@@ -8420,17 +8420,17 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  ../../models/huly-mail:
+  ../../models/velcode-mail:
     dependencies:
       '@velcode/core':
         specifier: workspace:^0.7.26
         version: link:../../foundations/core/packages/core
-      '@velcode/huly-mail':
+      '@velcode/velcode-mail':
         specifier: workspace:^0.7.0
-        version: link:../../plugins/huly-mail
-      '@velcode/huly-mail-resources':
+        version: link:../../plugins/velcode-mail
+      '@velcode/velcode-mail-resources':
         specifier: workspace:^0.7.0
-        version: link:../../plugins/huly-mail-resources
+        version: link:../../plugins/velcode-mail-resources
       '@velcode/model':
         specifier: workspace:^0.7.17
         version: link:../../foundations/core/packages/model
@@ -14169,7 +14169,7 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  ../../packages/hulypulse-client:
+  ../../packages/velcodepulse-client:
     dependencies:
       '@velcode/core':
         specifier: workspace:^0.7.26
@@ -14763,12 +14763,12 @@ importers:
       '@velcode/emoji':
         specifier: workspace:^0.7.0
         version: link:../../plugins/emoji
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../foundations/core/packages/hulylake-client
-      '@velcode/hulypulse-client':
+        version: link:../../foundations/core/packages/velcodelake-client
+      '@velcode/velcodepulse-client':
         specifier: workspace:^0.7.0
-        version: link:../hulypulse-client
+        version: link:../velcodepulse-client
       '@velcode/notification':
         specifier: workspace:^0.7.0
         version: link:../../plugins/notification
@@ -21803,7 +21803,7 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  ../../plugins/huly-mail:
+  ../../plugins/velcode-mail:
     dependencies:
       '@velcode/core':
         specifier: workspace:^0.7.26
@@ -21858,11 +21858,11 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  ../../plugins/huly-mail-assets:
+  ../../plugins/velcode-mail-assets:
     dependencies:
-      '@velcode/huly-mail':
+      '@velcode/velcode-mail':
         specifier: workspace:^0.7.0
-        version: link:../huly-mail
+        version: link:../velcode-mail
       '@velcode/platform':
         specifier: workspace:^0.7.20
         version: link:../../foundations/core/packages/platform
@@ -21910,7 +21910,7 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  ../../plugins/huly-mail-resources:
+  ../../plugins/velcode-mail-resources:
     dependencies:
       '@velcode/account-client':
         specifier: workspace:^0.7.25
@@ -21930,9 +21930,9 @@ importers:
       '@velcode/core':
         specifier: workspace:^0.7.26
         version: link:../../foundations/core/packages/core
-      '@velcode/huly-mail':
+      '@velcode/velcode-mail':
         specifier: workspace:^0.7.0
-        version: link:../huly-mail
+        version: link:../velcode-mail
       '@velcode/integration-client':
         specifier: workspace:^0.7.0
         version: link:../../packages/integration-client
@@ -23225,9 +23225,9 @@ importers:
       '@velcode/emoji-resources':
         specifier: workspace:^0.7.0
         version: link:../emoji-resources
-      '@velcode/hulypulse-client':
+      '@velcode/velcodepulse-client':
         specifier: workspace:^0.7.0
-        version: link:../../packages/hulypulse-client
+        version: link:../../packages/velcodepulse-client
       '@velcode/login':
         specifier: workspace:^0.7.0
         version: link:../login
@@ -24357,9 +24357,9 @@ importers:
       '@velcode/core':
         specifier: workspace:^0.7.26
         version: link:../../foundations/core/packages/core
-      '@velcode/hulypulse-client':
+      '@velcode/velcodepulse-client':
         specifier: workspace:^0.7.0
-        version: link:../../packages/hulypulse-client
+        version: link:../../packages/velcodepulse-client
       '@velcode/platform':
         specifier: workspace:^0.7.20
         version: link:../../foundations/core/packages/platform
@@ -30751,9 +30751,9 @@ importers:
       '@velcode/elastic':
         specifier: workspace:^0.7.16
         version: link:../../foundations/server/packages/elastic
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../foundations/core/packages/hulylake-client
+        version: link:../../foundations/core/packages/velcodelake-client
       '@velcode/kafka':
         specifier: workspace:^0.7.18
         version: link:../../foundations/server/packages/kafka
@@ -36556,9 +36556,9 @@ importers:
       '@velcode/drive':
         specifier: workspace:^0.7.0
         version: link:../../plugins/drive
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../foundations/core/packages/hulylake-client
+        version: link:../../foundations/core/packages/velcodelake-client
       '@velcode/platform':
         specifier: workspace:^0.7.20
         version: link:../../foundations/core/packages/platform
@@ -41631,9 +41631,9 @@ importers:
       '@velcode/core':
         specifier: workspace:^0.7.26
         version: link:../../foundations/core/packages/core
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: workspace:^0.7.18
-        version: link:../../foundations/core/packages/hulylake-client
+        version: link:../../foundations/core/packages/velcodelake-client
       '@velcode/kafka':
         specifier: workspace:^0.7.18
         version: link:../../foundations/server/packages/kafka

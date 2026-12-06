@@ -31,7 +31,7 @@ function readJsonc (file) {
 }
 
 const files = cp
-  .execSync('git ls-files -z -co --exclude-standard', { maxBuffer: 1 << 28 })
+  .execSync('git ls-files -z', { maxBuffer: 1 << 28 })
   .toString()
   .split('\0')
   .filter((f) => f && fs.existsSync(f))
@@ -97,7 +97,7 @@ if (fs.existsSync(lock)) {
   const missing = new Set()
   for (const m of text.matchAll(/(@velcode\/[a-z0-9._-]+)/g)) if (!names.has(m[1])) missing.add(m[1])
   for (const n of missing) errors.push(`${lock}: references unknown package ${n}`)
-  if (/@hcengineering\//.test(text)) errors.push(`${lock}: still references @hcengineering/*`)
+  if (/@velcode\//.test(text)) errors.push(`${lock}: still references @velcode/*`)
 }
 
 for (const w of warnings) console.warn('WARN ' + w)

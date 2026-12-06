@@ -67,7 +67,7 @@ export function serveAccount (measureCtx: MeasureContext, brandings: BrandingMap
 
         ➡️ Recommended Action:
         Migrate to CockroachDB before upgrading to v7. See migration instructions at:
-        https://github.com/hcengineering/huly-selfhost
+        https://github.com/Aayushajs/VELCODE/tree/main/deploy
 
         To proceed with MongoDB (despite these limitations):
         Set environment variable PROCEED_V7_MONGO=true.
@@ -106,7 +106,7 @@ export function serveAccount (measureCtx: MeasureContext, brandings: BrandingMap
   const mailAuthToken = process.env.MAIL_AUTH_TOKEN
 
   const frontURL = process.env.FRONT_URL
-  const productName = process.env.PRODUCT_NAME
+  const productName = process.env.PRODUCT_NAME ?? process.env.VELCODE_PRODUCT_NAME ?? 'Velcode'
   const lang = process.env.LANGUAGE ?? 'en'
 
   const wsLivenessDaysRaw = process.env.WS_LIVENESS_DAYS

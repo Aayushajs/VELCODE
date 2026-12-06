@@ -21,7 +21,7 @@ importers:
       '@velcode/communication-types':
         specifier: workspace:^0.7.12
         version: link:../types
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: ^0.7.17
         version: 0.7.17
       fast-equals:
@@ -149,7 +149,7 @@ importers:
       '@velcode/communication-types':
         specifier: workspace:^0.7.12
         version: link:../types
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: ^0.7.17
         version: 0.7.17
       fast-equals:
@@ -341,7 +341,7 @@ importers:
       '@velcode/core':
         specifier: ^0.7.19
         version: 0.7.19
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: ^0.7.17
         version: 0.7.17
       '@velcode/server-token':
@@ -420,7 +420,7 @@ importers:
       '@velcode/communication-types':
         specifier: workspace:^0.7.12
         version: link:../types
-      '@velcode/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: ^0.7.17
         version: 0.7.17
     devDependencies:
@@ -1065,7 +1065,7 @@ packages:
   '@velcode/core@0.7.19':
     resolution: {integrity: sha512-BMkVkVXMU8qmbR2KAeMZ3YIMfa07/AzdCEY7PNn7dfAZyc63vrLz+Jl0CPvN7cq9p6x/WBkMfS+eKFwtvhZIUA==}
 
-  '@velcode/hulylake-client@0.7.17':
+  '@velcode/velcodelake-client@0.7.17':
     resolution: {integrity: sha512-TPqdc5nd7xV73Y1B2EJ7GxpWazp9ACV1AqHlm6ebYwU1CzXQvbuJxF68itbHmPiNiCmmuiDruJmjnyLGwL18Kw==}
 
   '@velcode/measurements@0.7.18':
@@ -3667,7 +3667,7 @@ snapshots:
       '@velcode/platform': 0.7.17
       fast-equals: 5.3.2
 
-  '@velcode/hulylake-client@0.7.17':
+  '@velcode/velcodelake-client@0.7.17':
     dependencies:
       '@velcode/core': 0.7.19
       '@velcode/retry': 0.7.17

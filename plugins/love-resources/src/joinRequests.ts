@@ -16,7 +16,7 @@
 import { AccountRole, getCurrentAccount, type Ref } from '@velcode/core'
 import { getCurrentEmployee, type Person } from '@velcode/contact'
 import { type PopupResult, showPopup } from '@velcode/ui'
-import { type UnsubscribeCallback } from '@velcode/hulypulse-client'
+import { type UnsubscribeCallback } from '@velcode/velcodepulse-client'
 import presentation, { createPulseClient } from '@velcode/presentation'
 import { getMetadata } from '@velcode/platform'
 import { type Room } from '@velcode/love'

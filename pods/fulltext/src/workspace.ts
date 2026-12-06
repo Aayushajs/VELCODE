@@ -16,7 +16,7 @@ import core, {
   WorkspaceEvent,
   type WorkspaceIds
 } from '@velcode/core'
-import { type HulylakeWorkspaceClient } from '@velcode/hulylake-client'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 import {
   ContextNameMiddleware,
   DBAdapterInitMiddleware,
@@ -62,7 +62,7 @@ export class WorkspaceIndexer {
     externalStorage: StorageAdapter,
     ftadapter: FullTextAdapter,
     contentAdapter: ContentTextAdapter,
-    hulylake: HulylakeWorkspaceClient,
+    velcodelake: VelcodelakeWorkspaceClient,
     endpointProvider: (token: string) => Promise<string | undefined>,
     listener?: FulltextListener
   ): Promise<WorkspaceIndexer> {
@@ -149,7 +149,7 @@ export class WorkspaceIndexer {
           })
         }
       },
-      hulylake,
+      velcodelake,
       communicationApi,
       listener
     )

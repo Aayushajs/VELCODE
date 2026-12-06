@@ -79,14 +79,14 @@ describe('createTreeExpandStore', () => {
 
   it('survives a corrupt persisted value', () => {
     const storage = makeStorage()
-    storage.setItem('huly:gantt:tree-collapsed:proj-A', 'not-json')
+    storage.setItem('velcode:gantt:tree-collapsed:proj-A', 'not-json')
     const s = createTreeExpandStore('proj-A', storage)
     expect(s.getCollapsed().size).toBe(0)
   })
 
   it('rejects non-array persisted JSON', () => {
     const storage = makeStorage()
-    storage.setItem('huly:gantt:tree-collapsed:proj-A', '{"foo":true}')
+    storage.setItem('velcode:gantt:tree-collapsed:proj-A', '{"foo":true}')
     const s = createTreeExpandStore('proj-A', storage)
     expect(s.getCollapsed().size).toBe(0)
   })

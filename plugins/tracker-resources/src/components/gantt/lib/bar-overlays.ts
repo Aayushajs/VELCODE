@@ -5,7 +5,7 @@
 // Pure overlay predicates used by GanttBar to decide whether to
 // render the past-due stripe / blocked hatch overlays.
 //
-// Naming: `isPastDue` (not `isOverdue`) — Huly already exports
+// Naming: `isPastDue` (not `isOverdue`) — Velcode already exports
 // `isOverdue(issue): boolean` in ./deadline-marker.ts with the
 // semantics `dueDate > deadline`. To avoid the collision we use a
 // different name; the user-facing UI label remains "Overdue" because

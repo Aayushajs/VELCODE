@@ -1,18 +1,18 @@
 {
-  "huly.local:8080": {
-    "title": "Huly",
+  "velcode.local:8080": {
+    "title": "Velcode",
     "language": "en"
   },
-  "huly.local:8087": {
-    "title": "Huly",
+  "velcode.local:8087": {
+    "title": "Velcode",
     "language": "en"
   },
-  "huly.local:8081": {
-    "title": "TraceX",
+  "velcode.local:8081": {
+    "title": "VelcodeQMS",
     "language": "en"
   },
-  "huly.local:8088": {
-    "title": "TraceX",
+  "velcode.local:8088": {
+    "title": "VelcodeQMS",
     "language": "en"
   }
 }

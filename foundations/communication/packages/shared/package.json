@@ -38,11 +38,11 @@
   "dependencies": {
     "@velcode/communication-types": "workspace:^0.7.12",
     "@velcode/communication-sdk-types": "workspace:^0.7.12",
-    "@velcode/hulylake-client": "workspace:^0.7.18"
+    "@velcode/velcodelake-client": "workspace:^0.7.18"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hcengineering/communication.git"
+    "url": "git+https://github.com/Aayushajs/VELCODE.git"
   },
   "publishConfig": {
     "access": "public"

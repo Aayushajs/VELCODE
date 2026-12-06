@@ -31,7 +31,7 @@ import {
   type PipelineContext
 } from '@velcode/server-core'
 
-export const configurationAccountEmail = '#configurator@hc.engineering'
+export const configurationAccountEmail = '#configurator@velcode.example'
 /**
  * @public
  */

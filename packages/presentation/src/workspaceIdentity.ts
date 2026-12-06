@@ -51,7 +51,7 @@ export interface WorkspaceFaviconOptions {
 
 const originalIcons = new WeakMap<Document, HTMLLinkElement[]>()
 const cacheRevisions = new WeakMap<Document, number>()
-const faviconCachePrefix = 'huly.workspace-favicon:'
+const faviconCachePrefix = 'velcode.workspace-favicon:'
 
 function faviconCacheKey (ownerDocument: Document): string | undefined {
   const workspace = ownerDocument.location?.pathname.match(/^\/workbench\/[^/]+/)

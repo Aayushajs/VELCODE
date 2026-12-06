@@ -211,7 +211,7 @@
   defineSeparators('schedule', twoPanelsSeparators)
 </script>
 
-<div class="hulyPanels-container">
+<div class="velcodePanels-container">
   {#if $deviceInfo.navigator.visible}
     <Sidebar
       {department}
@@ -231,7 +231,7 @@
     />
   {/if}
 
-  <div class="hulyComponent" bind:this={replacedPanel}>
+  <div class="velcodeComponent" bind:this={replacedPanel}>
     <Header
       adaptive={'disabled'}
       hideBefore={mode === CalendarMode.Year}
@@ -276,7 +276,7 @@
         {/if}
       </svelte:fragment>
     </Header>
-    <div class="hulyHeader-container clearPadding justify-between flex-gap-4">
+    <div class="velcodeHeader-container clearPadding justify-between flex-gap-4">
       <div class="flex-row-center flex-gap-2">
         <ButtonIcon
           icon={IconBack}
@@ -300,7 +300,7 @@
             inc(1)
           }}
         />
-        <div class="hulyHeader-divider short" />
+        <div class="velcodeHeader-divider short" />
         <div class="fs-title flex-row-center flex-grow firstLetter">
           {#if mode === CalendarMode.Month}
             <span class="mr-2 overflow-label">{getMonthName(currentDate)}</span>

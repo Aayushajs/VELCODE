@@ -17,14 +17,14 @@ import { type Resources } from '@velcode/platform'
 import type { Integration } from '@velcode/account-client'
 
 import Configure from './components/Configure.svelte'
-import IconHulyAssistant from './components/icons/HulyAssistant.svelte'
+import IconVelcodeAssistant from './components/icons/VelcodeAssistant.svelte'
 import { getIntegrationClient } from './utils'
 
 export default async (): Promise<Resources> => ({
   component: {
     Connect: Configure,
     Configure,
-    IconHulyAssistant
+    IconVelcodeAssistant
   },
   handler: {
     DisconnectHandler: async (integration: Integration): Promise<void> => {

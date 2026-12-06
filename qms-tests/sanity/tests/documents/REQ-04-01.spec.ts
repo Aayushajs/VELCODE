@@ -28,7 +28,7 @@ test.describe('@PDF. QMS. PDF Download and Preview', () => {
 
   test('TESTS-271. Download PDF', async ({ page }) => {
     await allure.description('Requirement\nUsers need to approve the document')
-    await allure.tms('TESTS-271', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-271')
+    await allure.tms('TESTS-271', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-271')
     const approveDocument: NewDocument = {
       template: 'HR (HR)',
       title: 'Approve document-Test',
@@ -85,7 +85,7 @@ test.describe('@PDF. QMS. PDF Download and Preview', () => {
 
   test('TESTS-272. Check PDF Preview', async ({ page }) => {
     await allure.description('Requirement\nUsers need to approve the document and check PDF preview')
-    await allure.tms('TESTS-271', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-272')
+    await allure.tms('TESTS-271', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-272')
     const approveDocument: NewDocument = {
       template: 'HR (HR)',
       title: 'Approve document-Test 2}',
@@ -152,7 +152,7 @@ test.describe('@PDF. QMS. PDF Download and Preview', () => {
   // This works fine but have no test case for it
   test.skip('TESTS-273. Check PDF Preview', async ({ page, context }) => {
     await allure.description('Requirement\nUsers need to approve the document and check PDF preview')
-    await allure.tms('TESTS-271', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-273')
+    await allure.tms('TESTS-271', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-273')
 
     const approveDocument: NewDocument = {
       template: 'HR (HR)',

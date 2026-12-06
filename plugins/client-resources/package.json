@@ -47,7 +47,7 @@
     "@velcode/rpc": "workspace:^0.7.18",
     "snappyjs": "^0.7.0"
   },
-  "repository": "https://github.com/hcengineering/platform",
+  "repository": "https://github.com/Aayushajs/VELCODE",
   "publishConfig": {
     "access": "public"
   },

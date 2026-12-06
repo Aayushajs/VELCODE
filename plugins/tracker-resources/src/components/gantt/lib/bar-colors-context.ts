@@ -2,7 +2,7 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-// Builds a project-scoped BarColorContext from live Huly data:
+// Builds a project-scoped BarColorContext from live Velcode data:
 //   - statusCategoryMap : Ref<IssueStatus> stringified → category string
 //   - componentsById    : Ref<Component> stringified → Component doc
 //   - milestonesById    : Ref<Milestone> stringified → Milestone doc

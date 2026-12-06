@@ -1,7 +1,7 @@
 {
   "localhost:8083": {
-    "key": "tracex",
-    "title": "TraceX",
+    "key": "velcodeqms",
+    "title": "VelcodeQMS",
     "protocol": "http",
     "languages": "en",
     "defaultLanguage": "en",
@@ -14,37 +14,37 @@
       {
         "rel": "shortcut icon",
         "type": "image/x-icon",
-        "href": "/tracex/favicon.ico"
+        "href": "/velcodeqms/favicon.ico"
       },
       {
         "rel": "icon",
         "type": "image/svg+xml",
         "sizes": "any",
-        "href": "/tracex/favicon.svg"
+        "href": "/velcodeqms/favicon.svg"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "16x16",
-        "href": "/tracex/favicon_16.png"
+        "href": "/velcodeqms/favicon_16.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "32x32",
-        "href": "/tracex/favicon_32.png"
+        "href": "/velcodeqms/favicon_32.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "192x192",
-        "href": "/tracex/favicon_192.png"
+        "href": "/velcodeqms/favicon_192.png"
       }
     ]
   },
-  "huly.local:8083": {
-    "key": "tracex-docker",
-    "title": "TraceX",
+  "velcode.local:8083": {
+    "key": "velcodeqms-docker",
+    "title": "VelcodeQMS",
     "protocol": "http",
     "languages": "en",
     "defaultLanguage": "en",
@@ -57,37 +57,37 @@
       {
         "rel": "shortcut icon",
         "type": "image/x-icon",
-        "href": "/tracex/favicon.ico"
+        "href": "/velcodeqms/favicon.ico"
       },
       {
         "rel": "icon",
         "type": "image/svg+xml",
         "sizes": "any",
-        "href": "/tracex/favicon.svg"
+        "href": "/velcodeqms/favicon.svg"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "16x16",
-        "href": "/tracex/favicon_16.png"
+        "href": "/velcodeqms/favicon_16.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "32x32",
-        "href": "/tracex/favicon_32.png"
+        "href": "/velcodeqms/favicon_32.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "192x192",
-        "href": "/tracex/favicon_192.png"
+        "href": "/velcodeqms/favicon_192.png"
       }
     ]
   },
   "localhost:8080": {
-    "key": "tracex-dev",
-    "title": "TraceX",
+    "key": "velcodeqms-dev",
+    "title": "VelcodeQMS",
     "protocol": "http",
     "languages": "en",
     "defaultLanguage": "en",
@@ -100,31 +100,31 @@
       {
         "rel": "shortcut icon",
         "type": "image/x-icon",
-        "href": "/tracex/favicon.ico"
+        "href": "/velcodeqms/favicon.ico"
       },
       {
         "rel": "icon",
         "type": "image/svg+xml",
         "sizes": "any",
-        "href": "/tracex/favicon.svg"
+        "href": "/velcodeqms/favicon.svg"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "16x16",
-        "href": "/tracex/favicon_16.png"
+        "href": "/velcodeqms/favicon_16.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "32x32",
-        "href": "/tracex/favicon_32.png"
+        "href": "/velcodeqms/favicon_32.png"
       },
       {
         "rel": "icon",
         "type": "image/png",
         "sizes": "192x192",
-        "href": "/tracex/favicon_192.png"
+        "href": "/velcodeqms/favicon_192.png"
       }
     ]
   }

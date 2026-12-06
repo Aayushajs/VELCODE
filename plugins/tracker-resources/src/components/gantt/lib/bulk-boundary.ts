@@ -23,7 +23,7 @@ import { detectCycle } from './scheduler'
  *   - Successor constraints. Pushing a successor is a normal cascade
  *     outcome — the scheduler handles it. Clamping there would block the
  *     primary intent of "drag right by N days".
- *   - Project-start / today boundaries. Huly has no project-start
+ *   - Project-start / today boundaries. Velcode has no project-start
  *     property today; pre-historic dates were always reachable via
  *     single-bar drag. Bulk should not regress that.
  *   - Manual-mode of the predecessor. A Manual predecessor is still a

@@ -11,7 +11,7 @@ import type {
 } from './types'
 
 /**
- * Interface to Huly network on server.
+ * Interface to Velcode network on server.
  */
 export interface Network {
   /*

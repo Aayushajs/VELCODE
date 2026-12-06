@@ -81,7 +81,7 @@ import { inboxId } from '@velcode/inbox'
 import { achievementId } from '@velcode/achievement'
 import communication, { communicationId } from '@velcode/communication'
 import { emojiId } from '@velcode/emoji'
-import { hulyMailId } from '@velcode/huly-mail'
+import { velcodeMailId } from '@velcode/velcode-mail'
 import { aiAssistantId } from '@velcode/ai-assistant'
 import { ratingId } from '@velcode/rating'
 import billingPlugin, { billingId } from '@velcode/billing'
@@ -142,7 +142,7 @@ import '@velcode/emoji-assets'
 import '@velcode/media-assets'
 import '@velcode/communication-assets'
 import '@velcode/billing-assets'
-import '@velcode/huly-mail-assets'
+import '@velcode/velcode-mail-assets'
 import '@velcode/ai-assistant-assets'
 import '@velcode/rating-assets'
 
@@ -300,8 +300,8 @@ function configureI18n (): void {
   addStringsLoader(emojiId, async (lang: string) => await import(`@velcode/emoji-assets/lang/${lang}.json`))
   addStringsLoader(billingId, async (lang: string) => await import(`@velcode/billing-assets/lang/${lang}.json`))
   addStringsLoader(
-    hulyMailId,
-    async (lang: string) => await import(`@velcode/huly-mail-assets/lang/${lang}.json`)
+    velcodeMailId,
+    async (lang: string) => await import(`@velcode/velcode-mail-assets/lang/${lang}.json`)
   )
   addStringsLoader(
     aiAssistantId,
@@ -336,7 +336,7 @@ export async function configurePlatform (onWorkbenchConnect?: () => Promise<void
   console.log('loading configuration', config)
   console.log('loaded branding', myBranding)
 
-  const title = myBranding.title ?? 'Huly Desktop'
+  const title = myBranding.title ?? 'Velcode Desktop'
   ipcMain.setTitle(title)
 
   configureAnalyticsProviders(config)
@@ -349,7 +349,7 @@ export async function configurePlatform (onWorkbenchConnect?: () => Promise<void
   setMetadata(presentation.metadata.DatalakeUrl, config.DATALAKE_URL ?? '')
   setMetadata(
     presentation.metadata.FileStorage,
-    createFileStorage(config.UPLOAD_URL, config.DATALAKE_URL, config.HULYLAKE_URL)
+    createFileStorage(config.UPLOAD_URL, config.DATALAKE_URL, config.VELCODELAKE_URL)
   )
   setMetadata(presentation.metadata.CollaboratorUrl, config.COLLABORATOR_URL)
   setMetadata(presentation.metadata.PreviewUrl, config.PREVIEW_URL)
@@ -358,7 +358,7 @@ export async function configurePlatform (onWorkbenchConnect?: () => Promise<void
   setMetadata(presentation.metadata.MailUrl, config.MAIL_URL)
   setMetadata(recorder.metadata.StreamUrl, config.STREAM_URL ?? '')
   setMetadata(presentation.metadata.StatsUrl, config.STATS_URL)
-  setMetadata(presentation.metadata.HulylakeUrl, config.HULYLAKE_URL ?? '')
+  setMetadata(presentation.metadata.VelcodelakeUrl, config.VELCODELAKE_URL ?? '')
   setMetadata(presentation.metadata.PulseUrl, config.PULSE_URL ?? '')
 
   const disabledFeatures = (config.DISABLED_FEATURES ?? '').split(',').map(it => it.trim()).filter(it => it.length > 0)
@@ -381,7 +381,7 @@ export async function configurePlatform (onWorkbenchConnect?: () => Promise<void
     setMetadata(presentation.metadata.FrontVersion, config.VERSION)
   }
   setMetadata(telegram.metadata.TelegramURL, config.TELEGRAM_URL ?? 'http://localhost:8086')
-  setMetadata(telegram.metadata.BotUrl, config.TELEGRAM_BOT_URL ?? 'http://huly.local:4020')
+  setMetadata(telegram.metadata.BotUrl, config.TELEGRAM_BOT_URL ?? 'http://velcode.local:4020')
   setMetadata(gmail.metadata.GmailURL, config.GMAIL_URL ?? 'http://localhost:8087')
   setMetadata(calendar.metadata.CalendarServiceURL, config.CALENDAR_URL ?? 'http://localhost:8095')
   setMetadata(calendar.metadata.PublicScheduleURL, config.PUBLIC_SCHEDULE_URL)
@@ -402,7 +402,7 @@ export async function configurePlatform (onWorkbenchConnect?: () => Promise<void
 
   setMetadata(billingPlugin.metadata.BillingURL, config.BILLING_URL ?? '')
   setMetadata(presentation.metadata.PaymentUrl, config.PAYMENT_URL ?? '')
-  setMetadata(presentation.metadata.SignupUrl, config.SIGNUP_URL ?? 'https://huly.io/signup')
+  setMetadata(presentation.metadata.SignupUrl, config.SIGNUP_URL ?? 'https://velcode.example/signup')
 
   setMetadata(support.metadata.SupportLink, myBranding.support?.supportLink ?? supportLink)
   setMetadata(support.metadata.ReportBugLink, myBranding.support?.reportBugLink ?? reportBugLink)
@@ -511,7 +511,7 @@ export async function configurePlatform (onWorkbenchConnect?: () => Promise<void
   if ((config.BILLING_URL ?? '') !== '') {
     addLocation(billingId, () => import(/* webpackChunkName: "billing" */ '@velcode/billing-resources'))
   }
-  addLocation(hulyMailId, () => import(/* webpackChunkName: "huly-mail" */ '@velcode/huly-mail-resources'))
+  addLocation(velcodeMailId, () => import(/* webpackChunkName: "velcode-mail" */ '@velcode/velcode-mail-resources'))
   addLocation(
     aiAssistantId,
     () => import(/* webpackChunkName: "ai-assistant" */ '@velcode/ai-assistant-resources')

@@ -40,7 +40,7 @@ test.describe('QMS. PDF Download and Preview', () => {
     browser
   }) => {
     await allure.description('Requirement\nUsers need to review the document and review status is displayed in PDF')
-    await allure.tms('TESTS-386', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-386')
+    await allure.tms('TESTS-386', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-386')
     const userSecondPage = await getSecondPage(browser)
     const approveDocument: NewDocument = {
       template: 'HR (HR)',
@@ -125,7 +125,7 @@ test.describe('QMS. PDF Download and Preview', () => {
     browser
   }) => {
     await allure.description('Requirement\nUsers need to review the document and review status is displayed in PDF')
-    await allure.tms('TESTS-387', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-387')
+    await allure.tms('TESTS-387', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-387')
     const userSecondPage = await getSecondPage(browser)
     const approveDocument: NewDocument = {
       template: 'HR (HR)',
@@ -189,7 +189,7 @@ test.describe('QMS. PDF Download and Preview', () => {
     browser
   }) => {
     await allure.description('Requirement\nUsers need to review the document and review status is displayed in PDF')
-    await allure.tms('TESTS-393', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-393')
+    await allure.tms('TESTS-393', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-393')
     const userSecondPage = await getSecondPage(browser)
     const approveDocument: NewDocument = {
       template: 'HR (HR)',
@@ -243,7 +243,7 @@ test.describe('QMS. PDF Download and Preview', () => {
     browser
   }) => {
     await allure.description('Requirement\nUsers need to review the document and review status is displayed in PDF')
-    await allure.tms('TESTS-394', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-394')
+    await allure.tms('TESTS-394', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-394')
     const userSecondPage = await getSecondPage(browser)
     const approveDocument: NewDocument = {
       template: 'HR (HR)',

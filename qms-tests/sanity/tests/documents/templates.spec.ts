@@ -17,7 +17,7 @@ test.describe('QMS. Templates tests', () => {
 
   test('TESTS-129. Create Template', async ({ page }) => {
     await allure.description('Requirement\nUsers need to create a new template')
-    await allure.tms('TESTS-129', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-129')
+    await allure.tms('TESTS-129', 'https://front.velcode.example/workbench/platform/tracker/TESTS-129')
     const newTemplate: NewTemplate = {
       location: {
         space: 'Quality documents',
@@ -60,7 +60,7 @@ test.describe('QMS. Templates tests', () => {
 
   test('TESTS-181. Delete template', async ({ page }) => {
     await allure.description('Requirement\nUsers need to delete the template')
-    await allure.tms('TESTS-181', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-181')
+    await allure.tms('TESTS-181', 'https://front.velcode.example/workbench/platform/tracker/TESTS-181')
     const deleteTemplate: NewTemplate = {
       title: `Delete Template-${generateId()}`,
       description: `Delete Template description-${generateId()}`,

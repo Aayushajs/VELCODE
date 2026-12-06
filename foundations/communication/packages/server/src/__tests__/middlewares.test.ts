@@ -71,7 +71,7 @@ describe('Middlewares', () => {
 
     metadata = {
       accountsUrl: 'http://accounts.test',
-      hulylakeUrl: 'http://hulylake.test',
+      velcodelakeUrl: 'http://velcodelake.test',
       secret: 'test-secret',
       messagesPerBlob: 100
     }

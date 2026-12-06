@@ -1,7 +1,7 @@
 # Stream
 
-[![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/huly_io?style=for-the-badge)](https://x.com/huly_io)
-![GitHub License](https://img.shields.io/github/license/hcengineering/platform?style=for-the-badge)
+[![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/velcode_io?style=for-the-badge)](https://x.com/velcode_io)
+![GitHub License](https://img.shields.io/github/license/velcode/platform?style=for-the-badge)
 
 ## About
 
@@ -60,7 +60,7 @@ go mod tidy
 2. Build the service:
 
 ```bash
-docker build . -t hcengineering/stream:latest
+docker build . -t velcode/stream:latest
 ```
 
 ---
@@ -89,7 +89,7 @@ STREAM_SENTRY_DSN                    String           ""                        
 
 **resolution:** if passed, set the resolution for the output, for example, 'resolution: 1920:1080'.
 
-**token:** must be provided to be authorized in the Huly's datalake service.
+**token:** must be provided to be authorized in the Velcode's datalake service.
 
 **workspace:** required for uploading content to the datalake storage.
 

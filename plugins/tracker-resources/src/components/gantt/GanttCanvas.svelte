@@ -734,7 +734,7 @@
   .gantt-canvas {
     display: block;
     /* Lighter than --theme-bg-color so the canvas reads as a distinct
-       workspace surface against the rest of the Huly chrome. In light
+       workspace surface against the rest of the Velcode chrome. In light
        theme: ~#FBFBFC (nearly white). In dark theme: #1E2024
        (slightly lifted off the page background). */
     background: var(--theme-comp-header-color);

@@ -276,7 +276,7 @@ export function start (
     billingUrl?: string
     paymentUrl?: string
     pulseUrl?: string
-    hulylakeUrl?: string
+    velcodelakeUrl?: string
     datalakeUrl?: string
   },
   port: number,
@@ -355,7 +355,7 @@ export function start (
       BILLING_URL: config.billingUrl,
       PAYMENT_URL: config.paymentUrl,
       PULSE_URL: config.pulseUrl,
-      HULYLAKE_URL: config.hulylakeUrl,
+      VELCODELAKE_URL: config.velcodelakeUrl,
       DATALAKE_URL: config.datalakeUrl,
       ...(extraConfig ?? {})
     }
@@ -659,7 +659,7 @@ export function start (
         return
       }
 
-      // TODO: We need to allow delete only of user attached documents. (https://front.hc.engineering/workbench/platform/tracker/TSK-1081)
+      // TODO: We need to allow delete only of user attached documents. (https://front.velcode.example/workbench/platform/tracker/TSK-1081)
       await config.storageAdapter.remove(ctx, workspaceDataId, [uuid])
 
       res.status(200).send()

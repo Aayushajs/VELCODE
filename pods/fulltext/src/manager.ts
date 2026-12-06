@@ -34,7 +34,7 @@ import {
 import { type QueueSourced, type FulltextDBConfiguration } from '@velcode/server-indexer'
 import { generateToken } from '@velcode/server-token'
 import { type Event } from '@velcode/communication-sdk-types'
-import { getWorkspaceClient as getHulylakeClient } from '@velcode/hulylake-client'
+import { getWorkspaceClient as getVelcodelakeClient } from '@velcode/velcodelake-client'
 
 import { WorkspaceIndexer } from './workspace'
 
@@ -58,7 +58,7 @@ export class WorkspaceManager {
     private readonly opt: {
       queue: PlatformQueue
       dbURL: string
-      hulylakeUrl: string
+      velcodelakeUrl: string
       config: FulltextDBConfiguration
       externalStorage: StorageAdapter
       elasticIndexName: string
@@ -350,7 +350,7 @@ export class WorkspaceManager {
         this.opt.externalStorage,
         this.fulltextAdapter,
         this.contentAdapter,
-        getHulylakeClient(this.opt.hulylakeUrl, workspace, token ?? ''),
+        getVelcodelakeClient(this.opt.velcodelakeUrl, workspace, token ?? ''),
         (token) => this.getTransactorAPIEndpoint(token),
         this.opt.listener
       )

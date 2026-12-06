@@ -78,7 +78,7 @@ interface ContainerRef {
 }
 
 /**
- * Huly Network client
+ * Velcode Network client
  *
  * Some methods are omit clientId parameter.
  */

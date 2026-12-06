@@ -142,7 +142,7 @@
 </script>
 
 <div
-  class="hulyComponent"
+  class="velcodeComponent"
   use:resizeObserver={(element) => {
     visibleSecondNav = element.clientWidth > 720
   }}

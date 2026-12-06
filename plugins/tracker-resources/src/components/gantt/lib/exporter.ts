@@ -31,7 +31,7 @@ import { buildGanttExportSvg, type GanttExportInput } from './export-renderer'
  * never in the main tracker-resources bundle.
  *
  * Limitations:
- *   - Web fonts must be loaded before export — Huly loads its fonts at app
+ *   - Web fonts must be loaded before export — Velcode loads its fonts at app
  *     startup, so this holds in practice.
  *   - PNG is still a single raster, so a very large PNG export can hit the
  *     browser's maximum canvas size (Chrome: 32 767 px per axis, Safari:

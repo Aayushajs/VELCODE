@@ -26,7 +26,7 @@ import {
   RemoveLabelEvent,
   UpdateCardTypeEvent
 } from '@velcode/communication-sdk-types'
-import { type HulylakeWorkspaceClient } from '@velcode/hulylake-client'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 import { QueryResult } from '../result'
 import { type Query, type QueryId, QueryOptions } from '../types'
@@ -41,7 +41,7 @@ export class LabelsQuery implements Query<Label, FindLabelsParams> {
 
   constructor (
     private readonly client: FindClient,
-    private readonly hulylake: HulylakeWorkspaceClient,
+    private readonly velcodelake: VelcodelakeWorkspaceClient,
     public readonly id: QueryId,
     public readonly params: FindLabelsParams,
     public readonly options: QueryOptions | undefined,

@@ -18,7 +18,7 @@ import {
   systemAccountUuid,
   WorkspaceUuid
 } from '@velcode/core'
-import { getWorkspaceClient, type HulylakeWorkspaceClient, type JsonPatch } from '@velcode/hulylake-client'
+import { getWorkspaceClient, type VelcodelakeWorkspaceClient, type JsonPatch } from '@velcode/velcodelake-client'
 import { generateToken } from '@velcode/server-token'
 import {
   Attachment,
@@ -47,7 +47,7 @@ import { Metadata } from './types'
 const LOG_CARD_ID = '67ecc702f182d88819f0a726' as CardID
 
 export class Blob {
-  private readonly client: HulylakeWorkspaceClient
+  private readonly client: VelcodelakeWorkspaceClient
   // Groups sored by fromDate
   private readonly messageGroupsByCardId = new Map<CardID, MessagesGroup[]>()
   private readonly messageGroupsPromises = new Map<CardID, Promise<MessagesGroup[]>>()
@@ -63,7 +63,7 @@ export class Blob {
   } as const
 
   constructor (private readonly ctx: MeasureContext, private readonly workspace: WorkspaceUuid, private readonly metadata: Metadata) {
-    this.client = getWorkspaceClient(metadata.hulylakeUrl, workspace, generateToken(systemAccountUuid, workspace, undefined, metadata.secret))
+    this.client = getWorkspaceClient(metadata.velcodelakeUrl, workspace, generateToken(systemAccountUuid, workspace, undefined, metadata.secret))
   }
 
   public async findMessagesGroups (params: FindMessagesGroupParams): Promise<MessagesGroup[]> {

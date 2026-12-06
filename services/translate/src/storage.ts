@@ -12,7 +12,7 @@
 // limitations under the License.
 
 import { MeasureContext, systemAccountUuid, WorkspaceUuid } from '@velcode/core'
-import { type HulylakeWorkspaceClient, type JsonPatch, getWorkspaceClient } from '@velcode/hulylake-client'
+import { type VelcodelakeWorkspaceClient, type JsonPatch, getWorkspaceClient } from '@velcode/velcodelake-client'
 import { generateToken } from '@velcode/server-token'
 import {
   BlobID,
@@ -39,9 +39,9 @@ export class Storage {
 
   constructor (private readonly ctx: MeasureContext) {}
 
-  private getClient (ws: WorkspaceUuid): HulylakeWorkspaceClient {
+  private getClient (ws: WorkspaceUuid): VelcodelakeWorkspaceClient {
     const token = generateToken(systemAccountUuid, ws, undefined, config.Secret)
-    return getWorkspaceClient(config.HulylakeUrl, ws, token)
+    return getWorkspaceClient(config.VelcodelakeUrl, ws, token)
   }
 
   private async createMessageGroup (ws: WorkspaceUuid, cardId: CardID, blobId: BlobID, lang: string): Promise<void> {

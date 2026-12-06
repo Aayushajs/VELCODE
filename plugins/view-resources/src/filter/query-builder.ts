@@ -35,7 +35,7 @@ const defaultResolveResource: ResourceResolver = async <T>(r: Resource<T>) => aw
 
 /**
  * Deep-clone a query so the helper never mutates the caller's `base`.
- * Prefers `hierarchy.clone()` when available (it knows about huly's
+ * Prefers `hierarchy.clone()` when available (it knows about velcode's
  * domain model and may preserve special types); falls back to
  * `structuredClone` (Node 17+, all modern browsers), and finally to a
  * JSON-roundtrip for the simple `DocumentQuery` shape that filters

@@ -84,7 +84,7 @@ describe('BaseMiddleware', () => {
       workspace,
       metadata: {
         accountsUrl: 'http://accounts',
-        hulylakeUrl: 'http://hulylake',
+        velcodelakeUrl: 'http://velcodelake',
         secret: 'secret',
         messagesPerBlob: 100
       },

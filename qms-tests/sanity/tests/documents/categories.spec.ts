@@ -20,7 +20,7 @@ test.describe('QMS. Categories tests', () => {
 
   test('TESTS-131. Create a new category', async ({ page }) => {
     await allure.description('Requirement\nUsers need to create a new category')
-    await allure.tms('TESTS-131', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-131')
+    await allure.tms('TESTS-131', 'https://front.velcode.example/workbench/platform/tracker/TESTS-131')
     const newCategory: NewCategory = {
       title: `New category-${generateId()}`,
       code: `CODE-${generateId(4)}`,
@@ -43,7 +43,7 @@ test.describe('QMS. Categories tests', () => {
 
   test('TESTS-132. Edit a Category', async ({ page }) => {
     await allure.description('Requirement\nUsers need to edit a category')
-    await allure.tms('TESTS-132', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-132')
+    await allure.tms('TESTS-132', 'https://front.velcode.example/workbench/platform/tracker/TESTS-132')
     const editCategory: NewCategory = {
       title: `Edit category-${generateId()}`,
       code: `EDIT-${generateId(4)}`,
@@ -78,7 +78,7 @@ test.describe('QMS. Categories tests', () => {
 
   test('TESTS-133. Delete Category', async ({ page }) => {
     await allure.description('Requirement\nUsers need to delete category')
-    await allure.tms('TESTS-133', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-133')
+    await allure.tms('TESTS-133', 'https://front.velcode.example/workbench/platform/tracker/TESTS-133')
     const editCategory: NewCategory = {
       title: `Delete category-${generateId()}`,
       code: `DELETE-${generateId(4)}`,
@@ -106,7 +106,7 @@ test.describe('QMS. Categories tests', () => {
 
   test('TESTS-215. Can not Delete Category if there are templates associated', async ({ page }) => {
     await allure.description('Requirement\nUsers can not delete the category if there are templates associated')
-    await allure.tms('TESTS-215', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-215')
+    await allure.tms('TESTS-215', 'https://front.velcode.example/workbench/platform/tracker/TESTS-215')
     const canNotDeleteCategory: NewCategory = {
       title: `Can not Delete category-${generateId()}`,
       code: `CANT_DELETE-${generateId(4)}`,

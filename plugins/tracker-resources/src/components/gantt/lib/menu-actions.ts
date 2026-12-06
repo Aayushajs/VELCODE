@@ -17,7 +17,7 @@ import GanttHierarchySubmenu from '../GanttHierarchySubmenu.svelte'
 const DAY_MS = 86_400_000
 
 /**
- * Open Huly's DatePopup against the issue's startDate. On confirm, write the
+ * Open Velcode's DatePopup against the issue's startDate. On confirm, write the
  * snapped value back via updateDoc. If both dates are null and the user picks
  * a start, auto-fill dueDate = start + 1 day so the bar becomes visible on
  * the canvas immediately — dates are day-granular, so a one-day bar is the

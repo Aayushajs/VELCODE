@@ -35,7 +35,7 @@
           : capitalizeFirstLetter(displayedEmoji?.label ?? '')
       )
     }}
-    class="hulyPopupEmoji-button"
+    class="velcodePopupEmoji-button"
     class:preview
     class:selected
     class:skins={skins !== undefined}
@@ -59,7 +59,7 @@
 {/if}
 
 <style lang="scss">
-  .hulyPopupEmoji-button {
+  .velcodePopupEmoji-button {
     display: flex;
     justify-content: center;
     align-items: center;

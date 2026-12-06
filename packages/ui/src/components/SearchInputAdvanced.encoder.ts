@@ -119,7 +119,7 @@ function escapeForQueryString (s: string): string {
  * preserve readable, raw values for the common cases. Specifically:
  *
  * - `-` is omitted: ES treats `-` mid-term or at end-of-term as literal text
- *   (identifier-style values like `HULY-51` work without escaping; the only
+ *   (identifier-style values like `VELCODE-51` work without escaping; the only
  *   problematic position is the very start of a clause where `-` is the NOT
  *   operator, but a token starting with `-` would already be lexed as a
  *   bare term, never landing here as a field value).
@@ -324,7 +324,7 @@ function renderToken (tok: Token): string {
           // Leading '-' on a field-targeted value would be parsed by ES
           // query_string as the Lucene NOT operator (NOT foo), not as
           // literal text. Wrap+escape so the minus stays literal. Mid-
-          // token hyphens (HULY-51, bug-fix) are unaffected — they only
+          // token hyphens (VELCODE-51, bug-fix) are unaffected — they only
           // hit this branch when value.raw does NOT start with '-'.
           if (value.raw.startsWith('-')) {
             return `${field}:(${escapeForQueryString(value.raw)})`

@@ -26,7 +26,7 @@
  *     state still updates in-memory and listeners still fire.
  */
 
-const KEY_PREFIX = 'huly:gantt:tree-collapsed:'
+const KEY_PREFIX = 'velcode:gantt:tree-collapsed:'
 
 export interface TreeExpandStore {
   /** Current set of row-ids that are collapsed. */

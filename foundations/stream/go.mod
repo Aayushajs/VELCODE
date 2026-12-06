@@ -1,4 +1,4 @@
-module github.com/hcengineering/stream
+module github.com/velcode/stream
 
 go 1.24.1
 

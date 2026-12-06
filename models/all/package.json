@@ -133,7 +133,7 @@
     "@velcode/model-communication": "workspace:^0.7.0",
     "@velcode/model-emoji": "workspace:^0.7.0",
     "@velcode/model-billing": "workspace:^0.7.0",
-    "@velcode/model-huly-mail": "workspace:^0.7.0",
+    "@velcode/model-velcode-mail": "workspace:^0.7.0",
     "@velcode/model-ai-assistant": "workspace:^0.7.0",
     "@velcode/model-inbox": "workspace:^0.7.0",
     "@velcode/model-rating": "workspace:^0.7.0"

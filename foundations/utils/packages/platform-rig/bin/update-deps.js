@@ -252,7 +252,7 @@ async function main() {
 Rush @velcode Dependencies Updater
 
 Usage:
-  update-hcengineering-deps [options]
+  update-velcode-deps [options]
 
 Options:
   --dry-run, -n    Check for updates without modifying files
@@ -266,10 +266,10 @@ Description:
 
 Examples:
   # Check for updates (dry run)
-  update-hcengineering-deps --dry-run
+  update-velcode-deps --dry-run
 
   # Apply updates
-  update-hcengineering-deps
+  update-velcode-deps
 
 After updating:
   1. Run 'rush update' to update lockfiles

@@ -284,7 +284,7 @@
   }
 
   /**
-   * Issue identifiers in Huly look like "PROJ-12". The predecessor column
+   * Issue identifiers in Velcode look like "PROJ-12". The predecessor column
    * strips the project prefix so the notation stays compact, matching
    * MS Project / Asana conventions. The lookup runs against
    * {@link issueIdentifiers} — the full loaded issue set — so a predecessor

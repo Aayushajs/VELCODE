@@ -155,7 +155,7 @@ export interface ImportProjectComponent {
 export interface ImportProjectMilestone {
   label: string
   description?: string
-  // UTC midnight epoch ms; HulyFormatImporter parses YYYY-MM-DD inputs.
+  // UTC midnight epoch ms; VelcodeFormatImporter parses YYYY-MM-DD inputs.
   targetDate: number
   startDate?: number
 }
@@ -171,7 +171,7 @@ export interface ImportIssue extends ImportDoc {
   remainingTime?: number
   comments?: ImportComment[]
   // Gantt-scheduling fields. Dates are UTC midnight epoch
-  // ms; HulyFormatImporter parses YYYY-MM-DD inputs.
+  // ms; VelcodeFormatImporter parses YYYY-MM-DD inputs.
   startDate?: number
   dueDate?: number
   // Soft deadline; renders a flag marker in the Gantt.

@@ -161,19 +161,20 @@ function shouldSkip (f) {
 }
 
 const rules = [...(MODE_SCOPE ? SCOPE_RULES : []), ...(MODE_BRAND ? BRAND_RULES : [])]
-// tracked + untracked-but-not-ignored files that exist in the working tree (safe to re-run)
-const files = cp
-  .execSync('git ls-files -z -co --exclude-standard', { maxBuffer: 1 << 28 })
-  .toString()
-  .split('\0')
-  .filter((f) => f && fs.existsSync(f))
+// All tracked files (even ones matching an ignore rule) plus untracked, non-ignored files,
+// limited to those that exist in the working tree, so the tool is safe to re-run.
+const list = (cmd) => cp.execSync(cmd, { maxBuffer: 1 << 28 }).toString().split('\0')
+const files = [...new Set([...list('git ls-files -z'), ...list('git ls-files -z -o --exclude-standard')])].filter(
+  (f) => f && fs.existsSync(f)
+)
 
 let changedFiles = 0
 const renames = []
 for (const f of files) {
-  if (shouldSkip(f)) continue
+  // legal files keep their content but still move with their directory
   const target = rewritePath(f, rules)
-  if (target !== f) renames.push([f, target])
+  if (target !== f && !SKIP_FILES.has(f)) renames.push([f, target])
+  if (shouldSkip(f)) continue
   if (BINARY_EXT.test(f)) continue
   let buf
   try {

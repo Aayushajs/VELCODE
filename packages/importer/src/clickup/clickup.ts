@@ -274,16 +274,16 @@ class ClickupImporter {
 
   private convertChecklistsToMarkdown (clickup: string): string {
     const checklists = JSON.parse(clickup) as ClickupChecklist
-    let huly: string = '\n'
+    let velcode: string = '\n'
     for (const [key, values] of Object.entries(checklists)) {
-      huly += `**${key}**\n`
+      velcode += `**${key}**\n`
       for (const value of values) {
         // no way to check if item is checked, this info doesn't exported from ClickUp 🤯
-        huly += `* [ ] ${value} \n`
+        velcode += `* [ ] ${value} \n`
       }
-      huly += '\n'
+      velcode += '\n'
     }
-    return huly
+    return velcode
   }
 
   private async fillPersonsByNames (): Promise<void> {

@@ -15,12 +15,12 @@
 
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte'
-  import { HulypulseClient } from '@velcode/hulypulse-client'
+  import { VelcodepulseClient } from '@velcode/velcodepulse-client'
   import { createPulseClient } from '@velcode/presentation'
 
   let parentElement: HTMLDivElement
 
-  let pulseclient: HulypulseClient | undefined
+  let pulseclient: VelcodepulseClient | undefined
 
   onMount(async () => {
     pulseclient = await createPulseClient()

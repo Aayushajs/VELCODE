@@ -13,9 +13,9 @@
 #### Option 1: Import with Original Teamspace Structure
 ```
 docker run \
-  -e FRONT_URL="https://huly.app" \
+  -e FRONT_URL="https://velcode.example" \
   -v /path/to/export:/data \
-  hardcoreeng/import-tool:latest \
+  velcode/import-tool:latest \
   -- bundle.js import-notion-with-teamspaces /data \
   --user your.email@company.com \
   --password yourpassword \
@@ -24,9 +24,9 @@ docker run \
 #### Option 2: Import to Single Teamspace
 ```
 docker run \
-  -e FRONT_URL="https://huly.app" \
+  -e FRONT_URL="https://velcode.example" \
   -v /path/to/export:/data \
-  hardcoreeng/import-tool:latest \
+  velcode/import-tool:latest \
   -- bundle.js import-notion-to-teamspace /data \
   --user your.email@company.com \
   --password yourpassword \

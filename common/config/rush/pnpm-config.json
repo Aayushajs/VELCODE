@@ -199,56 +199,56 @@
    * PNPM documentation: https://pnpm.io/package_json#pnpmoverrides
    */
   "globalOverrides": {
-    // DEV: Uncomment the lines below to use local huly.core, huly.server, and huly.utils packages
+    // DEV: Uncomment the lines below to use local velcode.core, velcode.server, and velcode.utils packages
     // Then "rush update --full" to update the dependencies.
-    // NOTE:  It's configured to work if huly.core, huly.server, and huly.utils are placed adjacent to the platform. If you have them in a different location, you need to change the paths below.
-    // huly.core packages:
-    // "@velcode/account-client": "file:../../../huly.core/packages/account-client",
-    // "@velcode/analytics": "file:../../../huly.core/packages/analytics",
-    // "@velcode/analytics-service": "file:../../../huly.core/packages/analytics-service",
-    // "@velcode/api-client": "file:../../../huly.core/packages/api-client",
-    // "@velcode/client": "file:../../../huly.core/packages/client",
-    // "@velcode/client-resources": "file:../../../huly.core/packages/client-resources",
-    // "@velcode/collaborator-client": "file:../../../huly.core/packages/collaborator-client",
-    // "@velcode/core": "file:../../../huly.core/packages/core",
-    // "@velcode/hulylake-client": "file:../../../huly.core/packages/hulylake-client",
-    // "@velcode/model": "file:../../../huly.core/packages/model",
-    // "@velcode/platform": "file:../../../huly.core/packages/platform",
-    // "@velcode/query": "file:../../../huly.core/packages/query",
-    // "@velcode/rank": "file:../../../huly.core/packages/rank",
-    // "@velcode/retry": "file:../../../huly.core/packages/retry",
-    // "@velcode/rpc": "file:../../../huly.core/packages/rpc",
-    // "@velcode/storage": "file:../../../huly.core/packages/storage",
-    // "@velcode/text": "file:../../../huly.core/packages/text",
-    // "@velcode/text-core": "file:../../../huly.core/packages/text-core",
-    // "@velcode/text-html": "file:../../../huly.core/packages/text-html",
-    // "@velcode/text-markdown": "file:../../../huly.core/packages/text-markdown",
-    // "@velcode/text-ydoc": "file:../../../huly.core/packages/text-ydoc",
-    // "@velcode/token": "file:../../../huly.core/packages/token",
-    // "@velcode/measurements": "file:../../../huly.core/packages/measurements",
-    // "@velcode/measurements-otlp": "file:../../../huly.core/packages/measurements-otlp",
-    // "@velcode/postgres-base": "file:../../../huly.core/packages/postgres-base",
-    // huly.server packages:
-    // "@velcode/collaboration": "file:../../../huly.server/packages/collaboration",
-    // "@velcode/datalake": "file:../../../huly.server/packages/datalake",
-    // "@velcode/elastic": "file:../../../huly.server/packages/elastic",
-    // "@velcode/hulylake": "file:../../../huly.server/packages/hulylake",
-    // "@velcode/kafka": "file:../../../huly.server/packages/kafka",
-    // "@velcode/middleware": "file:../../../huly.server/packages/middleware",
-    // "@velcode/minio": "file:../../../huly.server/packages/minio",
-    // "@velcode/mongo": "file:../../../huly.server/packages/mongo",
-    // "@velcode/postgres": "file:../../../huly.server/packages/postgres",
-    // "@velcode/s3": "file:../../../huly.server/packages/s3",
-    // "@velcode/server": "file:../../../huly.server/packages/server",
-    // "@velcode/server-client": "file:../../../huly.server/packages/client",
-    // "@velcode/server-core": "file:../../../huly.server/packages/core",
-    // "@velcode/server-storage": "file:../../../huly.server/packages/server-storage"
+    // NOTE:  It's configured to work if velcode.core, velcode.server, and velcode.utils are placed adjacent to the platform. If you have them in a different location, you need to change the paths below.
+    // velcode.core packages:
+    // "@velcode/account-client": "file:../../../velcode.core/packages/account-client",
+    // "@velcode/analytics": "file:../../../velcode.core/packages/analytics",
+    // "@velcode/analytics-service": "file:../../../velcode.core/packages/analytics-service",
+    // "@velcode/api-client": "file:../../../velcode.core/packages/api-client",
+    // "@velcode/client": "file:../../../velcode.core/packages/client",
+    // "@velcode/client-resources": "file:../../../velcode.core/packages/client-resources",
+    // "@velcode/collaborator-client": "file:../../../velcode.core/packages/collaborator-client",
+    // "@velcode/core": "file:../../../velcode.core/packages/core",
+    // "@velcode/velcodelake-client": "file:../../../velcode.core/packages/velcodelake-client",
+    // "@velcode/model": "file:../../../velcode.core/packages/model",
+    // "@velcode/platform": "file:../../../velcode.core/packages/platform",
+    // "@velcode/query": "file:../../../velcode.core/packages/query",
+    // "@velcode/rank": "file:../../../velcode.core/packages/rank",
+    // "@velcode/retry": "file:../../../velcode.core/packages/retry",
+    // "@velcode/rpc": "file:../../../velcode.core/packages/rpc",
+    // "@velcode/storage": "file:../../../velcode.core/packages/storage",
+    // "@velcode/text": "file:../../../velcode.core/packages/text",
+    // "@velcode/text-core": "file:../../../velcode.core/packages/text-core",
+    // "@velcode/text-html": "file:../../../velcode.core/packages/text-html",
+    // "@velcode/text-markdown": "file:../../../velcode.core/packages/text-markdown",
+    // "@velcode/text-ydoc": "file:../../../velcode.core/packages/text-ydoc",
+    // "@velcode/token": "file:../../../velcode.core/packages/token",
+    // "@velcode/measurements": "file:../../../velcode.core/packages/measurements",
+    // "@velcode/measurements-otlp": "file:../../../velcode.core/packages/measurements-otlp",
+    // "@velcode/postgres-base": "file:../../../velcode.core/packages/postgres-base",
+    // velcode.server packages:
+    // "@velcode/collaboration": "file:../../../velcode.server/packages/collaboration",
+    // "@velcode/datalake": "file:../../../velcode.server/packages/datalake",
+    // "@velcode/elastic": "file:../../../velcode.server/packages/elastic",
+    // "@velcode/velcodelake": "file:../../../velcode.server/packages/velcodelake",
+    // "@velcode/kafka": "file:../../../velcode.server/packages/kafka",
+    // "@velcode/middleware": "file:../../../velcode.server/packages/middleware",
+    // "@velcode/minio": "file:../../../velcode.server/packages/minio",
+    // "@velcode/mongo": "file:../../../velcode.server/packages/mongo",
+    // "@velcode/postgres": "file:../../../velcode.server/packages/postgres",
+    // "@velcode/s3": "file:../../../velcode.server/packages/s3",
+    // "@velcode/server": "file:../../../velcode.server/packages/server",
+    // "@velcode/server-client": "file:../../../velcode.server/packages/client",
+    // "@velcode/server-core": "file:../../../velcode.server/packages/core",
+    // "@velcode/server-storage": "file:../../../velcode.server/packages/server-storage"
 
-    // huly.utils packages:
-    // "@velcode/platform-rig": "file:../../../huly.utils/packages/platform-rig",
-    // "@velcode/ui-test": "file:../../../huly.utils/packages/ui-test"
+    // velcode.utils packages:
+    // "@velcode/platform-rig": "file:../../../velcode.utils/packages/platform-rig",
+    // "@velcode/ui-test": "file:../../../velcode.utils/packages/ui-test"
 
-    // huly.communication packages
+    // velcode.communication packages
     // "@velcode/communication-types": "file:../../../communication/packages/types",
     // "@velcode/communication-sdk-types": "file:../../../communication/packages/sdk-types",
     // "@velcode/communication-shared": "file:../../../communication/packages/shared",

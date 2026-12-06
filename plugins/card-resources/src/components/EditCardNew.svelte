@@ -153,8 +153,8 @@
 
   afterUpdate(() => {
     if (element !== undefined) {
-      titleEl = element.querySelector('.hulyHeader-titleGroup')
-      extraEl = element.querySelector('.hulyHeader-buttonsGroup.extra')
+      titleEl = element.querySelector('.velcodeHeader-titleGroup')
+      extraEl = element.querySelector('.velcodeHeader-buttonsGroup.extra')
     }
   })
 

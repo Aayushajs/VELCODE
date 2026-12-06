@@ -21,8 +21,8 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/hcengineering/stream/internal/pkg/log"
-	"github.com/hcengineering/stream/internal/pkg/storage"
+	"github.com/velcode/stream/internal/pkg/log"
+	"github.com/velcode/stream/internal/pkg/storage"
 	"github.com/tus/tusd/v2/pkg/handler"
 	"go.uber.org/zap"
 )

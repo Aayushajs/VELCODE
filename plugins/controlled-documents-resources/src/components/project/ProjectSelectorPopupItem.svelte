@@ -19,10 +19,10 @@
   export let onClick: () => void
 </script>
 
-<button class="hulyPopup-row" on:click={onClick}>
+<button class="velcodePopup-row" on:click={onClick}>
   <div class="w-full flex flex-gap-2 clear-mins">
-    <div class="hulyPopup-row__labels-wrapper">
-      <div class="hulyPopup-row__label overflow-label">
+    <div class="velcodePopup-row__labels-wrapper">
+      <div class="velcodePopup-row__label overflow-label">
         {project.name}
       </div>
     </div>

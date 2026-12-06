@@ -3,11 +3,11 @@
 ## Reporting a Vulnerability
 
 We take security seriously. If you discover a security vulnerability in the
-Huly Platform, please report it privately — **do not open a public issue.**
+Velcode Platform, please report it privately — **do not open a public issue.**
 
 Use GitHub's private vulnerability reporting:
 
-1. Go to the [Security tab](https://github.com/hcengineering/platform/security) of this repository.
+1. Go to the [Security tab](https://github.com/Aayushajs/VELCODE/security) of this repository.
 2. Click **"Report a vulnerability"**.
 3. Fill in the advisory with as much detail as possible (affected component,
    reproduction steps, impact, suggested fix if any).

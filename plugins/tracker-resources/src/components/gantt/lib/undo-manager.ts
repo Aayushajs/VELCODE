@@ -102,7 +102,7 @@ export type UndoResult =
 
 /**
  * Narrow interface of the bits of `TxOperations & Client` the manager needs.
- * Lets jest tests stub this without instantiating Huly's full client stack.
+ * Lets jest tests stub this without instantiating Velcode's full client stack.
  */
 export interface UndoApplyOps {
   update: (doc: Doc, update: Record<string, unknown>) => Promise<unknown>

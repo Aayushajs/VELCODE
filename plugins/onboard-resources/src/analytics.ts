@@ -14,5 +14,5 @@
 //
 
 export const OnboardEvents = {
-  StartHuly: 'onboard.startHuly'
+  StartVelcode: 'onboard.startVelcode'
 }

@@ -29,7 +29,7 @@ export function getConferenceLink (event: calendar_v3.Schema$Event): string | un
 }
 
 /**
- * Returns the location to store in Huly for a Google event.
+ * Returns the location to store in Velcode for a Google event.
  * An explicit location always wins; the conference link is used only when the location is empty.
  */
 export function getEventLocation (event: calendar_v3.Schema$Event): string | undefined {

@@ -21,7 +21,7 @@
 
   Unlike the old inline markup this component renders in NATURAL visual order
   (left to right). The bar wraps it in its own flex row, so the `row-reverse`
-  of the surrounding `.hulyHeader-buttonsGroup.search` no longer leaks into
+  of the surrounding `.velcodeHeader-buttonsGroup.search` no longer leaks into
   the toolbar's own markup order.
 -->
 <script lang="ts">

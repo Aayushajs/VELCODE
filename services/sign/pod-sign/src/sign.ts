@@ -48,7 +48,7 @@ export async function signPDF (file: Buffer, certp12: Buffer, pwd: string, ctx: 
   // Make it configurable when will be needed to allow signing for different reasons.
   const options: Options = {
     name: ctx.title,
-    contactInfo: 'anticrm@hc.engineering',
+    contactInfo: 'system@velcode.local',
     appName: ctx.title,
     reason: 'Export from the system',
     location: 'N/A'

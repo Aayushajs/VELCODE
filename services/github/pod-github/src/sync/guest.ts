@@ -8,15 +8,15 @@ import { getPublicLink } from '@velcode/server-guest-resources'
 import { Task } from '@velcode/task'
 import { generateToken } from '@velcode/server-token'
 
-const githubLinkText = process.env.LINK_TEXT ?? 'Huly&reg;:'
+const githubLinkText = process.env.LINK_TEXT ?? 'Velcode&reg;:'
 
-const githubLinkTextOld = 'View in Huly'
+const githubLinkTextOld = 'View in Velcode'
 
-export function hasHulyLinkText (text: string): boolean {
+export function hasVelcodeLinkText (text: string): boolean {
   return text.includes(githubLinkText) || text.includes(githubLinkTextOld)
 }
 
-export function hasHulyLink (href: string, guestLink: string): boolean {
+export function hasVelcodeLink (href: string, guestLink: string): boolean {
   return href.includes(guestLink)
 }
 

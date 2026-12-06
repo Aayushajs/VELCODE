@@ -48,7 +48,7 @@
     "@velcode/contact": "workspace:^0.7.0",
     "@velcode/contact-resources": "workspace:^0.7.0",
     "@velcode/presence": "workspace:^0.7.0",
-    "@velcode/hulypulse-client": "workspace:^0.7.0",
+    "@velcode/velcodepulse-client": "workspace:^0.7.0",
     "svelte": "^4.2.20",
     "fast-equals": "^5.2.2"
   }

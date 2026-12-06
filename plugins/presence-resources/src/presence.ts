@@ -12,7 +12,7 @@
 // limitations under the License
 
 import { type Employee, type Person } from '@velcode/contact'
-import { type UnsubscribeCallback, type Callback } from '@velcode/hulypulse-client'
+import { type UnsubscribeCallback, type Callback } from '@velcode/velcodepulse-client'
 import { type Class, type Doc, type Ref } from '@velcode/core'
 import { getMetadata } from '@velcode/platform'
 import presentation, { createPulseClient } from '@velcode/presentation'

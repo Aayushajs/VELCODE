@@ -10,7 +10,7 @@ export class ApplicationsDetailsPage extends CommonRecruitingPage {
   }
 
   readonly textApplicationId = (): Locator =>
-    this.page.locator('div.hulyHeader-container div.hulyHeader-titleGroup > *').last()
+    this.page.locator('div.velcodeHeader-container div.velcodeHeader-titleGroup > *').last()
 
   readonly buttonState = (): Locator =>
     this.page

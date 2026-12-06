@@ -90,7 +90,7 @@ export class MenuBar {
   }
 }
 
-export function buildHulyApplicationMenu (minimizeToTrayEnabled: boolean, autoLaunchEnabled: boolean): HTMLElement {
+export function buildVelcodeApplicationMenu (minimizeToTrayEnabled: boolean, autoLaunchEnabled: boolean): HTMLElement {
   const menuBuilder = new MenuBuilder()
 
   const MenuFileIndex = 0
@@ -335,7 +335,7 @@ class MenuBarManager {
       }
     )
 
-    this.view = buildHulyApplicationMenu(minimizeToTrayEnabled, autoLaunchEnabled)
+    this.view = buildVelcodeApplicationMenu(minimizeToTrayEnabled, autoLaunchEnabled)
   }
 
   public getView (): HTMLElement {

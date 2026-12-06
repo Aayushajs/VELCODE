@@ -9,7 +9,7 @@
   import { kindCode } from './gantt/lib/predecessor-format'
 
   /**
-   * Tiny single-line presenter for an IssueRelation, used by Huly's
+   * Tiny single-line presenter for an IssueRelation, used by Velcode's
    * activity framework (registered as the ObjectPresenter for
    * tracker.class.IssueRelation in models/tracker/src/presenters.ts).
    *

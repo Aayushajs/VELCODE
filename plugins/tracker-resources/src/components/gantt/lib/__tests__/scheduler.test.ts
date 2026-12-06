@@ -8,7 +8,7 @@ import type { Ref } from '@velcode/core'
 import { descendantsWithDates, wouldCreateCycle } from '../scheduler'
 
 /**
- * Huly's Issue parent relation lives on `issue.parents` (an array of
+ * Velcode's Issue parent relation lives on `issue.parents` (an array of
  * IssueParentInfo records, root-most first). The first entry is the
  * direct parent. layout.ts:52 + GanttView.svelte:192 both use this
  * pattern, so the scheduler walks the same edge.
@@ -67,7 +67,7 @@ describe('descendantsWithDates', () => {
   })
 
   it('only the direct parent (parents[0]) is followed, not transitive parents[]', () => {
-    // Huly's parents[] also lists grandparents for breadcrumb purposes.
+    // Velcode's parents[] also lists grandparents for breadcrumb purposes.
     // descendantsWithDates must only count children whose direct parent
     // (parents[0].parentId) equals the root; otherwise a grandchild would
     // be double-walked.

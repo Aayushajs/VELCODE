@@ -176,7 +176,7 @@
        so the toolbar stays a single visual unit. -->
   <svelte:fragment slot="search" let:search let:setSearch>
     {#if isGanttMode}
-      <!-- Search cluster uses flex-direction: row-reverse (huly UI
+      <!-- Search cluster uses flex-direction: row-reverse (velcode UI
            convention), so child markup order is REVERSED from visual L→R.
            Desired visual L→R: Lupe → Filter → View → chips → toolbar. So markup:
            FIRST=toolbar (visually rightmost) … LAST=Lupe (visually
@@ -365,7 +365,7 @@
      edge and is clipped — never visible to the user. In List/Kanban it would
      be visible, so the overlay is what makes all three modes behave alike.
 
-     Containing block: the panel (`.hulyComponent`) applies
+     Containing block: the panel (`.velcodeComponent`) applies
      `container-type: inline-size`, i.e. layout containment, which makes it
      the containing block for absolutely positioned descendants. Should that
      ever change, the fallback is the initial containing block (the viewport)

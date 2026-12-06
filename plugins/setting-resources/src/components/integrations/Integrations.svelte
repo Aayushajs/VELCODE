@@ -59,7 +59,7 @@
   ]
   let mode: 'all' | 'connected' | 'available' = 'all'
 
-  typeQuery.query(setting.class.IntegrationType, { kind: { $ne: 'huly-mail' as IntegrationKind } }, (res) => {
+  typeQuery.query(setting.class.IntegrationType, { kind: { $ne: 'velcode-mail' as IntegrationKind } }, (res) => {
     integrationTypes = res
   })
 
@@ -247,7 +247,7 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={setting.icon.Integrations} label={setting.string.Integrations} size={'large'} isCurrent />
     <svelte:fragment slot="extra">

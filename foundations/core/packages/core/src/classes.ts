@@ -1005,9 +1005,9 @@ export enum SocialIdType {
   GOOGLE = 'google',
   PHONE = 'phone',
   OIDC = 'oidc',
-  HULY = 'huly',
+  VELCODE = 'velcode',
   TELEGRAM = 'telegram',
-  HULY_ASSISTANT = 'huly-assistant'
+  VELCODE_ASSISTANT = 'velcode-assistant'
 }
 
 export interface SocialId {

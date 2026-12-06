@@ -34,16 +34,16 @@
   <!-- svelte-ignore a11y-click-events-have-key-events -->
   <!-- svelte-ignore a11y-no-static-element-interactions -->
   <div
-    class="hulyStatusBarButton"
+    class="velcodeStatusBarButton"
     class:active
     use:tooltip={{ component: ParticipantsList, props: { items: participants }, direction: 'bottom' }}
     on:click
   >
-    <span class="hulyStatusBarButton-label">{label}</span>
-    <div class="hulyCombineAvatars-container">
+    <span class="velcodeStatusBarButton-label">{label}</span>
+    <div class="velcodeCombineAvatars-container">
       {#each participants.slice(0, limit) as participant, i (participant._id)}
         <div
-          class="hulyCombineAvatar tiny"
+          class="velcodeCombineAvatar tiny"
           data-over={i === limit - 1 && overLimit ? `+${participants.length - limit + 1}` : undefined}
         >
           <Avatar
@@ -58,9 +58,9 @@
 {:else}
   <!-- svelte-ignore a11y-click-events-have-key-events -->
   <!-- svelte-ignore a11y-no-static-element-interactions -->
-  <div class="hulyStatusBarButton" class:active on:click>
-    <span class="hulyStatusBarButton-label">{label}</span>
-    <div class="hulyStatusBarButton-icons">
+  <div class="velcodeStatusBarButton" class:active on:click>
+    <span class="velcodeStatusBarButton-label">{label}</span>
+    <div class="velcodeStatusBarButton-icons">
       {#each participants as participant (participant._id)}
         <div
           use:tooltip={{ label: getEmbeddedLabel(formatName(participant.name)), direction: 'bottom' }}

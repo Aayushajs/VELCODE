@@ -205,7 +205,7 @@
      * your PR branch, and in this situation "rush change" will also automatically invoke "git fetch"
      * to retrieve the latest activity for the remote master branch.
      */
-    "url": "https://github.com/hcengineering/anticrm",
+    "url": "https://github.com/Aayushajs/VELCODE",
 
     /**
      * The default branch name. This tells "rush change" which remote branch to compare against.
@@ -450,8 +450,8 @@
       "shouldPublish": true
     },
     {
-      "packageName": "@velcode/hulylake-client",
-      "projectFolder": "foundations/core/packages/hulylake-client",
+      "packageName": "@velcode/velcodelake-client",
+      "projectFolder": "foundations/core/packages/velcodelake-client",
       "shouldPublish": true
     },
     {
@@ -538,8 +538,8 @@
       "shouldPublish": true
     },
     {
-      "packageName": "@velcode/hulylake",
-      "projectFolder": "foundations/server/packages/hulylake",
+      "packageName": "@velcode/velcodelake",
+      "projectFolder": "foundations/server/packages/velcodelake",
       "shouldPublish": true
     },
     {
@@ -2582,8 +2582,8 @@
       "shouldPublish": false
     },
     {
-      "packageName": "@velcode/hulypulse-client",
-      "projectFolder": "packages/hulypulse-client",
+      "packageName": "@velcode/velcodepulse-client",
+      "projectFolder": "packages/velcodepulse-client",
       "shouldPublish": true
     },
     {
@@ -2667,23 +2667,23 @@
       "shouldPublish": false
     },
     {
-      "packageName": "@velcode/model-huly-mail",
-      "projectFolder": "models/huly-mail",
+      "packageName": "@velcode/model-velcode-mail",
+      "projectFolder": "models/velcode-mail",
       "shouldPublish": false
     },
     {
-      "packageName": "@velcode/huly-mail",
-      "projectFolder": "plugins/huly-mail",
+      "packageName": "@velcode/velcode-mail",
+      "projectFolder": "plugins/velcode-mail",
       "shouldPublish": false
     },
     {
-      "packageName": "@velcode/huly-mail-assets",
-      "projectFolder": "plugins/huly-mail-assets",
+      "packageName": "@velcode/velcode-mail-assets",
+      "projectFolder": "plugins/velcode-mail-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@velcode/huly-mail-resources",
-      "projectFolder": "plugins/huly-mail-resources",
+      "packageName": "@velcode/velcode-mail-resources",
+      "projectFolder": "plugins/velcode-mail-resources",
       "shouldPublish": false
     },
     {

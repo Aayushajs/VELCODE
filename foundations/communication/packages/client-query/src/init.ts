@@ -15,7 +15,7 @@
 
 import { LiveQueries } from '@velcode/communication-query'
 import type { FindClient } from '@velcode/communication-sdk-types'
-import { type HulylakeWorkspaceClient } from '@velcode/hulylake-client'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 export type { MessageQueryParams } from '@velcode/communication-query'
 
@@ -32,7 +32,7 @@ export function getOnDestroy (): (fn: () => void) => void {
 
 export function initLiveQueries (
   client: FindClient,
-  hulylake: HulylakeWorkspaceClient,
+  velcodelake: VelcodelakeWorkspaceClient,
   destroyFn?: (fn: () => void) => void
 ): void {
   if (lq != null) {
@@ -43,7 +43,7 @@ export function initLiveQueries (
     onDestroy = destroyFn
   }
 
-  lq = new LiveQueries(client, hulylake)
+  lq = new LiveQueries(client, velcodelake)
 }
 
 export async function refreshLiveQueries (): Promise<void> {

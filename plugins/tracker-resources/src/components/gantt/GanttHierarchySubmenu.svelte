@@ -13,7 +13,7 @@
 
   /**
    * Gantt context-menu Hierarchy ▸ submenu. Renders the parent/sub-issue
-   * actions inside Huly's standard Menu component so the popup matches the
+   * actions inside Velcode's standard Menu component so the popup matches the
    * surrounding right-click look (separator lines, icons, keyboard nav).
    *
    * Three entries:

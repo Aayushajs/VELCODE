@@ -100,7 +100,7 @@
   })
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={setting.icon.ApiToken} label={setting.string.ApiTokens} size="large" isCurrent />
     <svelte:fragment slot="actions">
@@ -114,26 +114,26 @@
       />
     </svelte:fragment>
   </Header>
-  <div class="hulyComponent-content__container columns">
-    <div class="hulyComponent-content__column p-6">
+  <div class="velcodeComponent-content__container columns">
+    <div class="velcodeComponent-content__column p-6">
       {#if loading}
         <Loading />
       {:else if loadError}
-        <div class="hulyComponent-content__empty">
+        <div class="velcodeComponent-content__empty">
           <Label label={setting.string.ApiTokenLoadError} />
           <div class="mt-2">
             <ModernButton label={setting.string.Reconnect} size="small" on:click={loadTokens} />
           </div>
         </div>
       {:else if revokeError}
-        <div class="hulyComponent-content__empty">
+        <div class="velcodeComponent-content__empty">
           <Label label={setting.string.ApiTokenRevokeError} />
           <div class="mt-2">
             <ModernButton label={setting.string.Reconnect} size="small" on:click={loadTokens} />
           </div>
         </div>
       {:else if tokens.length === 0}
-        <div class="hulyComponent-content__empty">
+        <div class="velcodeComponent-content__empty">
           <Label label={setting.string.ApiTokenNoTokens} />
         </div>
       {:else}

@@ -20,7 +20,7 @@ import core, {
 } from '@velcode/core'
 import { type ModelLogger } from '@velcode/model'
 import { makeRank } from '@velcode/rank'
-import { HulyFormatImporter, StorageFileUploader } from '@velcode/importer'
+import { VelcodeFormatImporter, StorageFileUploader } from '@velcode/importer'
 import type { StorageAdapter } from '@velcode/server-core'
 import { jsonToMarkup } from '@velcode/text'
 import { markdownToMarkup } from '@velcode/text-markdown'
@@ -205,7 +205,7 @@ export class WorkspaceInitializer {
     try {
       const uploader = new StorageFileUploader(this.ctx, this.storageAdapter, this.wsIds)
       const initPath = path.resolve(this.initRepoDir, step.path)
-      const importer = new HulyFormatImporter(this.client, uploader, logger, vars)
+      const importer = new VelcodeFormatImporter(this.client, uploader, logger, vars)
       await importer.importFolder(initPath)
     } catch (error) {
       logger.error('Import failed', error)

@@ -306,7 +306,7 @@
      single unmeasured frame can never push a control outside the viewport.
 
      Note the natural `row` direction — the surrounding
-     `.hulyHeader-buttonsGroup.search` is `row-reverse`, but that only
+     `.velcodeHeader-buttonsGroup.search` is `row-reverse`, but that only
      reverses ITS children, and the cluster is a single child. */
   .gantt-tb-cluster {
     display: flex;

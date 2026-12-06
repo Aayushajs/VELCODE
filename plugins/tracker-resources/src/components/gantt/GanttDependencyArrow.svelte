@@ -131,7 +131,7 @@
   }
 
   // Resolve the indicator-tooltip strings asynchronously. Falls back to a
-  // ASCII glyph during the first paint frame — Huly's translate() returns
+  // ASCII glyph during the first paint frame — Velcode's translate() returns
   // a Promise, but <title> SVG elements don't accept Promise children.
   let sourceTitle: string = ''
   let targetTitle: string = ''

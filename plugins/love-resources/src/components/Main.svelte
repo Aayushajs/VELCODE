@@ -27,6 +27,6 @@
   })
 </script>
 
-<div class="hulyPanels-container">
+<div class="velcodePanels-container">
   <Hall />
 </div>

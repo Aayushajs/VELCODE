@@ -11,7 +11,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License
 
-import { type UnsubscribeCallback, type Callback } from '@velcode/hulypulse-client'
+import { type UnsubscribeCallback, type Callback } from '@velcode/velcodepulse-client'
 import { type IntlString, getMetadata } from '@velcode/platform'
 import presentation, { createPulseClient } from '@velcode/presentation'
 import { type PersonId } from '@velcode/core'

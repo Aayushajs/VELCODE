@@ -144,12 +144,12 @@
   }
 </script>
 
-<div class="hulyComponent-content__container columns">
+<div class="velcodeComponent-content__container columns">
   <Navigator {visibleSecondNav} {states} {transitions} />
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     {#if value && process}
       <Scroller align="center" padding="var(--spacing-3)" bottomPadding="var(--spacing-3)">
-        <div class="hulyComponent-content gap">
+        <div class="velcodeComponent-content gap">
           <div class="header flex-between">
             <TransitionPresenter transition={value} />
             <ButtonIcon
@@ -160,8 +160,8 @@
               on:click={handleDelete}
             />
           </div>
-          <div class="hulyComponent-content flex-col-center flex-gap-4">
-            <div class="hulyTableAttr-container flex-col-center box">
+          <div class="velcodeComponent-content flex-col-center flex-gap-4">
+            <div class="velcodeTableAttr-container flex-col-center box">
               <div class="label w-full p-4">
                 <Label label={plugin.string.Trigger} />
               </div>
@@ -171,7 +171,7 @@
                 </svelte:fragment>
               </Button>
             </div>
-            <div class="hulyTableAttr-container flex-col-center box">
+            <div class="velcodeTableAttr-container flex-col-center box">
               <div class="label w-full p-4">
                 <Label label={plugin.string.Actions} />
               </div>

@@ -12,7 +12,7 @@
 // limitations under the License.
 
 import { MeasureContext, SortingOrder, WorkspaceUuid, PersonUuid } from '@velcode/core'
-import { HulylakeWorkspaceClient, getWorkspaceClient } from '@velcode/hulylake-client'
+import { VelcodelakeWorkspaceClient, getWorkspaceClient } from '@velcode/velcodelake-client'
 import {
   CardID,
   BlobID,
@@ -33,7 +33,7 @@ import { Blob } from '../blob'
 import { Metadata } from '../types'
 
 // Mock dependencies
-jest.mock('@velcode/hulylake-client')
+jest.mock('@velcode/velcodelake-client')
 jest.mock('@velcode/server-token', () => ({
   generateToken: jest.fn(() => 'mock-token')
 }))
@@ -43,7 +43,7 @@ jest.mock('uuid', () => ({
 
 describe('Blob', () => {
   let blob: Blob
-  let mockClient: jest.Mocked<HulylakeWorkspaceClient>
+  let mockClient: jest.Mocked<VelcodelakeWorkspaceClient>
   let mockCtx: jest.Mocked<MeasureContext>
   let mockMetadata: Metadata
 
@@ -63,7 +63,7 @@ describe('Blob', () => {
     // Setup mock metadata
     mockMetadata = {
       accountsUrl: 'http://accounts.test',
-      hulylakeUrl: 'http://hulylake.test',
+      velcodelakeUrl: 'http://velcodelake.test',
       secret: 'test-secret',
       messagesPerBlob: 100
     }

@@ -117,7 +117,7 @@
   }
 </script>
 
-<div class="hulyTableAttr-header font-medium-12">
+<div class="velcodeTableAttr-header font-medium-12">
   <Icon icon={process.icon.Process} size="small" />
   <span><Label label={process.string.Processes} /></span>
   <div class="flex-row-center flex-gap-1">
@@ -132,15 +132,15 @@
   </div>
 </div>
 {#if processes.length}
-  <div class="hulyTableAttr-content task">
+  <div class="velcodeTableAttr-content task">
     {#each processes as val}
       <button
-        class="hulyTableAttr-content__row justify-start"
+        class="velcodeTableAttr-content__row justify-start"
         on:click|stopPropagation={() => {
           handleSelect(val._id)
         }}
       >
-        <div class="hulyTableAttr-content__row-label px-2 font-medium-14 cursor-pointer">
+        <div class="velcodeTableAttr-content__row-label px-2 font-medium-14 cursor-pointer">
           {val.name}
         </div>
       </button>

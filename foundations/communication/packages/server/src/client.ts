@@ -28,12 +28,12 @@ import { loadMessages } from '@velcode/communication-shared'
 
 import { Blob } from './blob'
 import type { Metadata } from './types'
-import { getWorkspaceClient, HulylakeWorkspaceClient } from '@velcode/hulylake-client'
+import { getWorkspaceClient, VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 export class LowLevelClient {
   private readonly messageMetaCache = new Map<string, MessageMeta>()
   private readonly personUuidBySocialIdCache = new Map<SocialID, PersonUuid>()
-  private readonly lake: HulylakeWorkspaceClient
+  private readonly lake: VelcodelakeWorkspaceClient
 
   constructor (
     readonly db: DbAdapter,
@@ -41,7 +41,7 @@ export class LowLevelClient {
     private readonly metadata: Metadata,
     private readonly workspace: WorkspaceUuid
   ) {
-    this.lake = getWorkspaceClient(metadata.hulylakeUrl, workspace, generateToken(systemAccountUuid, workspace, undefined, metadata.secret))
+    this.lake = getWorkspaceClient(metadata.velcodelakeUrl, workspace, generateToken(systemAccountUuid, workspace, undefined, metadata.secret))
   }
 
   async findMessage (cardId: CardID, messageId: MessageID, options?: FindMessagesOptions): Promise<Message | undefined> {

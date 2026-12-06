@@ -233,8 +233,8 @@ export async function createServer (ctx: MeasureContext, config: Config): Promis
 
   app.get('/', (_req, res) => {
     res.send(`
-      Huly&reg; Preview&trade; <a href="https://huly.io">https://huly.io</a>
-      © 2025 <a href="https://hulylabs.com">Huly Labs</a>
+      Velcode&reg; Preview&trade; <a href="https://velcode.example">https://velcode.example</a>
+      © 2025 Velcode
     `)
   })
 

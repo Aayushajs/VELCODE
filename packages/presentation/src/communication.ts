@@ -81,7 +81,7 @@ import { addNotification, NotificationSeverity, languageStore } from '@velcode/u
 import { getMetadata, translate } from '@velcode/platform'
 import view from '@velcode/view'
 import { get } from 'svelte/store'
-import { getWorkspaceClient as getHulylakeClient } from '@velcode/hulylake-client'
+import { getWorkspaceClient as getVelcodelakeClient } from '@velcode/velcodelake-client'
 import { v4 as uuid } from 'uuid'
 
 import { getCurrentWorkspaceUuid } from './file'
@@ -114,10 +114,10 @@ export async function setCommunicationClient (platformClient: PlatformClient): P
   const _client = new Client(platformClient)
 
   const token = getMetadata(presentation.metadata.Token) ?? ''
-  const hulylakeUrl = getMetadata(presentation.metadata.HulylakeUrl) ?? ''
-  const hulylake = getHulylakeClient(hulylakeUrl, getCurrentWorkspaceUuid(), token)
+  const velcodelakeUrl = getMetadata(presentation.metadata.VelcodelakeUrl) ?? ''
+  const velcodelake = getVelcodelakeClient(velcodelakeUrl, getCurrentWorkspaceUuid(), token)
 
-  initLiveQueries(_client, hulylake, onDestroy)
+  initLiveQueries(_client, velcodelake, onDestroy)
   client = _client
   onClientListeners.forEach((fn) => {
     fn()
@@ -453,8 +453,8 @@ class Client {
 
   private getSocialId (): SocialID {
     const me = getCurrentAccount()
-    const hulySocialId = me.fullSocialIds.find((it) => it.type === SocialIdType.HULY && it.verifiedOn !== undefined)
-    const id = hulySocialId?._id ?? me.primarySocialId
+    const velcodeSocialId = me.fullSocialIds.find((it) => it.type === SocialIdType.VELCODE && it.verifiedOn !== undefined)
+    const id = velcodeSocialId?._id ?? me.primarySocialId
     if (id == null || id === '') {
       throw new Error('Social id not found')
     }

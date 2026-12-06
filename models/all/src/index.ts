@@ -100,7 +100,7 @@ import { serverTimeId, createModel as serverTimeModel } from '@velcode/model-ser
 
 import aiAssistant, { aiAssistantId, createModel as aiAssistantModel } from '@velcode/model-ai-assistant'
 import documents, { documentsId, createModel as documentsModel } from '@velcode/model-controlled-documents'
-import { hulyMailId, createModel as hulyMailModel } from '@velcode/model-huly-mail'
+import { velcodeMailId, createModel as velcodeMailModel } from '@velcode/model-velcode-mail'
 import { mailId, createModel as mailModel } from '@velcode/model-mail'
 import products, { productsId, createModel as productsModel } from '@velcode/model-products'
 import questions, { questionsId, createModel as questionsModel } from '@velcode/model-questions'
@@ -507,7 +507,7 @@ export default function buildModel (): Builder {
         enabled: true
       }
     ],
-    [hulyMailModel, hulyMailId],
+    [velcodeMailModel, velcodeMailId],
     [
       aiAssistantModel,
       aiAssistantId,

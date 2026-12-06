@@ -12,10 +12,10 @@ test.describe('Registration tests', () => {
     await (await page.goto(`${PlatformURI}`))?.finished()
   })
 
-  // Skipped until we fix init workspace for tracex
+  // Skipped until we fix init workspace for velcodeqms
   test.skip('TESTS-143. User Registration', async ({ page }) => {
     await allure.description('Requirement\nUsers need to register with the system')
-    await allure.tms('TESTS-143', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-143')
+    await allure.tms('TESTS-143', 'https://front.velcode.example/workbench/platform/tracker/TESTS-143')
     await allure.description('User Registration')
     const workspaceName = `workspace-${generateId(4)}`
 
@@ -55,7 +55,7 @@ test.describe('Registration tests', () => {
 
   test('TESTS-144. Negative - Duplicate Email', async ({ page }) => {
     await allure.description('Requirement\nThe system should reject the registration with an email that already exists')
-    await allure.tms('TESTS-144', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-144')
+    await allure.tms('TESTS-144', 'https://front.velcode.example/workbench/platform/tracker/TESTS-144')
     const signUpUserData: UserSignUp = {
       firstName: randomString(),
       lastName: randomString(),
@@ -79,7 +79,7 @@ test.describe('Registration tests', () => {
 
   test('TESTS-396. Correct email and wrong password: I cannot log in ', async ({ page }) => {
     await allure.description('Requirement\nThe system should reject the wrong password')
-    await allure.tms('TESTS-396', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-396')
+    await allure.tms('TESTS-396', 'https://front.velcode.example/workbench/platform/tracker/TESTS-396')
     await test.step('1. Try to login with wrong password', async () => {
       const loginPage = new LoginPage(page)
       await loginPage.login('user1', 'wrongPassword')
@@ -90,7 +90,7 @@ test.describe('Registration tests', () => {
 
   test('TESTS-397. Wrong email and correct password: I cannot log in ', async ({ page }) => {
     await allure.description('Requirement\nThe system should reject the registration with wrong email')
-    await allure.tms('TESTS-397', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-397')
+    await allure.tms('TESTS-397', 'https://front.velcode.example/workbench/platform/tracker/TESTS-397')
     await test.step('1. Try to login with wrong email', async () => {
       const loginPage = new LoginPage(page)
       await loginPage.login('wrongEmail', '1234')
@@ -101,7 +101,7 @@ test.describe('Registration tests', () => {
 
   test('TESTS-398. Correct email and correct password: I can log in ', async ({ page }) => {
     await allure.description('Requirement\nUser is able to login with correct credentials')
-    await allure.tms('TESTS-398', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-397')
+    await allure.tms('TESTS-398', 'https://front.velcode.example/workbench/platform/tracker/TESTS-397')
     await test.step('1. Try to login with working credentials', async () => {
       const loginPage = new LoginPage(page)
       await loginPage.login('user1', '1234')

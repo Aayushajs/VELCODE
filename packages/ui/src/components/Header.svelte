@@ -41,7 +41,7 @@
    * Opt-in: make the `search` group the row's designated shrink target and
    * freeze the `extra` group.
    *
-   * By default every `.hulyHeader-buttonsGroup` except `extra` is
+   * By default every `.velcodeHeader-buttonsGroup` except `extra` is
    * `flex-shrink: 0`, so a consumer that puts a wide control cluster into the
    * `search` slot (the Tracker's Gantt toolbar) grew the row past its own
    * `overflow: hidden` box: `extra` was squeezed to a few pixels and the
@@ -110,7 +110,7 @@
     if (!doubleRow && element.clientWidth <= doubleRowWidth) doubleRow = true
     else if (doubleRow && element.clientWidth > doubleRowWidth) doubleRow = false
   }}
-  class="hulyHeader-container"
+  class="velcodeHeader-container"
   class:doubleRow={_doubleRow}
   class:topIndent
   class:clearPadding={$$slots.description}
@@ -118,7 +118,7 @@
   class:no-print={noPrint}
 >
   {#if _doubleRow}
-    <div class="hulyHeader-row">
+    <div class="velcodeHeader-row">
       {#if allowFullsize}
         <ButtonIcon
           icon={$deviceInfo.navigator.visible ? IconMaximize : IconMinimize}
@@ -127,17 +127,17 @@
           noPrint
           on:click={() => ($deviceInfo.navigator.visible = !$deviceInfo.navigator.visible)}
         />
-        <div class="hulyHeader-divider no-print" />
+        <div class="velcodeHeader-divider no-print" />
       {/if}
       {#if $$slots.beforeTitle && !hideBefore}
-        <div class="hulyHeader-buttonsGroup before mr-2 no-print" class:freezeBefore>
+        <div class="velcodeHeader-buttonsGroup before mr-2 no-print" class:freezeBefore>
           <slot name="beforeTitle" {doubleRow} />
         </div>
       {/if}
       <!-- svelte-ignore a11y-click-events-have-key-events -->
       <!-- svelte-ignore a11y-no-static-element-interactions -->
       <div
-        class="hulyHeader-titleGroup"
+        class="velcodeHeader-titleGroup"
         class:withDescription={$$slots.description && !hideDescription}
         class:notGrow={adaptive === 'autoExtra'}
         use:resizeObserver={(element) => {
@@ -147,8 +147,8 @@
         on:click
       >
         {#if $$slots.description && !hideDescription}
-          <div class="hulyHeader-titleGroup"><slot /></div>
-          <div class="hulyHeader-titleGroup"><slot name="description" /></div>
+          <div class="velcodeHeader-titleGroup"><slot /></div>
+          <div class="velcodeHeader-titleGroup"><slot name="description" /></div>
         {:else}
           <slot />
         {/if}
@@ -156,7 +156,7 @@
 
       {#if adaptive === 'autoExtra'}
         <div
-          class="hulyHeader-spaceFiller"
+          class="velcodeHeader-spaceFiller"
           bind:this={spaceFiller}
           use:resizeObserver={(element) => {
             if (headerProps.spaceWidth !== element.clientWidth) headerProps.spaceWidth = element.clientWidth
@@ -166,33 +166,33 @@
       {/if}
 
       {#if $$slots.actions && !hideActions && (adaptive === 'freezeActions' || adaptive === 'doubleRow' || adaptive === 'autoExtra')}
-        <div class="hulyHeader-buttonsGroup actions no-print">
+        <div class="velcodeHeader-buttonsGroup actions no-print">
           <slot name="actions" {doubleRow} />
         </div>
       {/if}
       {#if closeButton}
-        {#if type !== 'type-popup'}<div class="hulyHeader-divider no-print" />{/if}
+        {#if type !== 'type-popup'}<div class="velcodeHeader-divider no-print" />{/if}
         {#if closeOnEscape}
-          <div class="hulyHotKey-item no-print">Esc</div>
+          <div class="velcodeHotKey-item no-print">Esc</div>
         {/if}
         <ButtonIcon icon={IconClose} kind={'tertiary'} size={'small'} noPrint on:click={() => dispatch('close')} />
       {/if}
     </div>
-    <!-- <div class="hulyHeader-row__divider" /> -->
-    <div class="hulyHeader-row no-print" class:between={$$slots.search} class:reverse={!$$slots.search}>
+    <!-- <div class="velcodeHeader-row__divider" /> -->
+    <div class="velcodeHeader-row no-print" class:between={$$slots.search} class:reverse={!$$slots.search}>
       {#if $$slots.presence && !hidePresence}
-        <div class="hulyHeader-buttonsGroup presence no-print">
+        <div class="velcodeHeader-buttonsGroup presence no-print">
           <slot name="presence" {doubleRow} />
         </div>
       {/if}
       {#if $$slots.search}
-        <div class="hulyHeader-buttonsGroup search" class:shrink={shrinkSearch}>
+        <div class="velcodeHeader-buttonsGroup search" class:shrink={shrinkSearch}>
           <slot name="search" {doubleRow} />
         </div>
       {/if}
       {#if $$slots.extra && !hideExtra && (adaptive === 'doubleRow' || adaptive === 'autoExtra')}
         <div
-          class="hulyHeader-buttonsGroup extra"
+          class="velcodeHeader-buttonsGroup extra"
           class:overflow={overflowExtra}
           class:freeze={shrinkSearch}
           use:resizeObserver={(element) => {
@@ -204,7 +204,7 @@
         </div>
       {/if}
       {#if $$slots.actions && !hideActions && !(adaptive === 'freezeActions' || adaptive === 'doubleRow' || adaptive === 'autoExtra')}
-        <div class="hulyHeader-buttonsGroup actions flex-shrink">
+        <div class="velcodeHeader-buttonsGroup actions flex-shrink">
           <slot name="actions" {doubleRow} />
         </div>
       {/if}
@@ -218,17 +218,17 @@
         noPrint
         on:click={() => ($deviceInfo.navigator.visible = !$deviceInfo.navigator.visible)}
       />
-      <div class="hulyHeader-divider no-print" />
+      <div class="velcodeHeader-divider no-print" />
     {/if}
     {#if $$slots.beforeTitle && !hideBefore}
-      <div class="hulyHeader-buttonsGroup before mr-2 no-print">
+      <div class="velcodeHeader-buttonsGroup before mr-2 no-print">
         <slot name="beforeTitle" {doubleRow} />
       </div>
     {/if}
     <!-- svelte-ignore a11y-click-events-have-key-events -->
     <!-- svelte-ignore a11y-no-static-element-interactions -->
     <div
-      class="hulyHeader-titleGroup"
+      class="velcodeHeader-titleGroup"
       class:withDescription={$$slots.description && !hideDescription}
       class:notGrow={adaptive === 'autoExtra'}
       use:resizeObserver={(element) => {
@@ -247,7 +247,7 @@
 
     {#if adaptive === 'autoExtra'}
       <div
-        class="hulyHeader-spaceFiller"
+        class="velcodeHeader-spaceFiller"
         bind:this={spaceFiller}
         use:resizeObserver={(element) => {
           if (headerProps.spaceWidth !== element.clientWidth) headerProps.spaceWidth = element.clientWidth
@@ -257,21 +257,21 @@
     {/if}
 
     {#if $$slots.presence && !hidePresence}
-      <div class="hulyHeader-buttonsGroup presence no-print">
+      <div class="velcodeHeader-buttonsGroup presence no-print">
         <slot name="presence" {doubleRow} />
       </div>
     {/if}
 
     {#if $$slots.search && !hideSearch}
-      <div class="hulyHeader-buttonsGroup search no-print">
+      <div class="velcodeHeader-buttonsGroup search no-print">
         <slot name="search" {doubleRow} />
       </div>
-      {#if $$slots.actions && !hideActions}<div class="hulyHeader-divider no-print" />{/if}
+      {#if $$slots.actions && !hideActions}<div class="velcodeHeader-divider no-print" />{/if}
     {/if}
 
     {#if $$slots.extra && !hideExtra}
       <div
-        class="hulyHeader-buttonsGroup extra"
+        class="velcodeHeader-buttonsGroup extra"
         class:overflow={overflowExtra}
         use:resizeObserver={(element) => {
           headerProps.extraOverflow = element.scrollWidth > element.clientWidth
@@ -282,14 +282,14 @@
       </div>
     {/if}
     {#if $$slots.actions && !hideActions}
-      <div class="hulyHeader-buttonsGroup actions no-print">
+      <div class="velcodeHeader-buttonsGroup actions no-print">
         <slot name="actions" {doubleRow} />
       </div>
     {/if}
     {#if closeButton}
-      {#if type !== 'type-popup'}<div class="hulyHeader-divider no-print" />{/if}
+      {#if type !== 'type-popup'}<div class="velcodeHeader-divider no-print" />{/if}
       {#if closeOnEscape}
-        <div class="hulyHotKey-item no-print">Esc</div>
+        <div class="velcodeHotKey-item no-print">Esc</div>
       {/if}
       <ButtonIcon icon={IconClose} kind={'tertiary'} size={'small'} noPrint on:click={() => dispatch('close')} />
     {/if}

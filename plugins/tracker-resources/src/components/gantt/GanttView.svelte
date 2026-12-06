@@ -1228,7 +1228,7 @@
   })
 
   $: relationDocQuery = (space !== undefined ? { space } : {}) as DocumentQuery<IssueRelation>
-  // The Huly/CockroachDB adapter doesn't translate `$or` at the top level
+  // The Velcode/CockroachDB adapter doesn't translate `$or` at the top level
   // (it stringifies it as a JSONB path and crashes). Query the entire
   // space's relations instead and let the dependency-layer filter
   // client-side via barRects (only relations whose endpoints are in
@@ -2292,7 +2292,7 @@
 
   /**
    * Open the confirm dialog and resolve true on Apply / false on Cancel.
-   * The popup dispatches `close` with a boolean payload, which Huly's
+   * The popup dispatches `close` with a boolean payload, which Velcode's
    * showPopup routes to the 4th-arg resultHandler.
    *
    * When the target is a Milestone, the confirm popup gets the
@@ -3586,7 +3586,7 @@
   // and that's exactly what we want. Best-effort: silently ignore
   // failures (e.g. iframes without `allowfullscreen`).
   //
-  // A — fullscreen target = document.body so that Huly popups
+  // A — fullscreen target = document.body so that Velcode popups
   // (Issue-Editor, QuickInfo, Confirm-Cascade, etc.) remain visible.
   // Showpopup mounts popups in the workbench `<Popup>` portal which
   // sits at workbench-container level; fullscreening only `containerEl`
@@ -3694,7 +3694,7 @@
   $: hHasOverflow = totalCanvasWidth > hTrackWidth + 1
 
   // Custom vertical scrollbar thumb geometry (proxy for the existing
-  // gantt-scroller native scrollTop — Huly globally hides native bars
+  // gantt-scroller native scrollTop — Velcode globally hides native bars
   // so we render our own in DOM and let the native bar drive scrollTop).
   $: vTrackHeight = viewportHeight > 0 ? viewportHeight : 1
   $: vTotalHeight = (rows.length > 0 ? rows[rows.length - 1].y + rows[rows.length - 1].height : 0) + HEADER_HEIGHT
@@ -4349,7 +4349,7 @@
       </div>
     </div>
     <!-- Custom vertical scrollbar — DOM thumb absolutely positioned at
-         the right edge of gantt-root so Huly's globally-hidden native
+         the right edge of gantt-root so Velcode's globally-hidden native
          bar doesn't deny the user a visible scroll affordance. -->
     {#if vHasOverflow}
       <!-- svelte-ignore a11y-no-static-element-interactions -->
@@ -4694,7 +4694,7 @@
     color: var(--theme-content-color);
     opacity: 0.7;
   }
-  /* .settings-btn / .settings-popover removed — replaced by Huly's
+  /* .settings-btn / .settings-popover removed — replaced by Velcode's
      Customize-View ViewOption pattern (ToggleViewOption) which renders
      the same toggles in the standard view-settings dropdown. */
   .gantt-scroller {
@@ -4742,7 +4742,7 @@
     box-sizing: border-box;
   }
   /* Custom horizontal scrollbar — DOM-based thumb sits on top of a
-     hidden native scroll track. Bypasses Huly's global
+     hidden native scroll track. Bypasses Velcode's global
      `* { scrollbar-width: none }` and any browser overlay-scrollbar
      differences so the bar is unambiguously visible. */
   .hscroll-shell {

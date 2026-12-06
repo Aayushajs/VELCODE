@@ -318,7 +318,7 @@ class ElasticAdapter implements FullTextAdapter {
   ): Promise<IndexedDoc[]> {
     if (query.$search === undefined) return []
     const raw = String(query.$search)
-    // Route field-targeted queries (e.g. `searchTitle:value`, `identifier:HULY-`,
+    // Route field-targeted queries (e.g. `searchTitle:value`, `identifier:VELCODE-`,
     // `comments.message:foo`) through `query_string` so ES can parse the
     // field-targeted clauses and apply per-field boosts. Restrict the
     // detector to the set of fields we actually index — typing a bare colon

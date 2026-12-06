@@ -93,7 +93,7 @@ export const coreId = 'core' as Plugin
  * @public
  */
 // TODO: consider removing email?
-export const systemAccountEmail = 'anticrm@hc.engineering'
+export const systemAccountEmail = 'system@velcode.local'
 export const systemAccountUuid = '1749089e-22e6-48de-af4e-165e18fbd2f9' as AccountUuid
 export const systemAccount: Account = {
   uuid: systemAccountUuid,
