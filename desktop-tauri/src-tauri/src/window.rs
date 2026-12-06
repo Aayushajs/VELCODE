@@ -66,7 +66,11 @@ pub fn on_window_event(window: &Window, event: &WindowEvent) {
         }
         WindowEvent::Resized(_) => {
             if let Ok(maximized) = window.is_maximized() {
-                let state = if maximized { "maximized" } else { "unmaximized" };
+                let state = if maximized {
+                    "maximized"
+                } else {
+                    "unmaximized"
+                };
                 let _ = window.emit("window-state-changed", state);
             }
         }
@@ -81,9 +85,15 @@ mod tests {
 
     #[test]
     fn app_urls() {
-        assert!(is_app_url(&Url::parse("http://tauri.localhost/index.html").unwrap()));
-        assert!(is_app_url(&Url::parse("tauri://localhost/index.html").unwrap()));
+        assert!(is_app_url(
+            &Url::parse("http://tauri.localhost/index.html").unwrap()
+        ));
+        assert!(is_app_url(
+            &Url::parse("tauri://localhost/index.html").unwrap()
+        ));
         assert!(!is_app_url(&Url::parse("https://example.com").unwrap()));
-        assert!(!is_app_url(&Url::parse("http://velcode.local:8087").unwrap()));
+        assert!(!is_app_url(
+            &Url::parse("http://velcode.local:8087").unwrap()
+        ));
     }
 }

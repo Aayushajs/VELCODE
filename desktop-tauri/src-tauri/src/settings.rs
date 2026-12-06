@@ -124,7 +124,11 @@ pub fn resolve_front_url(
         .unwrap_or_else(|| {
             let domain = local_domain
                 .map(str::trim)
-                .filter(|d| !d.is_empty() && d.chars().all(|c| c.is_ascii_alphanumeric() || c == '.' || c == '-'))
+                .filter(|d| {
+                    !d.is_empty()
+                        && d.chars()
+                            .all(|c| c.is_ascii_alphanumeric() || c == '.' || c == '-')
+                })
                 .unwrap_or("velcode.local");
             format!("http://{domain}:8087")
         })
@@ -171,14 +175,22 @@ mod tests {
     #[test]
     fn resolve_priority() {
         assert_eq!(
-            resolve_front_url(Some("https://saved.example"), Some("https://env.example"), None, None),
+            resolve_front_url(
+                Some("https://saved.example"),
+                Some("https://env.example"),
+                None,
+                None
+            ),
             "https://saved.example"
         );
         assert_eq!(
             resolve_front_url(None, Some(""), Some("https://build.example"), None),
             "https://build.example"
         );
-        assert_eq!(resolve_front_url(None, None, None, None), "http://velcode.local:8087");
+        assert_eq!(
+            resolve_front_url(None, None, None, None),
+            "http://velcode.local:8087"
+        );
         assert_eq!(
             resolve_front_url(None, None, None, Some("dev.velcode.test")),
             "http://dev.velcode.test:8087"

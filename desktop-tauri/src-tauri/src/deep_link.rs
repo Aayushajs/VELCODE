@@ -117,6 +117,9 @@ mod tests {
             classify(&url("velcode://workbench/ws/tracker")),
             Route::Link("velcode://workbench/ws/tracker".into())
         );
-        assert_eq!(classify(&url("https://example.com/login/auth?token=x")), Route::Ignore);
+        assert_eq!(
+            classify(&url("https://example.com/login/auth?token=x")),
+            Route::Ignore
+        );
     }
 }

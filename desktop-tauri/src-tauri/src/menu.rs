@@ -24,7 +24,8 @@ pub fn install(app: &AppHandle) -> tauri::Result<()> {
     let settings = MenuItemBuilder::with_id("settings", "Settings")
         .accelerator("CmdOrCtrl+,")
         .build(app)?;
-    let select_workspace = MenuItemBuilder::with_id("select-workspace", "Select workspace").build(app)?;
+    let select_workspace =
+        MenuItemBuilder::with_id("select-workspace", "Select workspace").build(app)?;
     let logout = MenuItemBuilder::with_id("logout", "Log out").build(app)?;
     let exit = MenuItemBuilder::with_id("exit", "Exit")
         .accelerator("CmdOrCtrl+Q")
@@ -110,7 +111,11 @@ pub fn perform(app: &AppHandle, action: &str) {
         "logout" => emit(app, "logout"),
         "exit" => app.exit(0),
         "undo" | "redo" | "cut" | "copy" | "paste" | "delete" | "select-all" => {
-            let command = if action == "select-all" { "selectAll" } else { action };
+            let command = if action == "select-all" {
+                "selectAll"
+            } else {
+                action
+            };
             let _ = window.eval(&format!("document.execCommand('{command}')"));
         }
         "find" => emit(app, "open-find-bar"),
