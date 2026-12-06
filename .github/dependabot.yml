@@ -1,22 +1,19 @@
-# Basic set up for three package managers
+# Dependency update PRs. The Rush monorepo itself is updated with `rush update`
+# (Dependabot does not understand Rush), so only standalone manifests are listed.
 
 version: 2
 updates:
-
-  # Maintain dependencies for GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
 
-  # Maintain dependencies for npm
   - package-ecosystem: "npm"
-    directory: "/"
+    directory: "/desktop-tauri"
     schedule:
-      interval: "daily"
+      interval: "weekly"
 
-  # Maintain dependencies for Docker
-  - package-ecosystem: "docker"
-    directory: "/"
+  - package-ecosystem: "cargo"
+    directory: "/desktop-tauri/src-tauri"
     schedule:
-      interval: "daily"
+      interval: "weekly"
