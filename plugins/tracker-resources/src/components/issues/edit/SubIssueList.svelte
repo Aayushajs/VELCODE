@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { ActionContext } from '@hcengineering/presentation'
-  import { Issue } from '@hcengineering/tracker'
-  import { AnyComponent, AnySvelteComponent, registerFocus } from '@hcengineering/ui'
-  import { ViewOptions, Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { List, ListSelectionProvider, SelectDirection } from '@hcengineering/view-resources'
+  import { Class, Doc, DocumentQuery, Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { ActionContext } from '@velcode/presentation'
+  import { Issue } from '@velcode/tracker'
+  import { AnyComponent, AnySvelteComponent, registerFocus } from '@velcode/ui'
+  import { ViewOptions, Viewlet, ViewletPreference } from '@velcode/view'
+  import { List, ListSelectionProvider, SelectDirection } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../../../plugin'
 

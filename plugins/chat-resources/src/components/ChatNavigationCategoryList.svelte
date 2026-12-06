@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import card, { MasterTag } from '@hcengineering/card'
-  import { Ref, SortingOrder } from '@hcengineering/core'
-  import { SpecialView } from '@hcengineering/workbench-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import view, { BuildModelKey, type ViewOptions } from '@hcengineering/view'
+  import card, { MasterTag } from '@velcode/card'
+  import { Ref, SortingOrder } from '@velcode/core'
+  import { SpecialView } from '@velcode/workbench-resources'
+  import { getClient } from '@velcode/presentation'
+  import view, { BuildModelKey, type ViewOptions } from '@velcode/view'
 
   export let type: Ref<MasterTag>
 

@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { ContextId, Process, ProcessContext } from '@hcengineering/process'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
-  import { EditBox, getCurrentLocation, Grid, Modal, navigate } from '@hcengineering/ui'
+  import core from '@velcode/core'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { ContextId, Process, ProcessContext } from '@velcode/process'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
+  import { EditBox, getCurrentLocation, Grid, Modal, navigate } from '@velcode/ui'
   import plugin from '../../plugin'
   import ProcessContextRawPresenter from '../contextEditors/ProcessContextRawPresenter.svelte'
   import AsideStepEditor from './AsideStepEditor.svelte'

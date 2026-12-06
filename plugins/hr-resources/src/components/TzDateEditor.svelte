@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { fromTzDate, toTzDate, TzDate } from '@hcengineering/hr'
+  import { fromTzDate, toTzDate, TzDate } from '@velcode/hr'
 
-  // import { IntlString } from '@hcengineering/platform'
-  import { DateRangePresenter } from '@hcengineering/ui'
+  // import { IntlString } from '@velcode/platform'
+  import { DateRangePresenter } from '@velcode/ui'
 
   export let value: TzDate | null | undefined
   export let onChange: (value: TzDate | null | undefined) => void

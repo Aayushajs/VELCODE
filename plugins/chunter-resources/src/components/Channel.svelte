@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, getCurrentAccount, Ref } from '@hcengineering/core'
-  import notification, { DocNotifyContext } from '@hcengineering/notification'
-  import activity, { ActivityMessage, WithReferences } from '@hcengineering/activity'
-  import { getClient, isSpace } from '@hcengineering/presentation'
-  import { getMessageFromLoc, messageInFocus } from '@hcengineering/activity-resources'
-  import { location as locationStore } from '@hcengineering/ui'
+  import { Doc, getCurrentAccount, Ref } from '@velcode/core'
+  import notification, { DocNotifyContext } from '@velcode/notification'
+  import activity, { ActivityMessage, WithReferences } from '@velcode/activity'
+  import { getClient, isSpace } from '@velcode/presentation'
+  import { getMessageFromLoc, messageInFocus } from '@velcode/activity-resources'
+  import { location as locationStore } from '@velcode/ui'
   import { onDestroy } from 'svelte'
 
   import chunter from '../plugin'

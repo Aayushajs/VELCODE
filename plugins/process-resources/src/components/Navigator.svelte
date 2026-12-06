@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { cardId } from '@hcengineering/card'
-  import { processId, Process } from '@hcengineering/process'
-  import { deviceOptionsStore as deviceInfo, NavItem, Scroller } from '@hcengineering/ui'
-  import { NavLink } from '@hcengineering/view-resources'
-  import { NavFooter, NavHeader, SavedView } from '@hcengineering/workbench-resources'
+  import { cardId } from '@velcode/card'
+  import { processId, Process } from '@velcode/process'
+  import { deviceOptionsStore as deviceInfo, NavItem, Scroller } from '@velcode/ui'
+  import { NavLink } from '@velcode/view-resources'
+  import { NavFooter, NavHeader, SavedView } from '@velcode/workbench-resources'
   import plugin from '../plugin'
   import { Special } from '../types'
 
@@ -33,7 +33,7 @@
   class="antiPanel-navigator {$deviceInfo.navigator.direction === 'horizontal' ? 'portrait' : 'landscape'} border-left"
   class:fly={$deviceInfo.navigator.float}
 >
-  <div class="antiPanel-wrap__content hulyNavPanel-container">
+  <div class="antiPanel-wrap__content velcodeNavPanel-container">
     <NavHeader label={plugin.string.Processes} />
     {#each specials as special}
       <NavLink space={special._id} app={processId}>

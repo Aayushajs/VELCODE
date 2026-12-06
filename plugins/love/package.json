@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/love",
+  "name": "@velcode/love",
   "version": "0.7.0",
   "main": "lib/index.js",
   "svelte": "src/index.ts",
@@ -22,7 +22,7 @@
     "_phase:validate": "compile validate"
   },
   "devDependencies": {
-    "@hcengineering/platform-rig": "workspace:^0.7.21",
+    "@velcode/platform-rig": "workspace:^0.7.21",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "eslint-plugin-import": "^2.26.0",
     "eslint-plugin-promise": "^6.1.1",
@@ -38,20 +38,20 @@
     "prettier-plugin-svelte": "^3.4.0"
   },
   "dependencies": {
-    "@hcengineering/platform": "workspace:^0.7.20",
-    "@hcengineering/contact": "workspace:^0.7.0",
-    "@hcengineering/preference": "workspace:^0.7.0",
-    "@hcengineering/notification": "workspace:^0.7.0",
-    "@hcengineering/ui": "workspace:^0.7.0",
-    "@hcengineering/calendar": "workspace:^0.7.0",
-    "@hcengineering/drive": "workspace:^0.7.0",
-    "@hcengineering/core": "workspace:^0.7.26",
-    "@hcengineering/view": "workspace:^0.7.0",
-    "@hcengineering/workbench": "workspace:^0.7.0"
+    "@velcode/platform": "workspace:^0.7.20",
+    "@velcode/contact": "workspace:^0.7.0",
+    "@velcode/preference": "workspace:^0.7.0",
+    "@velcode/notification": "workspace:^0.7.0",
+    "@velcode/ui": "workspace:^0.7.0",
+    "@velcode/calendar": "workspace:^0.7.0",
+    "@velcode/drive": "workspace:^0.7.0",
+    "@velcode/core": "workspace:^0.7.26",
+    "@velcode/view": "workspace:^0.7.0",
+    "@velcode/workbench": "workspace:^0.7.0"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hcengineering/platform.git"
+    "url": "git+https://github.com/Aayushajs/VELCODE.git"
   },
   "publishConfig": {
     "access": "public"

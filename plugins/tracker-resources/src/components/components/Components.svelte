@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocumentQuery } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { Component } from '@hcengineering/tracker'
+  import { DocumentQuery } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { Component } from '@velcode/tracker'
   import tracker from '../../plugin'
   import { ComponentsFilterMode } from '../../utils'
   import ComponentBrowser from './ComponentBrowser.svelte'

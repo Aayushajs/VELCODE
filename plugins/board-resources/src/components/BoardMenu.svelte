@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Ref, Space } from '@hcengineering/core'
-  import { Label, Button, Component, IconBack, IconClose } from '@hcengineering/ui'
+  import { Ref, Space } from '@velcode/core'
+  import { Label, Button, Component, IconBack, IconClose } from '@velcode/ui'
   import board from '../plugin'
-  import { createQuery } from '@hcengineering/presentation'
-  import { MenuPage } from '@hcengineering/board'
+  import { createQuery } from '@velcode/presentation'
+  import { MenuPage } from '@velcode/board'
   import { createEventDispatcher } from 'svelte'
 
   export let currentSpace: Ref<Space> | undefined

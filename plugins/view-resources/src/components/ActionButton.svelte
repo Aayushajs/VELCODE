@@ -15,10 +15,10 @@
 
 <script lang="ts">
   import { ComponentProps } from 'svelte'
-  import { Button } from '@hcengineering/ui'
-  import { Doc, Ref } from '@hcengineering/core'
-  import { Action, ViewContextType } from '@hcengineering/view'
-  import { getClient } from '@hcengineering/presentation'
+  import { Button } from '@velcode/ui'
+  import { Doc, Ref } from '@velcode/core'
+  import { Action, ViewContextType } from '@velcode/view'
+  import { getClient } from '@velcode/presentation'
   import { filterAvailableActions, invokeAction } from '../actions'
   import view from '../plugin'
 

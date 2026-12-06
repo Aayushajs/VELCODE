@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActivityMessagePreview } from '@hcengineering/activity-resources'
-  import { ReactionInboxNotification } from '@hcengineering/notification'
-  import { createQuery } from '@hcengineering/presentation'
-  import { ActivityMessage } from '@hcengineering/activity'
-  import { Doc } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Person } from '@hcengineering/contact'
-  import { Label } from '@hcengineering/ui'
-  import { EmojiPresenter } from '@hcengineering/emoji-resources'
+  import { ActivityMessagePreview } from '@velcode/activity-resources'
+  import { ReactionInboxNotification } from '@velcode/notification'
+  import { createQuery } from '@velcode/presentation'
+  import { ActivityMessage } from '@velcode/activity'
+  import { Doc } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Person } from '@velcode/contact'
+  import { Label } from '@velcode/ui'
+  import { EmojiPresenter } from '@velcode/emoji-resources'
 
   import PreviewTemplate from '../preview/PreviewTemplate.svelte'
   import inbox from '../../plugin'

@@ -422,14 +422,14 @@ describe('config', () => {
 
       test('handles QMS server URL update scenario', () => {
         const oldUserDataConfig: PackedConfig = {
-          server: 'https://old.tracex.co',
-          updatesChannelKey: 'tracex',
+          server: 'https://old.qms.velcode.example',
+          updatesChannelKey: 'velcodeqms',
           _version: '0.7.100'
         }
 
         const newBundledConfig: PackedConfig = {
-          server: 'https://app.tracex.co/',
-          updatesChannelKey: 'tracex'
+          server: 'https://app.qms.velcode.example/',
+          updatesChannelKey: 'velcodeqms'
         }
 
         let readCallCount = 0
@@ -462,8 +462,8 @@ describe('config', () => {
         const result = readPackedConfig()
 
         // Server URL should be updated from bundled config
-        expect(result?.server).toBe('https://app.tracex.co/')
-        expect(result?.updatesChannelKey).toBe('tracex')
+        expect(result?.server).toBe('https://app.qms.velcode.example/')
+        expect(result?.updatesChannelKey).toBe('velcodeqms')
         expect(result?._version).toBe('1.0.0')
       })
     })

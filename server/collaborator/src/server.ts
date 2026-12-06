@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { MeasureContext, generateId, metricsAggregate } from '@hcengineering/core'
-import type { StorageAdapter } from '@hcengineering/server-core'
-import { Token, TokenError, decodeToken } from '@hcengineering/server-token'
+import { Analytics } from '@velcode/analytics'
+import { MeasureContext, generateId, metricsAggregate } from '@velcode/core'
+import type { StorageAdapter } from '@velcode/server-core'
+import { Token, TokenError, decodeToken } from '@velcode/server-token'
 import { Hocuspocus } from '@hocuspocus/server'
 import bp from 'body-parser'
 import cors from 'cors'

@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { translate } from '@hcengineering/platform'
-import textEditor, { type ActionContext } from '@hcengineering/text-editor'
-import { getEventPositionElement, SelectPopup, showPopup } from '@hcengineering/ui'
+import { translate } from '@velcode/platform'
+import textEditor, { type ActionContext } from '@velcode/text-editor'
+import { getEventPositionElement, SelectPopup, showPopup } from '@velcode/ui'
 import { type Editor } from '@tiptap/core'
 import TiptapTable from '@tiptap/extension-table'
 import { CellSelection, TableMap } from '@tiptap/pm/tables'

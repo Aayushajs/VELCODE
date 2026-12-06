@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag, Tag } from '@hcengineering/card'
-  import { AnyAttribute, Class, Doc, Ref } from '@hcengineering/core'
-  import { Context, createContext, parseContext, Process, SelectedContext } from '@hcengineering/process'
+  import { MasterTag, Tag } from '@velcode/card'
+  import { AnyAttribute, Class, Doc, Ref } from '@velcode/core'
+  import { Context, createContext, parseContext, Process, SelectedContext } from '@velcode/process'
   import {
     AnySvelteComponent,
     Button,
@@ -25,8 +25,8 @@
     Label,
     showPopup,
     tooltip
-  } from '@hcengineering/ui'
-  import { AttributeCategory } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { AttributeCategory } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import ContextSelectorPopup from './attributeEditors/ContextSelectorPopup.svelte'
   import ContextValue from './attributeEditors/ContextValue.svelte'

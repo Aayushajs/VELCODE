@@ -15,8 +15,8 @@
 
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Ref, Blob } from '@hcengineering/core'
-  import { isCustomEmoji, type ExtendedEmoji } from '@hcengineering/emoji'
+  import { Ref, Blob } from '@velcode/core'
+  import { isCustomEmoji, type ExtendedEmoji } from '@velcode/emoji'
 
   import EmojiButton from './EmojiButton.svelte'
 
@@ -28,7 +28,7 @@
   const dispatch = createEventDispatcher()
 </script>
 
-<div class="hulyPopupEmoji-group__palette">
+<div class="velcodePopupEmoji-group__palette">
   {#each emojis as emoji}
     <EmojiButton
       {emoji}
@@ -48,7 +48,7 @@
 </div>
 
 <style lang="scss">
-  .hulyPopupEmoji-group__palette {
+  .velcodePopupEmoji-group__palette {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;

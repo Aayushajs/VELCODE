@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import { Class, ClassifierKind, Doc, Ref } from '@hcengineering/core'
-  import { getClient, IconWithEmoji } from '@hcengineering/presentation'
-  import { type ButtonKind, type ButtonSize, DropdownIntlItem, NestedDropdown } from '@hcengineering/ui'
+  import { MasterTag } from '@velcode/card'
+  import { Class, ClassifierKind, Doc, Ref } from '@velcode/core'
+  import { getClient, IconWithEmoji } from '@velcode/presentation'
+  import { type ButtonKind, type ButtonSize, DropdownIntlItem, NestedDropdown } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import card from '../plugin'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import { getFirstCreatableSubtype, getRootType, isBaseTypeWithSubtypes } from '../utils'
 
   export let value: Ref<MasterTag> | null

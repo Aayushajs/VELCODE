@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Label, Loading } from '@hcengineering/ui'
+  import { Label, Loading } from '@velcode/ui'
 
   import communication from '../../plugin'
 </script>

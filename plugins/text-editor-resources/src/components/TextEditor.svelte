@@ -14,12 +14,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { type Blob, Markup, type Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { EmptyMarkup, getMarkup, markupToJSON } from '@hcengineering/text'
-  import textEditor from '@hcengineering/text-editor'
-  import { themeStore } from '@hcengineering/ui'
+  import { Analytics } from '@velcode/analytics'
+  import { type Blob, Markup, type Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { EmptyMarkup, getMarkup, markupToJSON } from '@velcode/text'
+  import textEditor from '@velcode/text-editor'
+  import { themeStore } from '@velcode/ui'
   import { Content, Editor, FocusPosition, mergeAttributes } from '@tiptap/core'
   import { ParseOptions } from '@tiptap/pm/model'
   import { EditorView } from '@tiptap/pm/view'

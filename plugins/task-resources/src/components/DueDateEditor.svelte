@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { DueDatePresenter, ButtonSize, ButtonKind } from '@hcengineering/ui'
-  import { WithLookup } from '@hcengineering/core'
-  import task, { Task } from '@hcengineering/task'
-  import { statusStore } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { DueDatePresenter, ButtonSize, ButtonKind } from '@velcode/ui'
+  import { WithLookup } from '@velcode/core'
+  import task, { Task } from '@velcode/task'
+  import { statusStore } from '@velcode/view-resources'
 
   export let object: WithLookup<Task>
   export let width: string | undefined = undefined

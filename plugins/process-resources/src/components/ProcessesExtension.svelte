@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { PermissionsStore } from '@hcengineering/contact'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import core, { Doc, FindOptions, Ref, SortingOrder, TypedSpace } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Execution, Process } from '@hcengineering/process'
+  import { Card } from '@velcode/card'
+  import { PermissionsStore } from '@velcode/contact'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import core, { Doc, FindOptions, Ref, SortingOrder, TypedSpace } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Execution, Process } from '@velcode/process'
   import {
     Button,
     eventToHTMLElement,
@@ -28,15 +28,15 @@
     resizeObserver,
     Section,
     showPopup
-  } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference, ViewOptions } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference, ViewOptions } from '@velcode/view'
   import {
     List,
     ListSelectionProvider,
     noCategory,
     SelectDirection,
     ViewletsSettingButton
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import process from '../plugin'
   import RunProcessPopup from './RunProcessPopup.svelte'

@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole, Class, Doc, getCurrentAccount, Ref } from '@hcengineering/core'
-  import notification, { BrowserNotification } from '@hcengineering/notification'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { addNotification, getCurrentResolvedLocation, Location, NotificationSeverity } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { parseLinkId } from '@hcengineering/view-resources'
-  import { Analytics } from '@hcengineering/analytics'
-  import workbench, { Application } from '@hcengineering/workbench'
-  import { getResource } from '@hcengineering/platform'
+  import { AccountRole, Class, Doc, getCurrentAccount, Ref } from '@velcode/core'
+  import notification, { BrowserNotification } from '@velcode/notification'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { addNotification, getCurrentResolvedLocation, Location, NotificationSeverity } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { parseLinkId } from '@velcode/view-resources'
+  import { Analytics } from '@velcode/analytics'
+  import workbench, { Application } from '@velcode/workbench'
+  import { getResource } from '@velcode/platform'
 
   import { checkPermission, pushAllowed, subscribePush } from '../utils'
   import Notification from './Notification.svelte'

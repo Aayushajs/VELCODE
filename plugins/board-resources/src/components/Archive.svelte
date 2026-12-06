@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Ref, Space } from '@hcengineering/core'
-  import { Button, TextArea } from '@hcengineering/ui'
+  import { Ref, Space } from '@velcode/core'
+  import { Button, TextArea } from '@velcode/ui'
   import board from '../plugin'
   import CardsArchive from './CardArchive.svelte'
   import ListArchive from './ListArchive.svelte'

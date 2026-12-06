@@ -22,8 +22,8 @@ import {
   type MeasureContext,
   type Ref,
   type WorkspaceIds
-} from '@hcengineering/core'
-import { type StorageAdapter } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { type StorageAdapter } from '@velcode/server-core'
 import { Buffer } from 'buffer'
 import { UnifiedConverter } from '../converter'
 

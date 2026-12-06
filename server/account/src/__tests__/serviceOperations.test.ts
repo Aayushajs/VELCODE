@@ -21,9 +21,9 @@ import {
   type PersonUuid,
   SocialIdType,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import platform, { PlatformError, Status, Severity } from '@hcengineering/platform'
-import { decodeTokenVerbose } from '@hcengineering/server-token'
+} from '@velcode/core'
+import platform, { PlatformError, Status, Severity } from '@velcode/platform'
+import { decodeTokenVerbose } from '@velcode/server-token'
 
 import {
   type AccountDB,
@@ -51,8 +51,8 @@ import {
 } from '../serviceOperations'
 
 // Mock platform
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     ...actual.default,
@@ -62,7 +62,7 @@ jest.mock('@hcengineering/platform', () => {
 })
 
 // Mock server-token
-jest.mock('@hcengineering/server-token', () => ({
+jest.mock('@velcode/server-token', () => ({
   decodeTokenVerbose: jest.fn(),
   generateToken: jest.fn()
 }))
@@ -217,7 +217,7 @@ describe('integration methods', () => {
   const mockBranding = null
   const mockToken = 'test-token'
 
-  const integrationServices = ['github', 'telegram-bot', 'hulygram', 'mailbox']
+  const integrationServices = ['github', 'telegram-bot', 'velcodegram', 'mailbox']
 
   beforeEach(() => {
     jest.clearAllMocks()

@@ -20,8 +20,8 @@ import {
   IntegrationKey,
   IntegrationSecret,
   type AccountClient
-} from '@hcengineering/account-client'
-import { IntegrationKind, PersonId, WorkspaceUuid } from '@hcengineering/core'
+} from '@velcode/account-client'
+import { IntegrationKind, PersonId, WorkspaceUuid } from '@velcode/core'
 import { v4 as uuid } from 'uuid'
 
 import { IntegrationClient, IntegrationEventData, IntegrationUpdatedData, IntegrationErrorData } from './types'

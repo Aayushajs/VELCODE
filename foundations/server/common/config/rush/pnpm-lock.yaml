@@ -12,32 +12,32 @@ importers:
 
   ../../packages/client:
     dependencies:
-      '@hcengineering/account-client':
+      '@velcode/account-client':
         specifier: ^0.7.25
         version: 0.7.25
-      '@hcengineering/client':
+      '@velcode/client':
         specifier: ^0.7.19
         version: 0.7.19
-      '@hcengineering/client-resources':
+      '@velcode/client-resources':
         specifier: ^0.7.19
         version: 0.7.19
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
-      '@hcengineering/server-token':
+      '@velcode/server-token':
         specifier: ^0.7.18
         version: 0.7.18
       ws:
         specifier: ^8.18.2
         version: 8.18.3(utf-8-validate@6.0.5)
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -91,16 +91,16 @@ importers:
 
   ../../packages/collaboration:
     dependencies:
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
-      '@hcengineering/text':
+      '@velcode/text':
         specifier: ^0.7.19
         version: 0.7.19(prosemirror-inputrules@1.5.1)(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.41.3)
-      '@hcengineering/text-ydoc':
+      '@velcode/text-ydoc':
         specifier: ^0.7.19
         version: 0.7.19(prosemirror-inputrules@1.5.1)(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.41.3)
       base64-js:
@@ -110,7 +110,7 @@ importers:
         specifier: ^13.6.27
         version: 13.6.27
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -158,25 +158,25 @@ importers:
 
   ../../packages/core:
     dependencies:
-      '@hcengineering/analytics':
+      '@velcode/analytics':
         specifier: ^0.7.19
         version: 0.7.19
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/query':
+      '@velcode/query':
         specifier: ^0.7.18
         version: 0.7.18
-      '@hcengineering/rpc':
+      '@velcode/rpc':
         specifier: ^0.7.18
         version: 0.7.18
-      '@hcengineering/server-token':
+      '@velcode/server-token':
         specifier: ^0.7.18
         version: 0.7.18
-      '@hcengineering/storage':
+      '@velcode/storage':
         specifier: ^0.7.18
         version: 0.7.18
       fast-equals:
@@ -186,7 +186,7 @@ importers:
         specifier: ^8.3.2
         version: 8.3.2
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -237,20 +237,20 @@ importers:
 
   ../../packages/datalake:
     dependencies:
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
-      '@hcengineering/server-token':
+      '@velcode/server-token':
         specifier: ^0.7.18
         version: 0.7.18
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -304,20 +304,20 @@ importers:
       '@elastic/elasticsearch':
         specifier: ^7.17.14
         version: 7.17.14
-      '@hcengineering/analytics':
+      '@velcode/analytics':
         specifier: ^0.7.19
         version: 0.7.19
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -363,25 +363,25 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
-  ../../packages/hulylake:
+  ../../packages/velcodelake:
     dependencies:
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/hulylake-client':
+      '@velcode/velcodelake-client':
         specifier: ^0.7.18
         version: 0.7.18
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
-      '@hcengineering/server-token':
+      '@velcode/server-token':
         specifier: ^0.7.18
         version: 0.7.18
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -432,23 +432,23 @@ importers:
 
   ../../packages/kafka:
     dependencies:
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
-      '@hcengineering/storage':
+      '@velcode/storage':
         specifier: ^0.7.18
         version: 0.7.18
       kafkajs:
         specifier: ^2.2.4
         version: 2.2.4
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -496,29 +496,29 @@ importers:
 
   ../../packages/middleware:
     dependencies:
-      '@hcengineering/analytics':
+      '@velcode/analytics':
         specifier: ^0.7.19
         version: 0.7.19
-      '@hcengineering/contact':
+      '@velcode/contact':
         specifier: ^0.7.0
         version: 0.7.0
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/query':
+      '@velcode/query':
         specifier: ^0.7.18
         version: 0.7.18
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
       fast-equals:
         specifier: ^5.2.2
         version: 5.3.2
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -566,20 +566,20 @@ importers:
 
   ../../packages/minio:
     dependencies:
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
       minio:
         specifier: ^8.0.5
         version: 8.0.6
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -627,13 +627,13 @@ importers:
 
   ../../packages/mongo:
     dependencies:
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
       bson:
@@ -643,7 +643,7 @@ importers:
         specifier: ^6.16.0
         version: 6.20.0
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -691,23 +691,23 @@ importers:
 
   ../../packages/postgres:
     dependencies:
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/postgres-base':
+      '@velcode/postgres-base':
         specifier: ^0.7.18
         version: 0.7.18
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
       postgres:
         specifier: ^3.4.7
         version: 3.4.7
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -764,23 +764,23 @@ importers:
       '@aws-sdk/s3-request-presigner':
         specifier: ^3.738.0
         version: 3.925.0
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
-      '@hcengineering/storage':
+      '@velcode/storage':
         specifier: ^0.7.18
         version: 0.7.18
       '@smithy/node-http-handler':
         specifier: ^4.0.2
         version: 4.4.4
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -828,32 +828,32 @@ importers:
 
   ../../packages/server:
     dependencies:
-      '@hcengineering/account-client':
+      '@velcode/account-client':
         specifier: ^0.7.25
         version: 0.7.25
-      '@hcengineering/analytics':
+      '@velcode/analytics':
         specifier: ^0.7.19
         version: 0.7.19
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/rpc':
+      '@velcode/rpc':
         specifier: ^0.7.18
         version: 0.7.18
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
-      '@hcengineering/server-token':
+      '@velcode/server-token':
         specifier: ^0.7.18
         version: 0.7.18
       utf-8-validate:
         specifier: ^6.0.4
         version: 6.0.5
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -904,38 +904,38 @@ importers:
 
   ../../packages/server-storage:
     dependencies:
-      '@hcengineering/analytics':
+      '@velcode/analytics':
         specifier: ^0.7.19
         version: 0.7.19
-      '@hcengineering/core':
+      '@velcode/core':
         specifier: ^0.7.26
         version: 0.7.26
-      '@hcengineering/datalake':
+      '@velcode/datalake':
         specifier: workspace:^0.7.18
         version: link:../datalake
-      '@hcengineering/hulylake':
+      '@velcode/velcodelake':
         specifier: workspace:^0.7.18
-        version: link:../hulylake
-      '@hcengineering/minio':
+        version: link:../velcodelake
+      '@velcode/minio':
         specifier: workspace:^0.7.18
         version: link:../minio
-      '@hcengineering/platform':
+      '@velcode/platform':
         specifier: ^0.7.20
         version: 0.7.20
-      '@hcengineering/s3':
+      '@velcode/s3':
         specifier: workspace:^0.7.18
         version: link:../s3
-      '@hcengineering/server-core':
+      '@velcode/server-core':
         specifier: workspace:^0.7.19
         version: link:../core
-      '@hcengineering/server-token':
+      '@velcode/server-token':
         specifier: ^0.7.18
         version: 0.7.18
-      '@hcengineering/storage':
+      '@velcode/storage':
         specifier: ^0.7.18
         version: 0.7.18
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@types/jest':
@@ -989,7 +989,7 @@ importers:
 
   ../scripts:
     devDependencies:
-      '@hcengineering/platform-rig':
+      '@velcode/platform-rig':
         specifier: ^0.7.19
         version: 0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))
       '@typescript-eslint/eslint-plugin':
@@ -1570,80 +1570,80 @@ packages:
   '@formatjs/intl-localematcher@0.6.2':
     resolution: {integrity: sha512-XOMO2Hupl0wdd172Y06h6kLpBz6Dv+J4okPLl4LPtzbr8f66WbIoy4ev98EBuZ6ZK4h5ydTN6XneT4QVpD7cdA==}
 
-  '@hcengineering/account-client@0.7.25':
+  '@velcode/account-client@0.7.25':
     resolution: {integrity: sha512-GHGitAfJjljj201TxmeFZSN6qw/FSblDs0ljpl230eBd4EB7jDpAbUyCNdvUt1CK0uBbJECtPrfbmiuBVPvI8w==}
 
-  '@hcengineering/analytics@0.7.19':
+  '@velcode/analytics@0.7.19':
     resolution: {integrity: sha512-fdsNGs/OlFqBrE/byUXWWZoTwfKXLR8sg07JHgZAEumuI19W1BnJM3tb0Eih4lFQl16DEjT7zxtXaWcU797u3Q==}
 
-  '@hcengineering/card@0.7.0':
+  '@velcode/card@0.7.0':
     resolution: {integrity: sha512-8tviVI1Hf8IE1EIMLd+VmWIE3T5wQz1CYIW7Dwd4Vc+1uZllGTYTM3cGT1jDbHWeQCgLcyG/OlGEKlpHl30Tew==}
 
-  '@hcengineering/client-resources@0.7.19':
+  '@velcode/client-resources@0.7.19':
     resolution: {integrity: sha512-+B3S36smtUyRMTErcOyBoFFwmU+xOgkKxUVIBzVG7V6zosrjB+imUumi3aeObaUdFfDX/52ONUypPCt8ZIOlNA==}
 
-  '@hcengineering/client@0.7.19':
+  '@velcode/client@0.7.19':
     resolution: {integrity: sha512-fFvTRLi2kx7IGlybB2u42rmenZFn/tow4jjvyprSfwEvNPBjEOC3l7JpEI2DhmiEfze+k59IJQWBHFV6uU998A==}
 
-  '@hcengineering/contact@0.7.0':
+  '@velcode/contact@0.7.0':
     resolution: {integrity: sha512-vrgkI/bZ74Mv/yCIXbv6pVCU/vHYEY8XJ+b2Xl79K4qrKP/+iArHTUtpquU0tqpC8eV5lTRbdrxSbFr6JXzNpw==}
 
-  '@hcengineering/core@0.7.26':
+  '@velcode/core@0.7.26':
     resolution: {integrity: sha512-VUKnNnsl44VJCs/HWFP1KUVUti4/eS4YgLCVWaGjPUzwOiC0cHRGwW+7ukqAlb4b6jTD12Qwa9qdFF3qAPEz9A==}
 
-  '@hcengineering/hulylake-client@0.7.18':
+  '@velcode/velcodelake-client@0.7.18':
     resolution: {integrity: sha512-i9xYd/Ooi/thJxj3hU1WrM26duuY0vfdbyMtoSf+Uxnmbs/Ugc3a64LiSMZTZJAf9FZP5bVtKq55fkKJ4h9/oQ==}
 
-  '@hcengineering/measurements@0.7.19':
+  '@velcode/measurements@0.7.19':
     resolution: {integrity: sha512-hw/fhqoJfchSBdGbjx+UbuOqf6omp/pjPsaabixcgw1BYO5F4X4G+b07yfZxMNf1PnLfwntCleisuNqLvjD+gw==}
 
-  '@hcengineering/platform-rig@0.7.19':
+  '@velcode/platform-rig@0.7.19':
     resolution: {integrity: sha512-3Fi5nU+nEPjzzcm3FIfEZU+ZgdkiSfL46ojbj42jdXnWMkxew2aZZVtfmIpPnMUP9AMZlj2/EA+yOcMzfY/VmA==}
     hasBin: true
 
-  '@hcengineering/platform@0.7.20':
+  '@velcode/platform@0.7.20':
     resolution: {integrity: sha512-T84Obdt408ZBmYCzK+WaQcehHO1g59NbynQk0F9Y+DnB819OfCcgTzoIhTh4aXNY39X2sJ9qhgacZ3D23nenuQ==}
 
-  '@hcengineering/postgres-base@0.7.18':
+  '@velcode/postgres-base@0.7.18':
     resolution: {integrity: sha512-pJGUicOMc/AGzxW3UTo3/Ck05W4Z21r6jbRNsBqnW6+0AgGwUgbwvLEm4jFH8eNJzIM3uFk+sffibKE3HEHVdw==}
 
-  '@hcengineering/preference@0.7.0':
+  '@velcode/preference@0.7.0':
     resolution: {integrity: sha512-VdmWaR20xu4KhFhRAr86IZ4lB8sPD8DieN0qacIB/EXkqgdYpDov0zCR4SYI1HLSk7YR7bhnEWZXTvGc1N8a6Q==}
 
-  '@hcengineering/query@0.7.18':
+  '@velcode/query@0.7.18':
     resolution: {integrity: sha512-fYQYmjdvNkBg/QXId1++eB9GsTm0iZ/tbO80Ti/T6vzaxQHEjX+1u0NerP+5OTc3NhEq5sXsA9VA8R0XhXdfaA==}
 
-  '@hcengineering/retry@0.7.18':
+  '@velcode/retry@0.7.18':
     resolution: {integrity: sha512-aSQd5PK3Nywie+4kxtJeOYKbiyIXPy+7O6aJah7HpWY6Ez1Ei4SmBnYWoLpVHuMcNLK8r5hF0k5eQGaT91WBPg==}
 
-  '@hcengineering/rpc@0.7.18':
+  '@velcode/rpc@0.7.18':
     resolution: {integrity: sha512-L393qKhpjttoYl+3fa92BQ6FQswwoLRG9QRzdJ03zJ6r3kIdM4N7+bLkaWEpFaRI31fLGwx0Ao/9jbO2MmB9aQ==}
 
-  '@hcengineering/server-token@0.7.18':
+  '@velcode/server-token@0.7.18':
     resolution: {integrity: sha512-/p5rOrnYb+qe9aez3qZpVS0iUG4edUDcWiyjr8qSsYSSNmlmLX5R6c+RW9NFuBXu64ZAFSf04+XEx+tr2flI2A==}
 
-  '@hcengineering/storage@0.7.18':
+  '@velcode/storage@0.7.18':
     resolution: {integrity: sha512-aGP1wR+bgKWKdi4QVuxQmpsGX8+pA8kcCLqIuK5aBu2/EJf8Zje5WBY0NeZdWwCL3B0FCoYtrWfWdyYhTuuweA==}
 
-  '@hcengineering/templates@0.7.0':
+  '@velcode/templates@0.7.0':
     resolution: {integrity: sha512-1tmbv2Aw2/p5T0RPUunc/2s4c8bSdhOYN5NZTKl7KVA1W4RDjpg6rqcgls6IV+BuoIg3FFEWuVHVGin5fJClqg==}
 
-  '@hcengineering/text-core@0.7.19':
+  '@velcode/text-core@0.7.19':
     resolution: {integrity: sha512-wm1oQ0bPqDgTjuug3XorScsfy+0U3VEguDiPE8qBTB5XtgwwlUx+9ecvg0+LsahWBs6gy06CVukvC8M5eDLkCg==}
 
-  '@hcengineering/text-ydoc@0.7.19':
+  '@velcode/text-ydoc@0.7.19':
     resolution: {integrity: sha512-TXXqDLnPdpfgjjRxq0OJ9NTFI2MKDS5soV08ROo8+Vh55r2exbnPNuCdZhkYg4qmIqLQ3l0yerespIH0PWyoZg==}
 
-  '@hcengineering/text@0.7.19':
+  '@velcode/text@0.7.19':
     resolution: {integrity: sha512-/9La2z8wCoUPvt/xigDo9KFJ7AOrx7B2/TGaokZ5bjRLxHWD32AQznGGvHNRlXoFWB0sppTyzKa09l7TXmpN+w==}
 
-  '@hcengineering/theme@0.7.0':
+  '@velcode/theme@0.7.0':
     resolution: {integrity: sha512-n1sgpfNZuC+e9fO+en77DNgOE4quh0+IAy+r+/g65U+ENSD9nmUVFoym9IdwFnrUrTLPa4jyxncGrZ16fJtdsA==}
 
-  '@hcengineering/ui@0.7.0':
+  '@velcode/ui@0.7.0':
     resolution: {integrity: sha512-sm2T3TIVQtHBMLw94VsRksHyJQ2Xva6p5vEUkVn5CvFrimALohx72iFzBsd7Oz9MYsX0RPZJIe49IONb2GmLBQ==}
 
-  '@hcengineering/view@0.7.0':
+  '@velcode/view@0.7.0':
     resolution: {integrity: sha512-qeqBD4mSHSRUqrLPFHWZ0FUDDeJH4S0DDkosVjfZuHYQ7xjlfWCRMlDpVyKhtmNvkTMnb1GLvHzxKxe1gTkl/w==}
 
   '@humanwhocodes/config-array@0.13.0':
@@ -5511,62 +5511,62 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@hcengineering/account-client@0.7.25':
+  '@velcode/account-client@0.7.25':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
 
-  '@hcengineering/analytics@0.7.19':
+  '@velcode/analytics@0.7.19':
     dependencies:
-      '@hcengineering/platform': 0.7.20
+      '@velcode/platform': 0.7.20
 
-  '@hcengineering/card@0.7.0':
+  '@velcode/card@0.7.0':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
-      '@hcengineering/preference': 0.7.0
-      '@hcengineering/ui': 0.7.0
-      '@hcengineering/view': 0.7.0
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
+      '@velcode/preference': 0.7.0
+      '@velcode/ui': 0.7.0
+      '@velcode/view': 0.7.0
 
-  '@hcengineering/client-resources@0.7.19':
+  '@velcode/client-resources@0.7.19':
     dependencies:
-      '@hcengineering/analytics': 0.7.19
-      '@hcengineering/client': 0.7.19
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
-      '@hcengineering/rpc': 0.7.18
+      '@velcode/analytics': 0.7.19
+      '@velcode/client': 0.7.19
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
+      '@velcode/rpc': 0.7.18
       snappyjs: 0.7.0
 
-  '@hcengineering/client@0.7.19':
+  '@velcode/client@0.7.19':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
 
-  '@hcengineering/contact@0.7.0':
+  '@velcode/contact@0.7.0':
     dependencies:
-      '@hcengineering/card': 0.7.0
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
-      '@hcengineering/preference': 0.7.0
-      '@hcengineering/templates': 0.7.0
-      '@hcengineering/ui': 0.7.0
-      '@hcengineering/view': 0.7.0
+      '@velcode/card': 0.7.0
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
+      '@velcode/preference': 0.7.0
+      '@velcode/templates': 0.7.0
+      '@velcode/ui': 0.7.0
+      '@velcode/view': 0.7.0
 
-  '@hcengineering/core@0.7.26':
+  '@velcode/core@0.7.26':
     dependencies:
-      '@hcengineering/analytics': 0.7.19
-      '@hcengineering/measurements': 0.7.19
-      '@hcengineering/platform': 0.7.20
+      '@velcode/analytics': 0.7.19
+      '@velcode/measurements': 0.7.19
+      '@velcode/platform': 0.7.20
       fast-equals: 5.3.2
 
-  '@hcengineering/hulylake-client@0.7.18':
+  '@velcode/velcodelake-client@0.7.18':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/retry': 0.7.18
+      '@velcode/core': 0.7.26
+      '@velcode/retry': 0.7.18
 
-  '@hcengineering/measurements@0.7.19': {}
+  '@velcode/measurements@0.7.19': {}
 
-  '@hcengineering/platform-rig@0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))':
+  '@velcode/platform-rig@0.7.19(@babel/core@7.28.5)(postcss-load-config@3.1.4(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3)))(postcss@8.5.6)(ts-node@10.9.2(@types/node@22.19.0)(typescript@5.9.3))':
     dependencies:
       '@typescript-eslint/eslint-plugin': 6.21.0(@typescript-eslint/parser@6.21.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)
       '@typescript-eslint/parser': 6.21.0(eslint@8.57.1)(typescript@5.9.3)
@@ -5599,65 +5599,65 @@ snapshots:
       - supports-color
       - ts-node
 
-  '@hcengineering/platform@0.7.20':
+  '@velcode/platform@0.7.20':
     dependencies:
       intl-messageformat: 10.7.18
 
-  '@hcengineering/postgres-base@0.7.18':
+  '@velcode/postgres-base@0.7.18':
     dependencies:
       postgres: 3.4.7
 
-  '@hcengineering/preference@0.7.0':
+  '@velcode/preference@0.7.0':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
-      '@hcengineering/ui': 0.7.0
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
+      '@velcode/ui': 0.7.0
 
-  '@hcengineering/query@0.7.18':
+  '@velcode/query@0.7.18':
     dependencies:
-      '@hcengineering/analytics': 0.7.19
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
+      '@velcode/analytics': 0.7.19
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
       fast-equals: 5.3.2
 
-  '@hcengineering/retry@0.7.18': {}
+  '@velcode/retry@0.7.18': {}
 
-  '@hcengineering/rpc@0.7.18':
+  '@velcode/rpc@0.7.18':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
       msgpackr: 1.11.5
 
-  '@hcengineering/server-token@0.7.18':
+  '@velcode/server-token@0.7.18':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
       jwt-simple: 0.5.6
       uuid: 8.3.2
 
-  '@hcengineering/storage@0.7.18':
+  '@velcode/storage@0.7.18':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
       fast-equals: 5.3.2
 
-  '@hcengineering/templates@0.7.0':
+  '@velcode/templates@0.7.0':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
-      '@hcengineering/ui': 0.7.0
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
+      '@velcode/ui': 0.7.0
 
-  '@hcengineering/text-core@0.7.19':
+  '@velcode/text-core@0.7.19':
     dependencies:
-      '@hcengineering/core': 0.7.26
+      '@velcode/core': 0.7.26
       fast-equals: 5.3.2
       hash-it: 6.0.0
 
-  '@hcengineering/text-ydoc@0.7.19(prosemirror-inputrules@1.5.1)(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.41.3)':
+  '@velcode/text-ydoc@0.7.19(prosemirror-inputrules@1.5.1)(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.41.3)':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/text': 0.7.19(prosemirror-inputrules@1.5.1)(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.41.3)
-      '@hcengineering/text-core': 0.7.19
+      '@velcode/core': 0.7.26
+      '@velcode/text': 0.7.19(prosemirror-inputrules@1.5.1)(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.41.3)
+      '@velcode/text-core': 0.7.19
       y-protocols: 1.0.6(yjs@13.6.27)
       yjs: 13.6.27
     transitivePeerDependencies:
@@ -5666,10 +5666,10 @@ snapshots:
       - prosemirror-state
       - prosemirror-view
 
-  '@hcengineering/text@0.7.19(prosemirror-inputrules@1.5.1)(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.41.3)':
+  '@velcode/text@0.7.19(prosemirror-inputrules@1.5.1)(prosemirror-model@1.25.4)(prosemirror-state@1.4.4)(prosemirror-view@1.41.3)':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/text-core': 0.7.19
+      '@velcode/core': 0.7.26
+      '@velcode/text-core': 0.7.19
       '@tiptap/core': 2.27.1(@tiptap/pm@2.27.1)
       '@tiptap/extension-blockquote': 2.27.1(@tiptap/core@2.27.1(@tiptap/pm@2.27.1))
       '@tiptap/extension-bold': 2.27.1(@tiptap/core@2.27.1(@tiptap/pm@2.27.1))
@@ -5714,18 +5714,18 @@ snapshots:
       - prosemirror-state
       - prosemirror-view
 
-  '@hcengineering/theme@0.7.0':
+  '@velcode/theme@0.7.0':
     dependencies:
-      '@hcengineering/analytics': 0.7.19
-      '@hcengineering/platform': 0.7.20
+      '@velcode/analytics': 0.7.19
+      '@velcode/platform': 0.7.20
       svelte: 4.2.20
 
-  '@hcengineering/ui@0.7.0':
+  '@velcode/ui@0.7.0':
     dependencies:
-      '@hcengineering/analytics': 0.7.19
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
-      '@hcengineering/theme': 0.7.0
+      '@velcode/analytics': 0.7.19
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
+      '@velcode/theme': 0.7.0
       autolinker: 4.0.0
       blurhash: 2.0.5
       date-fns: 2.30.0
@@ -5737,12 +5737,12 @@ snapshots:
       plyr: 3.8.4
       svelte: 4.2.20
 
-  '@hcengineering/view@0.7.0':
+  '@velcode/view@0.7.0':
     dependencies:
-      '@hcengineering/core': 0.7.26
-      '@hcengineering/platform': 0.7.20
-      '@hcengineering/preference': 0.7.0
-      '@hcengineering/ui': 0.7.0
+      '@velcode/core': 0.7.26
+      '@velcode/platform': 0.7.20
+      '@velcode/preference': 0.7.0
+      '@velcode/ui': 0.7.0
 
   '@humanwhocodes/config-array@0.13.0':
     dependencies:

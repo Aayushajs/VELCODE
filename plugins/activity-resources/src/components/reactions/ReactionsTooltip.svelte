@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { PersonId } from '@hcengineering/core'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
-  import contact from '@hcengineering/contact'
-  import { getPersonRefByPersonIdStore } from '@hcengineering/contact-resources'
+  import { PersonId } from '@velcode/core'
+  import { ObjectPresenter } from '@velcode/view-resources'
+  import contact from '@velcode/contact'
+  import { getPersonRefByPersonIdStore } from '@velcode/contact-resources'
 
   export let socialIds: PersonId[] = []
 

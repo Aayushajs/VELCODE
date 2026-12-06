@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { type Ref, type Space } from '@hcengineering/core'
-import { type Builder, Model, Prop, TypeRef, TypeString } from '@hcengineering/model'
-import core, { TDoc } from '@hcengineering/model-core'
-import preference, { DOMAIN_PREFERENCE, type Preference, type SpacePreference } from '@hcengineering/preference'
+import { type Ref, type Space } from '@velcode/core'
+import { type Builder, Model, Prop, TypeRef, TypeString } from '@velcode/model'
+import core, { TDoc } from '@velcode/model-core'
+import preference, { DOMAIN_PREFERENCE, type Preference, type SpacePreference } from '@velcode/preference'
 
-export { preferenceId } from '@hcengineering/preference'
+export { preferenceId } from '@velcode/preference'
 export { preferenceOperation } from './migration'
 export { preference as default }
 

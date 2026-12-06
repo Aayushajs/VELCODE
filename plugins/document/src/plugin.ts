@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, Mixin, Permission, Ref, SpaceType, SpaceTypeDescriptor } from '@hcengineering/core'
-import { NotificationGroup, NotificationType } from '@hcengineering/notification'
-import type { Asset, Plugin, Resource } from '@hcengineering/platform'
-import { IntlString, plugin } from '@hcengineering/platform'
-import type { AnyComponent, Location, ResolvedLocation } from '@hcengineering/ui/src/types'
-import { Action } from '@hcengineering/view'
+import type { Class, Doc, Mixin, Permission, Ref, SpaceType, SpaceTypeDescriptor } from '@velcode/core'
+import { NotificationGroup, NotificationType } from '@velcode/notification'
+import type { Asset, Plugin, Resource } from '@velcode/platform'
+import { IntlString, plugin } from '@velcode/platform'
+import type { AnyComponent, Location, ResolvedLocation } from '@velcode/ui/src/types'
+import { Action } from '@velcode/view'
 import { Document, DocumentSnapshot, Teamspace } from './types'
 
 /**

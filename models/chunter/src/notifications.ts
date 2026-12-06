@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import notification from '@hcengineering/model-notification'
-import core from '@hcengineering/model-core'
-import activity from '@hcengineering/activity'
+import { type Builder } from '@velcode/model'
+import notification from '@velcode/model-notification'
+import core from '@velcode/model-core'
+import activity from '@velcode/activity'
 
 import chunter from './plugin'
-import { type ClassCollaborators } from '@hcengineering/core'
-import { type Channel, type DirectMessage } from '@hcengineering/chunter'
+import { type ClassCollaborators } from '@velcode/core'
+import { type Channel, type DirectMessage } from '@velcode/chunter'
 
 export function defineNotifications (builder: Builder): void {
   builder.createDoc<ClassCollaborators<DirectMessage>>(core.class.ClassCollaborators, core.space.Model, {

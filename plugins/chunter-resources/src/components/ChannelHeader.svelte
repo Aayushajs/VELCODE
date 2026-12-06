@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { getDocTitle } from '@hcengineering/view-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { Channel } from '@hcengineering/chunter'
-  import { ActivityMessagesFilter, WithReferences } from '@hcengineering/activity'
-  import contact from '@hcengineering/contact'
-  import view from '@hcengineering/view'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { getDocTitle } from '@velcode/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { Channel } from '@velcode/chunter'
+  import { ActivityMessagesFilter, WithReferences } from '@velcode/activity'
+  import contact from '@velcode/contact'
+  import view from '@velcode/view'
   import Header from './Header.svelte'
   import chunter from '../plugin'
   import { getObjectIcon, getChannelName } from '../utils'

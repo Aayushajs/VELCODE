@@ -15,12 +15,12 @@
 
 <script lang="ts">
   import { createEventDispatcher, afterUpdate, onDestroy } from 'svelte'
-  import calendar, { AccessLevel, Calendar, generateEventId, getPrimaryCalendar } from '@hcengineering/calendar'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { Ref, getCurrentAccount } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { TagElement } from '@hcengineering/tags'
-  import { Separator, defineSeparators, deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
+  import calendar, { AccessLevel, Calendar, generateEventId, getPrimaryCalendar } from '@velcode/calendar'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { Ref, getCurrentAccount } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { TagElement } from '@velcode/tags'
+  import { Separator, defineSeparators, deviceOptionsStore as deviceInfo } from '@velcode/ui'
   import { ToDosMode } from '..'
   import PlanningCalendar from './PlanningCalendar.svelte'
   import ToDosNavigator from './ToDosNavigator.svelte'
@@ -28,8 +28,8 @@
   import { findPrimaryCalendar, timeSeparators } from '../utils'
   import { dragging } from '../dragging'
   import time from '../plugin'
-  import { Analytics } from '@hcengineering/analytics'
-  import { TimeEvents } from '@hcengineering/time'
+  import { Analytics } from '@velcode/analytics'
+  import { TimeEvents } from '@velcode/time'
 
   const dispatch = createEventDispatcher()
 

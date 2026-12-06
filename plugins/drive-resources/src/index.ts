@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { permissionsStore } from '@hcengineering/contact-resources'
-import type { Class, Client, Doc, DocumentQuery, Ref, RelatedDocument, WithLookup } from '@hcengineering/core'
-import drive, { type Drive, type File, type FileVersion, type Folder } from '@hcengineering/drive'
-import { type Resources } from '@hcengineering/platform'
-import { type ObjectSearchResult, getFileUrl } from '@hcengineering/presentation'
-import { showPopup, type Location } from '@hcengineering/ui'
-import { canChangeDoc, canCreateObject, canDeleteObject, canRemoveDoc } from '@hcengineering/view-resources'
+import { permissionsStore } from '@velcode/contact-resources'
+import type { Class, Client, Doc, DocumentQuery, Ref, RelatedDocument, WithLookup } from '@velcode/core'
+import drive, { type Drive, type File, type FileVersion, type Folder } from '@velcode/drive'
+import { type Resources } from '@velcode/platform'
+import { type ObjectSearchResult, getFileUrl } from '@velcode/presentation'
+import { showPopup, type Location } from '@velcode/ui'
+import { canChangeDoc, canCreateObject, canDeleteObject, canRemoveDoc } from '@velcode/view-resources'
 import { get } from 'svelte/store'
 
 import CreateDrive from './components/CreateDrive.svelte'

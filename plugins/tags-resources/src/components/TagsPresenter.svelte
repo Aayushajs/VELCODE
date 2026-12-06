@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { AnySvelteComponent, Icon, tooltip } from '@hcengineering/ui'
-  import { getCollectionCounter } from '@hcengineering/view-resources'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { AnySvelteComponent, Icon, tooltip } from '@velcode/ui'
+  import { getCollectionCounter } from '@velcode/view-resources'
   import tagsId from '../plugin'
   import TagsPresentationPopup from './TagsPresentationPopup.svelte'
 

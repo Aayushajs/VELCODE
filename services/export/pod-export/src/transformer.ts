@@ -19,7 +19,7 @@ import {
   type TransformOperation,
   OperationType,
   type OperationConfig
-} from '@hcengineering/export'
+} from '@velcode/export'
 
 export class Transformer {
   private readonly skipAttributes: Set<string>

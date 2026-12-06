@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import cardPlugin, { Tag } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { Process, Step } from '@hcengineering/process'
-  import { Label, tooltip } from '@hcengineering/ui'
+  import cardPlugin, { Tag } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { Process, Step } from '@velcode/process'
+  import { Label, tooltip } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import TagSelector from './TagSelector.svelte'
 

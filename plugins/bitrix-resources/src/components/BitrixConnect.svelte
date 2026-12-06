@@ -15,9 +15,9 @@
 //
 -->
 <script lang="ts">
-  import presentation, { Card } from '@hcengineering/presentation'
-  import { Integration } from '@hcengineering/setting'
-  import { EditBox } from '@hcengineering/ui'
+  import presentation, { Card } from '@velcode/presentation'
+  import { Integration } from '@velcode/setting'
+  import { EditBox } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import bitrix from '../plugin'
 

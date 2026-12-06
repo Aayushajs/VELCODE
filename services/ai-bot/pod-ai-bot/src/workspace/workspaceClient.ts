@@ -12,22 +12,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import {
-  AIEventRequest,
-  ConnectMeetingRequest,
-  DisconnectMeetingRequest,
-  IdentityResponse
-} from '@hcengineering/ai-bot'
-import attachment, { Attachment } from '@hcengineering/attachment'
-import chunter, { ChatMessage, ThreadMessage } from '@hcengineering/chunter'
-import contact, {
-  AvatarType,
-  combineName,
-  ensureEmployee,
-  getFirstName,
-  getLastName,
-  Person
-} from '@hcengineering/contact'
+import { AIEventRequest, ConnectMeetingRequest, DisconnectMeetingRequest, IdentityResponse } from '@velcode/ai-bot'
+import attachment, { Attachment } from '@velcode/attachment'
+import chunter, { ChatMessage, ThreadMessage } from '@velcode/chunter'
+import contact, { AvatarType, combineName, ensureEmployee, getFirstName, getLastName, Person } from '@velcode/contact'
 import core, {
   type Account,
   AccountRole,
@@ -49,25 +37,25 @@ import core, {
   type WorkspaceIds,
   AccountUuid,
   pickPrimarySocialId
-} from '@hcengineering/core'
-import { Room } from '@hcengineering/love'
-import { WorkspaceInfoRecord } from '@hcengineering/server-ai-bot'
+} from '@velcode/core'
+import { Room } from '@velcode/love'
+import { WorkspaceInfoRecord } from '@velcode/server-ai-bot'
 import fs from 'fs'
 import { WithId } from 'mongodb'
 import OpenAI from 'openai'
 import { Tiktoken } from 'js-tiktoken'
 
-import { StorageAdapter } from '@hcengineering/server-core'
+import { StorageAdapter } from '@velcode/server-core'
 import config from '../config'
 import { HistoryRecord } from '../types'
 import { createChatCompletionWithTools, requestSummary } from '../utils/openai'
 import { connectPlatform } from '../utils/platform'
 import { LoveController } from './love'
 import { DbStorage } from '../storage'
-import { jsonToMarkup, markupToText } from '@hcengineering/text'
-import { markdownToMarkup } from '@hcengineering/text-markdown'
-import { countTokens } from '@hcengineering/openai'
-import { getAccountClient } from '@hcengineering/server-client'
+import { jsonToMarkup, markupToText } from '@velcode/text'
+import { markdownToMarkup } from '@velcode/text-markdown'
+import { countTokens } from '@velcode/openai'
+import { getAccountClient } from '@velcode/server-client'
 import { getGlobalPerson } from '../utils/account'
 
 export class WorkspaceClient {

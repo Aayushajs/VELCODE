@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { LiveQueries } from '@hcengineering/communication-query'
-import type { FindClient } from '@hcengineering/communication-sdk-types'
-import { type HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+import { LiveQueries } from '@velcode/communication-query'
+import type { FindClient } from '@velcode/communication-sdk-types'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
-export type { MessageQueryParams } from '@hcengineering/communication-query'
+export type { MessageQueryParams } from '@velcode/communication-query'
 
 let lq: LiveQueries
 let onDestroy: (fn: () => void) => void = () => {}
@@ -32,7 +32,7 @@ export function getOnDestroy (): (fn: () => void) => void {
 
 export function initLiveQueries (
   client: FindClient,
-  hulylake: HulylakeWorkspaceClient,
+  velcodelake: VelcodelakeWorkspaceClient,
   destroyFn?: (fn: () => void) => void
 ): void {
   if (lq != null) {
@@ -43,7 +43,7 @@ export function initLiveQueries (
     onDestroy = destroyFn
   }
 
-  lq = new LiveQueries(client, hulylake)
+  lq = new LiveQueries(client, velcodelake)
 }
 
 export async function refreshLiveQueries (): Promise<void> {

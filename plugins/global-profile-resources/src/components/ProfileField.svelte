@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import { EditBox, Label } from '@hcengineering/ui'
-  import globalProfile from '@hcengineering/global-profile'
+  import type { IntlString } from '@velcode/platform'
+  import { EditBox, Label } from '@velcode/ui'
+  import globalProfile from '@velcode/global-profile'
 
   export let value: string
   export let label: IntlString

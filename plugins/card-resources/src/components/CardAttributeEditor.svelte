@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card, MasterTag } from '@hcengineering/card'
-  import { Doc, Mixin } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, Grid, IconDownOutline, IconUpOutline, resizeObserver } from '@hcengineering/ui'
+  import { Card, MasterTag } from '@velcode/card'
+  import { Doc, Mixin } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, Grid, IconDownOutline, IconUpOutline, resizeObserver } from '@velcode/ui'
   import card from '../plugin'
   import MasterTagAttributes from './MasterTagAttributes.svelte'
   import TagAttributes from './TagAttributes.svelte'

@@ -14,14 +14,14 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import attachment from '@hcengineering/attachment'
-import core from '@hcengineering/core'
-import serverAttachment from '@hcengineering/server-attachment'
-import serverCore from '@hcengineering/server-core'
+import attachment from '@velcode/attachment'
+import core from '@velcode/core'
+import serverAttachment from '@velcode/server-attachment'
+import serverCore from '@velcode/server-core'
 
-export { serverAttachmentId } from '@hcengineering/server-attachment'
+export { serverAttachmentId } from '@velcode/server-attachment'
 
 export function createModel (builder: Builder): void {
   builder.createDoc(serverCore.class.Trigger, core.space.Model, {

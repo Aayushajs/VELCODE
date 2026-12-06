@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import calendar from '@hcengineering/calendar'
-import contact, { type Person, type PersonSpace } from '@hcengineering/contact'
+import calendar from '@velcode/calendar'
+import contact, { type Person, type PersonSpace } from '@velcode/contact'
 import core, {
   type AccountUuid,
   type Class,
@@ -25,11 +25,11 @@ import core, {
   type Ref,
   type Space,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import type { ConsumerControl } from '@hcengineering/server-core'
-import notification, { type CommonInboxNotification, type DocNotifyContext } from '@hcengineering/notification'
-import { jsonToMarkup, nodeDoc, nodeParagraph, nodeText } from '@hcengineering/text-core'
-import time, { type ToDo } from '@hcengineering/time'
+} from '@velcode/core'
+import type { ConsumerControl } from '@velcode/server-core'
+import notification, { type CommonInboxNotification, type DocNotifyContext } from '@velcode/notification'
+import { jsonToMarkup, nodeDoc, nodeParagraph, nodeText } from '@velcode/text-core'
+import time, { type ToDo } from '@velcode/time'
 import { getClient, type ClientBundle } from './client'
 import type { ScheduledNotificationMessage } from './types'
 

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Class, ClassifierKind, Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { NavItem } from '@hcengineering/ui'
-  import { showMenu } from '@hcengineering/view-resources'
+  import core, { Class, ClassifierKind, Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { NavItem } from '@velcode/ui'
+  import { showMenu } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import settings from '../plugin'
 

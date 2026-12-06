@@ -16,7 +16,7 @@ import { type GaxiosResponse } from 'gaxios'
 import { gmail_v1 } from 'googleapis'
 import sanitizeHtml from 'sanitize-html'
 
-import { type MeasureContext, TxOperations } from '@hcengineering/core'
+import { type MeasureContext, TxOperations } from '@velcode/core'
 import {
   createMessages,
   parseEmailHeader,
@@ -27,9 +27,9 @@ import {
   getMessageExtra,
   MailHeader,
   SyncOptions
-} from '@hcengineering/mail-common'
-import { type KeyValueClient } from '@hcengineering/kvs-client'
-import { AccountClient, isWorkspaceLoginInfo, WorkspaceLoginInfo } from '@hcengineering/account-client'
+} from '@velcode/mail-common'
+import { type KeyValueClient } from '@velcode/kvs-client'
+import { AccountClient, isWorkspaceLoginInfo, WorkspaceLoginInfo } from '@velcode/account-client'
 
 import { IMessageManager } from '../types'
 import config from '../../config'
@@ -54,8 +54,8 @@ export class MessageManagerV2 implements IMessageManager {
     me: string,
     options?: SyncOptions
   ): Promise<void> {
-    if (isHulyMessage(message.data.payload)) {
-      this.ctx.info('Skipping Huly message', { mailId: message.data.id, me })
+    if (isVelcodeMessage(message.data.payload)) {
+      this.ctx.info('Skipping Velcode message', { mailId: message.data.id, me })
       return
     }
     const res = convertMessage(message, me)
@@ -93,13 +93,13 @@ function getHeaderValue (payload: gmail_v1.Schema$MessagePart | undefined, name:
   return headers?.find((header) => header.name?.toLowerCase() === name.toLowerCase())?.value ?? undefined
 }
 
-export function isHulyMessage (payload: gmail_v1.Schema$MessagePart | undefined): boolean {
-  const hulyHeader = getHeaderValue(payload, MailHeader.HulySent)
-  if (hulyHeader !== undefined) {
+export function isVelcodeMessage (payload: gmail_v1.Schema$MessagePart | undefined): boolean {
+  const velcodeHeader = getHeaderValue(payload, MailHeader.VelcodeSent)
+  if (velcodeHeader !== undefined) {
     return true
   }
-  const hulyMessage = getHeaderValue(payload, MailHeader.HulyMessageType)
-  return hulyMessage !== undefined
+  const velcodeMessage = getHeaderValue(payload, MailHeader.VelcodeMessageType)
+  return velcodeMessage !== undefined
 }
 
 function getPartsMessage (parts: gmail_v1.Schema$MessagePart[] | undefined, mime: string): string {

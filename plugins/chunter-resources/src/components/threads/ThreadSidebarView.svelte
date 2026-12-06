@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ChatWidgetTab } from '@hcengineering/chunter'
+  import { ChatWidgetTab } from '@velcode/chunter'
 
   import ThreadView from './ThreadView.svelte'
 

@@ -1,4 +1,4 @@
-import { WorkspaceUuid } from '@hcengineering/core'
+import { WorkspaceUuid } from '@velcode/core'
 
 export const synced = new Set<WorkspaceUuid>()
 

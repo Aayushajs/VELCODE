@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import login from '@hcengineering/login'
-  import platform, { PlatformError, getResource } from '@hcengineering/platform'
-  import presentation from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { Breadcrumb, Button, EditBox, Header, Icon, Label, Loading } from '@hcengineering/ui'
+  import { Analytics } from '@velcode/analytics'
+  import login from '@velcode/login'
+  import platform, { PlatformError, getResource } from '@velcode/platform'
+  import presentation from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { Breadcrumb, Button, EditBox, Header, Icon, Label, Loading } from '@velcode/ui'
   import plugin from '../plugin'
   import Error from './icons/Error.svelte'
   import { onMount } from 'svelte'
@@ -101,7 +101,7 @@
   })
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb
       icon={setting.icon.Password}

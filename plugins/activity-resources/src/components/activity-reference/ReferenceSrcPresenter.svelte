@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Doc } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { DocReferencePresenter } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view'
-  import { Icon, Label } from '@hcengineering/ui'
+  import type { Doc } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { DocReferencePresenter } from '@velcode/view-resources'
+  import view from '@velcode/view'
+  import { Icon, Label } from '@velcode/ui'
 
   import activity from '../../plugin'
   import { isActivityMessage } from '../../activityMessagesUtils'

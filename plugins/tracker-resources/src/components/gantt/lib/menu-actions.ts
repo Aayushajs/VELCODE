@@ -3,21 +3,21 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Issue } from '@hcengineering/tracker'
-import type { Action as UiAction, PopupAlignment } from '@hcengineering/ui'
-import { DatePopup, NotificationSeverity, addNotification, showPopup } from '@hcengineering/ui'
-import Calendar from '@hcengineering/ui/src/components/icons/Calendar.svelte'
-import { getClient } from '@hcengineering/presentation'
-import { translate } from '@hcengineering/platform'
-import type { Timestamp } from '@hcengineering/core'
+import type { Issue } from '@velcode/tracker'
+import type { Action as UiAction, PopupAlignment } from '@velcode/ui'
+import { DatePopup, NotificationSeverity, addNotification, showPopup } from '@velcode/ui'
+import Calendar from '@velcode/ui/src/components/icons/Calendar.svelte'
+import { getClient } from '@velcode/presentation'
+import { translate } from '@velcode/platform'
+import type { Timestamp } from '@velcode/core'
 import tracker from '../../../plugin'
-import { snapToUtcMidnight } from '@hcengineering/gantt'
+import { snapToUtcMidnight } from '@velcode/gantt'
 import GanttHierarchySubmenu from '../GanttHierarchySubmenu.svelte'
 
 const DAY_MS = 86_400_000
 
 /**
- * Open Huly's DatePopup against the issue's startDate. On confirm, write the
+ * Open Velcode's DatePopup against the issue's startDate. On confirm, write the
  * snapped value back via updateDoc. If both dates are null and the user picks
  * a start, auto-fill dueDate = start + 1 day so the bar becomes visible on
  * the canvas immediately — dates are day-granular, so a one-day bar is the

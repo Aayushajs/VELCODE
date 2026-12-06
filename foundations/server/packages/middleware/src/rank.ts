@@ -24,14 +24,9 @@ import core, {
   type TxMixin,
   type TypeRank,
   SortingOrder
-} from '@hcengineering/core'
-import { makeRank } from '@hcengineering/rank'
-import {
-  type Middleware,
-  type TxMiddlewareResult,
-  type PipelineContext,
-  BaseMiddleware
-} from '@hcengineering/server-core'
+} from '@velcode/core'
+import { makeRank } from '@velcode/rank'
+import { type Middleware, type TxMiddlewareResult, type PipelineContext, BaseMiddleware } from '@velcode/server-core'
 
 /**
  * Special value to indicate that rank should be auto-generated

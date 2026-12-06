@@ -6,12 +6,12 @@
     Fields,
     MappingOperation,
     TagField
-  } from '@hcengineering/bitrix'
-  import { AnyAttribute } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import tags from '@hcengineering/tags'
-  import { WeightPopup } from '@hcengineering/tags-resources'
+  } from '@velcode/bitrix'
+  import { AnyAttribute } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import tags from '@velcode/tags'
+  import { WeightPopup } from '@velcode/tags-resources'
   import {
     Button,
     DropdownLabels,
@@ -21,7 +21,7 @@
     IconAdd,
     IconDelete,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import bitrix from '../../plugin'
 
   export let mapping: BitrixEntityMapping

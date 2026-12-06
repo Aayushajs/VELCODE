@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { AnyComponent } from '@hcengineering/ui'
+import type { Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { AnyComponent } from '@velcode/ui'
 
 /** @public */
 export const onboardId = 'onboard' as Plugin

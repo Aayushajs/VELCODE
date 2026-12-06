@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Candidate } from '@hcengineering/recruit'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import type { Candidate } from '@velcode/recruit'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
   import recruit from '../plugin'
   import ApplicationsPopup from './ApplicationsPopup.svelte'
 

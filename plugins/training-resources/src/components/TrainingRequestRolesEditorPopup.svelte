@@ -16,8 +16,8 @@
 -->
 
 <script lang="ts">
-  import core, { type DocumentQuery, type FindOptions, type Ref, type Role, SortingOrder } from '@hcengineering/core'
-  import presentation, { ObjectPopup } from '@hcengineering/presentation'
+  import core, { type DocumentQuery, type FindOptions, type Ref, type Role, SortingOrder } from '@velcode/core'
+  import presentation, { ObjectPopup } from '@velcode/presentation'
   import training from '../plugin'
 
   export let selected: Array<Ref<Role>>

@@ -13,51 +13,51 @@ done
 if [ "$MINIFIED" = true ]; then
   echo "Building minified docker images (excluding optional services)..."
   rush docker:build -p 20 \
-    --to @hcengineering/pod-server \
-    --to @hcengineering/pod-front \
-    --to @hcengineering/prod \
-    --to @hcengineering/pod-account \
-    --to @hcengineering/pod-workspace \
-    --to @hcengineering/pod-collaborator \
-    --to @hcengineering/tool \
-    --to @hcengineering/pod-analytics-collector \
-    --to @hcengineering/rekoni-service \
-    --to @hcengineering/pod-datalake \
-    --to @hcengineering/pod-export \
-    --to @hcengineering/pod-media \
-    --to @hcengineering/pod-external
+    --to @velcode/pod-server \
+    --to @velcode/pod-front \
+    --to @velcode/prod \
+    --to @velcode/pod-account \
+    --to @velcode/pod-workspace \
+    --to @velcode/pod-collaborator \
+    --to @velcode/tool \
+    --to @velcode/pod-analytics-collector \
+    --to @velcode/rekoni-service \
+    --to @velcode/pod-datalake \
+    --to @velcode/pod-export \
+    --to @velcode/pod-media \
+    --to @velcode/pod-external
 else
   rush docker:build -p 20 \
-    --to @hcengineering/pod-server \
-    --to @hcengineering/pod-front \
-    --to @hcengineering/prod \
-    --to @hcengineering/pod-account \
-    --to @hcengineering/pod-workspace \
-    --to @hcengineering/pod-collaborator \
-    --to @hcengineering/tool \
-    --to @hcengineering/pod-print \
-    --to @hcengineering/pod-sign \
-    --to @hcengineering/pod-analytics-collector \
-    --to @hcengineering/rekoni-service \
-    --to @hcengineering/pod-ai-bot \
-    --to @hcengineering/import-tool \
-    --to @hcengineering/pod-stats \
-    --to @hcengineering/pod-fulltext \
-    --to @hcengineering/pod-love \
-    --to @hcengineering/pod-mail \
-    --to @hcengineering/pod-datalake \
-    --to @hcengineering/pod-mail-worker \
-    --to @hcengineering/pod-export \
-    --to @hcengineering/pod-media \
-    --to @hcengineering/pod-preview \
-    --to @hcengineering/pod-link-preview \
-    --to @hcengineering/pod-external \
-    --to @hcengineering/pod-backup \
-    --to @hcengineering/backup-api-pod \
-    --to @hcengineering/pod-billing \
-    --to @hcengineering/pod-process \
-    --to @hcengineering/pod-rating \
-    --to @hcengineering/pod-payment \
-    --to @hcengineering/pod-worker \
-    --to @hcengineering/pod-events-processor
+    --to @velcode/pod-server \
+    --to @velcode/pod-front \
+    --to @velcode/prod \
+    --to @velcode/pod-account \
+    --to @velcode/pod-workspace \
+    --to @velcode/pod-collaborator \
+    --to @velcode/tool \
+    --to @velcode/pod-print \
+    --to @velcode/pod-sign \
+    --to @velcode/pod-analytics-collector \
+    --to @velcode/rekoni-service \
+    --to @velcode/pod-ai-bot \
+    --to @velcode/import-tool \
+    --to @velcode/pod-stats \
+    --to @velcode/pod-fulltext \
+    --to @velcode/pod-love \
+    --to @velcode/pod-mail \
+    --to @velcode/pod-datalake \
+    --to @velcode/pod-mail-worker \
+    --to @velcode/pod-export \
+    --to @velcode/pod-media \
+    --to @velcode/pod-preview \
+    --to @velcode/pod-link-preview \
+    --to @velcode/pod-external \
+    --to @velcode/pod-backup \
+    --to @velcode/backup-api-pod \
+    --to @velcode/pod-billing \
+    --to @velcode/pod-process \
+    --to @velcode/pod-rating \
+    --to @velcode/pod-payment \
+    --to @velcode/pod-worker \
+    --to @velcode/pod-events-processor
 fi

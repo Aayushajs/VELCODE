@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Blob, Markup, type Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { EmptyMarkup } from '@hcengineering/text'
-  import textEditor, { RefAction, TextEditorHandler } from '@hcengineering/text-editor'
-  import { Button, type ButtonSize, Scroller } from '@hcengineering/ui'
+  import { type Blob, Markup, type Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { EmptyMarkup } from '@velcode/text'
+  import textEditor, { RefAction, TextEditorHandler } from '@velcode/text-editor'
+  import { Button, type ButtonSize, Scroller } from '@velcode/ui'
   import { type Editor, mergeAttributes } from '@tiptap/core'
   import { createEventDispatcher } from 'svelte'
   import { EditorKitOptions } from '../kits/editor-kit'

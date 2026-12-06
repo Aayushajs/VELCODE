@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ToDoPriority } from '@hcengineering/time'
-  import { CheckBox } from '@hcengineering/ui'
+  import { ToDoPriority } from '@velcode/time'
+  import { CheckBox } from '@velcode/ui'
   import { getToDoPriorityColor } from '../utils'
 
   export let checked: boolean = false

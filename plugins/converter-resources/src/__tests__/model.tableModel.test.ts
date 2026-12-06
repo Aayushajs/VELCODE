@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { AttributeModel } from '@hcengineering/view'
+import type { AttributeModel } from '@velcode/view'
 import { modelToConfig } from '../model/tableModel'
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   getClient: jest.fn(() => ({
     getModel: jest.fn(() => ({
       findObject: jest.fn()
@@ -25,12 +25,12 @@ jest.mock('@hcengineering/presentation', () => ({
   }))
 }))
 
-jest.mock('@hcengineering/view-resources', () => ({
+jest.mock('@velcode/view-resources', () => ({
   buildModel: jest.fn(),
   buildConfigLookup: jest.fn()
 }))
 
-jest.mock('@hcengineering/view', () => ({
+jest.mock('@velcode/view', () => ({
   default: {
     class: { Viewlet: 'view:class:Viewlet', ViewletPreference: 'view:class:ViewletPreference' },
     viewlet: { Table: 'view:viewlet:Table' }

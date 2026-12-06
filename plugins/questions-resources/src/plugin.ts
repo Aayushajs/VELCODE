@@ -23,10 +23,10 @@ import questions, {
   type SingleChoiceAssessmentAnswer,
   type SingleChoiceQuestion,
   type SingleChoiceQuestionAnswer
-} from '@hcengineering/questions'
-import type { Ref } from '@hcengineering/core'
-import { mergeIds, type Resource } from '@hcengineering/platform'
-import type { Action, ViewActionAvailabilityFunction, ViewActionFunction } from '@hcengineering/view'
+} from '@velcode/questions'
+import type { Ref } from '@velcode/core'
+import { mergeIds, type Resource } from '@velcode/platform'
+import type { Action, ViewActionAvailabilityFunction, ViewActionFunction } from '@velcode/view'
 
 export default mergeIds(questionsId, questions, {
   action: {

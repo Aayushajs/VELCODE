@@ -26,10 +26,10 @@
     RateLimiter,
     Ref,
     Space
-  } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { DocWithRank, makeRank } from '@hcengineering/task'
+  } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { DocWithRank, makeRank } from '@velcode/task'
   import ui, {
     AnyComponent,
     AnySvelteComponent,
@@ -38,8 +38,8 @@
     Loading,
     Label,
     Scroller
-  } from '@hcengineering/ui'
-  import { AttributeModel, BuildModelKey, ViewOptionModel, ViewOptions, Viewlet } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { AttributeModel, BuildModelKey, ViewOptionModel, ViewOptions, Viewlet } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { fade } from 'svelte/transition'
   import { showMenu } from '../../actions'

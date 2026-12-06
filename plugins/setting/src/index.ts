@@ -24,12 +24,12 @@ import type {
   AccountUuid,
   Domain,
   IntegrationKind
-} from '@hcengineering/core'
-import type { Metadata, Plugin } from '@hcengineering/platform'
-import { Asset, IntlString, Resource, plugin } from '@hcengineering/platform'
-import { TemplateField, TemplateFieldCategory } from '@hcengineering/templates'
-import { Action, AnyComponent } from '@hcengineering/ui'
-import { type Integration as AccountIntegration } from '@hcengineering/account-client'
+} from '@velcode/core'
+import type { Metadata, Plugin } from '@velcode/platform'
+import { Asset, IntlString, Resource, plugin } from '@velcode/platform'
+import { TemplateField, TemplateFieldCategory } from '@velcode/templates'
+import { Action, AnyComponent } from '@velcode/ui'
+import { type Integration as AccountIntegration } from '@velcode/account-client'
 
 import { SpaceTypeCreator, SpaceTypeEditor } from './spaceTypeEditor'
 

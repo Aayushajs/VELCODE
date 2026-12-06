@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { getMetadata, translate } from '@hcengineering/platform'
-  import { Button, Html, IconClose, Label, themeStore, IconError } from '@hcengineering/ui'
+  import { Analytics } from '@velcode/analytics'
+  import { getMetadata, translate } from '@velcode/platform'
+  import { Button, Html, IconClose, Label, themeStore, IconError } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import gmail from '../plugin'
-  import { concatLink } from '@hcengineering/core'
-  import presentation from '@hcengineering/presentation'
+  import { concatLink } from '@velcode/core'
+  import presentation from '@velcode/presentation'
 
   const dispatch = createEventDispatcher()
 

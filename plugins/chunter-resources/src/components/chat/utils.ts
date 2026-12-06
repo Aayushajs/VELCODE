@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { type DirectMessage } from '@hcengineering/chunter'
-import contact from '@hcengineering/contact'
-import { AccountRole, getCurrentAccount, hasAccountRole, type UserStatus, type AccountUuid } from '@hcengineering/core'
-import notification, { type DocNotifyContext } from '@hcengineering/notification'
-import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-import { getClient, MessageBox } from '@hcengineering/presentation'
-import { type Action, showPopup } from '@hcengineering/ui'
-import view from '@hcengineering/view'
-import workbench, { type SpecialNavModel } from '@hcengineering/workbench'
+import { type DirectMessage } from '@velcode/chunter'
+import contact from '@velcode/contact'
+import { AccountRole, getCurrentAccount, hasAccountRole, type UserStatus, type AccountUuid } from '@velcode/core'
+import notification, { type DocNotifyContext } from '@velcode/notification'
+import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+import { getClient, MessageBox } from '@velcode/presentation'
+import { type Action, showPopup } from '@velcode/ui'
+import view from '@velcode/view'
+import workbench, { type SpecialNavModel } from '@velcode/workbench'
 import { get, writable } from 'svelte/store'
 
 import chunter from '../../plugin'

@@ -1,15 +1,15 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
-import type { AccountClient } from '@hcengineering/account-client'
-import { Analytics } from '@hcengineering/analytics'
-import chunter from '@hcengineering/chunter'
-import { CollaboratorClient } from '@hcengineering/collaborator-client'
+import type { AccountClient } from '@velcode/account-client'
+import { Analytics } from '@velcode/analytics'
+import chunter from '@velcode/chunter'
+import { CollaboratorClient } from '@velcode/collaborator-client'
 import contact, {
   AvatarType,
   Person,
   type Employee,
   type SocialIdentity,
   type SocialIdentityRef
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import core, {
   AttachedDoc,
   Branding,
@@ -50,7 +50,7 @@ import core, {
   type PersonUuid,
   type TimeRateLimiter,
   type WorkspaceIds
-} from '@hcengineering/core'
+} from '@velcode/core'
 import github, {
   DocSyncInfo,
   GithubAuthentication,
@@ -60,16 +60,16 @@ import github, {
   GithubProject,
   githubId,
   type GithubUserInfo
-} from '@hcengineering/github'
-import { LiveQuery } from '@hcengineering/query'
-import { getAccountClient } from '@hcengineering/server-client'
-import { StorageAdapter } from '@hcengineering/server-core'
-import { getPublicLinkUrl } from '@hcengineering/server-guest-resources'
-import { generateToken } from '@hcengineering/server-token'
-import task, { ProjectType, TaskType } from '@hcengineering/task'
-import { MarkupNode, MarkupNodeType, jsonToMarkup } from '@hcengineering/text'
-import { isMarkdownsEquals } from '@hcengineering/text-markdown'
-import tracker from '@hcengineering/tracker'
+} from '@velcode/github'
+import { LiveQuery } from '@velcode/query'
+import { getAccountClient } from '@velcode/server-client'
+import { StorageAdapter } from '@velcode/server-core'
+import { getPublicLinkUrl } from '@velcode/server-guest-resources'
+import { generateToken } from '@velcode/server-token'
+import task, { ProjectType, TaskType } from '@velcode/task'
+import { MarkupNode, MarkupNodeType, jsonToMarkup } from '@velcode/text'
+import { isMarkdownsEquals } from '@velcode/text-markdown'
+import tracker from '@velcode/tracker'
 import { User } from '@octokit/webhooks-types'
 import { App, Octokit } from 'octokit'
 import { createPlatformClient } from './client'

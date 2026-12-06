@@ -2,9 +2,9 @@
 // Copyright © 2024 Hardcore Engineering Inc.
 //
 
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/core'
-import documents from '@hcengineering/controlled-documents'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/core'
+import documents from '@velcode/controlled-documents'
 
 export function definePermissions (builder: Builder): void {
   builder.createDoc(

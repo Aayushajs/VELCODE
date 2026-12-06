@@ -1,0 +1,10 @@
+{
+  "changes": [
+    {
+      "packageName": "@velcode/core",
+      "comment": "Fix object clone",
+      "type": "patch"
+    }
+  ],
+  "packageName": "@velcode/core"
+}

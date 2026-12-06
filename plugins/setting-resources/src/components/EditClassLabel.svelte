@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Class, Doc, DocumentUpdate, Tx, TxCreateDoc, TxUpdateDoc } from '@hcengineering/core'
-  import { getEmbeddedLabel, IntlString } from '@hcengineering/platform'
-  import presentation, { Card, createQuery, getClient } from '@hcengineering/presentation'
-  import { Button, EditBox, Label } from '@hcengineering/ui'
+  import core, { Class, Doc, DocumentUpdate, Tx, TxCreateDoc, TxUpdateDoc } from '@velcode/core'
+  import { getEmbeddedLabel, IntlString } from '@velcode/platform'
+  import presentation, { Card, createQuery, getClient } from '@velcode/presentation'
+  import { Button, EditBox, Label } from '@velcode/ui'
 
   import { createEventDispatcher } from 'svelte'
   import setting from '../plugin'

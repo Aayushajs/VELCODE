@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { MessageBox } from '@hcengineering/presentation'
-  import { Breadcrumb, Button, DropdownLabelsIntl, Header, Label, Scroller, showPopup } from '@hcengineering/ui'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { MessageBox } from '@velcode/presentation'
+  import { Breadcrumb, Button, DropdownLabelsIntl, Header, Label, Scroller, showPopup } from '@velcode/ui'
   import plugin from '../plugin'
 
   const classItems = [
@@ -86,13 +86,13 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={plugin.icon.Export} label={plugin.string.Export} size={'large'} isCurrent />
   </Header>
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     <Scroller align={'center'} padding={'var(--spacing-3)'} bottomPadding={'var(--spacing-3)'}>
-      <div class="hulyComponent-content">
+      <div class="velcodeComponent-content">
         <div class="flex-row-center p-2 flex-no-shrink">
           <div class="p-1 min-w-80">
             <div class="antiGrid-row">

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Doc, Ref, SortingOrder, Space, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import preference, { SpacePreference } from '@hcengineering/preference'
-  import { createQuery, getClient, isAdminUser } from '@hcengineering/presentation'
-  import { Scroller, NavItem, Component } from '@hcengineering/ui'
-  import { NavLink } from '@hcengineering/view-resources'
-  import type { Application, NavigatorModel, SpecialNavModel } from '@hcengineering/workbench'
+  import core, { Doc, Ref, SortingOrder, Space, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import preference, { SpacePreference } from '@velcode/preference'
+  import { createQuery, getClient, isAdminUser } from '@velcode/presentation'
+  import { Scroller, NavItem, Component } from '@velcode/ui'
+  import { NavLink } from '@velcode/view-resources'
+  import type { Application, NavigatorModel, SpecialNavModel } from '@velcode/workbench'
   import { getSpecialSpaceClass } from '../utils'
   import SpacesNav from './navigator/SpacesNav.svelte'
   import StarredNav from './navigator/StarredNav.svelte'

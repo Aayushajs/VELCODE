@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, FindOptions, Ref, generateId, SortingOrder } from '@hcengineering/core'
-  import { ActionContext } from '@hcengineering/presentation'
-  import { Scroller, tableSP } from '@hcengineering/ui'
-  import { BuildModelKey, Viewlet, ViewOptionModel, ViewOptions } from '@hcengineering/view'
+  import { Class, Doc, DocumentQuery, FindOptions, Ref, generateId, SortingOrder } from '@velcode/core'
+  import { ActionContext } from '@velcode/presentation'
+  import { Scroller, tableSP } from '@velcode/ui'
+  import { BuildModelKey, Viewlet, ViewOptionModel, ViewOptions } from '@velcode/view'
   import { onDestroy, onMount } from 'svelte'
   import { type ViewletContext, ViewletContextStore, viewletContextStore } from '../viewletContextStore'
   import RelationshipTable from './RelationshipTable.svelte'

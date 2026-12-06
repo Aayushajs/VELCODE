@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import type { TaskType } from '@hcengineering/task'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import type { TaskType } from '@velcode/task'
   import { taskTypeStore, typeStore, selectedTypeStore } from '../../'
   import TaskTypeIcon from './TaskTypeIcon.svelte'
 

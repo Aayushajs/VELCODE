@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Timestamp } from '@hcengineering/core'
+  import { Timestamp } from '@velcode/core'
 
-  import { getClient } from '@hcengineering/presentation'
-  import { Milestone } from '@hcengineering/tracker'
-  import { DatePresenter, ButtonSize } from '@hcengineering/ui'
+  import { getClient } from '@velcode/presentation'
+  import { Milestone } from '@velcode/tracker'
+  import { DatePresenter, ButtonSize } from '@velcode/ui'
 
   export let value: Milestone
   export let field = 'targetDate'

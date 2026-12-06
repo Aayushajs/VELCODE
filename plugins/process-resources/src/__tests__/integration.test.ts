@@ -1,13 +1,13 @@
 /* eslint-disable no-template-curly-in-string, @typescript-eslint/no-non-null-assertion */
-import core, { generateId, Hierarchy, ModelDb } from '@hcengineering/core'
+import core, { generateId, Hierarchy, ModelDb } from '@velcode/core'
 import { exportProcess, importProcess } from '../exporter'
 import { createDoc, genMinModel } from './minmodel'
-import cardPlugin from '@hcengineering/card'
-import { getEmbeddedLabel } from '@hcengineering/platform'
-import process, { type Process, type State } from '@hcengineering/process'
-import { getClient } from '@hcengineering/presentation'
+import cardPlugin from '@velcode/card'
+import { getEmbeddedLabel } from '@velcode/platform'
+import process, { type Process, type State } from '@velcode/process'
+import { getClient } from '@velcode/presentation'
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   getClient: jest.fn()
 }))
 

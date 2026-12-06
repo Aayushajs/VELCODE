@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Member } from '@hcengineering/contact'
-  import { getClient } from '@hcengineering/presentation'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import contact, { Member } from '@velcode/contact'
+  import { getClient } from '@velcode/presentation'
+  import { DocNavLink } from '@velcode/view-resources'
   import { ContactPresenter } from '..'
 
   export let value: Member

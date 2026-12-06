@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Channel, chunterId } from '@hcengineering/chunter'
-  import { getClient } from '@hcengineering/presentation'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { NavLink } from '@hcengineering/view-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  import { Channel, chunterId } from '@velcode/chunter'
+  import { getClient } from '@velcode/presentation'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { NavLink } from '@velcode/view-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { ObjectPresenterType } from '@velcode/view'
 
   export let value: Channel
   export let inline: boolean = false

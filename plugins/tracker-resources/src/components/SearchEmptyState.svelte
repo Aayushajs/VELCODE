@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import { getCurrentResolvedLocation, navigate } from '@hcengineering/ui'
-  import { SearchEmptyState } from '@hcengineering/view-resources'
+  import { getCurrentResolvedLocation, navigate } from '@velcode/ui'
+  import { SearchEmptyState } from '@velcode/view-resources'
   import tracker from '../plugin'
 
   export let searchText: string

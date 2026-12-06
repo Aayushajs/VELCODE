@@ -14,12 +14,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { SpaceSelect, getClient, Card } from '@hcengineering/presentation'
-  import { Label, Status as StatusControl, themeStore } from '@hcengineering/ui'
+  import { SpaceSelect, getClient, Card } from '@velcode/presentation'
+  import { Label, Status as StatusControl, themeStore } from '@velcode/ui'
 
-  import core, { Class, Client, Doc, Ref, SortingOrder, Space } from '@hcengineering/core'
-  import { OK, Resource, Severity, Status, getResource, translate } from '@hcengineering/platform'
-  import task, { Project, Task, makeRank } from '@hcengineering/task'
+  import core, { Class, Client, Doc, Ref, SortingOrder, Space } from '@velcode/core'
+  import { OK, Resource, Severity, Status, getResource, translate } from '@velcode/platform'
+  import task, { Project, Task, makeRank } from '@velcode/task'
   import { createEventDispatcher } from 'svelte'
   import view from '../plugin'
   import { moveToSpace } from '../utils'

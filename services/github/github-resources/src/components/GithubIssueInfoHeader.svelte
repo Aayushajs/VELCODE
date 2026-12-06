@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { DocumentUpdate, Ref } from '@hcengineering/core'
-  import { IntlString, getEmbeddedLabel } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import tracker, { Project, ProjectTargetPreference } from '@hcengineering/tracker'
+  import { DocumentUpdate, Ref } from '@velcode/core'
+  import { IntlString, getEmbeddedLabel } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import tracker, { Project, ProjectTargetPreference } from '@velcode/tracker'
   import {
     Button,
     ButtonWithDropdown,
@@ -13,8 +13,8 @@
     eventToHTMLElement,
     showPopup,
     type SelectPopupValueType
-  } from '@hcengineering/ui'
-  import { GithubIntegrationRepository } from '@hcengineering/github'
+  } from '@velcode/ui'
+  import { GithubIntegrationRepository } from '@velcode/github'
   import { Writable } from 'svelte/store'
   import github from '../plugin'
   import { integrationRepositories } from './utils'

@@ -1,8 +1,8 @@
-# Huly Platform Architecture Overview
+# Velcode Platform Architecture Overview
 
 ## Service Overview
 
-The Huly platform consists of **30+ microservices** working together in a distributed architecture. Services are organized into functional layers for core business logic, data storage, real-time communication, media processing, and supporting features.
+The Velcode platform consists of **30+ microservices** working together in a distributed architecture. Services are organized into functional layers for core business logic, data storage, real-time communication, media processing, and supporting features.
 
 ### Core Backend Services
 
@@ -18,8 +18,8 @@ The Huly platform consists of **30+ microservices** working together in a distri
 | Service | Port | Description |
 |---------|------|-------------|
 | **datalake** | 4030 | Blob storage management with metadata. Handles file uploads, permissions, and coordinates with MinIO for object storage. |
-| **hulylake** | 8096 | Storage adapter API. Provides S3-compatible interface for accessing stored objects. |
-| **hulykvs** | 8094 | Key-value store service. Fast storage for configuration, preferences, and cached data. |
+| **velcodelake** | 8096 | Storage adapter API. Provides S3-compatible interface for accessing stored objects. |
+| **velcodekvs** | 8094 | Key-value store service. Fast storage for configuration, preferences, and cached data. |
 
 ### Search & Indexing
 
@@ -33,8 +33,8 @@ The Huly platform consists of **30+ microservices** working together in a distri
 | Service | Port | Description |
 |---------|------|-------------|
 | **collaborator** | 3078 | Real-time document collaboration using Y.js CRDT. Enables simultaneous editing with conflict resolution. |
-| **hulypulse** | 8099 | WebSocket notification server. Handles real-time push notifications to connected clients. |
-| **hulygun** | - | Event processor. Consumes and processes events from Redpanda for real-time updates. |
+| **velcodepulse** | 8099 | WebSocket notification server. Handles real-time push notifications to connected clients. |
+| **velcodegun** | - | Event processor. Consumes and processes events from Redpanda for real-time updates. |
 
 ### Media Services
 
@@ -67,7 +67,7 @@ The Huly platform consists of **30+ microservices** working together in a distri
 
 | Service | Port | Description |
 |---------|------|-------------|
-| **front** | 8087/8088 | Web application server. Serves the Huly UI, handles static assets and client-side routing. |
+| **front** | 8087/8088 | Web application server. Serves the Velcode UI, handles static assets and client-side routing. |
 
 ### Infrastructure (Databases & Message Queues)
 
@@ -77,7 +77,7 @@ The Huly platform consists of **30+ microservices** working together in a distri
 | **elastic** | 9200 | Elasticsearch search engine. Stores full-text search indexes managed by fulltext service. |
 | **minio** | 9000, 9001 | S3-compatible object storage. Stores binary files, attachments, images, and blobs in buckets (blobs, eu, backups). |
 | **redpanda** | 9092, 19092 | Kafka-compatible event streaming. Provides reliable async messaging between services. |
-| **redis** | 6379 | In-memory cache and pub/sub. Used by HulyPulse for real-time notifications. |
+| **redis** | 6379 | In-memory cache and pub/sub. Used by VelcodePulse for real-time notifications. |
 
 ### Monitoring & Observability
 
@@ -93,7 +93,7 @@ The Huly platform consists of **30+ microservices** working together in a distri
 - **Primary Database**: All services → CockroachDB (main application data)
 - **Search Index**: Fulltext → Elasticsearch
 - **Object Storage**: Services → MinIO (S3 API)
-- **Cache/Pub-Sub**: HulyPulse → Redis
+- **Cache/Pub-Sub**: VelcodePulse → Redis
 - **Real-time Updates**: Client ↔ Transactor (WebSocket), Client ↔ Collaborator (WebSocket)
 
 ---
@@ -120,8 +120,8 @@ graph TB
     
     subgraph "Storage Services"
         Datalake[Datalake<br/>:4030<br/>Blob Storage]
-        Hulylake[Hulylake<br/>:8096<br/>Storage API]
-        HulyKVS[HulyKVS<br/>:8094<br/>Key-Value]
+        Velcodelake[Velcodelake<br/>:8096<br/>Storage API]
+        VelcodeKVS[VelcodeKVS<br/>:8094<br/>Key-Value]
     end
     
     subgraph "Search & Indexing"
@@ -131,8 +131,8 @@ graph TB
     
     subgraph "Real-time"
         Collaborator[Collaborator<br/>:3078<br/>Doc Sync]
-        Pulse[HulyPulse<br/>:8099<br/>WebSocket]
-        Gun[HulyGun<br/>Events]
+        Pulse[VelcodePulse<br/>:8099<br/>WebSocket]
+        Gun[VelcodeGun<br/>Events]
     end
     
     subgraph "Media Services"
@@ -184,9 +184,9 @@ graph TB
     
     Datalake --> CockroachDB
     Datalake --> Minio
-    Hulylake --> CockroachDB
-    Hulylake --> Minio
-    HulyKVS --> CockroachDB
+    Velcodelake --> CockroachDB
+    Velcodelake --> Minio
+    VelcodeKVS --> CockroachDB
     
     Fulltext --> Elasticsearch
     Fulltext --> CockroachDB
@@ -229,7 +229,7 @@ graph LR
         Fulltext[Fulltext<br/>Search Indexing]
         Media[Media<br/>Processing]
         Process[Process<br/>Automation]
-        Gun[HulyGun<br/>Event Processor]
+        Gun[VelcodeGun<br/>Event Processor]
         BackupSvc2[Backup<br/>Archival]
     end
     
@@ -271,7 +271,7 @@ graph TB
     
     subgraph "Storage APIs"
         Datalake[Datalake :4030<br/>Blob Management]
-        Hulylake[Hulylake :8096<br/>Storage Adapter]
+        Velcodelake[Velcodelake :8096<br/>Storage Adapter]
     end
     
     subgraph "Primary Database"
@@ -290,15 +290,15 @@ graph TB
     end
     
     Client -->|Upload| Datalake
-    Client -->|Read| Hulylake
+    Client -->|Read| Velcodelake
     Client -->|Stream Video| Stream
     Client -->|Get Preview| Preview
     
     Datalake -->|Metadata| CockroachDB
     Datalake -->|Store Blobs| Minio
     
-    Hulylake -->|Metadata| CockroachDB
-    Hulylake -->|Access Blobs| Minio
+    Velcodelake -->|Metadata| CockroachDB
+    Velcodelake -->|Access Blobs| Minio
     
     Minio --> Buckets
     
@@ -361,38 +361,38 @@ sequenceDiagram
 | Service | Container | Port | Purpose | Dependencies |
 |---------|-----------|------|---------|--------------|
 | **Frontend** | | | | |
-| front | hardcoreeng/front | 8087/8088 | Web application server | account, transactor, collaborator, datalake |
+| front | velcode/front | 8087/8088 | Web application server | account, transactor, collaborator, datalake |
 | **Core** | | | | |
-| account | hardcoreeng/account | 3000 | Authentication & user management | cockroach, redpanda, stats |
-| transactor | hardcoreeng/transactor | 3332 | Transaction processing (WebSocket) | cockroach, redpanda, fulltext, account |
-| workspace | hardcoreeng/workspace | - | Workspace management | cockroach, redpanda, minio, account |
-| stats | hardcoreeng/stats | 4900 | Metrics collection | - |
+| account | velcode/account | 3000 | Authentication & user management | cockroach, redpanda, stats |
+| transactor | velcode/transactor | 3332 | Transaction processing (WebSocket) | cockroach, redpanda, fulltext, account |
+| workspace | velcode/workspace | - | Workspace management | cockroach, redpanda, minio, account |
+| stats | velcode/stats | 4900 | Metrics collection | - |
 | **Storage** | | | | |
-| datalake | hardcoreeng/datalake | 4030 | Blob storage & metadata | cockroach, minio, account |
-| hulylake | hardcoreeng/hulylake | 8096 | Storage adapter API | cockroach, minio |
-| hulykvs | hardcoreeng/hulykvs | 8094 | Key-value store | cockroach |
+| datalake | velcode/datalake | 4030 | Blob storage & metadata | cockroach, minio, account |
+| velcodelake | velcode/velcodelake | 8096 | Storage adapter API | cockroach, minio |
+| velcodekvs | velcode/velcodekvs | 8094 | Key-value store | cockroach |
 | **Search** | | | | |
-| fulltext | hardcoreeng/fulltext | 4702 | Full-text search indexing | elasticsearch, cockroach, rekoni, redpanda |
-| rekoni | hardcoreeng/rekoni-service | 4004 | Document intelligence | stats |
+| fulltext | velcode/fulltext | 4702 | Full-text search indexing | elasticsearch, cockroach, rekoni, redpanda |
+| rekoni | velcode/rekoni-service | 4004 | Document intelligence | stats |
 | **Real-time** | | | | |
-| collaborator | hardcoreeng/collaborator | 3078 | Real-time document collaboration | account, datalake, transactor |
-| hulypulse | hardcoreeng/hulypulse | 8099 | WebSocket notifications | redis |
-| hulygun | hardcoreeng/hulygun | - | Event processor | redpanda, account |
+| collaborator | velcode/collaborator | 3078 | Real-time document collaboration | account, datalake, transactor |
+| velcodepulse | velcode/velcodepulse | 8099 | WebSocket notifications | redis |
+| velcodegun | velcode/velcodegun | - | Event processor | redpanda, account |
 | **Media** | | | | |
-| stream | hardcoreeng/stream | 1080 | Video streaming | datalake, redpanda |
-| media | hardcoreeng/media | - | Media processing | redpanda, account |
-| preview | hardcoreeng/preview | 4040 | Thumbnail generation | datalake |
+| stream | velcode/stream | 1080 | Video streaming | datalake, redpanda |
+| media | velcode/media | - | Media processing | redpanda, account |
+| preview | velcode/preview | 4040 | Thumbnail generation | datalake |
 | **Features** | | | | |
-| print | hardcoreeng/print | 4005 | PDF generation | cockroach, minio, account |
-| sign | hardcoreeng/sign | 4006 | Digital signatures | cockroach, minio, account |
-| payment | hardcoreeng/payment | 3040 | Payment processing | account |
-| export | hardcoreeng/export | 4009 | Data export | cockroach, minio, account |
-| analytics | hardcoreeng/analytics-collector | 4017 | Analytics collection | account, stats |
-| process | hardcoreeng/process | - | Workflow automation | redpanda, account |
-| rating | hardcoreeng/rating | - | Content rating | cockroach, redpanda, account |
+| print | velcode/print | 4005 | PDF generation | cockroach, minio, account |
+| sign | velcode/sign | 4006 | Digital signatures | cockroach, minio, account |
+| payment | velcode/payment | 3040 | Payment processing | account |
+| export | velcode/export | 4009 | Data export | cockroach, minio, account |
+| analytics | velcode/analytics-collector | 4017 | Analytics collection | account, stats |
+| process | velcode/process | - | Workflow automation | redpanda, account |
+| rating | velcode/rating | - | Content rating | cockroach, redpanda, account |
 | **Backup** | | | | |
-| backup | hardcoreeng/backup | - | Automated backup | cockroach, minio, account |
-| backup-api | hardcoreeng/backup-api | 4039 | Backup REST API | minio, account |
+| backup | velcode/backup | - | Automated backup | cockroach, minio, account |
+| backup-api | velcode/backup-api | 4039 | Backup REST API | minio, account |
 | **Primary Database** | | | | |
 | cockroach | cockroachdb/cockroach:latest-v24.3 | 26257, 8089 | **Main application database** - stores users, workspaces, documents, transactions, metadata, permissions | - |
 | **Supporting Infrastructure** | | | | |
@@ -411,16 +411,16 @@ sequenceDiagram
 ### Common Configuration (Shared by Most Services)
 - `SERVER_SECRET` / `SECRET`: `secret` - Shared authentication secret
 - `REGION`: `cockroach` - Deployment region identifier
-- `ACCOUNTS_URL`: `http://huly.local:3000` - Account service URL
-- `STATS_URL`: `http://huly.local:4900` - Metrics collection URL
+- `ACCOUNTS_URL`: `http://velcode.local:3000` - Account service URL
+- `STATS_URL`: `http://velcode.local:4900` - Metrics collection URL
 - `OTEL_EXPORTER_OTLP_ENDPOINT`: `http://jaeger:4318/v1/traces` - Tracing endpoint
 - `STORAGE_CONFIG`: `${STORAGE_CONFIG}` - MinIO connection string
 - `QUEUE_CONFIG`: `${QUEUE_CONFIG}` - Redpanda/Kafka configuration
 
 ### Database Configuration
 - `DB_URL` / `DB_CR_URL`: CockroachDB connection string
-- `FULLTEXT_DB_URL`: `http://huly.local:9200` - Elasticsearch URL
-- `HULY_DB_CONNECTION`: CockroachDB connection for Huly* services
+- `FULLTEXT_DB_URL`: `http://velcode.local:9200` - Elasticsearch URL
+- `VELCODE_DB_CONNECTION`: CockroachDB connection for velcodelake (the external velcodekvs image reads `HULY_DB_CONNECTION`)
 
 ### Storage Configuration
 - `STORAGE_CONFIG`: MinIO configuration (format: `minio|minio?accessKey=minioadmin&secretKey=minioadmin`)
@@ -431,33 +431,33 @@ sequenceDiagram
 
 ### Queue Configuration
 - `QUEUE_CONFIG`: `cockroach|http://redpanda:9092` - Region-based event routing
-- `HULY_KAFKA_BOOTSTRAP`: `redpanda:9092` - Kafka bootstrap servers
+- `HULY_KAFKA_BOOTSTRAP`: `redpanda:9092` - Kafka bootstrap servers (read by the external velcodegun image)
 
 ### Service URLs (Internal)
-- `ACCOUNTS_URL`: `http://huly.local:3000`
-- `TRANSACTOR_URL`: `ws://huly.local:3332`
-- `FULLTEXT_URL`: `http://huly.local:4702`
-- `REKONI_URL`: `http://huly.local:4004`
-- `COLLABORATOR_URL`: `ws://huly.local:3078`
-- `DATALAKE_URL`: `http://huly.local:4030`
-- `HULYLAKE_URL`: `http://huly.local:8096`
-- `PULSE_URL`: `ws://huly.local:8099/ws`
-- `PREVIEW_URL`: `http://huly.local:4040`
-- `STREAM_URL`: `http://huly.local:1080/recording`
-- `PAYMENT_URL`: `http://huly.local:3040`
-- `PRINT_URL`: `http://huly.local:4005`
-- `SIGN_URL`: `http://huly.local:4006`
-- `BACKUP_URL`: `http://huly.local:4039/api/backup`
-- `AI_BOT_URL`: `http://huly.local:4010`
+- `ACCOUNTS_URL`: `http://velcode.local:3000`
+- `TRANSACTOR_URL`: `ws://velcode.local:3332`
+- `FULLTEXT_URL`: `http://velcode.local:4702`
+- `REKONI_URL`: `http://velcode.local:4004`
+- `COLLABORATOR_URL`: `ws://velcode.local:3078`
+- `DATALAKE_URL`: `http://velcode.local:4030`
+- `VELCODELAKE_URL`: `http://velcode.local:8096`
+- `PULSE_URL`: `ws://velcode.local:8099/ws`
+- `PREVIEW_URL`: `http://velcode.local:4040`
+- `STREAM_URL`: `http://velcode.local:1080/recording`
+- `PAYMENT_URL`: `http://velcode.local:3040`
+- `PRINT_URL`: `http://velcode.local:4005`
+- `SIGN_URL`: `http://velcode.local:4006`
+- `BACKUP_URL`: `http://velcode.local:4039/api/backup`
+- `AI_BOT_URL`: `http://velcode.local:4010`
 
 ### Frontend Configuration
-- `FILES_URL`: `http://huly.local:4030/blob/:workspace/:blobId/:filename` - File download URL pattern
-- `FRONT_URL`: `http://huly.local:8087` - Frontend base URL
-- `BRANDING_URL`: `http://huly.local:8087/branding.json`
-- `DESKTOP_UPDATES_URL`: `https://dist.huly.io`
+- `FILES_URL`: `http://velcode.local:4030/blob/:workspace/:blobId/:filename` - File download URL pattern
+- `FRONT_URL`: `http://velcode.local:8087` - Frontend base URL
+- `BRANDING_URL`: `http://velcode.local:8087/branding.json`
+- `DESKTOP_UPDATES_URL`: `https://updates.velcode.example`
 
 ### Authentication & Security
-- `HULY_TOKEN_SECRET`: `secret` - Token signing for Huly services
+- `VELCODE_TOKEN_SECRET`: `secret` - Token signing for Velcode services
 - `SERVER_SECRET`: `secret` - Service-to-service auth
 - `ADMIN_EMAILS`: Admin user emails
 - `LAST_NAME_FIRST`: `true` - Name formatting preference
@@ -481,12 +481,12 @@ sequenceDiagram
 - `BACKUP_STORAGE`: `${BACKUP_STORAGE_CONFIG}`
 - `INTERVAL`: `60` - Backup interval in seconds
 
-### Redis Configuration (HulyPulse)
-- `HULY_REDIS_URLS`: `redis://redis:6379`
-- `HULY_BIND_PORT`: `8099`
+### Redis Configuration (VelcodePulse)
+- `VELCODE_REDIS_URLS`: `redis://redis:6379`
+- `VELCODE_BIND_PORT`: `8099`
 
 ### Stream Service
-- `STREAM_ENDPOINT_URL`: `datalake://huly.local:4030`
+- `STREAM_ENDPOINT_URL`: `datalake://velcode.local:4030`
 - `STREAM_INSECURE`: `true`
 - `STREAM_MAX_PARALLEL_SCALING_COUNT`: `6`
 

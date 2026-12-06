@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, DocumentQuery } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Icon, Label, Loading, Scroller } from '@hcengineering/ui'
-  import { Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { TableBrowser, ViewletsSettingButton } from '@hcengineering/view-resources'
+  import { Doc, DocumentQuery } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Icon, Label, Loading, Scroller } from '@velcode/ui'
+  import { Viewlet, ViewletPreference } from '@velcode/view'
+  import { TableBrowser, ViewletsSettingButton } from '@velcode/view-resources'
 
   import testManagement from '../../plugin'
 

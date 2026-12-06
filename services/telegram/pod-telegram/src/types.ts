@@ -1,8 +1,8 @@
 import type { Document, ObjectId } from 'bson'
 import { Api } from 'telegram'
 import { TelegramConnectionInterface } from './telegram'
-import { TelegramMessage as OldTelegramMessage } from '@hcengineering/telegram'
-import { Timestamp } from '@hcengineering/core'
+import { TelegramMessage as OldTelegramMessage } from '@velcode/telegram'
+import { Timestamp } from '@velcode/core'
 
 export interface Doc extends Document {
   _id?: ObjectId

@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { DownloadItem } from '@hcengineering/desktop-downloads'
-import { ScreenSource } from '@hcengineering/love'
-import { Plugin } from '@hcengineering/platform'
-import { Ref, Class, Doc } from '@hcengineering/core'
+import { DownloadItem } from '@velcode/desktop-downloads'
+import { ScreenSource } from '@velcode/love'
+import { Plugin } from '@velcode/platform'
+import { Ref, Class, Doc } from '@velcode/core'
 import { IpcRendererEvent } from 'electron'
 
 export interface Config {
@@ -68,7 +68,7 @@ export interface Config {
   PULSE_URL?: string
   PASSWORD_STRICTNESS?: 'very_strict' | 'strict' | 'normal' | 'none'
   EXCLUDED_APPLICATIONS_FOR_ANONYMOUS?: string
-  HULYLAKE_URL?: string
+  VELCODELAKE_URL?: string
   DISABLED_FEATURES?: string
   SIGNUP_URL?: string
 }

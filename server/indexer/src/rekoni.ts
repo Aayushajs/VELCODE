@@ -1,6 +1,6 @@
-import { systemAccountUuid, type MeasureContext, type WorkspaceUuid } from '@hcengineering/core'
-import { type ContentTextAdapter } from '@hcengineering/server-core'
-import { generateToken } from '@hcengineering/server-token'
+import { systemAccountUuid, type MeasureContext, type WorkspaceUuid } from '@velcode/core'
+import { type ContentTextAdapter } from '@velcode/server-core'
+import { generateToken } from '@velcode/server-token'
 
 /**
  * @public

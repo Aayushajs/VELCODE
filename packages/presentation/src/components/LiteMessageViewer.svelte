@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MarkupNode, markupToJSON } from '@hcengineering/text'
-  import { Markup } from '@hcengineering/core'
+  import { MarkupNode, markupToJSON } from '@velcode/text'
+  import { Markup } from '@velcode/core'
   import LiteNode from './markup/lite/LiteNode.svelte'
-  import { loadParseEmojisFunction, ParsedTextWithEmojis } from '@hcengineering/emoji'
+  import { loadParseEmojisFunction, ParsedTextWithEmojis } from '@velcode/emoji'
   import { onMount } from 'svelte'
 
   export let message: Markup | MarkupNode

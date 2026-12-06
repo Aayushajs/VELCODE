@@ -1,4 +1,4 @@
-import { type PermissionsStore } from '@hcengineering/contact'
+import { type PermissionsStore } from '@velcode/contact'
 import core, {
   type AnyAttribute,
   type Class,
@@ -7,9 +7,9 @@ import core, {
   type Ref,
   type Space,
   type TypedSpace
-} from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
+} from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
 
 export function canChangeAttribute (
   attr: AnyAttribute,

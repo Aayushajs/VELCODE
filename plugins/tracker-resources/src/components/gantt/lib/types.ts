@@ -3,19 +3,19 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import { type Ref } from '@hcengineering/core'
+import { type Ref } from '@velcode/core'
 import {
   type Issue,
   type IssueRelation,
   type Component as TrackerComponent,
   type Milestone
-} from '@hcengineering/tracker'
-import type { DragState as EngineDragState, DragEvent as EngineDragEvent } from '@hcengineering/gantt'
+} from '@velcode/tracker'
+import type { DragState as EngineDragState, DragEvent as EngineDragEvent } from '@velcode/gantt'
 
-// Domain-neutral engine primitives now live in `@hcengineering/gantt`. They are
+// Domain-neutral engine primitives now live in `@velcode/gantt`. They are
 // re-exported here so the many adapter modules that import them from
 // `../lib/types` keep resolving unchanged.
-export { type ZoomLevel, type Tick, type BarColorMode, type DragKind } from '@hcengineering/gantt'
+export { type ZoomLevel, type Tick, type BarColorMode, type DragKind } from '@velcode/gantt'
 
 /** A row in the flattened layout. May be an issue, milestone, swimlane header,
  *  or — when Phase-3b Group-By is active — a synthetic group-header row. */

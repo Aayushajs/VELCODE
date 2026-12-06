@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { EditBox } from '@hcengineering/ui'
+  import { Card, getClient } from '@velcode/presentation'
+  import { EditBox } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import love from '../plugin'
-  import core, { Ref } from '@hcengineering/core'
-  import { Floor } from '@hcengineering/love'
+  import core, { Ref } from '@velcode/core'
+  import { Floor } from '@velcode/love'
 
   export let id: Ref<Floor> | undefined = undefined
 

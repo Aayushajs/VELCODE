@@ -14,10 +14,10 @@
 // limitations under the License.
 */
 
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
 
-import notification, { notificationId } from '@hcengineering/notification'
+import notification, { notificationId } from '@velcode/notification'
 
 export default mergeIds(notificationId, notification, {
   string: {

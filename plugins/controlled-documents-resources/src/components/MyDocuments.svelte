@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { Document } from '@hcengineering/controlled-documents'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { DocumentQuery } from '@hcengineering/core'
+  import { Document } from '@velcode/controlled-documents'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { DocumentQuery } from '@velcode/core'
   import DocumentsContainer from './DocumentsContainer.svelte'
 
   import documents from '../plugin'
-  import { IntlString } from '@hcengineering/platform'
+  import { IntlString } from '@velcode/platform'
   import { createEventDispatcher } from 'svelte'
 
   export let query: DocumentQuery<Document> = {}

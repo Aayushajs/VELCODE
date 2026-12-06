@@ -35,8 +35,8 @@ import core, {
   type TxResult,
   type TxWorkspaceEvent,
   type WorkspaceIds
-} from '@hcengineering/core'
-import { PlatformError, unknownError } from '@hcengineering/platform'
+} from '@velcode/core'
+import { PlatformError, unknownError } from '@velcode/platform'
 import { createHash, type Hash } from 'crypto'
 import fs from 'fs'
 import type { DbAdapter } from './adapter'

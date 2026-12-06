@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import analyticsCollector, { analyticsCollectorId } from '@hcengineering/analytics-collector'
+import { mergeIds } from '@velcode/platform'
+import analyticsCollector, { analyticsCollectorId } from '@velcode/analytics-collector'
 
 export default mergeIds(analyticsCollectorId, analyticsCollector, {})

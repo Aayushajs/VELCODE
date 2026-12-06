@@ -13,19 +13,19 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import contact from '@hcengineering/contact'
-import core from '@hcengineering/core'
-import recruit from '@hcengineering/model-recruit'
-import notification from '@hcengineering/notification'
-import serverCore from '@hcengineering/server-core'
-import serverNotification from '@hcengineering/server-notification'
-import serverRecruit from '@hcengineering/server-recruit'
-import serverView from '@hcengineering/server-view'
-import serverContact from '@hcengineering/server-contact'
+import contact from '@velcode/contact'
+import core from '@velcode/core'
+import recruit from '@velcode/model-recruit'
+import notification from '@velcode/notification'
+import serverCore from '@velcode/server-core'
+import serverNotification from '@velcode/server-notification'
+import serverRecruit from '@velcode/server-recruit'
+import serverView from '@velcode/server-view'
+import serverContact from '@velcode/server-contact'
 
-export { serverRecruitId } from '@hcengineering/server-recruit'
+export { serverRecruitId } from '@velcode/server-recruit'
 
 export function createModel (builder: Builder): void {
   builder.mixin(recruit.class.Applicant, core.class.Class, serverNotification.mixin.HTMLPresenter, {

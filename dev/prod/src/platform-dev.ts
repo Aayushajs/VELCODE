@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { devModelId } from '@hcengineering/devmodel'
-import { PresentationClientHook } from '@hcengineering/devmodel-resources'
-import login from '@hcengineering/login'
-import { addLocation, setMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
+import { devModelId } from '@velcode/devmodel'
+import { PresentationClientHook } from '@velcode/devmodel-resources'
+import login from '@velcode/login'
+import { addLocation, setMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
 
 export function configurePlatformDevServer () {
   // Set devmodel to hook client to be able to present all activity
@@ -28,6 +28,6 @@ function enableDevModel () {
   setMetadata(presentation.metadata.ClientHook, new PresentationClientHook())
   addLocation(
     devModelId,
-    async () => await import(/* webpackChunkName: "devmodel" */ '@hcengineering/devmodel-resources')
+    async () => await import(/* webpackChunkName: "devmodel" */ '@velcode/devmodel-resources')
   )
 }

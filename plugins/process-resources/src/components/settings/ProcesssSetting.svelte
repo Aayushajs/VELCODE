@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { Process } from '@hcengineering/process'
-  import { ToggleWithLabel } from '@hcengineering/ui'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { Process } from '@velcode/process'
+  import { ToggleWithLabel } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import process from '../../plugin'
 

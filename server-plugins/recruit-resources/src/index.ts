@@ -13,21 +13,12 @@
 // limitations under the License.
 //
 
-import contact from '@hcengineering/contact'
-import core, {
-  concatLink,
-  Doc,
-  Tx,
-  TxCreateDoc,
-  TxCUD,
-  TxProcessor,
-  TxRemoveDoc,
-  TxUpdateDoc
-} from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import recruit, { Applicant, recruitId, Vacancy } from '@hcengineering/recruit'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
-import { workbenchId } from '@hcengineering/workbench'
+import contact from '@velcode/contact'
+import core, { concatLink, Doc, Tx, TxCreateDoc, TxCUD, TxProcessor, TxRemoveDoc, TxUpdateDoc } from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import recruit, { Applicant, recruitId, Vacancy } from '@velcode/recruit'
+import serverCore, { TriggerControl } from '@velcode/server-core'
+import { workbenchId } from '@velcode/workbench'
 
 function getSequenceId (doc: Vacancy | Applicant, control: TriggerControl): string {
   const hierarchy = control.hierarchy

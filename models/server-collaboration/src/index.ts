@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import core from '@hcengineering/core'
-import serverCollaboration from '@hcengineering/server-collaboration'
-import serverCore from '@hcengineering/server-core'
+import core from '@velcode/core'
+import serverCollaboration from '@velcode/server-collaboration'
+import serverCore from '@velcode/server-core'
 
-export { serverCollaborationId } from '@hcengineering/server-collaboration'
+export { serverCollaborationId } from '@velcode/server-collaboration'
 
 export function createModel (builder: Builder): void {
   builder.createDoc(serverCore.class.Trigger, core.space.Model, {

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, Ref, WithLookup } from '@hcengineering/core'
+import type { Class, Doc, Ref, WithLookup } from '@velcode/core'
 import {
   navigate,
   type Location,
@@ -21,21 +21,17 @@ import {
   getLocation,
   locationStorageKeyId,
   getCurrentLocation
-} from '@hcengineering/ui'
-import { inboxId } from '@hcengineering/inbox'
-import { type MessageID, type Notification } from '@hcengineering/communication-types'
-import { decodeObjectURI, encodeObjectURI } from '@hcengineering/view'
-import activity, { type ActivityMessage } from '@hcengineering/activity'
-import {
-  type ActivityInboxNotification,
-  type DocNotifyContext,
-  type InboxNotification
-} from '@hcengineering/notification'
-import { getResource } from '@hcengineering/platform'
-import chunter, { type ThreadMessage } from '@hcengineering/chunter'
-import { isActivityMessageClass, messageInFocus } from '@hcengineering/activity-resources'
-import { getClient } from '@hcengineering/presentation'
-import { isMentionNotification, isReactionNotification } from '@hcengineering/notification-resources'
+} from '@velcode/ui'
+import { inboxId } from '@velcode/inbox'
+import { type MessageID, type Notification } from '@velcode/communication-types'
+import { decodeObjectURI, encodeObjectURI } from '@velcode/view'
+import activity, { type ActivityMessage } from '@velcode/activity'
+import { type ActivityInboxNotification, type DocNotifyContext, type InboxNotification } from '@velcode/notification'
+import { getResource } from '@velcode/platform'
+import chunter, { type ThreadMessage } from '@velcode/chunter'
+import { isActivityMessageClass, messageInFocus } from '@velcode/activity-resources'
+import { getClient } from '@velcode/presentation'
+import { isMentionNotification, isReactionNotification } from '@velcode/notification-resources'
 import { type NavigationItem } from './type'
 
 // Url: /inbox/{_class}&{_id}/{thread}?message={messageId}

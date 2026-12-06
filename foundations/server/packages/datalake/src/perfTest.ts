@@ -1,5 +1,5 @@
-import { MeasureMetricsContext, type WorkspaceDataId, type WorkspaceUuid, generateId } from '@hcengineering/core'
-import type { StorageConfiguration } from '@hcengineering/server-core'
+import { MeasureMetricsContext, type WorkspaceDataId, type WorkspaceUuid, generateId } from '@velcode/core'
+import type { StorageConfiguration } from '@velcode/server-core'
 import { DatalakeService, processConfigFromEnv, type DatalakeConfig } from '.'
 
 const MB = 1024 * 1024

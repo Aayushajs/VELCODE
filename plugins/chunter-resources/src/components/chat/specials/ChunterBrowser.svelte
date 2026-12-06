@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment from '@hcengineering/attachment'
-  import chunter from '@hcengineering/chunter'
-  import { FileBrowser } from '@hcengineering/attachment-resources'
-  import { Scroller, Switcher } from '@hcengineering/ui'
-  import type { AnySvelteComponent } from '@hcengineering/ui'
-  import contact from '@hcengineering/contact'
-  import contactPlg from '@hcengineering/contact-resources/src/plugin'
-  import { EmployeeBrowser } from '@hcengineering/contact-resources'
+  import attachment from '@velcode/attachment'
+  import chunter from '@velcode/chunter'
+  import { FileBrowser } from '@velcode/attachment-resources'
+  import { Scroller, Switcher } from '@velcode/ui'
+  import type { AnySvelteComponent } from '@velcode/ui'
+  import contact from '@velcode/contact'
+  import contactPlg from '@velcode/contact-resources/src/plugin'
+  import { EmployeeBrowser } from '@velcode/contact-resources'
   import MessagesBrowser from './MessagesBrowser.svelte'
-  import { FilterBar, FilterButton } from '@hcengineering/view-resources'
-  import { Class, Doc, Ref } from '@hcengineering/core'
+  import { FilterBar, FilterButton } from '@velcode/view-resources'
+  import { Class, Doc, Ref } from '@velcode/core'
 
   import { userSearch } from '../../../index'
   import { SearchType } from '../../../utils'

@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import core from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import task from '@hcengineering/task'
-import serverCore from '@hcengineering/server-core'
-import serverTask from '@hcengineering/server-task'
+import core from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import task from '@velcode/task'
+import serverCore from '@velcode/server-core'
+import serverTask from '@velcode/server-task'
 
-export { serverTaskId } from '@hcengineering/server-task'
+export { serverTaskId } from '@velcode/server-task'
 
 export function createModel (builder: Builder): void {
   builder.createDoc(serverCore.class.Trigger, core.space.Model, {

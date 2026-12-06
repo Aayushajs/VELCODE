@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import tags, { TagElement, TagsEvents } from '@hcengineering/tags'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import tags, { TagElement, TagsEvents } from '@velcode/tags'
+  import { Analytics } from '@velcode/analytics'
 
   import TagsPopup from './TagsPopup.svelte'
-  import { getObjectId } from '@hcengineering/view-resources'
+  import { getObjectId } from '@velcode/view-resources'
 
   export let object: Doc
   export let targetClass: Ref<Class<Doc>> = object._class

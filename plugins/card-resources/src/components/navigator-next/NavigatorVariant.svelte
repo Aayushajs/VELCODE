@@ -14,8 +14,8 @@
 -->
 
 <script lang="ts">
-  import { Card, CardSpace, MasterTag } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
+  import { Card, CardSpace, MasterTag } from '@velcode/card'
+  import { Ref } from '@velcode/core'
 
   import type { NavigatorConfig } from '../../types'
   import NavigatorHierarchy from './NavigatorHierarchy.svelte'

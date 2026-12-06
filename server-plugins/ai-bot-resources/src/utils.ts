@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { getMetadata } from '@hcengineering/platform'
-import serverAIBot from '@hcengineering/server-ai-bot'
-import { concatLink, MeasureContext, systemAccountUuid, WorkspaceUuid } from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
-import { AIEventRequest } from '@hcengineering/ai-bot'
+import { getMetadata } from '@velcode/platform'
+import serverAIBot from '@velcode/server-ai-bot'
+import { concatLink, MeasureContext, systemAccountUuid, WorkspaceUuid } from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
+import { AIEventRequest } from '@velcode/ai-bot'
 
 export async function createAccountRequest (workspace: WorkspaceUuid, ctx: MeasureContext): Promise<void> {
   const url = getMetadata(serverAIBot.metadata.EndpointURL) ?? ''

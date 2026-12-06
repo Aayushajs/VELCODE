@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Process, Step } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Process, Step } from '@velcode/process'
+  import { Label } from '@velcode/ui'
   import process from '../../plugin'
-  import { Ref } from '@hcengineering/core'
+  import { Ref } from '@velcode/core'
 
   export let step: Step<Process>
 

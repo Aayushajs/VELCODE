@@ -10,7 +10,7 @@ Imports external images into the local registry. The `services.d/` directory con
 
 ## docker:push
 
-Copies external images into the official registry (hardcoreeng). A git-based `git describe --tags --abbrev=0` tag is applied to copied images.
+Copies external images into the official registry (velcode). A git-based `git describe --tags --abbrev=0` tag is applied to copied images.
 
 ## Configuration
 
@@ -24,4 +24,4 @@ If the file name starts with "-", it will be ignored. Lines starting with "#" ar
 
 ## More information
 
-More details are available in the [Design Document](https://app.hc.engineering/workbench/platform/document/external-services-build-682232fa8c2a2eb48ffe47d5)
+More details are available in the [Design Document](https://app.velcode.example/workbench/platform/document/external-services-build-682232fa8c2a2eb48ffe47d5)

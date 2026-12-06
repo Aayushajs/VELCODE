@@ -12,11 +12,11 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import chunter, { Channel } from '@hcengineering/chunter'
-import core, { AccountUuid, MeasureContext, Ref, TxOperations, type WorkspaceUuid } from '@hcengineering/core'
-import { getAllUserAccounts, Person } from '@hcengineering/contact'
-import analyticsCollector, { getOnboardingChannelName, OnboardingChannel } from '@hcengineering/analytics-collector'
-import { translate } from '@hcengineering/platform'
+import chunter, { Channel } from '@velcode/chunter'
+import core, { AccountUuid, MeasureContext, Ref, TxOperations, type WorkspaceUuid } from '@velcode/core'
+import { getAllUserAccounts, Person } from '@velcode/contact'
+import analyticsCollector, { getOnboardingChannelName, OnboardingChannel } from '@velcode/analytics-collector'
+import { translate } from '@velcode/platform'
 
 interface WorkspaceInfo {
   workspaceId: WorkspaceUuid

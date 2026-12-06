@@ -25,12 +25,12 @@ import core, {
   WorkspaceIds,
   concatLink,
   generateId
-} from '@hcengineering/core'
-import guest, { PublicLink, guestAccount, guestId } from '@hcengineering/guest'
-import { getMetadata } from '@hcengineering/platform'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
-import { generateToken } from '@hcengineering/server-token'
-import view from '@hcengineering/view'
+} from '@velcode/core'
+import guest, { PublicLink, guestAccount, guestId } from '@velcode/guest'
+import { getMetadata } from '@velcode/platform'
+import serverCore, { TriggerControl } from '@velcode/server-core'
+import { generateToken } from '@velcode/server-token'
+import view from '@velcode/view'
 
 /**
  * @public

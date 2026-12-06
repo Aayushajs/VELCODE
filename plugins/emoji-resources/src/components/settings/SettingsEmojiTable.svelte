@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocumentQuery } from '@hcengineering/core'
-  import { TableBrowser } from '@hcengineering/view-resources'
-  import emojiPlugin, { CustomEmoji } from '@hcengineering/emoji'
-  import { showPopup, Breadcrumb, Button, Header, IconAdd } from '@hcengineering/ui'
+  import { DocumentQuery } from '@velcode/core'
+  import { TableBrowser } from '@velcode/view-resources'
+  import emojiPlugin, { CustomEmoji } from '@velcode/emoji'
+  import { showPopup, Breadcrumb, Button, Header, IconAdd } from '@velcode/ui'
   import CustomEmojiPresenter from './CustomEmojiPresenter.svelte'
   import CreateCustomEmojiPopup from './CreateCustomEmojiPopup.svelte'
 
@@ -27,7 +27,7 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={emojiPlugin.icon.Emoji} label={emojiPlugin.string.CustomEmojis} size={'large'} isCurrent />
     <svelte:fragment slot="search"></svelte:fragment>
@@ -36,7 +36,7 @@
       <Button icon={IconAdd} label={emojiPlugin.string.Create} kind={'primary'} on:click={showCreateDialog} />
     </svelte:fragment>
   </Header>
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     <TableBrowser
       _class={emojiPlugin.class.CustomEmoji}
       config={[

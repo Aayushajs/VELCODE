@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Person } from '@hcengineering/contact'
-  import type { Class, Doc, DocumentQuery, Ref } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { ObjectCreate, getClient } from '@hcengineering/presentation'
-  import type { ButtonKind, ButtonSize, TooltipAlignment } from '@hcengineering/ui'
-  import { Button, Label, showPopup } from '@hcengineering/ui'
+  import contact, { Person } from '@velcode/contact'
+  import type { Class, Doc, DocumentQuery, Ref } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { ObjectCreate, getClient } from '@velcode/presentation'
+  import type { ButtonKind, ButtonSize, TooltipAlignment } from '@velcode/ui'
+  import { Button, Label, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../plugin'
   import { getPersonByPersonRefStore } from '../utils'

@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import contact, { getCurrentEmployee } from '@hcengineering/contact'
-import { getContactChannel } from '@hcengineering/contact-resources'
-import { getClient } from '@hcengineering/presentation'
-import { type TemplateDataProvider } from '@hcengineering/templates'
-import { getMetadata } from '@hcengineering/platform'
+import contact, { getCurrentEmployee } from '@velcode/contact'
+import { getContactChannel } from '@velcode/contact-resources'
+import { getClient } from '@velcode/presentation'
+import { type TemplateDataProvider } from '@velcode/templates'
+import { getMetadata } from '@velcode/platform'
 
 import telegram from './plugin'
 

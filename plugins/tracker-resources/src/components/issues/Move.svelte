@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Card, SpaceSelector, createQuery, getClient } from '@hcengineering/presentation'
-  import { Component, Issue, Milestone, Project } from '@hcengineering/tracker'
-  import ui, { Button, IconForward, Label, Spinner, Toggle, tooltip } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Ref } from '@velcode/core'
+  import { Card, SpaceSelector, createQuery, getClient } from '@velcode/presentation'
+  import { Component, Issue, Milestone, Project } from '@velcode/tracker'
+  import ui, { Button, IconForward, Label, Spinner, Toggle, tooltip } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { componentStore } from '../../component'
   import tracker from '../../plugin'

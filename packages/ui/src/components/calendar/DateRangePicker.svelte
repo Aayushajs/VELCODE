@@ -14,11 +14,11 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import type { IntlString } from '@hcengineering/platform'
+  import type { IntlString } from '@velcode/platform'
   import ui from '../../plugin'
   import Label from '../Label.svelte'
   import DateRangePresenter from './DateRangePresenter.svelte'
-  import { DateRangeMode } from '@hcengineering/core'
+  import { DateRangeMode } from '@velcode/core'
 
   export let title: IntlString
   export let value: number | null | undefined = null

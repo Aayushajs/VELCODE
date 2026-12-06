@@ -1,8 +1,8 @@
 <script lang="ts">
-  import core, { getCurrentAccount } from '@hcengineering/core'
-  import { DevicesPreference } from '@hcengineering/love'
-  import { getClient } from '@hcengineering/presentation'
-  import { Breadcrumb, Header, Label, Toggle } from '@hcengineering/ui'
+  import core, { getCurrentAccount } from '@velcode/core'
+  import { DevicesPreference } from '@velcode/love'
+  import { getClient } from '@velcode/presentation'
+  import { Breadcrumb, Header, Label, Toggle } from '@velcode/ui'
   import { isKrispNoiseFilterSupported } from '@livekit/krisp-noise-filter'
   import love from '../plugin'
   import { myPreferences } from '../stores'
@@ -60,7 +60,7 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={love.icon.Love} label={love.string.Settings} size={'large'} isCurrent />
   </Header>

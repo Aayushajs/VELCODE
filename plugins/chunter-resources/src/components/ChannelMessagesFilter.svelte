@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Button, eventToHTMLElement, IconFilter, showPopup } from '@hcengineering/ui'
-  import { Ref } from '@hcengineering/core'
-  import activity, { ActivityMessagesFilter } from '@hcengineering/activity'
-  import view from '@hcengineering/view-resources/src/plugin'
-  import { getClient } from '@hcengineering/presentation'
-  import { ActivityMessagesFilterPopup } from '@hcengineering/activity-resources'
+  import { Button, eventToHTMLElement, IconFilter, showPopup } from '@velcode/ui'
+  import { Ref } from '@velcode/core'
+  import activity, { ActivityMessagesFilter } from '@velcode/activity'
+  import view from '@velcode/view-resources/src/plugin'
+  import { getClient } from '@velcode/presentation'
+  import { ActivityMessagesFilterPopup } from '@velcode/activity-resources'
 
   export let selectedFilters: Ref<ActivityMessagesFilter>[] = []
 

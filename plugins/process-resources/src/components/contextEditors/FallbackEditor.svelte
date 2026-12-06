@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AnyAttribute, Class, Doc, Ref } from '@hcengineering/core'
-  import presentation, { Card, getAttributeEditor, getClient } from '@hcengineering/presentation'
-  import { SelectedContext } from '@hcengineering/process'
-  import { AnySvelteComponent, CheckBox, Label } from '@hcengineering/ui'
+  import { AnyAttribute, Class, Doc, Ref } from '@velcode/core'
+  import presentation, { Card, getAttributeEditor, getClient } from '@velcode/presentation'
+  import { SelectedContext } from '@velcode/process'
+  import { AnySvelteComponent, CheckBox, Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
 

@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Class, Client, Doc, Hierarchy, Ref } from '@hcengineering/core'
-import type { AttributeModel } from '@hcengineering/view'
-import { buildConfigAssociation, buildConfigLookup } from '@hcengineering/view-resources'
+import type { Class, Client, Doc, Hierarchy, Ref } from '@velcode/core'
+import type { AttributeModel } from '@velcode/view'
+import { buildConfigAssociation, buildConfigLookup } from '@velcode/view-resources'
 import type { RelationshipCellModel, RelationshipRowModel } from '../types'
 
 /**

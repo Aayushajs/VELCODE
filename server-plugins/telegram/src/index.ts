@@ -14,10 +14,10 @@
 // limitations under the License.
 //
 
-import { Plugin, Resource, plugin } from '@hcengineering/platform'
-import { ObjectDDParticipantFunc, TriggerFunc } from '@hcengineering/server-core'
-import { TypeMatchFunc } from '@hcengineering/server-notification'
-import { TemplateFieldServerFunc } from '@hcengineering/server-templates'
+import { Plugin, Resource, plugin } from '@velcode/platform'
+import { ObjectDDParticipantFunc, TriggerFunc } from '@velcode/server-core'
+import { TypeMatchFunc } from '@velcode/server-notification'
+import { TemplateFieldServerFunc } from '@velcode/server-templates'
 
 export * from './types'
 /**

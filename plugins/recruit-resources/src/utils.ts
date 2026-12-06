@@ -1,7 +1,7 @@
-import contact, { getName } from '@hcengineering/contact'
-import { Hierarchy, type Class, type Client, type Doc, type Ref } from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import presentation, { getClient } from '@hcengineering/presentation'
+import contact, { getName } from '@velcode/contact'
+import { Hierarchy, type Class, type Client, type Doc, type Ref } from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import presentation, { getClient } from '@velcode/presentation'
 import {
   recruitId,
   type Applicant,
@@ -9,13 +9,13 @@ import {
   type Review,
   type Vacancy,
   type VacancyList
-} from '@hcengineering/recruit'
-import { type Poll } from '@hcengineering/survey'
-import { generatePollLocation } from '@hcengineering/survey-resources'
-import { getCurrentResolvedLocation, getPanelURI, type Location, type ResolvedLocation } from '@hcengineering/ui'
-import view from '@hcengineering/view'
-import { accessDeniedStore } from '@hcengineering/view-resources'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/recruit'
+import { type Poll } from '@velcode/survey'
+import { generatePollLocation } from '@velcode/survey-resources'
+import { getCurrentResolvedLocation, getPanelURI, type Location, type ResolvedLocation } from '@velcode/ui'
+import view from '@velcode/view'
+import { accessDeniedStore } from '@velcode/view-resources'
+import { workbenchId } from '@velcode/workbench'
 import recruit from './plugin'
 
 type RecruitDocument = Vacancy | Applicant | Review

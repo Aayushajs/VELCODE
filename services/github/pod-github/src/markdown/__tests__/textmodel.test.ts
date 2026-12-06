@@ -21,8 +21,8 @@ import {
   jsonToMarkup,
   traverseAllMarks,
   traverseNode
-} from '@hcengineering/text'
-import { MarkdownState } from '@hcengineering/text-markdown'
+} from '@velcode/text'
+import { MarkdownState } from '@velcode/text-markdown'
 import { markdownToMarkup, markupToMarkdown, parseMessageMarkdown, serializeMessage } from '..'
 
 describe('server', () => {
@@ -173,14 +173,14 @@ A list of closed updated issues`
       ]
     })
     const data2 =
-      '[Sobolev Andrey](https://front.hc.engineering/open/?workspace=workspace&_class=contact%3Aclass%3APerson&_id=629d8b615bdc96430ced15a0&label=Sobolev%20Andrey) [UBERF-16](https://front.hc.engineering/open/?workspace=workspace&_class=github%3Aclass%3AGithubPullRequest&_id=64db123e602161ac4482475c&label=UBERF-16) link test'
-    const html = await markupToMarkdown(data, 'https://front.hc.engineering/open/?workspace=workspace')
+      '[Sobolev Andrey](https://front.velcode.example/open/?workspace=workspace&_class=contact%3Aclass%3APerson&_id=629d8b615bdc96430ced15a0&label=Sobolev%20Andrey) [UBERF-16](https://front.velcode.example/open/?workspace=workspace&_class=github%3Aclass%3AGithubPullRequest&_id=64db123e602161ac4482475c&label=UBERF-16) link test'
+    const html = await markupToMarkdown(data, 'https://front.velcode.example/open/?workspace=workspace')
     expect(html).toEqual(data2)
   })
 
   it('markdown to markup', () => {
     const data =
-      '[Sobolev Andrey](https://front.hc.engineering/open/?workspace=workspace&_class=contact%3Aclass%3APerson&_id=629d8b615bdc96430ced15a0&label=Sobolev%20Andrey) [UBERF-16](https://front.hc.engineering/open/?workspace=workspace&_class=github%3Aclass%3AGithubPullRequest&_id=64db123e602161ac4482475c&label=UBERF-16) link test'
+      '[Sobolev Andrey](https://front.velcode.example/open/?workspace=workspace&_class=contact%3Aclass%3APerson&_id=629d8b615bdc96430ced15a0&label=Sobolev%20Andrey) [UBERF-16](https://front.velcode.example/open/?workspace=workspace&_class=github%3Aclass%3AGithubPullRequest&_id=64db123e602161ac4482475c&label=UBERF-16) link test'
     const data2 = jsonToMarkup({
       type: MarkupNodeType.doc,
       content: [
@@ -231,7 +231,7 @@ A list of closed updated issues`
         }
       ]
     })
-    const markup = markdownToMarkup(data, 'https://front.hc.engineering/open/?workspace=workspace')
+    const markup = markdownToMarkup(data, 'https://front.velcode.example/open/?workspace=workspace')
     expect(markup).toEqual(data2)
   })
 
@@ -347,8 +347,8 @@ A list of closed updated issues`
         }
       ]
     })
-    const markdown = await markupToMarkdown(data, 'https://front.hc.engineering/open/?workspace=workspace')
-    const markup = markdownToMarkup(markdown, 'https://front.hc.engineering/open/?workspace=workspace')
+    const markdown = await markupToMarkdown(data, 'https://front.velcode.example/open/?workspace=workspace')
+    const markup = markdownToMarkup(markdown, 'https://front.velcode.example/open/?workspace=workspace')
     console.log(markdown, markup)
   })
 

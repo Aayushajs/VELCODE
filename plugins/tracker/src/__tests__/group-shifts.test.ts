@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { AccountUuid, Ref } from '@hcengineering/core'
+import type { AccountUuid, Ref } from '@velcode/core'
 import { groupShiftsByRecipient } from '../index'
 import type { Issue, ShiftedIssuePayload } from '../index'
 

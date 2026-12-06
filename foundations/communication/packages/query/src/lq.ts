@@ -23,7 +23,7 @@ import {
   type FindLabelsParams,
   FindCollaboratorsParams,
   Collaborator
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 import { deepEqual } from 'fast-equals'
 import type {
   QueryCallback,
@@ -31,8 +31,8 @@ import type {
   EventResult,
   PagedQueryCallback,
   FindClient
-} from '@hcengineering/communication-sdk-types'
-import { type HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+} from '@velcode/communication-sdk-types'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 import type { FindParams, QueryId, AnyQuery, MessageQueryParams, QueryOptions, MessageQueryOptions, NotificationContextQueryOptions } from './types'
 import { MessagesQuery } from './messages/query'
@@ -55,7 +55,7 @@ export class LiveQueries {
 
   constructor (
     private readonly client: FindClient,
-    private readonly hulylake: HulylakeWorkspaceClient
+    private readonly velcodelake: VelcodelakeWorkspaceClient
   ) {
     this.client.onEvent = (event) => {
       this.eventQueue = this.eventQueue
@@ -156,11 +156,11 @@ export class LiveQueries {
       } else {
         const result = exists.copyResult()
 
-        return new QueryClass(this.client, this.hulylake, id, params, options, callback, result)
+        return new QueryClass(this.client, this.velcodelake, id, params, options, callback, result)
       }
     }
 
-    return new QueryClass(this.client, this.hulylake, id, params, options, callback, undefined)
+    return new QueryClass(this.client, this.velcodelake, id, params, options, callback, undefined)
   }
 
   private findQuery<T extends AnyQuery>(params: FindParams, QueryClass: new (...args: any[]) => T, options?: QueryOptions): T | undefined {

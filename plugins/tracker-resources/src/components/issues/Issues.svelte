@@ -13,20 +13,20 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocumentQuery, Ref } from '@hcengineering/core'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Issue, IssueStatus, Project } from '@hcengineering/tracker'
-  import { IModeSelector, resolvedLocationStore } from '@hcengineering/ui'
-  import view, { Viewlet } from '@hcengineering/view'
+  import { DocumentQuery, Ref } from '@velcode/core'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { Issue, IssueStatus, Project } from '@velcode/tracker'
+  import { IModeSelector, resolvedLocationStore } from '@velcode/ui'
+  import view, { Viewlet } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
 
-  import { TypeSelector, selectedTaskTypeStore, selectedTypeStore, taskTypeStore } from '@hcengineering/task-resources'
-  import { filterStore } from '@hcengineering/view-resources'
+  import { TypeSelector, selectedTaskTypeStore, selectedTypeStore, taskTypeStore } from '@velcode/task-resources'
+  import { filterStore } from '@velcode/view-resources'
   import tracker from '../../plugin'
   import IssuesView from './IssuesView.svelte'
 
-  import task from '@hcengineering/task'
+  import task from '@velcode/task'
 
   export let currentSpace: Ref<Project> | undefined = undefined
   export let baseQuery: DocumentQuery<Issue> = {}

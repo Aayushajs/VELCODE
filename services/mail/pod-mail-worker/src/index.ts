@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { MeasureContext, newMetrics } from '@hcengineering/core'
-import { closeQueue, initQueue } from '@hcengineering/mail-common'
-import { setMetadata } from '@hcengineering/platform'
-import { initStatisticsContext } from '@hcengineering/server-core'
-import serverToken from '@hcengineering/server-token'
+import { createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { MeasureContext, newMetrics } from '@velcode/core'
+import { closeQueue, initQueue } from '@velcode/mail-common'
+import { setMetadata } from '@velcode/platform'
+import { initStatisticsContext } from '@velcode/server-core'
+import serverToken from '@velcode/server-token'
 import cors from 'cors'
 import express, { NextFunction, Request, Response } from 'express'
 import { join } from 'path'

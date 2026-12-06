@@ -11,10 +11,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type Card } from '@hcengineering/card'
-import { type Class, type Doc, type Ref } from '@hcengineering/core'
-import { type NotificationContext } from '@hcengineering/communication-types'
-import { type DisplayInboxNotification, type DocNotifyContext } from '@hcengineering/notification'
+import { type Card } from '@velcode/card'
+import { type Class, type Doc, type Ref } from '@velcode/core'
+import { type NotificationContext } from '@velcode/communication-types'
+import { type DisplayInboxNotification, type DocNotifyContext } from '@velcode/notification'
 
 export type NavigationItem =
   | {

@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import type { AttachedDoc, Class, Doc, Ref } from '@hcengineering/core'
-import type { Asset, IntlString, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { AnyComponent } from '@hcengineering/ui'
-import { FilterMode } from '@hcengineering/view'
+import type { AttachedDoc, Class, Doc, Ref } from '@velcode/core'
+import type { Asset, IntlString, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { AnyComponent } from '@velcode/ui'
+import { FilterMode } from '@velcode/view'
 
 export * from './analytics'
 

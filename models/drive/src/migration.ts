@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import core, { type Blob, type Ref, DOMAIN_BLOB, generateId, toIdMap } from '@hcengineering/core'
-import type { File, FileVersion, Resource } from '@hcengineering/drive'
+import core, { type Blob, type Ref, DOMAIN_BLOB, generateId, toIdMap } from '@velcode/core'
+import type { File, FileVersion, Resource } from '@velcode/drive'
 import {
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient,
   tryMigrate,
   tryUpgrade
-} from '@hcengineering/model'
+} from '@velcode/model'
 
 import drive, { DOMAIN_DRIVE, driveId } from './index'
 

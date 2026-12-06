@@ -12,10 +12,10 @@ import core, {
   type Ref,
   type RefTo,
   type TypeIdentifier
-} from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
-import view from '@hcengineering/view'
+} from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
+import view from '@velcode/view'
 import { deepEqual } from 'fast-equals'
 import card from './plugin'
 

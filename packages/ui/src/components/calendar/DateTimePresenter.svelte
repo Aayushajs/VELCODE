@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DateRangeMode } from '@hcengineering/core'
+  import { DateRangeMode } from '@velcode/core'
   import DatePresenter from './DatePresenter.svelte'
 
   export let value: number | null | undefined

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import type { IssueTemplate } from '@hcengineering/tracker'
-  import { Icon, showPanel, tooltip } from '@hcengineering/ui'
+  import { WithLookup } from '@velcode/core'
+  import type { IssueTemplate } from '@velcode/tracker'
+  import { Icon, showPanel, tooltip } from '@velcode/ui'
   import tracker from '../../plugin'
 
   export let value: WithLookup<IssueTemplate>

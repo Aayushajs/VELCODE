@@ -19,7 +19,7 @@ import activity, {
   type DocAttributeUpdates,
   type DocUpdateMessage,
   type Reaction
-} from '@hcengineering/activity'
+} from '@velcode/activity'
 import core, {
   type PersonId,
   type AttachedDoc,
@@ -37,16 +37,16 @@ import core, {
   type TxCUD,
   TxProcessor,
   type TxRemoveDoc
-} from '@hcengineering/core'
-import { getAccountBySocialId, getPerson } from '@hcengineering/server-contact'
+} from '@velcode/core'
+import { getAccountBySocialId, getPerson } from '@velcode/server-contact'
 import notification, {
   type NotificationContent,
   type NotificationType,
   type ReactionInboxNotification
-} from '@hcengineering/notification'
-import { getMetadata, getResource, translate } from '@hcengineering/platform'
-import { type ActivityControl, type DocObjectCache } from '@hcengineering/server-activity'
-import type { TriggerControl } from '@hcengineering/server-core'
+} from '@velcode/notification'
+import { getMetadata, getResource, translate } from '@velcode/platform'
+import { type ActivityControl, type DocObjectCache } from '@velcode/server-activity'
+import type { TriggerControl } from '@velcode/server-core'
 import {
   createCollaboratorNotifications,
   getAllowedProviders,
@@ -54,9 +54,9 @@ import {
   getNotificationProviderControl,
   getReceiversInfo,
   getTextPresenter
-} from '@hcengineering/server-notification-resources'
-import card, { type Card } from '@hcengineering/card'
-import serverCard from '@hcengineering/server-card'
+} from '@velcode/server-notification-resources'
+import card, { type Card } from '@velcode/card'
+import serverCard from '@velcode/server-card'
 
 import { ReferenceTrigger } from './references'
 import { getAttrName, getCollectionAttribute, getDocUpdateAction, getTxAttributesUpdates } from './utils'

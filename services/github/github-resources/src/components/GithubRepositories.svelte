@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { AttachedDoc, Ref, WithLookup } from '@hcengineering/core'
-  import { GithubIntegration, GithubIntegrationRepository, GithubProject } from '@hcengineering/github'
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { NavLink, getClient, isAdminUser, MessageBox } from '@hcengineering/presentation'
-  import tracker, { Project } from '@hcengineering/tracker'
+  import { AttachedDoc, Ref, WithLookup } from '@velcode/core'
+  import { GithubIntegration, GithubIntegrationRepository, GithubProject } from '@velcode/github'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { NavLink, getClient, isAdminUser, MessageBox } from '@velcode/presentation'
+  import tracker, { Project } from '@velcode/tracker'
   import ui, {
     Action,
     Button,
@@ -17,9 +17,9 @@
     TimeSince,
     getEventPositionElement,
     showPopup
-  } from '@hcengineering/ui'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
-  import { Analytics } from '@hcengineering/analytics'
+  } from '@velcode/ui'
+  import { ObjectPresenter } from '@velcode/view-resources'
+  import { Analytics } from '@velcode/analytics'
 
   import github from '../plugin'
   import ConnectProject from './ConnectProject.svelte'

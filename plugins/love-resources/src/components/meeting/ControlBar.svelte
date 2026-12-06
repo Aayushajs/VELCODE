@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Room } from '@hcengineering/love'
-  import { IconMaximize, ModernButton, Popup, showPopup, TooltipInstance } from '@hcengineering/ui'
+  import { Room } from '@velcode/love'
+  import { IconMaximize, ModernButton, Popup, showPopup, TooltipInstance } from '@velcode/ui'
 
   import love from '../../plugin'
   import { myInfo, myOffice } from '../../stores'

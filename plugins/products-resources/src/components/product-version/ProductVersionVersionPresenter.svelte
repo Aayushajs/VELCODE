@@ -16,8 +16,8 @@
 -->
 
 <script lang="ts">
-  import { ProductVersion } from '@hcengineering/products'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { ProductVersion } from '@velcode/products'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
 
   import { getProductVersionVersion } from '../../utils'
 

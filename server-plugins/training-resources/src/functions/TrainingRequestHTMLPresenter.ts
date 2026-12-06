@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { concatLink } from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import serverCore, { type TriggerControl } from '@hcengineering/server-core'
-import type { Presenter } from '@hcengineering/server-notification'
-import { workbenchId } from '@hcengineering/workbench'
-import { trainingId, type TrainingRequest } from '@hcengineering/training'
+import { concatLink } from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import serverCore, { type TriggerControl } from '@velcode/server-core'
+import type { Presenter } from '@velcode/server-notification'
+import { workbenchId } from '@velcode/workbench'
+import { trainingId, type TrainingRequest } from '@velcode/training'
 import { TrainingRequestTextPresenter } from './TrainingRequestTextPresenter'
 
 /** @public */

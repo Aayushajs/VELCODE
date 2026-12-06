@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { MasterTag } from '@hcengineering/card'
-  import core, { Doc, Ref } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import { Analytics } from '@velcode/analytics'
+  import { MasterTag } from '@velcode/card'
+  import core, { Doc, Ref } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
   import {
     AnyComponent,
     AnySvelteComponent,
@@ -30,7 +30,7 @@
     navigate,
     resizeObserver,
     resolvedLocationStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onDestroy, onMount } from 'svelte'
   import card from '../../plugin'
   import MasterTagEditor from './MasterTagEditor.svelte'
@@ -135,7 +135,7 @@
 </script>
 
 <div
-  class="hulyComponent"
+  class="velcodeComponent"
   use:resizeObserver={(element) => {
     visibleSecondNav = element.clientWidth > 720
   }}

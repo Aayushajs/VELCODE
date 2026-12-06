@@ -21,11 +21,11 @@ import {
   RateLimiter,
   toIdMap,
   WorkspaceIds
-} from '@hcengineering/core'
-import { Class, Doc, Ref, Space } from '@hcengineering/core/types/classes'
-import { type TransformConfig } from '@hcengineering/export'
-import core from '@hcengineering/model-core'
-import { StorageAdapter } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { Class, Doc, Ref, Space } from '@velcode/core/types/classes'
+import { type TransformConfig } from '@velcode/export'
+import core from '@velcode/model-core'
+import { StorageAdapter } from '@velcode/server-core'
 import path from 'path'
 import { UnifiedConverter } from './converter'
 import { UnifiedCsvSerializer } from './csv/csv-serializer'

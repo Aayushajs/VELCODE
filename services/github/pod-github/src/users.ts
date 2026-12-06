@@ -1,8 +1,8 @@
-import type { AccountClient, IntegrationSecret } from '@hcengineering/account-client'
-import core, { systemAccountUuid, type MeasureContext, type PersonId, type WorkspaceUuid } from '@hcengineering/core'
-import { getAccountClient } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
-import { githubUserIntegrationKind } from '@hcengineering/github'
+import type { AccountClient, IntegrationSecret } from '@velcode/account-client'
+import core, { systemAccountUuid, type MeasureContext, type PersonId, type WorkspaceUuid } from '@velcode/core'
+import { getAccountClient } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
+import { githubUserIntegrationKind } from '@velcode/github'
 import type { GithubUserRecord } from './types'
 
 export class UserManager {

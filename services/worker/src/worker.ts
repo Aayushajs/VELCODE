@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { MeasureMetricsContext, newMetrics } from '@hcengineering/core'
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { QueueTopic } from '@hcengineering/server-core'
-import { TimeMachineMessage } from '@hcengineering/server-process'
+import { MeasureMetricsContext, newMetrics } from '@velcode/core'
+import { getPlatformQueue } from '@velcode/kafka'
+import { QueueTopic } from '@velcode/server-core'
+import { TimeMachineMessage } from '@velcode/server-process'
 import { TimeMachineDB } from './db'
 import { SendTimeEvent } from './activities'
 import config from './config'

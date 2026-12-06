@@ -15,9 +15,9 @@
 //
 -->
 <script lang="ts">
-  import { MessageBox } from '@hcengineering/presentation'
-  import { Question, QuestionKind, Survey } from '@hcengineering/survey'
-  import { createFocusManager, EditBox, FocusHandler, showPopup, Section } from '@hcengineering/ui'
+  import { MessageBox } from '@velcode/presentation'
+  import { Question, QuestionKind, Survey } from '@velcode/survey'
+  import { createFocusManager, EditBox, FocusHandler, showPopup, Section } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import survey from '../plugin'
   import EditQuestion from './EditQuestion.svelte'

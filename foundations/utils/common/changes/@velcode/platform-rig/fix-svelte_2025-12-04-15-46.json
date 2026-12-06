@@ -1,0 +1,10 @@
+{
+  "changes": [
+    {
+      "packageName": "@velcode/platform-rig",
+      "comment": "Ignore svelte preprocess warnings",
+      "type": "patch"
+    }
+  ],
+  "packageName": "@velcode/platform-rig"
+}

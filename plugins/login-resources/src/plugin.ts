@@ -14,10 +14,10 @@
 // limitations under the License.
 */
 
-import type { IntlString, StatusCode } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
+import type { IntlString, StatusCode } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
 
-import login, { loginId } from '@hcengineering/login'
+import login, { loginId } from '@velcode/login'
 
 export default mergeIds(loginId, login, {
   status: {

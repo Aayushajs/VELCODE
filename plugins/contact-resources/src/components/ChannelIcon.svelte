@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Channel, ChannelProvider } from '@hcengineering/contact'
-  import { Icon, IconSize } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import { classIcon } from '@hcengineering/view-resources'
+  import { Channel, ChannelProvider } from '@velcode/contact'
+  import { Icon, IconSize } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import { classIcon } from '@velcode/view-resources'
 
   import contact from '../plugin'
 

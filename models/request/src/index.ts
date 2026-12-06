@@ -13,38 +13,22 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import type { Person } from '@hcengineering/contact'
-import contact from '@hcengineering/contact'
-import { type Timestamp, type Domain, type Ref, type Tx, type ClassCollaborators } from '@hcengineering/core'
-import {
-  ArrOf,
-  type Builder,
-  Collection,
-  Mixin,
-  Model,
-  Prop,
-  ReadOnly,
-  TypeRef,
-  TypeString,
-  UX
-} from '@hcengineering/model'
-import chunter, { TChatMessage } from '@hcengineering/model-chunter'
-import core, { TAttachedDoc, TClass } from '@hcengineering/model-core'
-import { generateClassNotificationTypes } from '@hcengineering/model-notification'
-import view from '@hcengineering/model-view'
-import notification from '@hcengineering/notification'
-import {
-  type Request,
-  type RequestDecisionComment,
-  type RequestPresenter,
-  type RequestStatus
-} from '@hcengineering/request'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
+import activity from '@velcode/activity'
+import type { Person } from '@velcode/contact'
+import contact from '@velcode/contact'
+import { type Timestamp, type Domain, type Ref, type Tx, type ClassCollaborators } from '@velcode/core'
+import { ArrOf, type Builder, Collection, Mixin, Model, Prop, ReadOnly, TypeRef, TypeString, UX } from '@velcode/model'
+import chunter, { TChatMessage } from '@velcode/model-chunter'
+import core, { TAttachedDoc, TClass } from '@velcode/model-core'
+import { generateClassNotificationTypes } from '@velcode/model-notification'
+import view from '@velcode/model-view'
+import notification from '@velcode/notification'
+import { type Request, type RequestDecisionComment, type RequestPresenter, type RequestStatus } from '@velcode/request'
+import { type AnyComponent } from '@velcode/ui/src/types'
 import request from './plugin'
 
 export { requestOperation } from './migration'
-export { requestId } from '@hcengineering/request'
+export { requestId } from '@velcode/request'
 export { default } from './plugin'
 
 export const DOMAIN_REQUEST = 'request' as Domain

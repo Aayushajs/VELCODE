@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { type IntlString, mergeIds } from '@hcengineering/platform'
+import { type IntlString, mergeIds } from '@velcode/platform'
 
-import aiAssistant, { aiAssistantId } from '@hcengineering/ai-assistant'
+import aiAssistant, { aiAssistantId } from '@velcode/ai-assistant'
 
 export default mergeIds(aiAssistantId, aiAssistant, {
   string: {

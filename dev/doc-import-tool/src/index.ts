@@ -12,20 +12,20 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { type Employee } from '@hcengineering/contact'
-import documents, { type DocumentSpace } from '@hcengineering/controlled-documents'
+import { type Employee } from '@velcode/contact'
+import documents, { type DocumentSpace } from '@velcode/controlled-documents'
 import {
   MeasureMetricsContext,
   type Ref,
   systemAccountUuid,
   type WorkspaceUuid,
   type WorkspaceDataId
-} from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import serverClientPlugin from '@hcengineering/server-client'
-import { type StorageAdapter } from '@hcengineering/server-core'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken, { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import serverClientPlugin from '@velcode/server-client'
+import { type StorageAdapter } from '@velcode/server-core'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken, { generateToken } from '@velcode/server-token'
 import { program } from 'commander'
 
 import { importDoc } from './commands'

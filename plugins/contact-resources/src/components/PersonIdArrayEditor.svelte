@@ -13,16 +13,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Contact, Employee, getCurrentEmployee, getName, Person } from '@hcengineering/contact'
-  import { notEmpty, PersonId, Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import { Contact, Employee, getCurrentEmployee, getName, Person } from '@velcode/contact'
+  import { notEmpty, PersonId, Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { ButtonKind, ButtonSize } from '@velcode/ui'
   import { onDestroy } from 'svelte'
   import contact from '../plugin'
   import { employeeByPersonIdStore, primarySocialIdByEmployeeRefStore } from '../utils'
   import UserBoxList from './UserBoxList.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let label: IntlString
   export let value: PersonId[]

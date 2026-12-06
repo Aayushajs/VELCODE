@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { Ref, IntegrationKind } from '@hcengineering/core'
-import { type Plugin, plugin } from '@hcengineering/platform'
-import type { Handler, IntegrationType } from '@hcengineering/setting'
-import type { AnyComponent } from '@hcengineering/ui'
+import type { Ref, IntegrationKind } from '@velcode/core'
+import { type Plugin, plugin } from '@velcode/platform'
+import type { Handler, IntegrationType } from '@velcode/setting'
+import type { AnyComponent } from '@velcode/ui'
 
 /**
  * @public
@@ -31,7 +31,7 @@ export const aiAssistantId = 'ai-assistant' as Plugin
 export default plugin(aiAssistantId, {
   component: {
     Connect: '' as AnyComponent,
-    IconHulyAssistant: '' as AnyComponent,
+    IconVelcodeAssistant: '' as AnyComponent,
     Configure: '' as AnyComponent
   },
   integrationType: {

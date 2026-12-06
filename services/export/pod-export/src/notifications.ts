@@ -12,7 +12,7 @@
 // limitations under the License.
 //
 
-import { getClient } from '@hcengineering/account-client'
+import { getClient } from '@velcode/account-client'
 import core, {
   AccountRole,
   type AccountUuid,
@@ -25,10 +25,10 @@ import core, {
   type TxOperations,
   WorkspaceIds,
   WorkspaceUuid
-} from '@hcengineering/core'
-import exportPlugin from '@hcengineering/export'
-import notification from '@hcengineering/notification'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import exportPlugin from '@velcode/export'
+import notification from '@velcode/notification'
+import { generateToken } from '@velcode/server-token'
 import envConfig from './config'
 
 export async function sendExportCompletionNotification (

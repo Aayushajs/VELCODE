@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, Space } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { Project } from '@hcengineering/tracker'
-  import { IconWithEmoji } from '@hcengineering/presentation'
-  import { getPlatformColorDef, getPlatformColorForTextDef, themeStore, type Action } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { NavLink, TreeNode } from '@hcengineering/view-resources'
-  import { SpacesNavModel, SpecialNavModel } from '@hcengineering/workbench'
-  import { SpecialElement } from '@hcengineering/workbench-resources'
+  import { Ref, Space } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { Project } from '@velcode/tracker'
+  import { IconWithEmoji } from '@velcode/presentation'
+  import { getPlatformColorDef, getPlatformColorForTextDef, themeStore, type Action } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { NavLink, TreeNode } from '@velcode/view-resources'
+  import { SpacesNavModel, SpecialNavModel } from '@velcode/workbench'
+  import { SpecialElement } from '@velcode/workbench-resources'
 
   export let space: Project
   export let model: SpacesNavModel

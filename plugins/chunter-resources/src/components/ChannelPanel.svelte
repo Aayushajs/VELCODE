@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { ChunterSpace } from '@hcengineering/chunter'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
+  import { Class, Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { ChunterSpace } from '@velcode/chunter'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
 
   import ChannelView from './ChannelView.svelte'
 

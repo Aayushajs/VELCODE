@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import tags, { TagReference } from '@hcengineering/tags'
-  import { ButtonBase, ButtonKind, Icon, Label, getEventPopupPositionElement, showPopup } from '@hcengineering/ui'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import tags, { TagReference } from '@velcode/tags'
+  import { ButtonBase, ButtonKind, Icon, Label, getEventPopupPositionElement, showPopup } from '@velcode/ui'
   import tagsPlugin from '../plugin'
   import TagReferencePresenter from './TagReferencePresenter.svelte'
   import TagsEditorPopup from './TagsEditorPopup.svelte'

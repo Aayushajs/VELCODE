@@ -1,0 +1,10 @@
+{
+  "changes": [
+    {
+      "packageName": "@velcode/network-backrpc",
+      "comment": "typing refactoring",
+      "type": "none"
+    }
+  ],
+  "packageName": "@velcode/network-backrpc"
+}

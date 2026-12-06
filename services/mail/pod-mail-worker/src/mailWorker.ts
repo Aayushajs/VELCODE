@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { MeasureContext, WorkspaceUuid, Doc, TxCUD, Tx } from '@hcengineering/core'
+import { MeasureContext, WorkspaceUuid, Doc, TxCUD, Tx } from '@velcode/core'
 import {
   toMessageEvent,
   isNewChannelTx,
@@ -23,20 +23,20 @@ import {
   markdownToText,
   isSyncedMessage,
   getMailHeadersRecord
-} from '@hcengineering/mail-common'
-import { ConsumerHandle, PlatformQueue, QueueTopic } from '@hcengineering/server-core'
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { CreateMessageEvent } from '@hcengineering/communication-sdk-types'
-import chat from '@hcengineering/chat'
-import { Card } from '@hcengineering/card'
+} from '@velcode/mail-common'
+import { ConsumerHandle, PlatformQueue, QueueTopic } from '@velcode/server-core'
+import { getPlatformQueue } from '@velcode/kafka'
+import { CreateMessageEvent } from '@velcode/communication-sdk-types'
+import chat from '@velcode/chat'
+import { Card } from '@velcode/card'
 import { LRUCache } from 'lru-cache'
 
 import config from './config'
-import { AccountClient, MailboxOptions } from '@hcengineering/account-client'
+import { AccountClient, MailboxOptions } from '@velcode/account-client'
 import { getAccountClient } from './client'
 import { getClient as getWorkspaceClient, releaseClient } from './workspaceClient'
 import { sendEmail } from './send'
-import { HulyMessageType, MailMessage } from './types'
+import { VelcodeMessageType, MailMessage } from './types'
 
 export class MailWorker {
   private queue: PlatformQueue | undefined
@@ -197,7 +197,7 @@ export class MailWorker {
         this.ctx.info('Message already sent, skipping', {
           workspaceUuid,
           messageId: message.messageId,
-          hulyMessageId: message._id
+          velcodeMessageId: message._id
         })
         return
       }
@@ -214,7 +214,7 @@ export class MailWorker {
           return
         }
         const channel = await workspaceClient.findOne<Card>(chat.masterTag.Thread, { _id: thread.parent })
-        if (channel === undefined || !this.isHulyMailChannel(channel)) {
+        if (channel === undefined || !this.isVelcodeMailChannel(channel)) {
           return
         }
 
@@ -283,7 +283,7 @@ export class MailWorker {
         subject,
         html,
         text,
-        headers: getMailHeadersRecord(HulyMessageType, message._id, email)
+        headers: getMailHeadersRecord(VelcodeMessageType, message._id, email)
       }
 
       await sendEmail(this.ctx, mailMessage, secret)
@@ -310,7 +310,7 @@ export class MailWorker {
     this.ctx.info('Mail worker closed')
   }
 
-  isHulyMailChannel (channel: Card): boolean {
+  isVelcodeMailChannel (channel: Card): boolean {
     const title = channel.title.toLowerCase()
     const domains = this.mailboxOptions?.availableDomains
     if (domains === undefined || domains.length === 0) {

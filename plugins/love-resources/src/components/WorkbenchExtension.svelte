@@ -1,14 +1,14 @@
 <script lang="ts">
-  import { pushRootBarComponent } from '@hcengineering/ui'
+  import { pushRootBarComponent } from '@velcode/ui'
   import { RemoteParticipant, RemoteTrack, RemoteTrackPublication, RoomEvent, Track } from 'livekit-client'
   import { onDestroy, onMount } from 'svelte'
   import love from '../plugin'
   import { liveKitClient, lk } from '../utils'
   import { lkSessionConnected } from '../liveKitClient'
   import { subscribeInviteRequests, unsubscribeInviteRequests } from '../invites'
-  import { Room } from '@hcengineering/love'
+  import { Room } from '@velcode/love'
   import { subscribeJoinRequests, unsubscribeJoinRequests } from '../joinRequests'
-  import { Ref } from '@hcengineering/core'
+  import { Ref } from '@velcode/core'
   import { myInfo } from '../stores'
 
   let parentElement: HTMLDivElement

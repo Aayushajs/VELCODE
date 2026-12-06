@@ -5,10 +5,10 @@
     DownloadAttachmentOperation,
     Fields,
     MappingOperation
-  } from '@hcengineering/bitrix'
-  import { AnyAttribute } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, DropdownTextItem, IconAdd, IconDelete, DropdownLabels } from '@hcengineering/ui'
+  } from '@velcode/bitrix'
+  import { AnyAttribute } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, DropdownTextItem, IconAdd, IconDelete, DropdownLabels } from '@velcode/ui'
   import bitrix from '../../plugin'
 
   export let mapping: BitrixEntityMapping

@@ -14,16 +14,16 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import contact from '@hcengineering/contact'
-import core from '@hcengineering/core'
-import serverContact from '@hcengineering/server-contact'
-import serverCore from '@hcengineering/server-core'
-import serverNotification from '@hcengineering/server-notification'
-import serverTemplates from '@hcengineering/server-templates'
-import templates from '@hcengineering/templates'
-export { serverContactId } from '@hcengineering/server-contact'
+import contact from '@velcode/contact'
+import core from '@velcode/core'
+import serverContact from '@velcode/server-contact'
+import serverCore from '@velcode/server-core'
+import serverNotification from '@velcode/server-notification'
+import serverTemplates from '@velcode/server-templates'
+import templates from '@velcode/templates'
+export { serverContactId } from '@velcode/server-contact'
 
 export function createModel (builder: Builder): void {
   builder.mixin(contact.class.Person, core.class.Class, serverNotification.mixin.HTMLPresenter, {

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag, Tag } from '@hcengineering/card'
-  import { AnyAttribute, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
+  import { MasterTag, Tag } from '@velcode/card'
+  import { AnyAttribute, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
   import {
     Context,
     Process,
@@ -23,8 +23,8 @@
     ProcessFunction,
     RelatedContext,
     SelectedContext
-  } from '@hcengineering/process'
-  import { eventToHTMLElement, Label, resizeObserver, Scroller, showPopup, Submenu } from '@hcengineering/ui'
+  } from '@velcode/process'
+  import { eventToHTMLElement, Label, resizeObserver, Scroller, showPopup, Submenu } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
   import { generateContextId, getRelationObjectReduceFunc, getValueReduceFunc } from '../../utils'

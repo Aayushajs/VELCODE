@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { getEmbeddedLabel, getMetadata, type IntlString } from '@hcengineering/platform'
+import { getEmbeddedLabel, getMetadata, type IntlString } from '@velcode/platform'
 import { deepEqual } from 'fast-equals'
 import { DOMAIN_BENCHMARK } from './benchmark'
 import {
@@ -974,9 +974,9 @@ export function pickPrimarySocialId (socialIds: SocialId[]): SocialId {
   if (activeSocialIds.length === 0) {
     throw new Error('No active social ids provided')
   }
-  const hulySocialIds = activeSocialIds.filter((si) => si.type === SocialIdType.HULY)
+  const velcodeSocialIds = activeSocialIds.filter((si) => si.type === SocialIdType.VELCODE)
 
-  return hulySocialIds[0] ?? activeSocialIds[0]
+  return velcodeSocialIds[0] ?? activeSocialIds[0]
 }
 
 export const loginSocialTypes = [SocialIdType.EMAIL, SocialIdType.GOOGLE, SocialIdType.GITHUB, SocialIdType.OIDC]
@@ -992,7 +992,7 @@ export function unique<T> (arr: T[]): T[] {
 export function uniqueNotEmpty<T extends NonNullable<unknown>> (arr: Array<T | undefined | null>): T[] {
   return unique(arr).filter(notEmpty)
 }
-export { platformNow, platformNowDiff } from '@hcengineering/measurements'
+export { platformNow, platformNowDiff } from '@velcode/measurements'
 
 export interface PermissionsGrant {
   spaces?: Ref<Space>[]

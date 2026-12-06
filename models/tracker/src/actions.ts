@@ -13,19 +13,19 @@
 // limitations under the License.
 //
 
-import contact from '@hcengineering/contact'
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import task from '@hcengineering/model-task'
-import view, { actionTemplates, createAction } from '@hcengineering/model-view'
-import workbench, { createNavigateAction } from '@hcengineering/model-workbench'
-import { type IntlString } from '@hcengineering/platform'
-import { TrackerEvents, trackerId } from '@hcengineering/tracker'
-import { type KeyBinding } from '@hcengineering/view'
+import contact from '@velcode/contact'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import task from '@velcode/model-task'
+import view, { actionTemplates, createAction } from '@velcode/model-view'
+import workbench, { createNavigateAction } from '@velcode/model-workbench'
+import { type IntlString } from '@velcode/platform'
+import { TrackerEvents, trackerId } from '@velcode/tracker'
+import { type KeyBinding } from '@velcode/view'
 import tracker from './plugin'
 
-import tags from '@hcengineering/tags'
-import { defaultPriorities, issuePriorities } from '@hcengineering/tracker-resources/src/types'
+import tags from '@velcode/tags'
+import { defaultPriorities, issuePriorities } from '@velcode/tracker-resources/src/types'
 
 function createGotoSpecialAction (
   builder: Builder,

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { TaskType } from '@hcengineering/task'
-  import { DropdownLabels, DropdownTextItem } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { TaskType } from '@velcode/task'
+  import { DropdownLabels, DropdownTextItem } from '@velcode/ui'
 
   export let label: IntlString
   export let value: Ref<TaskType>[] = []

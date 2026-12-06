@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { type AccountUuid, DOMAIN_TRANSIENT, type UserStatus } from '@hcengineering/core'
-import { Model } from '@hcengineering/model'
+import { type AccountUuid, DOMAIN_TRANSIENT, type UserStatus } from '@velcode/core'
+import { Model } from '@velcode/model'
 import core from './component'
 import { TDoc } from './core'
 

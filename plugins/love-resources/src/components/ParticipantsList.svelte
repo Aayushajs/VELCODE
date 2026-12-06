@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Avatar, getPersonByPersonRefStore } from '@hcengineering/contact-resources'
-  import { ParticipantInfo } from '@hcengineering/love'
-  import { Scroller } from '@hcengineering/ui'
-  import { formatName } from '@hcengineering/contact'
+  import { Avatar, getPersonByPersonRefStore } from '@velcode/contact-resources'
+  import { ParticipantInfo } from '@velcode/love'
+  import { Scroller } from '@velcode/ui'
+  import { formatName } from '@velcode/contact'
 
   export let items: (ParticipantInfo & { onclick?: (e: MouseEvent) => void })[]
 

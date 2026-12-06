@@ -10,10 +10,10 @@
 //
 // See the License for the specific language governing permissions and
 // limitations under the License.
-import type { Class, Ref } from '@hcengineering/core'
-import type { Person } from '@hcengineering/contact'
-import { getClient } from '@hcengineering/presentation'
-import type { LabelAndProps } from '@hcengineering/ui'
+import type { Class, Ref } from '@velcode/core'
+import type { Person } from '@velcode/contact'
+import { getClient } from '@velcode/presentation'
+import type { LabelAndProps } from '@velcode/ui'
 
 import contact from '../../plugin'
 import EmployeePreviewPopup from './EmployeePreviewPopup.svelte'

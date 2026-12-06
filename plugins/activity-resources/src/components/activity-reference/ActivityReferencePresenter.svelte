@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity, { ActivityReference } from '@hcengineering/activity'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Action, Label, ShowMore } from '@hcengineering/ui'
-  import { getPersonByPersonIdCb } from '@hcengineering/contact-resources'
-  import { Doc } from '@hcengineering/core'
-  import { getCurrentEmployee, Person } from '@hcengineering/contact'
-  import view, { ObjectPanel } from '@hcengineering/view'
-  import { DocNavLink, getDocLinkTitle } from '@hcengineering/view-resources'
+  import activity, { ActivityReference } from '@velcode/activity'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Action, Label, ShowMore } from '@velcode/ui'
+  import { getPersonByPersonIdCb } from '@velcode/contact-resources'
+  import { Doc } from '@velcode/core'
+  import { getCurrentEmployee, Person } from '@velcode/contact'
+  import view, { ObjectPanel } from '@velcode/view'
+  import { DocNavLink, getDocLinkTitle } from '@velcode/view-resources'
 
   import ReferenceContent from './ReferenceContent.svelte'
   import ReferenceSrcPresenter from './ReferenceSrcPresenter.svelte'

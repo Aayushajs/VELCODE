@@ -35,11 +35,11 @@ import {
   type WithLookup,
   type WorkspaceDataId,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import type { Asset, IntlString, Metadata, Plugin, StatusCode } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { type FileStorage } from '@hcengineering/storage-client'
-import { type ComponentExtensionId } from '@hcengineering/ui/src/types'
+} from '@velcode/core'
+import type { Asset, IntlString, Metadata, Plugin, StatusCode } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { type FileStorage } from '@velcode/storage-client'
+import { type ComponentExtensionId } from '@velcode/ui/src/types'
 import { type PresentationMiddlewareFactory } from './pipeline'
 import {
   type ComponentPointExtension,
@@ -50,7 +50,7 @@ import {
   type ObjectSearchCategory
 } from './types'
 
-export type { FileStorage } from '@hcengineering/storage-client'
+export type { FileStorage } from '@velcode/storage-client'
 
 /**
  * @public
@@ -187,7 +187,7 @@ export default plugin(presentationId, {
     DisabledFeatures: '' as Metadata<Set<string>>,
     PreviewUrl: '' as Metadata<string>,
     PulseUrl: '' as Metadata<string>,
-    HulylakeUrl: '' as Metadata<string>,
+    VelcodelakeUrl: '' as Metadata<string>,
     PaymentUrl: '' as Metadata<string>,
     SignupUrl: '' as Metadata<string>
   },

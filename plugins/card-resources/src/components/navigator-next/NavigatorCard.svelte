@@ -14,15 +14,15 @@
 -->
 
 <script lang="ts">
-  import { Card, FavoriteCard, MasterTag } from '@hcengineering/card'
-  import core, { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
+  import { Card, FavoriteCard, MasterTag } from '@velcode/card'
+  import core, { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
   import { createEventDispatcher } from 'svelte'
-  import { IconMoreV, NavItem, Action, ButtonIcon } from '@hcengineering/ui'
-  import { NotificationContext } from '@hcengineering/communication-types'
-  import view from '@hcengineering/view'
-  import { showMenu } from '@hcengineering/view-resources'
-  import preference from '@hcengineering/preference'
+  import { IconMoreV, NavItem, Action, ButtonIcon } from '@velcode/ui'
+  import { NotificationContext } from '@velcode/communication-types'
+  import view from '@velcode/view'
+  import { showMenu } from '@velcode/view-resources'
+  import preference from '@velcode/preference'
 
   import cardPlugin from '../../plugin'
   import { CardsNavigatorConfig } from '../../types'

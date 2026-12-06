@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/default-package",
+  "name": "@velcode/default-package",
   "version": "0.7.0",
   "scripts": {},
   "devDependencies": {},

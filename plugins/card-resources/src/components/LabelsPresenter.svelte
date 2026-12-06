@@ -14,13 +14,13 @@
 -->
 
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { Card } from '@hcengineering/card'
-  import { Label } from '@hcengineering/communication-types'
-  import tag, { type TagElement } from '@hcengineering/tags'
-  import { TagElementPresenter } from '@hcengineering/tags-resources'
-  import { Ref } from '@hcengineering/core'
-  import { labelsStore } from '@hcengineering/communication-resources'
+  import { getClient } from '@velcode/presentation'
+  import { Card } from '@velcode/card'
+  import { Label } from '@velcode/communication-types'
+  import tag, { type TagElement } from '@velcode/tags'
+  import { TagElementPresenter } from '@velcode/tags-resources'
+  import { Ref } from '@velcode/core'
+  import { labelsStore } from '@velcode/communication-resources'
 
   export let value: Card | undefined = undefined
 

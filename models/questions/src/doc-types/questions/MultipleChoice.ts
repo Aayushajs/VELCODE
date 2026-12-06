@@ -10,10 +10,10 @@ import type {
   MultipleChoiceQuestion,
   MultipleChoiceQuestionAnswer,
   MultipleChoiceQuestionData
-} from '@hcengineering/questions'
-import { IndexKind, type Ref, type Type } from '@hcengineering/core'
-import { Hidden, Index, Model, Prop, TypeRef, UX } from '@hcengineering/model'
-import core, { TType } from '@hcengineering/model-core'
+} from '@velcode/questions'
+import { IndexKind, type Ref, type Type } from '@velcode/core'
+import { Hidden, Index, Model, Prop, TypeRef, UX } from '@velcode/model'
+import core, { TType } from '@velcode/model-core'
 import questions from '../../plugin'
 import { TAnswer, TAssessment, TQuestion } from '../base'
 

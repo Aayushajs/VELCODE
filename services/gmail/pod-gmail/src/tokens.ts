@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { AccountClient } from '@hcengineering/account-client'
-import { groupByArray, MeasureContext, PersonId, WorkspaceUuid } from '@hcengineering/core'
-import { getAccountClient } from '@hcengineering/server-client'
-import { gmailIntegrationKind } from '@hcengineering/gmail'
+import type { AccountClient } from '@velcode/account-client'
+import { groupByArray, MeasureContext, PersonId, WorkspaceUuid } from '@velcode/core'
+import { getAccountClient } from '@velcode/server-client'
+import { gmailIntegrationKind } from '@velcode/gmail'
 import { SecretType, Token } from './types'
 
 export class TokenStorage {

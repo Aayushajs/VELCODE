@@ -14,17 +14,17 @@
 // limitations under the License.
 //
 
-import { Employee, Person, PersonSpace } from '@hcengineering/contact'
-import { PersonId, Class, Doc, Mixin, Ref, Tx, TxCUD, AccountUuid } from '@hcengineering/core'
-import { NotificationContent, NotificationType } from '@hcengineering/notification'
-import { Metadata, Plugin, Resource, plugin } from '@hcengineering/platform'
-import type { TriggerControl, TriggerFunc } from '@hcengineering/server-core'
+import { Employee, Person, PersonSpace } from '@velcode/contact'
+import { PersonId, Class, Doc, Mixin, Ref, Tx, TxCUD, AccountUuid } from '@velcode/core'
+import { NotificationContent, NotificationType } from '@velcode/notification'
+import { Metadata, Plugin, Resource, plugin } from '@velcode/platform'
+import type { TriggerControl, TriggerFunc } from '@velcode/server-core'
 
 /**
  * @public
  */
 export const serverNotificationId = 'server-notification' as Plugin
-export { DOMAIN_USER_NOTIFY, DOMAIN_NOTIFICATION, DOMAIN_DOC_NOTIFY } from '@hcengineering/notification'
+export { DOMAIN_USER_NOTIFY, DOMAIN_NOTIFICATION, DOMAIN_DOC_NOTIFY } from '@velcode/notification'
 
 /**
  * @public

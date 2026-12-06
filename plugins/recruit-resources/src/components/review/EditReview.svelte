@@ -14,16 +14,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Contact } from '@hcengineering/contact'
-  import { UserBox } from '@hcengineering/contact-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { RecruitEvents, Review } from '@hcengineering/recruit'
-  import { FullDescriptionBox } from '@hcengineering/text-editor-resources'
-  import { EditBox, Grid } from '@hcengineering/ui'
-  import { ObjectPresenter, openDoc } from '@hcengineering/view-resources'
+  import contact, { Contact } from '@velcode/contact'
+  import { UserBox } from '@velcode/contact-resources'
+  import { getClient } from '@velcode/presentation'
+  import { RecruitEvents, Review } from '@velcode/recruit'
+  import { FullDescriptionBox } from '@velcode/text-editor-resources'
+  import { EditBox, Grid } from '@velcode/ui'
+  import { ObjectPresenter, openDoc } from '@velcode/view-resources'
   import { createEventDispatcher, onMount } from 'svelte'
   import recruit from '../../plugin'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let object: Review
 

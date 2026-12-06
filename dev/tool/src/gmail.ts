@@ -17,14 +17,14 @@ import core, {
   isArchivingMode,
   isDeletingMode,
   systemAccountUuid
-} from '@hcengineering/core'
-import { getClient as getKvsClient } from '@hcengineering/kvs-client'
-import { getAccountsFromTxes, getSocialKeyByOldEmail } from '@hcengineering/model-core'
-import { getAccountClient } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import { getClient as getKvsClient } from '@velcode/kvs-client'
+import { getAccountsFromTxes, getSocialKeyByOldEmail } from '@velcode/model-core'
+import { getAccountClient } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
 
-import { type PipelineFactory, createDummyStorageAdapter, wrapPipeline } from '@hcengineering/server-core'
-import { createBackupPipeline, createEmptyBroadcastOps } from '@hcengineering/server-pipeline'
+import { type PipelineFactory, createDummyStorageAdapter, wrapPipeline } from '@velcode/server-core'
+import { createBackupPipeline, createEmptyBroadcastOps } from '@velcode/server-pipeline'
 import type { Db } from 'mongodb'
 
 // Old token and history types

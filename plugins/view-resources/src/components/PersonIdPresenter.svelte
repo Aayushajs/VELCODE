@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { PersonId, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import contact, { getPersonRefByPersonIdCb, Person } from '@hcengineering/contact'
-  import { IconSize } from '@hcengineering/ui'
+  import { PersonId, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import contact, { getPersonRefByPersonIdCb, Person } from '@velcode/contact'
+  import { IconSize } from '@velcode/ui'
 
   import ObjectPresenter from './ObjectPresenter.svelte'
 

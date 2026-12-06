@@ -6,9 +6,9 @@ import {
   type QuestionInitFunction,
   type QuestionInitFunctionResult,
   type MultipleChoiceAssessment
-} from '@hcengineering/questions'
-import { type Hierarchy } from '@hcengineering/core'
-import type { ThemeOptions } from '@hcengineering/theme'
+} from '@velcode/questions'
+import { type Hierarchy } from '@velcode/core'
+import type { ThemeOptions } from '@velcode/theme'
 import { MultipleChoiceQuestionInit } from './MultipleChoiceQuestionInit'
 
 export const MultipleChoiceAssessmentInit: QuestionInitFunction<MultipleChoiceAssessment> = async (

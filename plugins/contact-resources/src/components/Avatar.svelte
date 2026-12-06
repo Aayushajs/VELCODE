@@ -22,9 +22,9 @@
     getAvatarProvider,
     getAvatarProviderId,
     Person
-  } from '@hcengineering/contact'
-  import { Asset, getResource } from '@hcengineering/platform'
-  import { getBlobURL, getClient, reduceCalls, sizeToWidth } from '@hcengineering/presentation'
+  } from '@velcode/contact'
+  import { Asset, getResource } from '@velcode/platform'
+  import { getBlobURL, getClient, reduceCalls, sizeToWidth } from '@velcode/presentation'
   import {
     AnySvelteComponent,
     ColorDefinition,
@@ -34,9 +34,9 @@
     IconSize,
     themeStore,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onMount } from 'svelte'
-  import { AccountUuid, type Data, PersonUuid, Ref, type WithLookup } from '@hcengineering/core'
+  import { AccountUuid, type Data, PersonUuid, Ref, type WithLookup } from '@velcode/core'
 
   import { loadUsersStatus, statusByUserStore } from '../utils'
   import AvatarInstance from './AvatarInstance.svelte'
@@ -145,7 +145,7 @@
         {clipPath}
       />
       <div
-        class="hulyAvatar-statusMarker {statusSize ?? size} {style}"
+        class="velcodeAvatar-statusMarker {statusSize ?? size} {style}"
         class:online={isOnline}
         class:offline={!isOnline}
       />

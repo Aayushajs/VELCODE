@@ -15,10 +15,10 @@
 <script lang="ts">
   import { createEventDispatcher, onMount, onDestroy } from 'svelte'
 
-  import { Analytics } from '@hcengineering/analytics'
-  import { AttachmentStyledBox } from '@hcengineering/attachment-resources'
-  import { ActionContext, createMarkup, createQuery, getClient } from '@hcengineering/presentation'
-  import core, { Data, Ref, getCurrentAccount, generateId, makeCollabId, WithLookup } from '@hcengineering/core'
+  import { Analytics } from '@velcode/analytics'
+  import { AttachmentStyledBox } from '@velcode/attachment-resources'
+  import { ActionContext, createMarkup, createQuery, getClient } from '@velcode/presentation'
+  import core, { Data, Ref, getCurrentAccount, generateId, makeCollabId, WithLookup } from '@velcode/core'
   import testManagement, {
     TestProject,
     TestRun,
@@ -28,12 +28,12 @@
     TestManagementEvents,
     TestPlan,
     TestPlanItem
-  } from '@hcengineering/test-management'
-  import { Panel } from '@hcengineering/panel'
-  import { EditBox, ModernButton, Label, navigate } from '@hcengineering/ui'
-  import { EmptyMarkup, isEmptyMarkup } from '@hcengineering/text'
-  import { IntlString } from '@hcengineering/platform'
-  import { Attachment } from '@hcengineering/attachment'
+  } from '@velcode/test-management'
+  import { Panel } from '@velcode/panel'
+  import { EditBox, ModernButton, Label, navigate } from '@velcode/ui'
+  import { EmptyMarkup, isEmptyMarkup } from '@velcode/text'
+  import { IntlString } from '@velcode/platform'
+  import { Attachment } from '@velcode/attachment'
 
   import { selectedTestCases, selectedTestPlan, resetStore } from './store/testRunStore'
   import NewTestRunAside from './NewTestRunAside.svelte'

@@ -2,12 +2,12 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 import { get } from 'svelte/store'
-import { type Employee } from '@hcengineering/contact'
-import { employeeRefByAccountUuidStore } from '@hcengineering/contact-resources'
-import type { Training, TrainingRequest } from '@hcengineering/training'
-import core, { notEmpty, type AttachedData, type Ref, type Role, type RolesAssignment } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import { navigate } from '@hcengineering/ui'
+import { type Employee } from '@velcode/contact'
+import { employeeRefByAccountUuidStore } from '@velcode/contact-resources'
+import type { Training, TrainingRequest } from '@velcode/training'
+import core, { notEmpty, type AttachedData, type Ref, type Role, type RolesAssignment } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import { navigate } from '@velcode/ui'
 import training from '../plugin'
 import { trainingRequestRoute } from '../routing/routes/trainingRequestRoute'
 import { getCurrentEmployeeRef } from './getCurrentEmployeeRef'

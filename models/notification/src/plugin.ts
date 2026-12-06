@@ -14,13 +14,13 @@
 // limitations under the License.
 //
 
-import { type Doc, type Ref } from '@hcengineering/core'
-import notification, { notificationId } from '@hcengineering/notification'
-import { type IntlString, type Resource, mergeIds } from '@hcengineering/platform'
-import { type AnyComponent, type Location } from '@hcengineering/ui/src/types'
-import { type Action, type ActionCategory, type ViewAction } from '@hcengineering/view'
-import { type Application, type LocationData } from '@hcengineering/workbench'
-import { type DocUpdateMessageViewlet } from '@hcengineering/activity'
+import { type Doc, type Ref } from '@velcode/core'
+import notification, { notificationId } from '@velcode/notification'
+import { type IntlString, type Resource, mergeIds } from '@velcode/platform'
+import { type AnyComponent, type Location } from '@velcode/ui/src/types'
+import { type Action, type ActionCategory, type ViewAction } from '@velcode/view'
+import { type Application, type LocationData } from '@velcode/workbench'
+import { type DocUpdateMessageViewlet } from '@velcode/activity'
 
 export default mergeIds(notificationId, notification, {
   string: {

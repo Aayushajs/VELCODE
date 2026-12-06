@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { copyTextToClipboard, createQuery } from '@hcengineering/presentation'
-  import { Issue, IssueStatus } from '@hcengineering/tracker'
-  import { Button, Notification, navigate, parseLocation, NotificationToast } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { copyTextToClipboard, createQuery } from '@velcode/presentation'
+  import { Issue, IssueStatus } from '@velcode/tracker'
+  import { Button, Notification, navigate, parseLocation, NotificationToast } from '@velcode/ui'
+  import view from '@velcode/view'
 
-  import { statusStore } from '@hcengineering/view-resources'
+  import { statusStore } from '@velcode/view-resources'
   import tracker from '../../plugin'
   import IssuePresenter from './IssuePresenter.svelte'
   import IssueStatusIcon from './IssueStatusIcon.svelte'

@@ -14,11 +14,11 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { MeasureContext, Blob as PlatformBlob, WorkspaceIds, metricsAggregate, type Ref } from '@hcengineering/core'
-import platform, { PlatformError } from '@hcengineering/platform'
-import { TokenError, decodeToken } from '@hcengineering/server-token'
-import { StorageAdapter } from '@hcengineering/storage'
+import { Analytics } from '@velcode/analytics'
+import { MeasureContext, Blob as PlatformBlob, WorkspaceIds, metricsAggregate, type Ref } from '@velcode/core'
+import platform, { PlatformError } from '@velcode/platform'
+import { TokenError, decodeToken } from '@velcode/server-token'
+import { StorageAdapter } from '@velcode/storage'
 import bp from 'body-parser'
 import cors from 'cors'
 import express, { Request, Response } from 'express'
@@ -28,7 +28,7 @@ import morgan from 'morgan'
 import { join, normalize, resolve } from 'path'
 import { cwd } from 'process'
 import sharp, { type Sharp } from 'sharp'
-import { getClient as getAccountClient } from '@hcengineering/account-client'
+import { getClient as getAccountClient } from '@velcode/account-client'
 import { preConditions } from './utils'
 
 import fs, { createReadStream, mkdtempSync } from 'fs'
@@ -276,7 +276,7 @@ export function start (
     billingUrl?: string
     paymentUrl?: string
     pulseUrl?: string
-    hulylakeUrl?: string
+    velcodelakeUrl?: string
     datalakeUrl?: string
   },
   port: number,
@@ -355,7 +355,7 @@ export function start (
       BILLING_URL: config.billingUrl,
       PAYMENT_URL: config.paymentUrl,
       PULSE_URL: config.pulseUrl,
-      HULYLAKE_URL: config.hulylakeUrl,
+      VELCODELAKE_URL: config.velcodelakeUrl,
       DATALAKE_URL: config.datalakeUrl,
       ...(extraConfig ?? {})
     }
@@ -659,7 +659,7 @@ export function start (
         return
       }
 
-      // TODO: We need to allow delete only of user attached documents. (https://front.hc.engineering/workbench/platform/tracker/TSK-1081)
+      // TODO: We need to allow delete only of user attached documents. (https://front.velcode.example/workbench/platform/tracker/TSK-1081)
       await config.storageAdapter.remove(ctx, workspaceDataId, [uuid])
 
       res.status(200).send()

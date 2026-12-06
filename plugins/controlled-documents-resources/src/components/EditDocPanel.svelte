@@ -19,13 +19,13 @@
     DocumentRequest,
     DocumentState,
     Project
-  } from '@hcengineering/controlled-documents'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import notification from '@hcengineering/notification'
-  import { Panel } from '@hcengineering/panel'
-  import { getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Collaboration } from '@hcengineering/text-editor-resources'
+  } from '@velcode/controlled-documents'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import notification from '@velcode/notification'
+  import { Panel } from '@velcode/panel'
+  import { getResource, setPlatformStatus, unknownError } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Collaboration } from '@velcode/text-editor-resources'
   import {
     Button,
     Chevron,
@@ -37,8 +37,8 @@
     showPopup,
     Tab,
     Tabs
-  } from '@hcengineering/ui'
-  import { showMenu } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { showMenu } from '@velcode/view-resources'
   import { createEventDispatcher, onDestroy, onMount } from 'svelte'
 
   import { createDocumentSnapshotAndEdit, createNewDraftForControlledDoc, getDocReference } from '../docutils'

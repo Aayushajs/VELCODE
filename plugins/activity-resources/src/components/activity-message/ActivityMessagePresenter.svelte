@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DisplayActivityMessage, ActivityMessageViewType, ActivityMessage } from '@hcengineering/activity'
-  import view from '@hcengineering/view'
-  import { getClient } from '@hcengineering/presentation'
-  import { Action, Component } from '@hcengineering/ui'
-  import { Class, Doc, Ref } from '@hcengineering/core'
+  import { DisplayActivityMessage, ActivityMessageViewType, ActivityMessage } from '@velcode/activity'
+  import view from '@velcode/view'
+  import { getClient } from '@velcode/presentation'
+  import { Action, Component } from '@velcode/ui'
+  import { Class, Doc, Ref } from '@velcode/core'
 
   export let value: DisplayActivityMessage
   export let doc: Doc | undefined = undefined

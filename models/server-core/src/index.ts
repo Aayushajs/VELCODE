@@ -14,11 +14,11 @@
 // limitations under the License.
 //
 
-import { Mixin, Model, type Builder } from '@hcengineering/model'
-import { TClass, TDoc } from '@hcengineering/model-core'
-import type { Resource } from '@hcengineering/platform'
+import { Mixin, Model, type Builder } from '@velcode/model'
+import { TClass, TDoc } from '@velcode/model-core'
+import type { Resource } from '@velcode/platform'
 
-import core, { DOMAIN_MODEL } from '@hcengineering/core'
+import core, { DOMAIN_MODEL } from '@velcode/core'
 import type {
   FieldTemplateComponent,
   ObjectDDParticipant,
@@ -26,10 +26,10 @@ import type {
   SearchPresenter,
   Trigger,
   TriggerFunc
-} from '@hcengineering/server-core'
-import serverCore from '@hcengineering/server-core'
+} from '@velcode/server-core'
+import serverCore from '@velcode/server-core'
 
-export { serverCoreId } from '@hcengineering/server-core'
+export { serverCoreId } from '@velcode/server-core'
 
 @Model(serverCore.class.Trigger, core.class.Doc, DOMAIN_MODEL)
 export class TTrigger extends TDoc implements Trigger {

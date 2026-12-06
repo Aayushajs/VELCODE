@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import task, { type ProjectType } from '@hcengineering/task'
-  import { Icon } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import task, { type ProjectType } from '@velcode/task'
+  import { Icon } from '@velcode/ui'
   import { typeStore } from '../..'
 
   export let value: ProjectType | Ref<ProjectType> | undefined

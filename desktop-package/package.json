@@ -2,8 +2,8 @@
   "name": "desktop",
   "version": "0.7.0",
   "main": "dist/main/electron.js",
-  "author": "Hardcore Engineering <hey@huly.io>",
-  "template": "@hcengineering/default-package",
+  "author": "Velcode",
+  "template": "@velcode/default-package",
   "scripts": {
     "_phase:package": "rushx package",
     "package": "node ../common/scripts/bash.js --script package",
@@ -15,8 +15,8 @@
     "bump": "bump-package-version"
   },
   "devDependencies": {
-    "@hcengineering/platform-rig": "workspace:^0.7.21",
-    "@hcengineering/desktop": "workspace:^0.7.0",
+    "@velcode/platform-rig": "workspace:^0.7.21",
+    "@velcode/desktop": "workspace:^0.7.0",
     "@vercel/webpack-asset-relocator-loader": "^1.7.3",
     "node-loader": "~2.0.0",
     "cross-env": "~7.0.3",
@@ -37,12 +37,12 @@
     "electron-squirrel-startup": "~1.0.0",
     "dotenv": "^16.4.5"
   },
-  "homepage": "https://huly.io/",
-  "productName": "Huly Desktop",
-  "description": "Huly Desktop experience",
+  "homepage": "https://velcode.example/",
+  "productName": "Velcode Desktop",
+  "description": "Velcode Desktop experience",
   "build": {
-    "productName": "Huly",
-    "appId": "hc.hcengineering.Huly",
+    "productName": "Velcode",
+    "appId": "com.velcode.desktop",
     "directories": {
       "output": "deploy"
     },
@@ -51,7 +51,7 @@
     ],
     "mac": {
       "category": "public.app-category.utilities",
-      "artifactName": "Huly-macos-${version}-${arch}.${ext}",
+      "artifactName": "Velcode-macos-${version}-${arch}.${ext}",
       "target": "default",
       "icon": "./src/AppIcon.icns",
       "hardenedRuntime": true,
@@ -60,7 +60,7 @@
       "notarize": false,
       "publish": {
         "provider": "generic",
-        "url": "https://dist.huly.io",
+        "url": "https://updates.velcode.example",
         "channel": "latest"
       }
     },
@@ -69,12 +69,12 @@
         "zip",
         "nsis"
       ],
-      "artifactName": "Huly-windows-${version}.${ext}",
+      "artifactName": "Velcode-windows-${version}.${ext}",
       "verifyUpdateCodeSignature": false,
       "icon": "./src/AppIcon.ico",
       "publish": {
         "provider": "generic",
-        "url": "https://dist.huly.io",
+        "url": "https://updates.velcode.example",
         "channel": "latest"
       },
       "extraResources": [
@@ -93,7 +93,7 @@
       "uninstallerIcon": "./src/AppIcon.ico"
     },
     "linux": {
-      "artifactName": "Huly-linux-${version}.${ext}",
+      "artifactName": "Velcode-linux-${version}.${ext}",
       "target": [
         "AppImage",
         "deb",
@@ -103,7 +103,7 @@
       "category": "Utility",
       "publish": {
         "provider": "generic",
-        "url": "https://dist.huly.io",
+        "url": "https://updates.velcode.example",
         "channel": "latest"
       }
     }

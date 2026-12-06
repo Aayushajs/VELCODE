@@ -19,8 +19,8 @@ import {
   saveCollabYdoc,
   yDocCopyXmlField,
   yDocFromBuffer
-} from '@hcengineering/collaboration'
-import documents from '@hcengineering/controlled-documents'
+} from '@velcode/collaboration'
+import documents from '@velcode/controlled-documents'
 import core, {
   type AnyAttribute,
   type Blob,
@@ -47,17 +47,17 @@ import core, {
   makeCollabYdocId,
   makeDocCollabId,
   systemAccountUuid
-} from '@hcengineering/core'
-import document, { type Document } from '@hcengineering/document'
-import { DOMAIN_DOCUMENTS } from '@hcengineering/model-controlled-documents'
-import { DOMAIN_DOCUMENT } from '@hcengineering/model-document'
-import { getDBClient } from '@hcengineering/postgres'
-import { withRetry } from '@hcengineering/retry'
-import { getAccountClient } from '@hcengineering/server-client'
-import { type PipelineFactory, type StorageAdapter, createDummyStorageAdapter } from '@hcengineering/server-core'
-import { createBackupPipeline, createEmptyBroadcastOps } from '@hcengineering/server-pipeline'
-import { generateToken } from '@hcengineering/server-token'
-import { isEmptyMarkup } from '@hcengineering/text-core'
+} from '@velcode/core'
+import document, { type Document } from '@velcode/document'
+import { DOMAIN_DOCUMENTS } from '@velcode/model-controlled-documents'
+import { DOMAIN_DOCUMENT } from '@velcode/model-document'
+import { getDBClient } from '@velcode/postgres'
+import { withRetry } from '@velcode/retry'
+import { getAccountClient } from '@velcode/server-client'
+import { type PipelineFactory, type StorageAdapter, createDummyStorageAdapter } from '@velcode/server-core'
+import { createBackupPipeline, createEmptyBroadcastOps } from '@velcode/server-pipeline'
+import { generateToken } from '@velcode/server-token'
+import { isEmptyMarkup } from '@velcode/text-core'
 
 import { type Db } from 'mongodb'
 import { type Sql } from 'postgres'

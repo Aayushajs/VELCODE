@@ -12,11 +12,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import card, { Card } from '@hcengineering/card'
-  import chat from '@hcengineering/chat'
-  import communication, { GuestCommunicationSettings } from '@hcengineering/communication'
-  import contact, { ensureEmployeeForPerson } from '@hcengineering/contact'
-  import { getAccountClient } from '@hcengineering/contact-resources'
+  import card, { Card } from '@velcode/card'
+  import chat from '@velcode/chat'
+  import communication, { GuestCommunicationSettings } from '@velcode/communication'
+  import contact, { ensureEmployeeForPerson } from '@velcode/contact'
+  import { getAccountClient } from '@velcode/contact-resources'
   import core, {
     type Account,
     AccountRole,
@@ -28,10 +28,10 @@
     type Doc,
     type Permission,
     type Ref
-  } from '@hcengineering/core'
-  import { getEmbeddedLabel, getMetadata, type IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient, uiContext } from '@hcengineering/presentation'
-  import workbench, { type Application } from '@hcengineering/workbench'
+  } from '@velcode/core'
+  import { getEmbeddedLabel, getMetadata, type IntlString } from '@velcode/platform'
+  import { createQuery, getClient, uiContext } from '@velcode/presentation'
+  import workbench, { type Application } from '@velcode/workbench'
   import {
     Breadcrumb,
     Component,
@@ -45,8 +45,8 @@
     Separator,
     Toggle,
     twoPanelsSeparators
-  } from '@hcengineering/ui'
-  import setting from '@hcengineering/setting'
+  } from '@velcode/ui'
+  import setting from '@velcode/setting'
   import { onMount } from 'svelte'
   import AnonymousGuestSpaceInput from './AnonymousGuestSpaceInput.svelte'
   import AvailableSpacesInput from './AvailableSpacesInput.svelte'
@@ -273,7 +273,7 @@
   defineSeparators('guestPermissionsSettings', twoPanelsSeparators)
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb
       icon={setting.icon.GuestPermissions}
@@ -282,8 +282,8 @@
       isCurrent
     />
   </Header>
-  <div class="hulyComponent-content__container columns">
-    <div class="hulyComponent-content__column navigation py-2">
+  <div class="velcodeComponent-content__container columns">
+    <div class="velcodeComponent-content__column navigation py-2">
       <Scroller shrink>
         <NavItem
           icon={contact.icon.Person}
@@ -306,14 +306,14 @@
 
     <Separator name={'guestPermissionsSettings'} index={0} color={'var(--theme-divider-color)'} />
 
-    <div class="hulyComponent-content__column content">
+    <div class="velcodeComponent-content__column content">
       {#if loading}
         <div class="w-full h-full flex-col-center justify-center">
           <Loading />
         </div>
       {:else}
         <Scroller align={'center'} padding={'var(--spacing-3)'} bottomPadding={'var(--spacing-3)'}>
-          <div class="hulyComponent-content guestPermissionsRoot flex-col">
+          <div class="velcodeComponent-content guestPermissionsRoot flex-col">
             {#if guestPermissionsTab === 'anonymous'}
               <section class="section">
                 <div class="sectionHeader">

@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, FindOptions, Hierarchy, Mixin, Ref, generateId } from '@hcengineering/core'
-  import { Asset, IntlString } from '@hcengineering/platform'
-  import { ObjectPopup, getClient, updateAttribute } from '@hcengineering/presentation'
-  import { Label, SelectPopup, resizeObserver } from '@hcengineering/ui'
+  import { Class, Doc, DocumentQuery, FindOptions, Hierarchy, Mixin, Ref, generateId } from '@velcode/core'
+  import { Asset, IntlString } from '@velcode/platform'
+  import { ObjectPopup, getClient, updateAttribute } from '@velcode/presentation'
+  import { Label, SelectPopup, resizeObserver } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import view from '../plugin'
   import ObjectPresenter from './ObjectPresenter.svelte'

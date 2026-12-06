@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Hierarchy, Mixin, Ref } from '@hcengineering/core'
-  import notification from '@hcengineering/notification'
-  import { Panel } from '@hcengineering/panel'
-  import { getResource } from '@hcengineering/platform'
+  import { Class, Doc, Hierarchy, Mixin, Ref } from '@velcode/core'
+  import notification from '@velcode/notification'
+  import { Panel } from '@velcode/panel'
+  import { getResource } from '@velcode/platform'
   import {
     ActionContext,
     AttributesBar,
@@ -27,9 +27,9 @@
     getClient,
     hasResource,
     reduceCalls
-  } from '@hcengineering/presentation'
-  import { AnyComponent, Button, Component, IconMixin, IconMoreH } from '@hcengineering/ui'
-  import view, { AttributeCategory } from '@hcengineering/view'
+  } from '@velcode/presentation'
+  import { AnyComponent, Button, Component, IconMixin, IconMoreH } from '@velcode/ui'
+  import view, { AttributeCategory } from '@velcode/view'
   import { createEventDispatcher, onDestroy } from 'svelte'
 
   import { DocNavLink, ParentsNavigator, getDocAttrsInfo, getDocLabel, getDocMixins, showMenu, parseLinkId } from '..'

@@ -1,4 +1,4 @@
-import { type Token, decodeToken } from '@hcengineering/server-token'
+import { type Token, decodeToken } from '@velcode/server-token'
 import { type IncomingHttpHeaders } from 'http'
 
 const extractCookieToken = (cookie?: string): string | null => {

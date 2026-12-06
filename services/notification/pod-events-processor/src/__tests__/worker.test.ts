@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import calendar from '@hcengineering/calendar'
-import contact from '@hcengineering/contact'
-import core, { type MeasureContext, type WorkspaceUuid } from '@hcengineering/core'
-import notification from '@hcengineering/notification'
-import { PlatformError, Severity, Status } from '@hcengineering/platform'
-import type { ConsumerControl } from '@hcengineering/server-core'
-import time from '@hcengineering/time'
+import calendar from '@velcode/calendar'
+import contact from '@velcode/contact'
+import core, { type MeasureContext, type WorkspaceUuid } from '@velcode/core'
+import notification from '@velcode/notification'
+import { PlatformError, Severity, Status } from '@velcode/platform'
+import type { ConsumerControl } from '@velcode/server-core'
+import time from '@velcode/time'
 import { getClient } from '../client'
 import type { ScheduledNotificationMessage } from '../types'
 import { buildReminderNotificationId, handleScheduledNotification } from '../worker'

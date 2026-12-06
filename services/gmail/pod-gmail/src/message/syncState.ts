@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { PersonId } from '@hcengineering/core'
-import { type KeyValueClient } from '@hcengineering/kvs-client'
+import { PersonId } from '@velcode/core'
+import { type KeyValueClient } from '@velcode/kvs-client'
 import { type History } from './types'
 import { IntegrationVersion } from '../types'
 

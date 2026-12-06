@@ -14,19 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Space } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import {
-    AnySvelteComponent,
-    Icon,
-    IconFolder,
-    IconSize,
-    Label,
-    getPlatformColorDef,
-    themeStore
-  } from '@hcengineering/ui'
+  import { Space } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import { AnySvelteComponent, Icon, IconFolder, IconSize, Label, getPlatformColorDef, themeStore } from '@velcode/ui'
   import IconWithEmoji from './IconWithEmoji.svelte'
-  import view, { IconProps } from '@hcengineering/view'
+  import view, { IconProps } from '@velcode/view'
 
   import presentation from '..'
   import { ComponentType } from 'svelte'

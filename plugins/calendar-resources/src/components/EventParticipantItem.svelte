@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Person } from '@hcengineering/contact'
-  import { ContactRefPresenter } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
-  import { Button, IconClose } from '@hcengineering/ui'
+  import { Person } from '@velcode/contact'
+  import { ContactRefPresenter } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
+  import { Button, IconClose } from '@velcode/ui'
 
   export let participant: Ref<Person> | undefined = undefined
   export let externalParticipant: string | undefined = undefined

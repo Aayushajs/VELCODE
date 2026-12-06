@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc, DocumentQuery, FindOptions, Ref } from '@hcengineering/core'
-  import { generateId, SortingOrder } from '@hcengineering/core'
-  import { ActionContext } from '@hcengineering/presentation'
-  import { FadeOptions, Scroller, tableSP } from '@hcengineering/ui'
-  import { BuildModelKey, ViewOptionModel, ViewOptions, Viewlet } from '@hcengineering/view'
+  import type { Class, Doc, DocumentQuery, FindOptions, Ref } from '@velcode/core'
+  import { generateId, SortingOrder } from '@velcode/core'
+  import { ActionContext } from '@velcode/presentation'
+  import { FadeOptions, Scroller, tableSP } from '@velcode/ui'
+  import { BuildModelKey, ViewOptionModel, ViewOptions, Viewlet } from '@velcode/view'
   import { onDestroy, onMount } from 'svelte'
   import { focusStore, ListSelectionProvider, SelectDirection } from '../selection'
   import { LoadingProps } from '../utils'

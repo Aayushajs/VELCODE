@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { type Branding, type MeasureContext, type WorkspaceIds } from '@hcengineering/core'
-import type { ConnectionSocket, Pipeline, Session } from '@hcengineering/server-core'
+import { Analytics } from '@velcode/analytics'
+import { type Branding, type MeasureContext, type WorkspaceIds } from '@velcode/core'
+import type { ConnectionSocket, Pipeline, Session } from '@velcode/server-core'
 
 interface TickHandler {
   ticks: number

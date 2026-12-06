@@ -15,12 +15,12 @@
 //
 -->
 <script lang="ts">
-  import type { Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { ActionIcon, Button, type ButtonKind, type ButtonSize, Label, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { openDoc } from '@hcengineering/view-resources'
-  import training, { type Training } from '@hcengineering/training'
+  import type { Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { ActionIcon, Button, type ButtonKind, type ButtonSize, Label, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { openDoc } from '@velcode/view-resources'
+  import training, { type Training } from '@velcode/training'
   import type { ComponentProps } from 'svelte'
   import TrainingPresenter from './TrainingPresenter.svelte'
   import TrainingRefEditorPopup from './TrainingRefEditorPopup.svelte'

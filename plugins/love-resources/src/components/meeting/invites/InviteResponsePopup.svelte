@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { formatName, Person } from '@hcengineering/contact'
-  import { Avatar, getPersonByPersonRefCb } from '@hcengineering/contact-resources'
-  import { playSound } from '@hcengineering/presentation'
-  import { Button, Label } from '@hcengineering/ui'
+  import { formatName, Person } from '@velcode/contact'
+  import { Avatar, getPersonByPersonRefCb } from '@velcode/contact-resources'
+  import { playSound } from '@velcode/presentation'
+  import { Button, Label } from '@velcode/ui'
   import { onDestroy, onMount } from 'svelte'
 
   import love from '../../../plugin'

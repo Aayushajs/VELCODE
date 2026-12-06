@@ -2,10 +2,10 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { Ref } from '@hcengineering/core'
-import type { Issue, IssueStatus, Component, Milestone } from '@hcengineering/tracker'
-import { IssuePriority } from '@hcengineering/tracker'
-import { PaletteColorIndexes } from '@hcengineering/ui'
+import type { Ref } from '@velcode/core'
+import type { Issue, IssueStatus, Component, Milestone } from '@velcode/tracker'
+import { IssuePriority } from '@velcode/tracker'
+import { PaletteColorIndexes } from '@velcode/ui'
 import { resolveBarColors, type BarColorContext } from '../bar-colors'
 
 const ctx: BarColorContext = {

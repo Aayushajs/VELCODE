@@ -1,6 +1,6 @@
 import { writable, derived, get } from 'svelte/store'
-import { isCustomEmoji, type EmojiWithGroup } from '@hcengineering/emoji'
-import { getCurrentAccount } from '@hcengineering/core'
+import { isCustomEmoji, type EmojiWithGroup } from '@velcode/emoji'
+import { getCurrentAccount } from '@velcode/core'
 import { emojiMatchesSearch } from './search'
 
 export const unicodeEmojiStore = writable<EmojiWithGroup[]>([])

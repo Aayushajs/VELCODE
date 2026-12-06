@@ -5,10 +5,10 @@
 // you may not use this file except in compliance with the License.
 //
 
-import core, { DOMAIN_TX } from '@hcengineering/core'
-import { DOMAIN_TASK } from '@hcengineering/model-task'
-import tags from '@hcengineering/tags'
-import tracker from '@hcengineering/tracker'
+import core, { DOMAIN_TX } from '@velcode/core'
+import { DOMAIN_TASK } from '@velcode/model-task'
+import tags from '@velcode/tags'
+import tracker from '@velcode/tracker'
 
 import { DOMAIN_TRACKER } from '../types'
 import { ensureDefaultLabelCategory, migrateAddStartDate, migrateRelationActivityAttachment } from '../migration'

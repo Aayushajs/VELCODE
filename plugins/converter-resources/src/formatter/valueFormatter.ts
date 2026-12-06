@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import converter from '@hcengineering/converter'
+import converter from '@velcode/converter'
 import core, {
   type AnyAttribute,
   type Association,
@@ -23,10 +23,10 @@ import core, {
   type PersonId,
   type Ref,
   getObjectValue
-} from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
-import type { AttributeModel } from '@hcengineering/view'
+} from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
+import type { AttributeModel } from '@velcode/view'
 import { loadPersonName } from '../data/personLoader'
 import { createMarkdownLink } from '../markdown/link'
 import type { ValueFormatter } from '../types'

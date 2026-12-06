@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Issue } from '@hcengineering/tracker'
+  import { Issue } from '@velcode/tracker'
 
-  import { getClient } from '@hcengineering/presentation'
-  import type { ButtonKind } from '@hcengineering/ui'
-  import { HyperlinkEditor } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import type { ButtonKind } from '@velcode/ui'
+  import { HyperlinkEditor } from '@velcode/view-resources'
   import github from '../../plugin'
   import { integrationRepositories } from '../utils'
 

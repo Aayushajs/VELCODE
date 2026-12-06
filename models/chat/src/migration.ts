@@ -13,15 +13,8 @@
 // limitations under the License.
 //
 
-import card, { type Card, cardId, type CardSpace, DOMAIN_CARD, type MasterTag } from '@hcengineering/card'
-import core, {
-  type Doc,
-  type Ref,
-  type Class,
-  DOMAIN_MODEL_TX,
-  type TxCreateDoc,
-  DOMAIN_SPACE
-} from '@hcengineering/core'
+import card, { type Card, cardId, type CardSpace, DOMAIN_CARD, type MasterTag } from '@velcode/card'
+import core, { type Doc, type Ref, type Class, DOMAIN_MODEL_TX, type TxCreateDoc, DOMAIN_SPACE } from '@velcode/core'
 import {
   type MigrateOperation,
   type MigrationClient,
@@ -30,7 +23,7 @@ import {
   type MigrationDocumentQuery,
   type MigrateMode,
   tryMigrate
-} from '@hcengineering/model'
+} from '@velcode/model'
 import chat from './plugin'
 
 const channelMasterTag = 'chat:masterTag:Channel' as Ref<MasterTag>

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { Account, Doc } from '@hcengineering/core'
-import { Resource } from '@hcengineering/platform'
+import { Account, Doc } from '@velcode/core'
+import { Resource } from '@velcode/platform'
 
 /**
  * @public

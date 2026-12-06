@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ChannelProvider } from '@hcengineering/contact'
-  import { Ref } from '@hcengineering/core'
-  import { IconCheck, Icon, Label, resizeObserver } from '@hcengineering/ui'
-  import { Filter } from '@hcengineering/view'
-  import { FILTER_DEBOUNCE_MS, FilterQuery, sortFilterValues } from '@hcengineering/view-resources'
+  import { ChannelProvider } from '@velcode/contact'
+  import { Ref } from '@velcode/core'
+  import { IconCheck, Icon, Label, resizeObserver } from '@velcode/ui'
+  import { Filter } from '@velcode/view'
+  import { FILTER_DEBOUNCE_MS, FilterQuery, sortFilterValues } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import { channelProviders } from '../utils'
   import contact from '../plugin'

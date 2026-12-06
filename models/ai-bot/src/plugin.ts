@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import aiBot, { aiBotId } from '@hcengineering/ai-bot'
+import { mergeIds } from '@velcode/platform'
+import aiBot, { aiBotId } from '@velcode/ai-bot'
 
 export default mergeIds(aiBotId, aiBot, {})

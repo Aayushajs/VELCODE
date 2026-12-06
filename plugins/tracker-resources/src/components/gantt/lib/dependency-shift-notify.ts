@@ -15,12 +15,12 @@
  * client) — keeping the math here keeps the test surface small.
  */
 
-import type { AccountUuid, Ref } from '@hcengineering/core'
-import { type Issue, type ShiftedIssuePayload, groupShiftsByRecipient } from '@hcengineering/tracker'
+import type { AccountUuid, Ref } from '@velcode/core'
+import { type Issue, type ShiftedIssuePayload, groupShiftsByRecipient } from '@velcode/tracker'
 import type { CascadeShift, PrimaryEdit } from './types'
 
 // Re-export the pure recipient-grouping helper. The single source of truth now
-// lives in `@hcengineering/tracker` so the server-side dispatch trigger
+// lives in `@velcode/tracker` so the server-side dispatch trigger
 // (`OnDependencyShiftRequest`) and this client module share identical logic
 // without divergence. Existing call sites / tests keep importing it from here.
 export { groupShiftsByRecipient }

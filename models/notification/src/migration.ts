@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import chunter from '@hcengineering/chunter'
-import contact, { type PersonSpace } from '@hcengineering/contact'
+import chunter from '@velcode/chunter'
+import contact, { type PersonSpace } from '@velcode/contact'
 import core, {
   DOMAIN_TX,
   type PersonId,
@@ -28,7 +28,7 @@ import core, {
   type Collaborator,
   generateId,
   DOMAIN_TRANSIENT
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   migrateSpace,
   type MigrateUpdate,
@@ -37,7 +37,7 @@ import {
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
+} from '@velcode/model'
 import notification, {
   notificationId,
   type PushSubscription,
@@ -45,8 +45,8 @@ import notification, {
   type DocNotifyContext,
   type InboxNotification,
   type OldCollaborators
-} from '@hcengineering/notification'
-import { DOMAIN_PREFERENCE } from '@hcengineering/preference'
+} from '@velcode/notification'
+import { DOMAIN_PREFERENCE } from '@velcode/preference'
 
 import {
   DOMAIN_SPACE,
@@ -54,7 +54,7 @@ import {
   getAccountUuidByOldAccount,
   getUniqueAccountsFromOldAccounts,
   getSocialIdFromOldAccount
-} from '@hcengineering/model-core'
+} from '@velcode/model-core'
 import { DOMAIN_DOC_NOTIFY, DOMAIN_NOTIFICATION, DOMAIN_USER_NOTIFY } from './index'
 
 export async function removeNotifications (

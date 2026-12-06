@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getName } from '@hcengineering/contact'
-  import { Avatar } from '@hcengineering/contact-resources'
-  import contact from '@hcengineering/contact-resources/src/plugin'
-  import hr, { Department, Staff } from '@hcengineering/hr'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import { getName } from '@velcode/contact'
+  import { Avatar } from '@velcode/contact-resources'
+  import contact from '@velcode/contact-resources/src/plugin'
+  import hr, { Department, Staff } from '@velcode/hr'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
 
   export let value: Staff
 

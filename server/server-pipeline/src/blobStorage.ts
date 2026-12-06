@@ -34,15 +34,15 @@ import {
   type Blob,
   type WorkspaceIds,
   generateId
-} from '@hcengineering/core'
-import { PlatformError, unknownError } from '@hcengineering/platform'
+} from '@velcode/core'
+import { PlatformError, unknownError } from '@velcode/platform'
 import {
   type DbAdapter,
   type DbAdapterHandler,
   type RawFindIterator,
   type StorageAdapter,
   type StorageAdapterEx
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 
 class StorageBlobAdapter implements DbAdapter {
   constructor (

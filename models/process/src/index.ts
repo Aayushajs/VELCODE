@@ -11,7 +11,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import card, { type Card, type MasterTag, type Tag } from '@hcengineering/card'
+import card, { type Card, type MasterTag, type Tag } from '@velcode/card'
 import core, {
   AccountRole,
   type Class,
@@ -24,7 +24,7 @@ import core, {
   SortingOrder,
   type Space,
   type Tx
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   type Builder,
   Hidden,
@@ -39,14 +39,14 @@ import {
   TypeRef,
   TypeString,
   UX
-} from '@hcengineering/model'
-import { TDoc } from '@hcengineering/model-core'
-import presentation from '@hcengineering/model-presentation'
-import { TToDo } from '@hcengineering/model-time'
-import view, { createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import notification, { type NotificationGroup } from '@hcengineering/notification'
-import { type Asset, type IntlString, type Resource, getEmbeddedLabel } from '@hcengineering/platform'
+} from '@velcode/model'
+import { TDoc } from '@velcode/model-core'
+import presentation from '@velcode/model-presentation'
+import { TToDo } from '@velcode/model-time'
+import view, { createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import notification, { type NotificationGroup } from '@velcode/notification'
+import { type Asset, type IntlString, type Resource, getEmbeddedLabel } from '@velcode/platform'
 import {
   type ApproveRequest,
   type CheckFunc,
@@ -73,10 +73,10 @@ import {
   type Trigger,
   type UpdateCriteriaComponent,
   processId
-} from '@hcengineering/process'
-import time from '@hcengineering/time'
-import { type AnyComponent } from '@hcengineering/ui'
-import { type AttributeCategory } from '@hcengineering/view'
+} from '@velcode/process'
+import time from '@velcode/time'
+import { type AnyComponent } from '@velcode/ui'
+import { type AttributeCategory } from '@velcode/view'
 import { defineMethods } from './actions'
 import { defineFunctions } from './functions'
 import { definePermissions } from './permission'
@@ -904,6 +904,6 @@ export function createModel (builder: Builder): void {
   })
 }
 
-export { processId } from '@hcengineering/process'
+export { processId } from '@velcode/process'
 
 export default process

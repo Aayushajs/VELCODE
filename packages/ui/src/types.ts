@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import type { AccountRole, Blob, Permission, Ref, Timestamp, TypedSpace } from '@hcengineering/core'
-import type { Asset, IntlString, Resource } from '@hcengineering/platform'
+import type { AccountRole, Blob, Permission, Ref, Timestamp, TypedSpace } from '@velcode/core'
+import type { Asset, IntlString, Resource } from '@velcode/platform'
 import { type ComponentType } from 'svelte'
 
 /**

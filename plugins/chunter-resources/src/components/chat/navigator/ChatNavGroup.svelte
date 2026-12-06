@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity from '@hcengineering/activity'
-  import core, { Class, Doc, groupByArray, reduceCalls, Ref, Space } from '@hcengineering/core'
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient, LiveQuery } from '@hcengineering/presentation'
-  import { Action } from '@hcengineering/ui'
+  import activity from '@velcode/activity'
+  import core, { Class, Doc, groupByArray, reduceCalls, Ref, Space } from '@velcode/core'
+  import { DocNotifyContext } from '@velcode/notification'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient, LiveQuery } from '@velcode/presentation'
+  import { Action } from '@velcode/ui'
 
   import chunter from '../../../plugin'
   import { ChatGroup, ChatNavGroupModel } from '../types'

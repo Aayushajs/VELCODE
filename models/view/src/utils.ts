@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { type Class, type Data, type Doc, type Ref } from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action, type AttributeCategory } from '@hcengineering/view'
+import { type Class, type Data, type Doc, type Ref } from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type Action, type AttributeCategory } from '@velcode/view'
 import view from '.'
 
 export function createAction<T extends Doc = Doc, P = Record<string, any>> (

@@ -1,8 +1,8 @@
-import { getResource } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
-import { showPopup } from '@hcengineering/ui'
-import emojiPlugin from '@hcengineering/emoji'
-import textEditor, { type RefAction } from '@hcengineering/text-editor'
+import { getResource } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
+import { showPopup } from '@velcode/ui'
+import emojiPlugin from '@velcode/emoji'
+import textEditor, { type RefAction } from '@velcode/text-editor'
 
 import RiMention from '../icons/RIMention.svelte'
 

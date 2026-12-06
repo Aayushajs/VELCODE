@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, FindOptions, Ref, Space, WithLookup, mergeQueries } from '@hcengineering/core'
-  import { Asset, getResource, IntlString, Resource } from '@hcengineering/platform'
-  import { getClient, ComponentExtensions } from '@hcengineering/presentation'
+  import { Class, Doc, DocumentQuery, FindOptions, Ref, Space, WithLookup, mergeQueries } from '@velcode/core'
+  import { Asset, getResource, IntlString, Resource } from '@velcode/platform'
+  import { getClient, ComponentExtensions } from '@velcode/presentation'
   import {
     AnyComponent,
     AnySvelteComponent,
@@ -29,8 +29,8 @@
     ModeSelector,
     SearchInput,
     showPopup
-  } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletDescriptor, ViewletPreference, ViewOptions, BuildModelKey } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view, { Viewlet, ViewletDescriptor, ViewletPreference, ViewOptions, BuildModelKey } from '@velcode/view'
   import {
     FilterBar,
     FilterButton,
@@ -39,8 +39,8 @@
     getViewletSpecialActions,
     ViewletSelector,
     ViewletSettingButton
-  } from '@hcengineering/view-resources'
-  import workbench, { type ParentsNavigationModel } from '@hcengineering/workbench'
+  } from '@velcode/view-resources'
+  import workbench, { type ParentsNavigationModel } from '@velcode/workbench'
   import ComponentNavigator from './ComponentNavigator.svelte'
   import { deepEqual } from 'fast-equals'
   import { ComponentType } from 'svelte'

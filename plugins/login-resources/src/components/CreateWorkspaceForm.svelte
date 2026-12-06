@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type RegionInfo } from '@hcengineering/account-client'
-  import { OK, Severity, Status, getEmbeddedLabel } from '@hcengineering/platform'
-  import { LoginInfo } from '@hcengineering/login'
-  import { ButtonMenu, Label, MiniToggle, getCurrentLocation, navigate } from '@hcengineering/ui'
-  import { workbenchId } from '@hcengineering/workbench'
+  import { type RegionInfo } from '@velcode/account-client'
+  import { OK, Severity, Status, getEmbeddedLabel } from '@velcode/platform'
+  import { LoginInfo } from '@velcode/login'
+  import { ButtonMenu, Label, MiniToggle, getCurrentLocation, navigate } from '@velcode/ui'
+  import { workbenchId } from '@velcode/workbench'
   import { onMount } from 'svelte'
   import login from '../plugin'
   import { createWorkspace, getAccount, getRegionInfo, goTo, setLoginInfo, getAccountDisplayName } from '../utils'

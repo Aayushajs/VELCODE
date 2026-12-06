@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import client from '@hcengineering/client'
-import { WorkspaceUuid, type Client } from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import { createClient, getTransactorEndpoint } from '@hcengineering/server-client'
+import client from '@velcode/client'
+import { WorkspaceUuid, type Client } from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import { createClient, getTransactorEndpoint } from '@velcode/server-client'
 import { getWorkspaceToken } from './utils'
 
 const endpoints = new Map<WorkspaceUuid, string>()

@@ -32,7 +32,7 @@ import {
   type SocialIdType,
   type Storage,
   type WithLookup
-} from '@hcengineering/core'
+} from '@velcode/core'
 
 export interface RestClient extends Storage, FulltextStorage {
   getAccount: () => Promise<Account>

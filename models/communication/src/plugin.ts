@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { communicationId, type Poll } from '@hcengineering/communication'
-import communication from '@hcengineering/communication-resources/src/plugin'
-import { type Attribute, type Ref } from '@hcengineering/core'
-import {} from '@hcengineering/ui'
-import { mergeIds, type Resource } from '@hcengineering/platform'
-import { type ViewAction } from '@hcengineering/model-view'
-import { type Card } from '@hcengineering/card'
+import { communicationId, type Poll } from '@velcode/communication'
+import communication from '@velcode/communication-resources/src/plugin'
+import { type Attribute, type Ref } from '@velcode/core'
+import {} from '@velcode/ui'
+import { mergeIds, type Resource } from '@velcode/platform'
+import { type ViewAction } from '@velcode/model-view'
+import { type Card } from '@velcode/card'
 
 export default mergeIds(communicationId, communication, {
   action: {

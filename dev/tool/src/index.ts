@@ -26,21 +26,21 @@ import accountPlugin, {
   updateWorkspaceInfo,
   type AccountDB,
   type Workspace
-} from '@hcengineering/account'
+} from '@velcode/account'
 import {
   getMongoAccountDB,
   type Account as OldAccount,
   type Workspace as OldWorkspace
-} from '@hcengineering/account-service'
-import { getWorkspaceClient as getHulylakeClient } from '@hcengineering/hulylake-client'
-import { setMetadata } from '@hcengineering/platform'
+} from '@velcode/account-service'
+import { getWorkspaceClient as getVelcodelakeClient } from '@velcode/velcodelake-client'
+import { setMetadata } from '@velcode/platform'
 import {
   createPostgreeDestroyAdapter,
   createPostgresAdapter,
   createPostgresTxAdapter,
   getDBClient,
   shutdownPostgres
-} from '@hcengineering/postgres'
+} from '@velcode/postgres'
 import {
   backup,
   backupDownload,
@@ -51,8 +51,8 @@ import {
   createFileBackupStorage,
   createStorageBackupStorage,
   restore
-} from '@hcengineering/server-backup'
-import serverClientPlugin, { BlobClient, getAccountClient, getTransactorEndpoint } from '@hcengineering/server-client'
+} from '@velcode/server-backup'
+import serverClientPlugin, { BlobClient, getAccountClient, getTransactorEndpoint } from '@velcode/server-client'
 import {
   createBackupPipeline,
   createEmptyBroadcastOps,
@@ -62,17 +62,17 @@ import {
   registerStringLoaders,
   registerTxAdapterFactory,
   setAdapterSecurity
-} from '@hcengineering/server-pipeline'
-import serverToken, { decodeToken, generateToken } from '@hcengineering/server-token'
-import { createWorkspace, upgradeWorkspace } from '@hcengineering/workspace-service'
+} from '@velcode/server-pipeline'
+import serverToken, { decodeToken, generateToken } from '@velcode/server-token'
+import { createWorkspace, upgradeWorkspace } from '@velcode/workspace-service'
 
 import { faker } from '@faker-js/faker'
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { buildStorageFromConfig, createStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
+import { getPlatformQueue } from '@velcode/kafka'
+import { buildStorageFromConfig, createStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
 import { program, type Command } from 'commander'
 import { updateField } from './workspace'
 
-import { RatingCalculator, ratingEvents, type QueueRatingMessage } from '@hcengineering/pod-rating'
+import { RatingCalculator, ratingEvents, type QueueRatingMessage } from '@velcode/pod-rating'
 
 import core, {
   AccountRole,
@@ -96,24 +96,24 @@ import core, {
   type Version,
   type WorkspaceDataId,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { consoleModelLogger, type MigrateOperation } from '@hcengineering/model'
+} from '@velcode/core'
+import { consoleModelLogger, type MigrateOperation } from '@velcode/model'
 import {
   createMongoAdapter,
   createMongoDestroyAdapter,
   createMongoTxAdapter,
   getMongoClient,
   shutdownMongo
-} from '@hcengineering/mongo'
+} from '@velcode/mongo'
 
-import { getModelVersion } from '@hcengineering/model-all'
+import { getModelVersion } from '@velcode/model-all'
 import {
   QueueTopic,
   workspaceEvents,
   type Pipeline,
   type QueueWorkspaceMessage,
   type StorageAdapter
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import { getAccountDBUrl, getKvsUrl, getMongoDBUrl } from './__start'
 import { changeConfiguration } from './configuration'
 
@@ -133,9 +133,9 @@ import { performGithubAccountMigrations } from './github'
 import { performGmailAccountMigrations } from './gmail'
 import { getToolToken, getWorkspace, getWorkspaceTransactorEndpoint } from './utils'
 
-import { createRestClient } from '@hcengineering/api-client'
-import { type CardID } from '@hcengineering/communication-types'
-import { connect, sendTransactorEvent } from '@hcengineering/server-tool'
+import { createRestClient } from '@velcode/api-client'
+import { type CardID } from '@velcode/communication-types'
+import { connect, sendTransactorEvent } from '@velcode/server-tool'
 import { existsSync } from 'fs'
 import { mkdir, writeFile } from 'fs/promises'
 import { dirname } from 'path'
@@ -1439,7 +1439,7 @@ export function devTool (
     .command('restore-v6-from-storage <workspace> <accsRoot>')
     .description('Restore a workspace from v6 backup storage with accounts info')
     .option('-r, --region <region>', 'Region to restore workspace to')
-    .option('-b, --branding <branding>', 'Branding to restore workspace with', 'huly')
+    .option('-b, --branding <branding>', 'Branding to restore workspace with', 'velcode')
     .option('-s, --suffix <suffix>', 'Url suffix if conflicting', 'bold')
     .option('-f, --force', 'Force restore if the same uuid', false)
     .action(async (workspace, accsRoot, cmd: { suffix: string, region: string, branding: string, force: boolean }) => {
@@ -1531,13 +1531,13 @@ export function devTool (
     .option('-w, --workspace <workspace>', 'Workspace to migrate')
     .action(async (cmd: { workspace?: WorkspaceUuid }) => {
       const { dbUrl, txes } = prepareTools()
-      const hulylakeUrl = process.env.HULYLAKE_URL ?? ''
+      const velcodelakeUrl = process.env.VELCODELAKE_URL ?? ''
 
       const workspace = cmd.workspace
       console.log('Workspace', workspace)
 
-      if (hulylakeUrl === '') {
-        throw new Error('HULYLAKE_URL should be specified')
+      if (velcodelakeUrl === '') {
+        throw new Error('VELCODELAKE_URL should be specified')
       }
 
       const token = generateToken(systemAccountUuid, undefined, {
@@ -1559,7 +1559,7 @@ export function devTool (
           try {
             const ws = await accountDb.workspace.findOne({ uuid: wss.workspaceUuid })
             if (ws == null) continue
-            const hulylake = getHulylakeClient(hulylakeUrl, ws.uuid, token)
+            const velcodelake = getVelcodelakeClient(velcodelakeUrl, ws.uuid, token)
 
             let pipeline: Pipeline | undefined
             try {
@@ -1598,7 +1598,7 @@ export function devTool (
               dbClient,
               client,
               pipeline.context.hierarchy,
-              hulylake,
+              velcodelake,
               accountClient,
               personUuidBySocialId
             )

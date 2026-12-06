@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import type { DocUpdateMessageViewlet } from '@hcengineering/activity'
-import { type Doc, type Ref } from '@hcengineering/core'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { settingId } from '@hcengineering/setting'
-import setting from '@hcengineering/setting-resources/src/plugin'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action, type ActionCategory, type ViewAction } from '@hcengineering/view'
-import { type TemplateFieldFunc } from '@hcengineering/templates'
-import { type NotificationGroup, type NotificationType } from '@hcengineering/notification'
+import type { DocUpdateMessageViewlet } from '@velcode/activity'
+import { type Doc, type Ref } from '@velcode/core'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { settingId } from '@velcode/setting'
+import setting from '@velcode/setting-resources/src/plugin'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type Action, type ActionCategory, type ViewAction } from '@velcode/view'
+import { type TemplateFieldFunc } from '@velcode/templates'
+import { type NotificationGroup, type NotificationType } from '@velcode/notification'
 
 export default mergeIds(settingId, setting, {
   ids: {

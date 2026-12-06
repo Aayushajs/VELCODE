@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Issue } from '@hcengineering/tracker'
-  import { DocReferencePresenter } from '@hcengineering/view-resources'
+  import { Issue } from '@velcode/tracker'
+  import { DocReferencePresenter } from '@velcode/view-resources'
 
   export let value: Issue
 </script>

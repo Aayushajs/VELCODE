@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { Component } from '@hcengineering/ui'
+  import { Component } from '@velcode/ui'
   import { CreateExtensionKind } from '../../types'
   import { DocCreateExtensionManager } from './manager'
-  import { Space } from '@hcengineering/core'
+  import { Space } from '@velcode/core'
 
   export let manager: DocCreateExtensionManager
   export let kind: CreateExtensionKind

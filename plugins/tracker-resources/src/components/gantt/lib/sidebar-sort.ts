@@ -17,8 +17,8 @@
  * the sort indicator on those headers to avoid offering a no-op affordance.
  */
 
-import type { Issue } from '@hcengineering/tracker'
-import { ALL_COLUMN_KEYS, type SidebarColumnKey } from '@hcengineering/gantt'
+import type { Issue } from '@velcode/tracker'
+import { ALL_COLUMN_KEYS, type SidebarColumnKey } from '@velcode/gantt'
 
 /** Direction of a sort. */
 export type SortDirection = 'asc' | 'desc'

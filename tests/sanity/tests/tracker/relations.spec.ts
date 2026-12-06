@@ -77,7 +77,7 @@ test.describe('Relations', () => {
       await issuesDetailsPage.moreActionOnIssueWithSecondLevel('Relations', 'Mark as blocking...')
       await issuesDetailsPage.fillSearchForIssueModal(secondIssue.title)
 
-      // TODO remove reload after fixed https://front.hc.engineering/workbench/platform/tracker/UBERF-5652
+      // TODO remove reload after fixed https://front.velcode.example/workbench/platform/tracker/UBERF-5652
       await page.reload()
       await issuesDetailsPage.waitDetailsOpened(firstIssue.title)
       await issuesDetailsPage.checkIssue({

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Integration } from '@hcengineering/account-client'
-  import { IntlString } from '@hcengineering/platform'
-  import setting from '@hcengineering/setting'
-  import { Label } from '@hcengineering/ui'
-  import { isDisabled } from '@hcengineering/integration-client'
+  import { type Integration } from '@velcode/account-client'
+  import { IntlString } from '@velcode/platform'
+  import setting from '@velcode/setting'
+  import { Label } from '@velcode/ui'
+  import { isDisabled } from '@velcode/integration-client'
 
   export let integration: Integration | undefined
 

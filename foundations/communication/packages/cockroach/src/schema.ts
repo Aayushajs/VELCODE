@@ -27,8 +27,8 @@ import {
   NotificationContent,
   NotificationType,
   PeerKind, PeerExtra
-} from '@hcengineering/communication-types'
-import { Domain } from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-types'
+import { Domain } from '@velcode/communication-sdk-types'
 
 export const schemas = {
   [Domain.MessageIndex]: {

@@ -15,20 +15,20 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
 
-  import { AccountArrayEditor } from '@hcengineering/contact-resources'
-  import { AccountUuid } from '@hcengineering/core'
-  import presentation, { Card, getClient, getCurrentWorkspaceUuid } from '@hcengineering/presentation'
-  import setting, { Integration } from '@hcengineering/setting'
-  import { Grid, Label, Toggle } from '@hcengineering/ui'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { isWorkspaceIntegration } from '@hcengineering/integration-client'
-  import { Integration as AccountIntegration } from '@hcengineering/account-client'
+  import { AccountArrayEditor } from '@velcode/contact-resources'
+  import { AccountUuid } from '@velcode/core'
+  import presentation, { Card, getClient, getCurrentWorkspaceUuid } from '@velcode/presentation'
+  import setting, { Integration } from '@velcode/setting'
+  import { Grid, Label, Toggle } from '@velcode/ui'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { isWorkspaceIntegration } from '@velcode/integration-client'
+  import { Integration as AccountIntegration } from '@velcode/account-client'
 
   import ConfigureV2 from './ConfigureV2.svelte'
   import { getIntegrationClient } from '../api'
   import gmail from '../plugin'
   import { isNewGmailIntegration } from '../utils'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let integration: AccountIntegration
   let integrationSettings: Integration | undefined

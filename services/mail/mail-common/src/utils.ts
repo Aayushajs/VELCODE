@@ -16,19 +16,19 @@ import TurndownService from 'turndown'
 import sanitizeHtml from 'sanitize-html'
 import { imageSize } from 'image-size'
 
-import { BlobMetadata, MeasureContext } from '@hcengineering/core'
+import { BlobMetadata, MeasureContext } from '@velcode/core'
 import {
   Attachment,
   EmailContact,
   EmailMessage,
-  HulyMailHeader,
-  HulyMessageIdHeader,
-  HulyMessageTypeHeader,
+  VelcodeMailHeader,
+  VelcodeMessageIdHeader,
+  VelcodeMessageTypeHeader,
   MailHeader
 } from './types'
-import { MessageExtra, MessageID } from '@hcengineering/communication-types'
-import { CreateMessageEvent } from '@hcengineering/communication-sdk-types'
-import { generateMessageId } from '@hcengineering/communication-shared'
+import { MessageExtra, MessageID } from '@velcode/communication-types'
+import { CreateMessageEvent } from '@velcode/communication-sdk-types'
+import { generateMessageId } from '@velcode/communication-shared'
 
 const NAME_EMAIL_PATTERN = /^(?:"?([^"<]+)"?\s*)?<([^>]+)>$/
 const NAME_SEGMENT_REGEX = /[\s,;]+/
@@ -205,9 +205,9 @@ export function getReplySubject (threadName: string | undefined): string | undef
 }
 
 export function getMailHeaders (messageType: string, messageId?: string | undefined): string[] {
-  const headers = [`${HulyMailHeader}: true\n`, `${HulyMessageTypeHeader}: ${messageType}\n`]
+  const headers = [`${VelcodeMailHeader}: true\n`, `${VelcodeMessageTypeHeader}: ${messageType}\n`]
   if (messageId !== undefined) {
-    headers.push(`${HulyMessageIdHeader}: ${messageId}\n`)
+    headers.push(`${VelcodeMessageIdHeader}: ${messageId}\n`)
   }
   return headers
 }
@@ -218,22 +218,22 @@ export function getMailHeadersRecord (
   email: string
 ): Record<string, string> {
   const headers: Record<string, string> = {
-    [HulyMailHeader]: 'true',
-    [HulyMessageTypeHeader]: messageType,
-    [MailHeader.Id]: getEmailMessageIdFromHulyId(messageId, email)
+    [VelcodeMailHeader]: 'true',
+    [VelcodeMessageTypeHeader]: messageType,
+    [MailHeader.Id]: getEmailMessageIdFromVelcodeId(messageId, email)
   }
   if (messageId !== undefined) {
-    headers[HulyMessageIdHeader] = messageId
+    headers[VelcodeMessageIdHeader] = messageId
   }
   return headers
 }
 
-export function isHulyMessage (headers: string[]): boolean {
+export function isVelcodeMessage (headers: string[]): boolean {
   return headers.some(
     (header) =>
-      header.startsWith(HulyMailHeader) ||
-      header.startsWith(HulyMessageIdHeader) ||
-      header.startsWith(HulyMessageTypeHeader)
+      header.startsWith(VelcodeMailHeader) ||
+      header.startsWith(VelcodeMessageIdHeader) ||
+      header.startsWith(VelcodeMessageTypeHeader)
   )
 }
 
@@ -245,13 +245,13 @@ export function getDomainFromEmail (email: string): string {
   return email.substring(atIndex + 1)
 }
 
-export function getEmailMessageIdFromHulyId (hulyId: string | undefined, email: string): string {
+export function getEmailMessageIdFromVelcodeId (velcodeId: string | undefined, email: string): string {
   const domain = getDomainFromEmail(email)
-  const id = hulyId ?? generateMessageId()
+  const id = velcodeId ?? generateMessageId()
   return `<${id}@${domain}>`
 }
 
-export function getHulyIdFromEmailMessageId (messageId: string, email: string): MessageID | undefined {
+export function getVelcodeIdFromEmailMessageId (messageId: string, email: string): MessageID | undefined {
   const domain = getDomainFromEmail(email)
 
   const cleanMessageId = messageId.replace(/^<|>$/g, '')
@@ -265,9 +265,9 @@ export function getHulyIdFromEmailMessageId (messageId: string, email: string): 
 }
 
 export function generateNewEmailId (email: string): string {
-  return getEmailMessageIdFromHulyId(generateMessageId(), email)
+  return getEmailMessageIdFromVelcodeId(generateMessageId(), email)
 }
 
-export function isHulyEmailMessageId (messageId: string, email: string): boolean {
-  return getHulyIdFromEmailMessageId(messageId, email) !== undefined
+export function isVelcodeEmailMessageId (messageId: string, email: string): boolean {
+  return getVelcodeIdFromEmailMessageId(messageId, email) !== undefined
 }

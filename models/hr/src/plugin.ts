@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { type Doc, type Ref } from '@hcengineering/core'
-import { hrId } from '@hcengineering/hr'
-import hr from '@hcengineering/hr-resources/src/plugin'
-import { type NotificationGroup } from '@hcengineering/notification'
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action, type ActionCategory, type ViewAction } from '@hcengineering/view'
+import { type Doc, type Ref } from '@velcode/core'
+import { hrId } from '@velcode/hr'
+import hr from '@velcode/hr-resources/src/plugin'
+import { type NotificationGroup } from '@velcode/notification'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type Action, type ActionCategory, type ViewAction } from '@velcode/view'
 
 export default mergeIds(hrId, hr, {
   string: {

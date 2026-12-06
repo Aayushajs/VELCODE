@@ -4,11 +4,11 @@
 //
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import { HyperlinkEditor } from '@hcengineering/view-resources'
-  import github, { GithubIntegrationRepository } from '@hcengineering/github'
+  import { Ref } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { ButtonKind, ButtonSize } from '@velcode/ui'
+  import { HyperlinkEditor } from '@velcode/view-resources'
+  import github, { GithubIntegrationRepository } from '@velcode/github'
   import { integrationRepositories } from './utils'
 
   export let value: Ref<GithubIntegrationRepository>

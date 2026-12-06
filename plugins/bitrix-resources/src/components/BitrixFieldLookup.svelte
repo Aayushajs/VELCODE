@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { BitrixClient, BitrixEntityMapping, Fields, FieldValue } from '@hcengineering/bitrix'
-  import core, { DateRangeMode, Enum, Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting-resources/src/plugin'
+  import { BitrixClient, BitrixEntityMapping, Fields, FieldValue } from '@velcode/bitrix'
+  import core, { DateRangeMode, Enum, Ref } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting-resources/src/plugin'
   import {
     Button,
     DatePresenter,
@@ -15,7 +15,7 @@
     IconEdit,
     Menu,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
 
   import EnumPopup from './EnumPopup.svelte'
 

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, Label, ProgressCircle, eventToHTMLElement, showPopup } from '@hcengineering/ui'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
-  import { Request, RequestStatus } from '@hcengineering/request'
-  import { IntlString } from '@hcengineering/platform'
-  import { RequestStatusPresenter, RequestDetailPopup } from '@hcengineering/request-resources'
+  import { Doc } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, Label, ProgressCircle, eventToHTMLElement, showPopup } from '@velcode/ui'
+  import { ObjectPresenter } from '@velcode/view-resources'
+  import { Request, RequestStatus } from '@velcode/request'
+  import { IntlString } from '@velcode/platform'
+  import { RequestStatusPresenter, RequestDetailPopup } from '@velcode/request-resources'
 
   export let value: Request
   export let label: IntlString

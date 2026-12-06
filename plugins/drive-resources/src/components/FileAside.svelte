@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { type File } from '@hcengineering/drive'
-  import { Scroller } from '@hcengineering/ui'
-  import { DocAttributeBar } from '@hcengineering/view-resources'
+  import { WithLookup } from '@velcode/core'
+  import { type File } from '@velcode/drive'
+  import { Scroller } from '@velcode/ui'
+  import { DocAttributeBar } from '@velcode/view-resources'
 
   export let object: WithLookup<File>
   export let readonly: boolean = false

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Enum, EnumOf, IndexKind, Ref } from '@hcengineering/core'
-  import { TypeEnum } from '@hcengineering/model'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { Button, Label, showPopup } from '@hcengineering/ui'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import { EnumEditor } from '@hcengineering/view-resources'
+  import core, { Enum, EnumOf, IndexKind, Ref } from '@velcode/core'
+  import { TypeEnum } from '@velcode/model'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { Button, Label, showPopup } from '@velcode/ui'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
+  import { EnumEditor } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import setting from '../../plugin'
   import EnumSelect from './EnumSelect.svelte'

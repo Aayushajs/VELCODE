@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Transition } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Transition } from '@velcode/process'
+  import { Label } from '@velcode/ui'
   import plugin from '../../plugin'
 
   export let transition: Transition

@@ -40,9 +40,9 @@ import core, {
   type Space,
   type Tx,
   TxFactory
-} from '@hcengineering/core'
-import contact from '@hcengineering/contact'
-import type { PipelineContext, TxMiddlewareResult } from '@hcengineering/server-core'
+} from '@velcode/core'
+import contact from '@velcode/contact'
+import type { PipelineContext, TxMiddlewareResult } from '@velcode/server-core'
 import { GuestPermissionsMiddleware } from '../guestPermissions'
 
 const COVERED_CLASS = 'test:class:CoveredClass' as Ref<Class<Doc>>

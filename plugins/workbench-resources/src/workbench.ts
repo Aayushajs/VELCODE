@@ -20,10 +20,10 @@ import core, {
   getCurrentAccount,
   reduceCalls,
   type Ref
-} from '@hcengineering/core'
-import notification, { notificationId } from '@hcengineering/notification'
-import { type Asset, getMetadata, getResource, type IntlString, setMetadata, translate } from '@hcengineering/platform'
-import presentation, { configurationStore, getClient } from '@hcengineering/presentation'
+} from '@velcode/core'
+import notification, { notificationId } from '@velcode/notification'
+import { type Asset, getMetadata, getResource, type IntlString, setMetadata, translate } from '@velcode/platform'
+import presentation, { configurationStore, getClient } from '@velcode/presentation'
 import {
   type AnyComponent,
   getCurrentLocation,
@@ -34,13 +34,13 @@ import {
   locationToUrl,
   navigate,
   parseLocation
-} from '@hcengineering/ui'
-import view from '@hcengineering/view'
-import { parseLinkId } from '@hcengineering/view-resources'
-import { type Application, workbenchId, type WorkbenchTab } from '@hcengineering/workbench'
+} from '@velcode/ui'
+import view from '@velcode/view'
+import { parseLinkId } from '@velcode/view-resources'
+import { type Application, workbenchId, type WorkbenchTab } from '@velcode/workbench'
 import { derived, get, writable } from 'svelte/store'
 
-import setting from '@hcengineering/setting'
+import setting from '@velcode/setting'
 import workbench from './plugin'
 import { locationWorkspaceStore } from './utils'
 

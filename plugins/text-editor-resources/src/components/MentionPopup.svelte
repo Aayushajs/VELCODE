@@ -14,18 +14,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import core, { Class, Doc, Ref, SearchResultDoc, SortingOrder, type VersionableDoc } from '@hcengineering/core'
-  import { getResource, translate } from '@hcengineering/platform'
-  import presentation, {
-    getClient,
-    reduceCalls,
-    searchFor,
-    SearchResult,
-    type SearchItem
-  } from '@hcengineering/presentation'
-  import { Label, ListView, resizeObserver, Submenu } from '@hcengineering/ui'
-  import view, { type ReferenceVersion, type ReferenceVersionsProvider } from '@hcengineering/view'
+  import contact from '@velcode/contact'
+  import core, { Class, Doc, Ref, SearchResultDoc, SortingOrder, type VersionableDoc } from '@velcode/core'
+  import { getResource, translate } from '@velcode/platform'
+  import presentation, { getClient, reduceCalls, searchFor, SearchResult, type SearchItem } from '@velcode/presentation'
+  import { Label, ListView, resizeObserver, Submenu } from '@velcode/ui'
+  import view, { type ReferenceVersion, type ReferenceVersionsProvider } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { getReferenceLabel, getReferenceObject } from './extension/reference'
 

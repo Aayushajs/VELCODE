@@ -14,7 +14,7 @@ test.describe('login test', () => {
     await loginPage.login(PlatformUser, '1234')
   })
 
-  test('TESTS-392 - As a non workspace user account I cannot log into TraceX', async () => {
+  test('TESTS-392 - As a non workspace user account I cannot log into VelcodeQMS', async () => {
     await loginPage.login('Wrong User', 'Wrong password')
     await loginPage.checkIfErrorMessageIsShown('Account not found or the provided credentials are incorrect')
   })

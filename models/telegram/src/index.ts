@@ -14,9 +14,9 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import { type Channel } from '@hcengineering/contact'
-import { type Class, type Domain, IndexKind, type Ref, type Timestamp, type Type } from '@hcengineering/core'
+import activity from '@velcode/activity'
+import { type Channel } from '@velcode/contact'
+import { type Class, type Domain, IndexKind, type Ref, type Timestamp, type Type } from '@velcode/core'
 import {
   ArrOf,
   type Builder,
@@ -28,25 +28,25 @@ import {
   TypeString,
   TypeTimestamp,
   UX
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import contact from '@hcengineering/model-contact'
-import core, { TAttachedDoc } from '@hcengineering/model-core'
-import setting from '@hcengineering/setting'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import contact from '@velcode/model-contact'
+import core, { TAttachedDoc } from '@velcode/model-core'
+import setting from '@velcode/setting'
 import {
   type NewTelegramMessage,
   type SharedTelegramMessage,
   type SharedTelegramMessages,
   type TelegramMessage,
   telegramIntegrationKind
-} from '@hcengineering/telegram'
-import templates from '@hcengineering/templates'
-import view from '@hcengineering/view'
+} from '@velcode/telegram'
+import templates from '@velcode/templates'
+import view from '@velcode/view'
 
 import telegram from './plugin'
 import { defineNotifications } from './notification'
 
-export { telegramId } from '@hcengineering/telegram'
+export { telegramId } from '@velcode/telegram'
 export { telegramOperation } from './migration'
 export { default } from './plugin'
 

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import chunter from '@hcengineering/chunter'
-  import { Ref } from '@hcengineering/core'
-  import { Button, Label, showPopup } from '@hcengineering/ui'
-  import documents, { type DocumentComment } from '@hcengineering/controlled-documents'
+  import chunter from '@velcode/chunter'
+  import { Ref } from '@velcode/core'
+  import { Button, Label, showPopup } from '@velcode/ui'
+  import documents, { type DocumentComment } from '@velcode/controlled-documents'
   import { onDestroy } from 'svelte'
   import {
     $documentCommentHighlightedLocation as highlightedLocation,

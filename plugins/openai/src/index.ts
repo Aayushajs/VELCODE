@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
+import type { Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
 
 export const openaiId = 'openai' as Plugin
 

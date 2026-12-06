@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { combineName, getFirstName, getLastName } from '@hcengineering/contact'
-  import { ChannelsEditor, EditableAvatar, myEmployeeStore } from '@hcengineering/contact-resources'
-  import { AccountRole, getCurrentAccount, SocialIdType } from '@hcengineering/core'
-  import login, { loginId } from '@hcengineering/login'
-  import platform, { getResource, PlatformError } from '@hcengineering/platform'
-  import { AttributeEditor, createQuery, getClient, hasResource, MessageBox } from '@hcengineering/presentation'
+  import contact, { combineName, getFirstName, getLastName } from '@velcode/contact'
+  import { ChannelsEditor, EditableAvatar, myEmployeeStore } from '@velcode/contact-resources'
+  import { AccountRole, getCurrentAccount, SocialIdType } from '@velcode/core'
+  import login, { loginId } from '@velcode/login'
+  import platform, { getResource, PlatformError } from '@velcode/platform'
+  import { AttributeEditor, createQuery, getClient, hasResource, MessageBox } from '@velcode/presentation'
   import {
     Breadcrumb,
     Button,
@@ -30,10 +30,10 @@
     navigate,
     Scroller,
     showPopup
-  } from '@hcengineering/ui'
-  import { logIn, logOut } from '@hcengineering/workbench-resources'
+  } from '@velcode/ui'
+  import { logIn, logOut } from '@velcode/workbench-resources'
 
-  import rating, { type PersonRating } from '@hcengineering/rating'
+  import rating, { type PersonRating } from '@velcode/rating'
   import setting from '../plugin'
   import SocialIdsEditor from './socialIds/SocialIdsEditor.svelte'
 
@@ -122,7 +122,7 @@
 
 <FocusHandler {manager} />
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={setting.icon.AccountSettings} label={setting.string.AccountSettings} size={'large'} isCurrent />
   </Header>

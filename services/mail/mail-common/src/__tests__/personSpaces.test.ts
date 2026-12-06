@@ -13,17 +13,8 @@
 // limitations under the License.
 //
 
-import {
-  MeasureContext,
-  PersonUuid,
-  TxOperations,
-  WorkspaceUuid,
-  Ref,
-  Doc,
-  Space,
-  toFindResult
-} from '@hcengineering/core'
-import contact, { PersonSpace } from '@hcengineering/contact'
+import { MeasureContext, PersonUuid, TxOperations, WorkspaceUuid, Ref, Doc, Space, toFindResult } from '@velcode/core'
+import contact, { PersonSpace } from '@velcode/contact'
 import { PersonSpacesCache, PersonSpacesCacheFactory } from '../personSpaces'
 
 /* eslint-disable @typescript-eslint/unbound-method */

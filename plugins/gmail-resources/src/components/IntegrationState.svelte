@@ -15,15 +15,15 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte'
 
-  import type { Integration } from '@hcengineering/account-client'
-  import { IntegrationEventData, onIntegrationEvent } from '@hcengineering/integration-client'
-  import { type GmailSyncState } from '@hcengineering/gmail'
-  import { BaseIntegrationState, IntegrationStateRow } from '@hcengineering/setting-resources'
+  import type { Integration } from '@velcode/account-client'
+  import { IntegrationEventData, onIntegrationEvent } from '@velcode/integration-client'
+  import { type GmailSyncState } from '@velcode/gmail'
+  import { BaseIntegrationState, IntegrationStateRow } from '@velcode/setting-resources'
 
   import gmail from '../plugin'
   import { getState } from '../api'
-  import platform, { IntlString, OK, ERROR, Status, Severity } from '@hcengineering/platform'
-  import { Analytics } from '@hcengineering/analytics'
+  import platform, { IntlString, OK, ERROR, Status, Severity } from '@velcode/platform'
+  import { Analytics } from '@velcode/analytics'
 
   export let integration: Integration
 

@@ -14,7 +14,7 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import {
   Class,
   Doc,
@@ -27,12 +27,12 @@ import {
   SearchQuery,
   TxResult,
   WorkspaceUuid
-} from '@hcengineering/core'
-import type { FullTextAdapter, IndexedDoc, SearchScoring, SearchStringResult } from '@hcengineering/server-core'
-import serverCore from '@hcengineering/server-core'
+} from '@velcode/core'
+import type { FullTextAdapter, IndexedDoc, SearchScoring, SearchStringResult } from '@velcode/server-core'
+import serverCore from '@velcode/server-core'
 
 import { Client, errors as esErr } from '@elastic/elasticsearch'
-import { getMetadata } from '@hcengineering/platform'
+import { getMetadata } from '@velcode/platform'
 import { getElasticTlsOptions } from './tls'
 
 const DEFAULT_LIMIT = 200
@@ -318,7 +318,7 @@ class ElasticAdapter implements FullTextAdapter {
   ): Promise<IndexedDoc[]> {
     if (query.$search === undefined) return []
     const raw = String(query.$search)
-    // Route field-targeted queries (e.g. `searchTitle:value`, `identifier:HULY-`,
+    // Route field-targeted queries (e.g. `searchTitle:value`, `identifier:VELCODE-`,
     // `comments.message:foo`) through `query_string` so ES can parse the
     // field-targeted clauses and apply per-field boosts. Restrict the
     // detector to the set of fields we actually index — typing a bare colon
@@ -327,7 +327,7 @@ class ElasticAdapter implements FullTextAdapter {
     // zero hits). Anything else falls back to `simple_query_string` for full
     // backwards compatibility.
     // The recognised field set is the shared `fullTextSearchFields` constant
-    // from @hcengineering/core — the same list the client encoder derives its
+    // from @velcode/core — the same list the client encoder derives its
     // ES_NATIVE_FIELDS from, so the two can never drift. The client only emits
     // a `field:value` clause for a field it believes the server recognises; a
     // drift would let a client-routed clause hit a field the adapter does not

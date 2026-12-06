@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import core, { DocumentQuery, getCurrentAccount, Ref } from '@hcengineering/core'
-  import type { IntlString, Asset } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import type { Issue, IssueStatus } from '@hcengineering/tracker'
-  import { IModeSelector, resolvedLocationStore } from '@hcengineering/ui'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import core, { DocumentQuery, getCurrentAccount, Ref } from '@velcode/core'
+  import type { IntlString, Asset } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import type { Issue, IssueStatus } from '@velcode/tracker'
+  import { IModeSelector, resolvedLocationStore } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
-  import task from '@hcengineering/task'
+  import task from '@velcode/task'
   import tracker from '../../plugin'
   import IssuesView from '../issues/IssuesView.svelte'
 

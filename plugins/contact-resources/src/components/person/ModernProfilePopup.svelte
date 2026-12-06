@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import contact from '@hcengineering/contact'
-  import { getCurrentTheme, isThemeDark } from '@hcengineering/theme'
+  import { getMetadata } from '@velcode/platform'
+  import contact from '@velcode/contact'
+  import { getCurrentTheme, isThemeDark } from '@velcode/theme'
 
   export let disabled: boolean = false
   const backgroundImage = isThemeDark(getCurrentTheme())

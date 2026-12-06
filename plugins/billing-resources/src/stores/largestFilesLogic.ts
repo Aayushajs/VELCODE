@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, PersonId, Ref, Space } from '@hcengineering/core'
+import type { Class, Doc, PersonId, Ref, Space } from '@velcode/core'
 
 /**
  * Minimal shape required to delete a row (`attachment` rows use the

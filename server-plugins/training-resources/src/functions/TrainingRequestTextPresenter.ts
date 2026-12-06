@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { TriggerControl } from '@hcengineering/server-core'
-import type { Presenter } from '@hcengineering/server-notification'
-import type { TrainingRequest } from '@hcengineering/training'
-import training from '@hcengineering/training'
+import type { TriggerControl } from '@velcode/server-core'
+import type { Presenter } from '@velcode/server-notification'
+import type { TrainingRequest } from '@velcode/training'
+import training from '@velcode/training'
 
 /** @public */
 export const TrainingRequestTextPresenter: Presenter<TrainingRequest> = async (

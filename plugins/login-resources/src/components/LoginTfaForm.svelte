@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { OK } from '@hcengineering/platform'
+  import { OK } from '@velcode/platform'
   import { doLoginNavigate, verify2fa } from '../utils'
   import login from '../plugin'
   import Form from './Form.svelte'

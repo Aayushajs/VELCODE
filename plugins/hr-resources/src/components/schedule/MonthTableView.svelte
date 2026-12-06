@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee } from '@hcengineering/contact'
-  import { Doc, Ref } from '@hcengineering/core'
-  import type { Request, RequestType, Staff } from '@hcengineering/hr'
-  import { Department } from '@hcengineering/hr'
-  import { Label, Loading } from '@hcengineering/ui'
-  import { BuildModelKey, Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { TableBrowser } from '@hcengineering/view-resources'
+  import { Employee } from '@velcode/contact'
+  import { Doc, Ref } from '@velcode/core'
+  import type { Request, RequestType, Staff } from '@velcode/hr'
+  import { Department } from '@velcode/hr'
+  import { Label, Loading } from '@velcode/ui'
+  import { BuildModelKey, Viewlet, ViewletPreference } from '@velcode/view'
+  import { TableBrowser } from '@velcode/view-resources'
   import hr from '../../plugin'
   import {
     EmployeeReports,

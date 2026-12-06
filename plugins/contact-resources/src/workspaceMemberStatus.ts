@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import contact, { type WorkspaceMemberStatus } from '@hcengineering/contact'
-import type { AccountUuid } from '@hcengineering/core'
+import contact, { type WorkspaceMemberStatus } from '@velcode/contact'
+import type { AccountUuid } from '@velcode/core'
 import { writable } from 'svelte/store'
 
-import { createQuery } from '@hcengineering/presentation'
+import { createQuery } from '@velcode/presentation'
 
 export const workspaceMemberStatusByAccountStore = writable<Map<AccountUuid, WorkspaceMemberStatus>>(new Map())
 

@@ -14,9 +14,9 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Data } from '@hcengineering/core'
-  import { TestCase } from '@hcengineering/test-management'
-  import { getClient } from '@hcengineering/presentation'
+  import { Data } from '@velcode/core'
+  import { TestCase } from '@velcode/test-management'
+  import { getClient } from '@velcode/presentation'
   import {
     Button,
     ButtonKind,
@@ -26,7 +26,7 @@
     eventToHTMLElement,
     showPopup,
     Label
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { defaultTestCaseStatuses, testCaseStatusAssets } from '../../types'
   import testManagement from '../../plugin'
 

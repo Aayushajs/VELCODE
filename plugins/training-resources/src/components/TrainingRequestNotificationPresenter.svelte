@@ -16,10 +16,10 @@
 -->
 
 <script lang="ts">
-  import { ActivityMessagePreviewType, DisplayDocUpdateMessage } from '@hcengineering/activity'
-  import { BaseMessagePreview } from '@hcengineering/activity-resources'
-  import { Action } from '@hcengineering/ui'
-  import training from '@hcengineering/training'
+  import { ActivityMessagePreviewType, DisplayDocUpdateMessage } from '@velcode/activity'
+  import { BaseMessagePreview } from '@velcode/activity-resources'
+  import { Action } from '@velcode/ui'
+  import training from '@velcode/training'
 
   export let message: DisplayDocUpdateMessage
   export let actions: Action[] = []

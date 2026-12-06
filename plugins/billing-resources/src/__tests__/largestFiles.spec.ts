@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, Ref, Space } from '@hcengineering/core'
+import type { Class, Doc, Ref, Space } from '@velcode/core'
 
 import { mergeBySizeDesc, topBySize, type LargestFileRow } from '../stores/largestFilesLogic'
 

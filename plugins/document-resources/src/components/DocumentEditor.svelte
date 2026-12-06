@@ -15,13 +15,13 @@
 //
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import document, { Document } from '@hcengineering/document'
-  import { getResource } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { CollaboratorEditor, ImageUploadOptions } from '@hcengineering/text-editor-resources'
-  import { AnySvelteComponent } from '@hcengineering/ui'
-  import { getCollaborationUser } from '@hcengineering/view-resources'
+  import contact from '@velcode/contact'
+  import document, { Document } from '@velcode/document'
+  import { getResource } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { CollaboratorEditor, ImageUploadOptions } from '@velcode/text-editor-resources'
+  import { AnySvelteComponent } from '@velcode/ui'
+  import { getCollaborationUser } from '@velcode/view-resources'
   import { FocusPosition } from '@tiptap/core'
   import { createEventDispatcher } from 'svelte'
 

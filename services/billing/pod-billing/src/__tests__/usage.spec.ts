@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { getTierLimitsBytes } from '@hcengineering/billing'
+import { getTierLimitsBytes } from '@velcode/billing'
 
 import { computeLimitsExceededSince } from '../usage'
 

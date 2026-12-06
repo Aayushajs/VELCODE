@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Employee, Organization } from '@hcengineering/contact'
+import type { Employee, Organization } from '@velcode/contact'
 import {
   IndexKind,
   type Collection,
@@ -26,7 +26,7 @@ import {
   type Status,
   type Timestamp,
   type AccountUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   Collection as TypeCollection,
   Hidden,
@@ -42,15 +42,15 @@ import {
   TypeRef,
   TypeString,
   UX
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import calendar, { TEvent } from '@hcengineering/model-calendar'
-import chunter from '@hcengineering/model-chunter'
-import contact, { TOrganization, TPerson } from '@hcengineering/model-contact'
-import core, { TAttachedDoc } from '@hcengineering/model-core'
-import tags from '@hcengineering/model-tags'
-import task, { DOMAIN_TASK, TProject, TTask } from '@hcengineering/model-task'
-import { getEmbeddedLabel } from '@hcengineering/platform'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import calendar, { TEvent } from '@velcode/model-calendar'
+import chunter from '@velcode/model-chunter'
+import contact, { TOrganization, TPerson } from '@velcode/model-contact'
+import core, { TAttachedDoc } from '@velcode/model-core'
+import tags from '@velcode/model-tags'
+import task, { DOMAIN_TASK, TProject, TTask } from '@velcode/model-task'
+import { getEmbeddedLabel } from '@velcode/platform'
 import type {
   Applicant,
   ApplicantMatch,
@@ -59,8 +59,8 @@ import type {
   Review,
   Vacancy,
   VacancyList
-} from '@hcengineering/recruit'
-import survey, { type Poll } from '@hcengineering/survey'
+} from '@velcode/recruit'
+import survey, { type Poll } from '@velcode/survey'
 import recruit from './plugin'
 
 @Model(recruit.class.Vacancy, task.class.Project)

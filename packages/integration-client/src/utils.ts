@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { Integration } from '@hcengineering/account-client'
-import platform, { PlatformError } from '@hcengineering/platform'
+import { Integration } from '@velcode/account-client'
+import platform, { PlatformError } from '@velcode/platform'
 import { IntegrationEventData } from './types'
 
 export function isWorkspaceIntegration (integration: Integration): boolean {

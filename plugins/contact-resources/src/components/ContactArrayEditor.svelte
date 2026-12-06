@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { Contact } from '@hcengineering/contact'
-  import { ArrOf, Doc, Ref, RefTo } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { ButtonKind } from '@hcengineering/ui'
+  import { Contact } from '@velcode/contact'
+  import { ArrOf, Doc, Ref, RefTo } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { ButtonKind } from '@velcode/ui'
   import ContactList from './ContactList.svelte'
 
   export let label: IntlString

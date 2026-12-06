@@ -1,10 +1,10 @@
-import { getCurrentAccount, type Client, type Ref } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import type { ToDo, WorkSlot } from '@hcengineering/time'
-import time from '@hcengineering/time'
-import type { DefSeparators } from '@hcengineering/ui'
+import { getCurrentAccount, type Client, type Ref } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import type { ToDo, WorkSlot } from '@velcode/time'
+import time from '@velcode/time'
+import type { DefSeparators } from '@velcode/ui'
 
-import calendarPlugin, { AccessLevel, getPrimaryCalendar, type Calendar } from '@hcengineering/calendar'
+import calendarPlugin, { AccessLevel, getPrimaryCalendar, type Calendar } from '@velcode/calendar'
 
 export * from './types'
 

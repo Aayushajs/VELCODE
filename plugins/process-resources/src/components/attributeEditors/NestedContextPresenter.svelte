@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import { SelectedNested, Context } from '@hcengineering/process'
+  import { Label } from '@velcode/ui'
+  import { SelectedNested, Context } from '@velcode/process'
 
   export let contextValue: SelectedNested
   export let context: Context

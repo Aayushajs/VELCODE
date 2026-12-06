@@ -18,14 +18,14 @@
     ActivityMessagePreviewType,
     DisplayDocUpdateMessage,
     DocUpdateMessageViewlet
-  } from '@hcengineering/activity'
-  import { Action, Component, Icon } from '@hcengineering/ui'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { IntlString } from '@hcengineering/platform'
-  import { AttachedDoc, Class, Collection, Doc, Ref, Space } from '@hcengineering/core'
-  import { AttributeModel } from '@hcengineering/view'
+  } from '@velcode/activity'
+  import { Action, Component, Icon } from '@velcode/ui'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { IntlString } from '@velcode/platform'
+  import { AttachedDoc, Class, Collection, Doc, Ref, Space } from '@velcode/core'
+  import { AttributeModel } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
-  import { buildRemovedDoc, checkIsObjectRemoved } from '@hcengineering/view-resources'
+  import { buildRemovedDoc, checkIsObjectRemoved } from '@velcode/view-resources'
 
   import { getAttributeModel, getCollectionAttribute } from '../../activityMessagesUtils'
   import BaseMessagePreview from '../activity-message/BaseMessagePreview.svelte'

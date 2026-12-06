@@ -1,11 +1,11 @@
-import { getClient as getAccountClientRaw, type AccountClient } from '@hcengineering/account-client'
+import { getClient as getAccountClientRaw, type AccountClient } from '@velcode/account-client'
 import contact, {
   AvatarType,
   combineName,
   type Person,
   type SocialIdentity,
   type SocialIdentityRef
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import core, {
   buildSocialIdString,
   generateId,
@@ -24,10 +24,10 @@ import core, {
   type SearchQuery,
   type TxCUD,
   type TxDomainEvent
-} from '@hcengineering/core'
-import { rpcJSONReplacer, type RateLimitInfo } from '@hcengineering/rpc'
-import type { ClientSessionCtx, ConnectionSocket, Session, SessionManager } from '@hcengineering/server-core'
-import { setApiTokenRevocationChecker, verifyToken, type Token } from '@hcengineering/server-token'
+} from '@velcode/core'
+import { rpcJSONReplacer, type RateLimitInfo } from '@velcode/rpc'
+import type { ClientSessionCtx, ConnectionSocket, Session, SessionManager } from '@velcode/server-core'
+import { setApiTokenRevocationChecker, verifyToken, type Token } from '@velcode/server-token'
 
 import { createHash } from 'crypto'
 import { type Express, type Response as ExpressResponse, type Request } from 'express'
@@ -37,7 +37,7 @@ import { promisify } from 'util'
 import { gzip } from 'zlib'
 import { retrieveJson } from './utils'
 
-import platform, { PlatformError, unknownError } from '@hcengineering/platform'
+import platform, { PlatformError, unknownError } from '@velcode/platform'
 
 export const COMMUNICATION_DOMAIN = 'communication' as OperationDomain
 interface RPCClientInfo {
@@ -490,7 +490,7 @@ export function registerRPC (app: Express, sessions: SessionManager, ctx: Measur
     })
   })
 
-  // To use in non-js (rust) clients that can't link to @hcengineering/core
+  // To use in non-js (rust) clients that can't link to @velcode/core
   app.get('/api/v1/generate-id/:workspaceId', (req, res) => {
     void withSession(req, res, 'generateId', async (ctx, session, rateLimit) => {
       const result = { id: generateId() }

@@ -24,20 +24,20 @@
     Component,
     closePanel,
     getCurrentLocation
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onDestroy } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import { inboxId } from '@hcengineering/inbox'
-  import view from '@hcengineering/view'
-  import { Class, Doc, getCurrentAccount, Ref } from '@hcengineering/core'
-  import notification, { DocNotifyContext, InboxNotification } from '@hcengineering/notification'
-  import { Notification } from '@hcengineering/communication-types'
-  import chunter from '@hcengineering/chunter'
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { getResource } from '@hcengineering/platform'
+  import { getClient } from '@velcode/presentation'
+  import { inboxId } from '@velcode/inbox'
+  import view from '@velcode/view'
+  import { Class, Doc, getCurrentAccount, Ref } from '@velcode/core'
+  import notification, { DocNotifyContext, InboxNotification } from '@velcode/notification'
+  import { Notification } from '@velcode/communication-types'
+  import chunter from '@velcode/chunter'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { getResource } from '@velcode/platform'
   import { get } from 'svelte/store'
-  import cardPlugin from '@hcengineering/card'
+  import cardPlugin from '@velcode/card'
 
   import InboxNavigation from './InboxNavigation.svelte'
   import { closeDoc, getDocInfoFromLocation, getMessageInfoFromLocation, navigateToDoc } from '../location'
@@ -213,7 +213,7 @@
   onDestroy(() => ($deviceInfo.replacedPanel = undefined))
 </script>
 
-<div class="hulyPanels-container inbox">
+<div class="velcodePanels-container inbox">
   {#if $deviceInfo.navigator.visible}
     <div
       class="antiPanel-navigator {$deviceInfo.navigator.direction === 'horizontal'
@@ -221,9 +221,9 @@
         : 'landscape'} border-left inbox__navigator"
       class:fly={$deviceInfo.navigator.float}
     >
-      <div class="antiPanel-wrap__content hulyNavPanel-container">
+      <div class="antiPanel-wrap__content velcodeNavPanel-container">
         <InboxHeader />
-        <div class="antiPanel-wrap__content hulyNavPanel-container">
+        <div class="antiPanel-wrap__content velcodeNavPanel-container">
           <InboxNavigation {doc} {legacyContext} on:select={select} />
         </div>
       </div>
@@ -241,7 +241,7 @@
     />
   {/if}
 
-  <div bind:this={replacedPanelElement} class="hulyComponent inbox__panel">
+  <div bind:this={replacedPanelElement} class="velcodeComponent inbox__panel">
     {#if doc}
       {@const panel = client.getHierarchy().classHierarchyMixin(doc._class, view.mixin.ObjectPanel)}
       <Component

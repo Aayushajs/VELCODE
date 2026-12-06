@@ -15,9 +15,9 @@
 
 /* eslint-disable @typescript-eslint/consistent-type-assertions */
 
-import calendar, { type Event } from '@hcengineering/calendar'
-import core, { generateId } from '@hcengineering/core'
-import type { PlatformQueueProducer } from '@hcengineering/server-core'
+import calendar, { type Event } from '@velcode/calendar'
+import core, { generateId } from '@velcode/core'
+import type { PlatformQueueProducer } from '@velcode/server-core'
 import { cancelEventReminders, scheduleEventReminders } from './index'
 
 type AnyProducer = PlatformQueueProducer<any>

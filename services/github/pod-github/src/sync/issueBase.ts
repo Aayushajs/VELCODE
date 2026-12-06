@@ -7,10 +7,10 @@
   * Add since to synchronization
 */
 /* eslint-disable @typescript-eslint/no-unused-vars */
-import activity from '@hcengineering/activity'
-import { Analytics } from '@hcengineering/analytics'
-import { CollaboratorClient } from '@hcengineering/collaborator-client'
-import contact, { Person } from '@hcengineering/contact'
+import activity from '@velcode/activity'
+import { Analytics } from '@velcode/analytics'
+import { CollaboratorClient } from '@velcode/collaborator-client'
+import contact, { Person } from '@velcode/contact'
 import core, {
   AttachedDoc,
   Class,
@@ -24,15 +24,15 @@ import core, {
   TxOperations,
   makeDocCollabId,
   withContext
-} from '@hcengineering/core'
-import github, { DocSyncInfo, GithubIntegrationRepository, GithubIssue, GithubProject } from '@hcengineering/github'
-import { IntlString } from '@hcengineering/platform'
-import { LiveQuery } from '@hcengineering/query'
-import { getPublicLink } from '@hcengineering/server-guest-resources'
-import task, { type Task } from '@hcengineering/task'
-import { MarkupNode, MarkupNodeType, areEqualMarkups, markupToJSON, traverseNode } from '@hcengineering/text'
-import time, { type ToDo } from '@hcengineering/time'
-import tracker, { Issue } from '@hcengineering/tracker'
+} from '@velcode/core'
+import github, { DocSyncInfo, GithubIntegrationRepository, GithubIssue, GithubProject } from '@velcode/github'
+import { IntlString } from '@velcode/platform'
+import { LiveQuery } from '@velcode/query'
+import { getPublicLink } from '@velcode/server-guest-resources'
+import task, { type Task } from '@velcode/task'
+import { MarkupNode, MarkupNodeType, areEqualMarkups, markupToJSON, traverseNode } from '@velcode/text'
+import time, { type ToDo } from '@velcode/time'
+import tracker, { Issue } from '@velcode/tracker'
 import { deepEqual } from 'fast-equals'
 import { Octokit } from 'octokit'
 import { ContainerFocus, IntegrationManager, githubExternalSyncVersion, githubSyncVersion } from '../types'
@@ -785,7 +785,7 @@ export abstract class IssueSyncManagerBase {
     }
   }
 
-  async addHulyLink (
+  async addVelcodeLink (
     info: DocSyncInfo,
     syncResult: DocumentUpdate<DocSyncInfo>,
     object: Doc,
@@ -794,7 +794,7 @@ export abstract class IssueSyncManagerBase {
   ): Promise<void> {
     const repository = await this.provider.getRepositoryById(info.repository)
     if (repository !== undefined) {
-      syncResult.addHulyLink = false
+      syncResult.addVelcodeLink = false
       const publicLink = await getPublicLink(
         object,
         this.client,
@@ -811,7 +811,7 @@ export abstract class IssueSyncManagerBase {
         repo: repository.name,
         issue_number: external.number,
 
-        body: `<p>Connected to <b><a href="${publicLink}">Huly&reg;: ${(object as Task).identifier}</a></b></p>`,
+        body: `<p>Connected to <b><a href="${publicLink}">Velcode&reg;: ${(object as Task).identifier}</a></b></p>`,
         headers: {
           'X-GitHub-Api-Version': '2022-11-28'
         }

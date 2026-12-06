@@ -7,8 +7,8 @@
 //
 -->
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Label } from '@velcode/ui'
+  import view from '@velcode/view'
   import GanttToolbarTiers from './GanttToolbarTiers.svelte'
   import { ganttToolbarSnapshot } from './ganttToolbarStore'
 </script>

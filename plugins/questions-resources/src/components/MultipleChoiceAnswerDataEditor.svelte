@@ -13,8 +13,8 @@
     MultipleChoiceQuestion,
     MultipleChoiceQuestionAnswer,
     MultipleChoiceQuestionData
-  } from '@hcengineering/questions'
-  import { CheckBox } from '@hcengineering/ui'
+  } from '@velcode/questions'
+  import { CheckBox } from '@velcode/ui'
   import LabelEditor from './LabelEditor.svelte'
   import OptionsList from './OptionsList.svelte'
 

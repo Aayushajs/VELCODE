@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActivityTypeUpdate } from '@hcengineering/communication-types'
-  import cardPlugin, { MasterTag } from '@hcengineering/card'
-  import { getClient } from '@hcengineering/presentation'
-  import { IconEdit, Icon, Label, Component } from '@hcengineering/ui'
+  import { ActivityTypeUpdate } from '@velcode/communication-types'
+  import cardPlugin, { MasterTag } from '@velcode/card'
+  import { getClient } from '@velcode/presentation'
+  import { IconEdit, Icon, Label, Component } from '@velcode/ui'
 
   import communication from '../../../plugin'
 

@@ -14,14 +14,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment } from '@hcengineering/attachment'
-  import { Class, Data, Doc, DocumentQuery, Ref, Space } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { Icon, Label, resizeObserver, Scroller, Spinner, ButtonIcon, IconAdd } from '@hcengineering/ui'
-  import view, { BuildModelKey } from '@hcengineering/view'
-  import { Table } from '@hcengineering/view-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { FileUploadCallbackParams, uploadFiles } from '@hcengineering/uploader'
+  import { Attachment } from '@velcode/attachment'
+  import { Class, Data, Doc, DocumentQuery, Ref, Space } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { Icon, Label, resizeObserver, Scroller, Spinner, ButtonIcon, IconAdd } from '@velcode/ui'
+  import view, { BuildModelKey } from '@velcode/view'
+  import { Table } from '@velcode/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { FileUploadCallbackParams, uploadFiles } from '@velcode/uploader'
   import { createEventDispatcher } from 'svelte'
 
   import attachment from '../plugin'

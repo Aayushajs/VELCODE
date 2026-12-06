@@ -1,7 +1,7 @@
 const fs = require('fs')
 const path = require('path')
 const execSync = require('child_process').execSync
-const repo = '@hcengineering'
+const repo = '@velcode'
 
 const packages = {}
 const pathes = {}
@@ -127,10 +127,10 @@ function main () {
       }
     }
     if (!ok) {
-      console.error('Some @hcengineering package versions do not match', version)
+      console.error('Some @velcode package versions do not match', version)
       process.exit(1)
     }
-    console.log('All @hcengineering package versions match', version)
+    console.log('All @velcode package versions match', version)
     return
   }
 

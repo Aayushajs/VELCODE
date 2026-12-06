@@ -14,11 +14,11 @@
 //
 
 import type { Request, Response } from 'express'
-import { MeasureContext, systemAccountUuid, WorkspaceUuid } from '@hcengineering/core'
+import { MeasureContext, systemAccountUuid, WorkspaceUuid } from '@velcode/core'
 import { LiveKitSessionData, BillingDB, LiveKitEgressData, AiUsageData, AiTranscriptData, AiTokensData } from './types'
-import { generateToken } from '@hcengineering/server-token'
-import { StorageConfig } from '@hcengineering/server-core'
-import { createDatalakeClient, DatalakeConfig, WorkspaceStats } from '@hcengineering/datalake'
+import { generateToken } from '@velcode/server-token'
+import { StorageConfig } from '@velcode/server-core'
+import { createDatalakeClient, DatalakeConfig, WorkspaceStats } from '@velcode/datalake'
 import { validate as uuidValidate } from 'uuid'
 
 export async function handleListLiveKitSessions (

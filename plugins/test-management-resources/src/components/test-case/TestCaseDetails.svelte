@@ -15,10 +15,10 @@
 <script lang="ts">
   import { createEventDispatcher, onMount } from 'svelte'
 
-  import { AttachmentStyleBoxCollabEditor } from '@hcengineering/attachment-resources'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { type Class, type Ref } from '@hcengineering/core'
-  import { TestCase } from '@hcengineering/test-management'
+  import { AttachmentStyleBoxCollabEditor } from '@velcode/attachment-resources'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { type Class, type Ref } from '@velcode/core'
+  import { TestCase } from '@velcode/test-management'
 
   import testManagement from '../../plugin'
 

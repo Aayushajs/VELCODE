@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { type Person } from '@hcengineering/contact'
+import { Analytics } from '@velcode/analytics'
+import { type Person } from '@velcode/contact'
 import core, {
   AccountRole,
   SortingOrder,
@@ -37,16 +37,16 @@ import core, {
   type TxUpdateDoc,
   getCurrentAccount,
   type WithLookup
-} from '@hcengineering/core'
-import { type IntlString } from '@hcengineering/platform'
-import { createQuery, getClient, onClient } from '@hcengineering/presentation'
-import task, { getStatusIndex, makeRank, type TaskType, type ProjectType } from '@hcengineering/task'
+} from '@velcode/core'
+import { type IntlString } from '@velcode/platform'
+import { createQuery, getClient, onClient } from '@velcode/presentation'
+import task, { getStatusIndex, makeRank, type TaskType, type ProjectType } from '@velcode/task'
 import {
   selectedTaskTypeStore,
   activeProjects as taskActiveProjects,
   taskTypeStore,
   typesOfJoinedProjectsStore
-} from '@hcengineering/task-resources'
+} from '@velcode/task-resources'
 import {
   IssuePriority,
   MilestoneStatus,
@@ -56,10 +56,10 @@ import {
   type IssueStatus,
   type Milestone,
   type Project
-} from '@hcengineering/tracker'
-import { areDatesEqual, isWeekend, PaletteColorIndexes } from '@hcengineering/ui'
-import { type KeyFilter, type ViewletDescriptor } from '@hcengineering/view'
-import { CategoryQuery, ListSelectionProvider, statusStore, type SelectDirection } from '@hcengineering/view-resources'
+} from '@velcode/tracker'
+import { areDatesEqual, isWeekend, PaletteColorIndexes } from '@velcode/ui'
+import { type KeyFilter, type ViewletDescriptor } from '@velcode/view'
+import { CategoryQuery, ListSelectionProvider, statusStore, type SelectDirection } from '@velcode/view-resources'
 import { derived, get, writable } from 'svelte/store'
 import tracker from './plugin'
 import { defaultMilestoneStatuses, defaultPriorities } from './types'

@@ -12,8 +12,8 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { NotificationContext } from '@hcengineering/communication-types'
+  import { Card } from '@velcode/card'
+  import { NotificationContext } from '@velcode/communication-types'
   import { createEventDispatcher } from 'svelte'
 
   import InboxNotification from './InboxNotification.svelte'

@@ -14,9 +14,9 @@
 //
 import { get } from 'svelte/store'
 
-import type { IntlString } from '@hcengineering/platform'
-import { translate } from '@hcengineering/platform'
-import { themeStore } from '@hcengineering/theme'
+import type { IntlString } from '@velcode/platform'
+import { translate } from '@velcode/platform'
+import { themeStore } from '@velcode/theme'
 
 import type { DropdownIntlItem } from './types'
 

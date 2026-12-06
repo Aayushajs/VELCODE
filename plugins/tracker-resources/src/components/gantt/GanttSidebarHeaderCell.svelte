@@ -18,10 +18,10 @@
    * leak a `mousemove` handler if the user drags off the window edge.
    */
   import { createEventDispatcher, onDestroy } from 'svelte'
-  import { Label } from '@hcengineering/ui'
-  import type { IntlString } from '@hcengineering/platform'
-  import type { SidebarColumnKey } from '@hcengineering/gantt'
-  import { clampWidth } from '@hcengineering/gantt'
+  import { Label } from '@velcode/ui'
+  import type { IntlString } from '@velcode/platform'
+  import type { SidebarColumnKey } from '@velcode/gantt'
+  import { clampWidth } from '@velcode/gantt'
   import type { SortDirection } from './lib/sidebar-sort'
 
   export let column: SidebarColumnKey

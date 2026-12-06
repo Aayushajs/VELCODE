@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { systemAccountUuid, type MeasureContext, type WorkspaceUuid } from '@hcengineering/core'
-import { StorageAdapter } from '@hcengineering/server-core'
-import { generateToken } from '@hcengineering/server-token'
+import { systemAccountUuid, type MeasureContext, type WorkspaceUuid } from '@velcode/core'
+import { StorageAdapter } from '@velcode/server-core'
+import { generateToken } from '@velcode/server-token'
 
 import { getImageMetadata } from '../metadata'
 import { TemporaryDir } from '../tempdir'

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import { Breadcrumbs, BreadcrumbsModel, getClient } from '@hcengineering/presentation'
-  import { AttributeModel } from '@hcengineering/view'
+  import { Doc } from '@velcode/core'
+  import { Breadcrumbs, BreadcrumbsModel, getClient } from '@velcode/presentation'
+  import { AttributeModel } from '@velcode/view'
   import { getObjectPresenter, restrictionStore } from '../utils'
 
   export let elements: readonly Doc[]

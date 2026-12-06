@@ -35,9 +35,9 @@ import {
   toIdMap,
   TxFactory,
   DocumentUpdate
-} from '@hcengineering/core'
-import platform, { getMetadata, PlatformError } from '@hcengineering/platform'
-import { ColorDefinition } from '@hcengineering/ui'
+} from '@velcode/core'
+import platform, { getMetadata, PlatformError } from '@velcode/platform'
+import { ColorDefinition } from '@velcode/ui'
 import contact, {
   AvatarProvider,
   AvatarType,

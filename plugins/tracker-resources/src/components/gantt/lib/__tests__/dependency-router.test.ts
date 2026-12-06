@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { DependencyKind, Issue, IssueRelation } from '@hcengineering/tracker'
+import type { DependencyKind, Issue, IssueRelation } from '@velcode/tracker'
 import {
   anchorOf,
   endpointPx,
@@ -18,7 +18,7 @@ import {
   type BarRect,
   type YBounds
 } from '../dependency-router'
-import type { Ref } from '@hcengineering/core'
+import type { Ref } from '@velcode/core'
 
 describe('anchorOf', () => {
   it.each<[DependencyKind, 'finish' | 'start', 'finish' | 'start']>([

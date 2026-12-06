@@ -11,7 +11,7 @@
 <!-- See the License for the specific language governing permissions and -->
 <!-- limitations under the License. -->
 <script lang="ts">
-  import { SortingOrder } from '@hcengineering/core'
+  import { SortingOrder } from '@velcode/core'
   import {
     IconDelete,
     IconSettings,
@@ -22,11 +22,11 @@
     IconMoreV,
     ButtonMenu,
     Loading
-  } from '@hcengineering/ui'
-  import { getCommunicationClient } from '@hcengineering/presentation'
-  import { Analytics } from '@hcengineering/analytics'
-  import view from '@hcengineering/view'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
+  } from '@velcode/ui'
+  import { getCommunicationClient } from '@velcode/presentation'
+  import { Analytics } from '@velcode/analytics'
+  import view from '@velcode/view'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
 
   import inbox from '../plugin'
   import InboxViewSettings from './InboxViewSettings.svelte'
@@ -86,7 +86,7 @@
   }
 </script>
 
-<div class="hulyNavPanel-header withButton small inbox-header">
+<div class="velcodeNavPanel-header withButton small inbox-header">
   <span class="overflow-label"><Label label={inbox.string.Inbox} /></span>
   <div class="flex-row-center flex-gap-2">
     {#if clearing}

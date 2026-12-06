@@ -3,9 +3,9 @@
 -->
 
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import training, { type Training } from '@hcengineering/training'
-  import { getClient } from '@hcengineering/presentation'
+  import { Label } from '@velcode/ui'
+  import training, { type Training } from '@velcode/training'
+  import { getClient } from '@velcode/presentation'
   import TrainingPassingScorePresenter from './TrainingPassingScorePresenter.svelte'
 
   export let object: Training

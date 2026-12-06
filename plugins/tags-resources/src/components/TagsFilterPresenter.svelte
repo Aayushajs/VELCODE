@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { TagElement } from '@hcengineering/tags'
+  import { Ref } from '@velcode/core'
+  import { TagElement } from '@velcode/tags'
   import TagFilterPresenter from './TagFilterPresenter.svelte'
-  import { createQuery } from '@hcengineering/presentation'
+  import { createQuery } from '@velcode/presentation'
   import tags from '../plugin'
   import CollapsedTags from './CollapsedTags.svelte'
 

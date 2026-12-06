@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { IdMap, Ref, Status } from '@hcengineering/core'
-import type { ProjectStatus, ProjectType, TaskType } from '@hcengineering/task'
+import type { IdMap, Ref, Status } from '@velcode/core'
+import type { ProjectStatus, ProjectType, TaskType } from '@velcode/task'
 import { getStatusProjectType } from '../statusProjectType'
 
 const status = 'status-a' as Ref<Status>

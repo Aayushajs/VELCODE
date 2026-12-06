@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
+  import { Label } from '@velcode/ui'
 
-  import contact from '@hcengineering/contact'
+  import contact from '@velcode/contact'
 
   export let timezone: string | undefined
 

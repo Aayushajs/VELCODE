@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Contact } from '@hcengineering/contact'
-  import { UserBox } from '@hcengineering/contact-resources'
+  import contact, { Contact } from '@velcode/contact'
+  import { UserBox } from '@velcode/contact-resources'
   import core, {
     AccountRole,
     AttachedData,
@@ -25,17 +25,17 @@
     hasAccountRole,
     Ref,
     Status as TaskStatus
-  } from '@hcengineering/core'
-  import { Customer, Funnel, Lead, LeadEvents } from '@hcengineering/lead'
-  import { OK, Status } from '@hcengineering/platform'
-  import { Card, createQuery, getClient, InlineAttributeBar, SpaceSelector } from '@hcengineering/presentation'
-  import task, { getStates, TaskType } from '@hcengineering/task'
-  import { TaskKindSelector, typeStore } from '@hcengineering/task-resources'
-  import { Button, createFocusManager, EditBox, FocusHandler, Label, Status as StatusControl } from '@hcengineering/ui'
-  import { statusStore } from '@hcengineering/view-resources'
+  } from '@velcode/core'
+  import { Customer, Funnel, Lead, LeadEvents } from '@velcode/lead'
+  import { OK, Status } from '@velcode/platform'
+  import { Card, createQuery, getClient, InlineAttributeBar, SpaceSelector } from '@velcode/presentation'
+  import task, { getStates, TaskType } from '@velcode/task'
+  import { TaskKindSelector, typeStore } from '@velcode/task-resources'
+  import { Button, createFocusManager, EditBox, FocusHandler, Label, Status as StatusControl } from '@velcode/ui'
+  import { statusStore } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import lead from '../plugin'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let space: Ref<Funnel>
   export let customer: Ref<Contact> | null = null

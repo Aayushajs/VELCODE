@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { Ref } from '@hcengineering/core'
-import { plugin, IntlString, type Plugin, Asset } from '@hcengineering/platform'
-import { MasterTag } from '@hcengineering/card'
+import { Ref } from '@velcode/core'
+import { plugin, IntlString, type Plugin, Asset } from '@velcode/platform'
+import { MasterTag } from '@velcode/card'
 
 export const chatId = 'chat' as Plugin
 

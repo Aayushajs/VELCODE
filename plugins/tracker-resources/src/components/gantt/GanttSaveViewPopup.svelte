@@ -13,9 +13,9 @@
 // two visually-divergent save flows depending on the viewlet.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/presentation'
-  import { Button, EditBox, ToggleWithLabel, Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Card } from '@velcode/presentation'
+  import { Button, EditBox, ToggleWithLabel, Label } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../../plugin'
 

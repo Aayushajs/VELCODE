@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag, Role, Tag } from '@hcengineering/card'
-  import contact from '@hcengineering/contact'
-  import core from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { clearSettingsStore } from '@hcengineering/setting-resources'
-  import { ButtonIcon, getCurrentResolvedLocation, Icon, IconAdd, Label, navigate, showPopup } from '@hcengineering/ui'
+  import { MasterTag, Role, Tag } from '@velcode/card'
+  import contact from '@velcode/contact'
+  import core from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { clearSettingsStore } from '@velcode/setting-resources'
+  import { ButtonIcon, getCurrentResolvedLocation, Icon, IconAdd, Label, navigate, showPopup } from '@velcode/ui'
   import card from '../../plugin'
   import RolesPopup from './RolesPopup.svelte'
 
@@ -70,20 +70,20 @@
   }
 </script>
 
-<div class="hulyTableAttr-header font-medium-12">
+<div class="velcodeTableAttr-header font-medium-12">
   <Icon icon={contact.icon.User} size="small" />
   <span><Label label={core.string.Roles} /></span>
   <ButtonIcon kind="primary" icon={IconAdd} size="small" dataId={'btnAdd'} on:click={addRole} />
 </div>
-<div class="hulyTableAttr-content task">
+<div class="velcodeTableAttr-content task">
   {#each roles as role}
     <button
-      class="hulyTableAttr-content__row justify-start"
+      class="velcodeTableAttr-content__row justify-start"
       on:click|stopPropagation={() => {
         handleSelect(role)
       }}
     >
-      <div class="hulyTableAttr-content__row-label font-medium-14 cursor-pointer">
+      <div class="velcodeTableAttr-content__row-label font-medium-14 cursor-pointer">
         {role.name}
       </div>
     </button>

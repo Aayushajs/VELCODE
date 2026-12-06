@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { IntlString } from '@hcengineering/platform'
-  import { Label, Menu, showPopup, ModernButton, IconOptions } from '@hcengineering/ui'
+  import { IntlString } from '@velcode/platform'
+  import { Label, Menu, showPopup, ModernButton, IconOptions } from '@velcode/ui'
   import { FileBrowserSortMode } from '..'
   import attachment from '../plugin'
 

@@ -14,7 +14,7 @@
 -->
 
 <script lang="ts">
-  import { Card, MasterTag } from '@hcengineering/card'
+  import { Card, MasterTag } from '@velcode/card'
   import {
     defineSeparators,
     Separator,
@@ -24,15 +24,15 @@
     restoreLocation,
     closePanel,
     Component
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onDestroy } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import chat, { chatId } from '@hcengineering/chat'
-  import { Ref } from '@hcengineering/core'
-  import view from '@hcengineering/view'
-  import { Favorites } from '@hcengineering/card-resources'
-  import workbench from '@hcengineering/workbench'
-  import cardPlugin from '@hcengineering/card-resources/src/plugin'
+  import { getClient } from '@velcode/presentation'
+  import chat, { chatId } from '@velcode/chat'
+  import { Ref } from '@velcode/core'
+  import view from '@velcode/view'
+  import { Favorites } from '@velcode/card-resources'
+  import workbench from '@velcode/workbench'
+  import cardPlugin from '@velcode/card-resources/src/plugin'
 
   import ChatNavigation from './ChatNavigation.svelte'
   import {
@@ -173,7 +173,7 @@
   onDestroy(() => ($deviceInfo.replacedPanel = undefined))
 </script>
 
-<div class="hulyPanels-container chat">
+<div class="velcodePanels-container chat">
   {#if $deviceInfo.navigator.visible}
     <div
       class="antiPanel-navigator {$deviceInfo.navigator.direction === 'horizontal'
@@ -181,7 +181,7 @@
         : 'landscape'} border-left chat__navigator"
       class:fly={$deviceInfo.navigator.float}
     >
-      <div class="antiPanel-wrap__content hulyNavPanel-container">
+      <div class="antiPanel-wrap__content velcodeNavPanel-container">
         <ChatNavigation
           card={getSelectedCard(selection)}
           type={getSelectedType(selection)}
@@ -205,7 +205,7 @@
       short
     />
   {/if}
-  <div bind:this={replacedPanelElement} class="hulyComponent chat__panel">
+  <div bind:this={replacedPanelElement} class="velcodeComponent chat__panel">
     {#if selection?.type === 'favorites'}
       {#key selection.type}
         <Favorites application={chatId} />

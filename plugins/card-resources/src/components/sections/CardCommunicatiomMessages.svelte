@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { MessagesSection } from '@hcengineering/communication-resources'
-  import { NotificationContext } from '@hcengineering/communication-types'
+  import { Card } from '@velcode/card'
+  import { MessagesSection } from '@velcode/communication-resources'
+  import { NotificationContext } from '@velcode/communication-types'
 
   export let doc: Card
   export let readonly: boolean = false

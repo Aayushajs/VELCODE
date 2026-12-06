@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { CollaborativeDoc, Doc, Tx, TxRemoveDoc } from '@hcengineering/core'
-import core, { makeCollabId, makeCollabYdocId } from '@hcengineering/core'
-import { type TriggerControl } from '@hcengineering/server-core'
+import type { CollaborativeDoc, Doc, Tx, TxRemoveDoc } from '@velcode/core'
+import core, { makeCollabId, makeCollabYdocId } from '@velcode/core'
+import { type TriggerControl } from '@velcode/server-core'
 
 /**
  * @public

@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { AnyAttribute } from '@hcengineering/core'
-  import { Context, Process } from '@hcengineering/process'
-  import { Component } from '@hcengineering/ui'
+  import { AnyAttribute } from '@velcode/core'
+  import { Context, Process } from '@velcode/process'
+  import { Component } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { buildResult, Mode, ModeId, Modes, parseValue } from '../../query'
   import BaseCriteriaEditor from './BaseCriteriaEditor.svelte'

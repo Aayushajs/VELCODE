@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { translate } from '@hcengineering/platform'
-  import { ExecutionError } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  import { Analytics } from '@velcode/analytics'
+  import { translate } from '@velcode/platform'
+  import { ExecutionError } from '@velcode/process'
+  import { Label } from '@velcode/ui'
 
   export let value: ExecutionError[]
 

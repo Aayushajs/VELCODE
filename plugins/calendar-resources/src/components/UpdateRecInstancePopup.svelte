@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { IntlString } from '@hcengineering/platform'
-  import presentation from '@hcengineering/presentation'
-  import { Button, DropdownLabelsIntl, FocusHandler, Label, createFocusManager } from '@hcengineering/ui'
+  import { IntlString } from '@velcode/platform'
+  import presentation from '@velcode/presentation'
+  import { Button, DropdownLabelsIntl, FocusHandler, Label, createFocusManager } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import calendar from '../plugin'
 

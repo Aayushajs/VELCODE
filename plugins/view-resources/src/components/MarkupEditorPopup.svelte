@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/presentation'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import type { EditorKitOptions, ImageUploadOptions } from '@hcengineering/text-editor-resources'
+  import { Card } from '@velcode/presentation'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import type { EditorKitOptions, ImageUploadOptions } from '@velcode/text-editor-resources'
   import { createEventDispatcher } from 'svelte'
   import view from '../plugin'
 

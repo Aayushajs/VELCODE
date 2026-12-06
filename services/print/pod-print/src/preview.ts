@@ -57,7 +57,7 @@ export function createPreviewQueue (maxPending = 4): {
   }
 }
 
-/** Send bytes, never a source URL: document storage stays behind Huly authentication. */
+/** Send bytes, never a source URL: document storage stays behind Velcode authentication. */
 export async function convertToPdf (
   document: Buffer,
   endpoint: string,

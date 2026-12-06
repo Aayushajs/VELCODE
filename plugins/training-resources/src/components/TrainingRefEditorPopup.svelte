@@ -15,9 +15,9 @@
 //
 -->
 <script lang="ts">
-  import { ObjectPopup } from '@hcengineering/presentation'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import { TrainingState } from '@hcengineering/training'
+  import { ObjectPopup } from '@velcode/presentation'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import { TrainingState } from '@velcode/training'
   import type { ComponentProps } from 'svelte'
   import training from '../plugin'
   import { getCurrentEmployeeRef } from '../utils'

@@ -23,8 +23,8 @@ import core, {
   type Space,
   TxOperations,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { type DbAdapter, wrapAdapterToClient } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { type DbAdapter, wrapAdapterToClient } from '@velcode/server-core'
 import {
   createPostgresAdapter,
   createPostgresTxAdapter,

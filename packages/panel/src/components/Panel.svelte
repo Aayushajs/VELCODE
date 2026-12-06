@@ -17,8 +17,8 @@
   import { afterUpdate, createEventDispatcher, SvelteComponent } from 'svelte'
   import { Writable, writable } from 'svelte/store'
 
-  import activity from '@hcengineering/activity'
-  import { AccountRole, Doc, getCurrentAccount } from '@hcengineering/core'
+  import activity from '@velcode/activity'
+  import { AccountRole, Doc, getCurrentAccount } from '@velcode/core'
   import {
     Component,
     deviceOptionsStore as deviceInfo,
@@ -27,10 +27,10 @@
     Scroller,
     resizeObserver,
     HeaderAdaptive
-  } from '@hcengineering/ui'
-  import type { ButtonItem } from '@hcengineering/ui'
-  import { getResource } from '@hcengineering/platform'
-  import presence from '@hcengineering/presence'
+  } from '@velcode/ui'
+  import type { ButtonItem } from '@velcode/ui'
+  import { getResource } from '@velcode/platform'
+  import presence from '@velcode/presence'
 
   export let title: string | undefined = undefined
   export let withoutActivity: boolean = false

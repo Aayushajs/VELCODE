@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import contact, { Employee, getName, Person } from '@hcengineering/contact'
+import contact, { Employee, getName, Person } from '@velcode/contact'
 import core, {
   type AccountUuid,
   combineAttributes,
@@ -29,7 +29,7 @@ import core, {
   TxProcessor,
   TxUpdateDoc,
   UserStatus
-} from '@hcengineering/core'
+} from '@velcode/core'
 import love, {
   isOffice,
   loveId,
@@ -39,11 +39,11 @@ import love, {
   ParticipantInfo,
   Room,
   RoomInfo
-} from '@hcengineering/love'
-import { getMetadata } from '@hcengineering/platform'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
-import view from '@hcengineering/view'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/love'
+import { getMetadata } from '@velcode/platform'
+import serverCore, { TriggerControl } from '@velcode/server-core'
+import view from '@velcode/view'
+import { workbenchId } from '@velcode/workbench'
 import { getDefaultRoomAccess, getRoomAccessToRestore } from './utils'
 
 export async function OnEmployee (txes: Tx[], control: TriggerControl): Promise<Tx[]> {

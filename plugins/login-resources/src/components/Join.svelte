@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { OK, PlatformError, Severity, Status, getMetadata, setMetadata } from '@hcengineering/platform'
+  import { OK, PlatformError, Severity, Status, getMetadata, setMetadata } from '@velcode/platform'
   import {
     Button,
     Label,
@@ -22,8 +22,8 @@
     deviceOptionsStore as deviceInfo,
     getCurrentLocation,
     navigate
-  } from '@hcengineering/ui'
-  import presentation from '@hcengineering/presentation'
+  } from '@velcode/ui'
+  import presentation from '@velcode/presentation'
 
   import {
     checkJoined,
@@ -37,9 +37,9 @@
   import Form from './Form.svelte'
   import StatusControl from './StatusControl.svelte'
 
-  import { Analytics } from '@hcengineering/analytics'
-  import { signupStore } from '@hcengineering/analytics-providers'
-  import { logIn, workbenchId } from '@hcengineering/workbench'
+  import { Analytics } from '@velcode/analytics'
+  import { signupStore } from '@velcode/analytics-providers'
+  import { logIn, workbenchId } from '@velcode/workbench'
   import { onMount } from 'svelte'
   import { loginAction, recoveryAction } from '../actions'
   import { loginFormMinHeight, loginFormPadding } from '../loginFormLayout'

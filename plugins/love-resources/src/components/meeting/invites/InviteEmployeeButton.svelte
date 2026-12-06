@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ButtonBaseSize, IconSize, ModernButton, showPopup } from '@hcengineering/ui'
-  import { Employee } from '@hcengineering/contact'
+  import { ButtonBaseSize, IconSize, ModernButton, showPopup } from '@velcode/ui'
+  import { Employee } from '@velcode/contact'
   import { currentMeetingRoom } from '../../../meetings'
   import love from '../../../plugin'
-  import { SelectUsersPopup } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
+  import { SelectUsersPopup } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
   import { createEventDispatcher } from 'svelte'
   import { sendInvites } from '../../../invites'
   import { infos } from '../../../stores'

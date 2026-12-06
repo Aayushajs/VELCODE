@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { AccountRole, type AccountUuid, type Class, DOMAIN_MODEL, type Ref, type Space } from '@hcengineering/core'
-import { type Builder, Mixin, Model, Prop, TypeRef, UX } from '@hcengineering/model'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import { createAction } from '@hcengineering/model-view'
-import core, { TClass, TDoc } from '@hcengineering/model-core'
-import { type Asset, getEmbeddedLabel, type IntlString, type Resource } from '@hcengineering/platform'
-import view, { type KeyBinding } from '@hcengineering/view'
+import { AccountRole, type AccountUuid, type Class, DOMAIN_MODEL, type Ref, type Space } from '@velcode/core'
+import { type Builder, Mixin, Model, Prop, TypeRef, UX } from '@velcode/model'
+import preference, { TPreference } from '@velcode/model-preference'
+import { createAction } from '@velcode/model-view'
+import core, { TClass, TDoc } from '@velcode/model-core'
+import { type Asset, getEmbeddedLabel, type IntlString, type Resource } from '@velcode/platform'
+import view, { type KeyBinding } from '@velcode/view'
 import type {
   Application,
   ApplicationNavModel,
@@ -31,16 +31,16 @@ import type {
   WidgetTab,
   WidgetType,
   WorkbenchTab
-} from '@hcengineering/workbench'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import presentation from '@hcengineering/model-presentation'
+} from '@velcode/workbench'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import presentation from '@velcode/model-presentation'
 
 import workbench from './plugin'
 
-export { workbenchId } from '@hcengineering/workbench'
+export { workbenchId } from '@velcode/workbench'
 export { workbenchOperation } from './migration'
 export type { Application, Widget }
-export { WidgetType } from '@hcengineering/workbench'
+export { WidgetType } from '@velcode/workbench'
 
 @Model(workbench.class.Application, core.class.Doc, DOMAIN_MODEL)
 @UX(workbench.string.Application)

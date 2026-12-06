@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import { getPlatformColor, themeStore } from '@hcengineering/ui'
+  import { Doc } from '@velcode/core'
+  import { getPlatformColor, themeStore } from '@velcode/ui'
   import { InboxNotificationsClientImpl } from '../inboxNotificationsClient'
 
   export let value: Doc

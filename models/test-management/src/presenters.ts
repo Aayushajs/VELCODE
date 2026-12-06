@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import view from '@hcengineering/model-view'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import view from '@velcode/model-view'
 import testManagement from './plugin'
 
 /**

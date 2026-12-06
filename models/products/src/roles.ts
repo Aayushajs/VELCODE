@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import core from '@hcengineering/core'
-import documents from '@hcengineering/controlled-documents'
+import core from '@velcode/core'
+import documents from '@velcode/controlled-documents'
 import products from './plugin'
 
 export const roles = [

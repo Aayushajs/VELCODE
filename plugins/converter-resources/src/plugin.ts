@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import converter, { converterId } from '@hcengineering/converter'
+import { mergeIds } from '@velcode/platform'
+import converter, { converterId } from '@velcode/converter'
 
 export default mergeIds(converterId, converter, {})

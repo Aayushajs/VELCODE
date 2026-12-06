@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { Event } from '@hcengineering/calendar'
-import { Data, MeasureContext, WorkspaceUuid } from '@hcengineering/core'
+import { Event } from '@velcode/calendar'
+import { Data, MeasureContext, WorkspaceUuid } from '@velcode/core'
 import { createNotification, MeetingNotificationType } from './notification'
 import { type EventCUDMessage } from './types'
 import { isMeeting } from './utils'
@@ -42,7 +42,7 @@ export async function eventCreated (
 ): Promise<string | undefined> {
   const { event, modifiedBy } = message
 
-  // TODO: move emailing logic from huly-schedule here
+  // TODO: move emailing logic from velcode-schedule here
 
   if (event.date <= Date.now()) {
     return 'Event is in the past'
@@ -70,7 +70,7 @@ export async function eventUpdated (
 ): Promise<string | undefined> {
   const { event, modifiedBy } = message
 
-  // TODO: if the event was created via huly-schedule, we need to send an email
+  // TODO: if the event was created via velcode-schedule, we need to send an email
 
   if (event.date <= Date.now()) {
     return 'Event is in the past'
@@ -97,7 +97,7 @@ export async function eventDeleted (
 ): Promise<string | undefined> {
   const { event, modifiedBy } = message
 
-  // TODO: if the event was created via huly-schedule, we need to send an email
+  // TODO: if the event was created via velcode-schedule, we need to send an email
 
   if (event.date <= Date.now()) {
     return 'Event is in the past'
@@ -119,7 +119,7 @@ export async function eventMixin (
 ): Promise<string | undefined> {
   const { event, modifiedBy } = message
 
-  // TODO: move emailing logic from huly-schedule here
+  // TODO: move emailing logic from velcode-schedule here
 
   if (modifiedBy === event.user) {
     return 'Event modified by the user'

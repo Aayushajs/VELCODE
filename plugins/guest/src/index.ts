@@ -1,7 +1,7 @@
-import { Class, Doc, PersonUuid, Ref } from '@hcengineering/core'
-import type { Asset, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { AnyComponent, Location } from '@hcengineering/ui'
+import { Class, Doc, PersonUuid, Ref } from '@velcode/core'
+import type { Asset, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { AnyComponent, Location } from '@velcode/ui'
 
 export * from './utils'
 

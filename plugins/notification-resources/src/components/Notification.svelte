@@ -1,17 +1,17 @@
 <script lang="ts">
-  import { Avatar, getPersonByPersonIdCb } from '@hcengineering/contact-resources'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { BrowserNotification } from '@hcengineering/notification'
-  import { Button, navigate, Notification as PlatformNotification, NotificationToast } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import chunter, { ThreadMessage } from '@hcengineering/chunter'
-  import { getResource } from '@hcengineering/platform'
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import { getClient, playSound } from '@hcengineering/presentation'
+  import { Avatar, getPersonByPersonIdCb } from '@velcode/contact-resources'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { BrowserNotification } from '@velcode/notification'
+  import { Button, navigate, Notification as PlatformNotification, NotificationToast } from '@velcode/ui'
+  import view from '@velcode/view'
+  import chunter, { ThreadMessage } from '@velcode/chunter'
+  import { getResource } from '@velcode/platform'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import { getClient, playSound } from '@velcode/presentation'
   import { pushAvailable, subscribePush } from '../utils'
   import plugin from '../plugin'
   import { onMount } from 'svelte'
-  import { Person } from '@hcengineering/contact'
+  import { Person } from '@velcode/contact'
 
   export let notification: PlatformNotification
   export let onRemove: () => void

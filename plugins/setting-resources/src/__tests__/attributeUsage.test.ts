@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { AnyAttribute, Class, Doc, Domain, Ref } from '@hcengineering/core'
+import type { AnyAttribute, Class, Doc, Domain, Ref } from '@velcode/core'
 import { isAttributeUsed } from '../attributeUsage'
 
 function makeClient (domain: Domain | undefined, found: Doc | undefined): any {

@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ComponentExtensions } from '@hcengineering/presentation'
-  import { ProjectType, ProjectTypeDescriptor } from '@hcengineering/task'
+  import { ComponentExtensions } from '@velcode/presentation'
+  import { ProjectType, ProjectTypeDescriptor } from '@velcode/task'
   import task from '../../plugin'
 
   export let type: ProjectType | undefined

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Scroller } from '@hcengineering/ui'
-  import { ParticipantInfo, Room } from '@hcengineering/love'
+  import { Ref } from '@velcode/core'
+  import { Scroller } from '@velcode/ui'
+  import { ParticipantInfo, Room } from '@velcode/love'
   import { infos } from '../stores'
   import { calculateFloorSize } from '../utils'
   import FloorGrid from './FloorGrid.svelte'

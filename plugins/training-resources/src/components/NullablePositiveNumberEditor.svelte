@@ -3,10 +3,10 @@
 -->
 
 <script lang="ts">
-  import { getEmbeddedLabel, type IntlString } from '@hcengineering/platform'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import { EditBox, Label, showPopup, eventToHTMLElement, Button } from '@hcengineering/ui'
-  import { EditBoxPopup } from '@hcengineering/view-resources'
+  import { getEmbeddedLabel, type IntlString } from '@velcode/platform'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
+  import { EditBox, Label, showPopup, eventToHTMLElement, Button } from '@velcode/ui'
+  import { EditBoxPopup } from '@velcode/view-resources'
   import { unlimitedAttempts } from './TrainingRequestMaxAttemptsPresenter.svelte'
 
   export let placeholder: IntlString = getEmbeddedLabel(unlimitedAttempts)

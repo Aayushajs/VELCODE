@@ -6,12 +6,12 @@ import {
   getAccount,
   // listWorkspacesPure,
   type Workspace
-} from '@hcengineering/account'
-import core, { type MeasureContext, TxOperations } from '@hcengineering/core'
-import contact from '@hcengineering/model-contact'
-import { getTransactorEndpoint } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
-import { connect } from '@hcengineering/server-tool'
+} from '@velcode/account'
+import core, { type MeasureContext, TxOperations } from '@velcode/core'
+import contact from '@velcode/model-contact'
+import { getTransactorEndpoint } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
+import { connect } from '@velcode/server-tool'
 
 // export async function renameAccount (
 //   ctx: MeasureContext,

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocumentQuery, Ref, SortingOrder } from '@hcengineering/core'
-  import { IntlString, getEmbeddedLabel, translateCB } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Milestone } from '@hcengineering/tracker'
-  import type { ButtonKind, ButtonSize, LabelAndProps, PopupResult } from '@hcengineering/ui'
-  import { Button, ButtonShape, Label, SelectPopup, eventToHTMLElement, showPopup, themeStore } from '@hcengineering/ui'
+  import { DocumentQuery, Ref, SortingOrder } from '@velcode/core'
+  import { IntlString, getEmbeddedLabel, translateCB } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { Milestone } from '@velcode/tracker'
+  import type { ButtonKind, ButtonSize, LabelAndProps, PopupResult } from '@velcode/ui'
+  import { Button, ButtonShape, Label, SelectPopup, eventToHTMLElement, showPopup, themeStore } from '@velcode/ui'
   import tracker from '../../plugin'
   import { milestoneStatusAssets } from '../../types'
 

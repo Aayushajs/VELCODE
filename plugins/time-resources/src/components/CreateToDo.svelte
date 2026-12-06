@@ -1,13 +1,13 @@
 <script lang="ts">
-  import { ActionIcon, IconAdd, showPopup, ModernEditbox, Spinner } from '@hcengineering/ui'
-  import { SortingOrder } from '@hcengineering/core'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { TimeEvents, ToDoPriority } from '@hcengineering/time'
-  import { getClient } from '@hcengineering/presentation'
+  import { ActionIcon, IconAdd, showPopup, ModernEditbox, Spinner } from '@velcode/ui'
+  import { SortingOrder } from '@velcode/core'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { TimeEvents, ToDoPriority } from '@velcode/time'
+  import { getClient } from '@velcode/presentation'
   import CreateToDoPopup from './CreateToDoPopup.svelte'
   import time from '../plugin'
-  import { makeRank } from '@hcengineering/task'
-  import { Analytics } from '@hcengineering/analytics'
+  import { makeRank } from '@velcode/task'
+  import { Analytics } from '@velcode/analytics'
 
   export let fullSize: boolean = false
   export let value: string = ''

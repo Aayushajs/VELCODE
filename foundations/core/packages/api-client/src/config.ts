@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { concatLink } from '@hcengineering/core'
+import { concatLink } from '@velcode/core'
 
 export interface ServerConfig {
   ACCOUNTS_URL: string

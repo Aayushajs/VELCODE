@@ -14,12 +14,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee } from '@hcengineering/contact'
-  import { EmployeePresenter } from '@hcengineering/contact-resources'
-  import { WithLookup } from '@hcengineering/core'
-  import { Staff } from '@hcengineering/hr'
-  import { closeTooltip } from '@hcengineering/ui'
-  import { showMenu } from '@hcengineering/view-resources'
+  import { Employee } from '@velcode/contact'
+  import { EmployeePresenter } from '@velcode/contact-resources'
+  import { WithLookup } from '@velcode/core'
+  import { Staff } from '@velcode/hr'
+  import { closeTooltip } from '@velcode/ui'
+  import { showMenu } from '@velcode/view-resources'
   import hr from '../plugin'
 
   import { flip } from 'svelte/animate'

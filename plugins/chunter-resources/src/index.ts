@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { type ActivityMessage } from '@hcengineering/activity'
-import chunter, { type Channel, type ChatMessage, type DirectMessage } from '@hcengineering/chunter'
-import { type Resources } from '@hcengineering/platform'
-import { MessageBox, getClient } from '@hcengineering/presentation'
-import { getLocation, navigate, showPopup } from '@hcengineering/ui'
+import { type ActivityMessage } from '@velcode/activity'
+import chunter, { type Channel, type ChatMessage, type DirectMessage } from '@velcode/chunter'
+import { type Resources } from '@velcode/platform'
+import { MessageBox, getClient } from '@velcode/presentation'
+import { getLocation, navigate, showPopup } from '@velcode/ui'
 import { writable } from 'svelte/store'
 
 import ChannelCreatedMessage from './components/activity/ChannelCreatedMessage.svelte'

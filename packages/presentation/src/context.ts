@@ -1,4 +1,4 @@
-import { type ViewContext, type ViewContextType } from '@hcengineering/view'
+import { type ViewContext, type ViewContextType } from '@velcode/view'
 import { writable } from 'svelte/store'
 
 /**

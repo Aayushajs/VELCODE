@@ -1,6 +1,6 @@
-import type { Ref } from '@hcengineering/core'
-import type { DisplayInboxNotification, DocNotifyContext } from '@hcengineering/notification'
-import type { IntlString } from '@hcengineering/platform'
+import type { Ref } from '@velcode/core'
+import type { DisplayInboxNotification, DocNotifyContext } from '@velcode/notification'
+import type { IntlString } from '@velcode/platform'
 
 export type InboxNotificationsFilter = 'all' | 'unread'
 

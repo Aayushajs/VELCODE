@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Channel, Person, combineName, getFirstName, getLastName } from '@hcengineering/contact'
-  import { Ref, getCurrentAccount, type AccountUuid } from '@hcengineering/core'
-  import { AttributeEditor, createQuery, getClient, hasResource } from '@hcengineering/presentation'
-  import type { PersonRating } from '@hcengineering/rating'
-  import ratingPlugin from '@hcengineering/rating'
-  import setting, { IntegrationType } from '@hcengineering/setting'
-  import { Component, EditBox, FocusHandler, Scroller, createFocusManager } from '@hcengineering/ui'
+  import { Channel, Person, combineName, getFirstName, getLastName } from '@velcode/contact'
+  import { Ref, getCurrentAccount, type AccountUuid } from '@velcode/core'
+  import { AttributeEditor, createQuery, getClient, hasResource } from '@velcode/presentation'
+  import type { PersonRating } from '@velcode/rating'
+  import ratingPlugin from '@velcode/rating'
+  import setting, { IntegrationType } from '@velcode/setting'
+  import { Component, EditBox, FocusHandler, Scroller, createFocusManager } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
   import contact from '../plugin'
   import Avatar from './Avatar.svelte'

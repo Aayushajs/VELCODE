@@ -34,7 +34,7 @@ export class Settings {
 
   readServerUrl (): string {
     const url = this.extractUrl()
-    // Motivation: fix existing Huly installations (saved on disk URLs).
+    // Motivation: fix existing Velcode installations (saved on disk URLs).
     return Settings.sanitizeUrl(url)
   }
 
@@ -68,14 +68,19 @@ export class Settings {
   }
 
   private extractUrl (): string {
+    const env = (name: string): string | undefined => {
+      const value = process.env[name]
+      return value !== undefined && value.trim() !== '' ? value : undefined
+    }
     if (this.isDev) {
-      return process.env.FRONT_URL ?? 'http://huly.local:8087'
+      return env('FRONT_URL') ?? `http://${env('VELCODE_LOCAL_DOMAIN') ?? 'velcode.local'}:8087`
     }
     return (
       (this.store as any).get(Settings.SETTINGS_KEY_SERVER) as string ??
       this.packedConfig?.server ??
-      process.env.FRONT_URL ??
-      'https://huly.app'
+      env('FRONT_URL') ??
+      env('VELCODE_PUBLIC_URL') ??
+      'https://velcode.example'
     )
   }
 

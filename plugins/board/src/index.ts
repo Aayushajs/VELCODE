@@ -14,15 +14,15 @@
 // limitations under the License.
 //
 
-import { Employee } from '@hcengineering/contact'
-import type { Attribute, Class, Doc, Markup, Ref, Status, Timestamp, Type } from '@hcengineering/core'
-import type { Asset, IntlString, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { Preference } from '@hcengineering/preference'
-import { TagCategory } from '@hcengineering/tags'
-import type { Project, ProjectTypeDescriptor, Task, TaskType } from '@hcengineering/task'
-import type { AnyComponent } from '@hcengineering/ui'
-import { Action, ActionCategory } from '@hcengineering/view'
+import { Employee } from '@velcode/contact'
+import type { Attribute, Class, Doc, Markup, Ref, Status, Timestamp, Type } from '@velcode/core'
+import type { Asset, IntlString, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { Preference } from '@velcode/preference'
+import { TagCategory } from '@velcode/tags'
+import type { Project, ProjectTypeDescriptor, Task, TaskType } from '@velcode/task'
+import type { AnyComponent } from '@velcode/ui'
+import { Action, ActionCategory } from '@velcode/view'
 
 /**
  * @public

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { BlobMetadata, SortingOrder, type Blob, type Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { Analytics } from '@velcode/analytics'
+  import { BlobMetadata, SortingOrder, type Blob, type Ref } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
   import {
     Button,
     Modal,
@@ -27,7 +27,7 @@
     IconMaximize,
     IconMinimize,
     IconClose
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
 
   import ActionContext from './ActionContext.svelte'
@@ -151,7 +151,7 @@
         dispatch('close')
       }}
     />
-    <div class="hulyHeader-divider short no-line no-print" />
+    <div class="velcodeHeader-divider short no-line no-print" />
     <ButtonIcon
       icon={!fullSize ? IconMaximize : IconMinimize}
       kind={'tertiary'}
@@ -162,7 +162,7 @@
         dispatch('fullsize', fullSize)
       }}
     />
-    <div class="hulyHeader-divider short no-print" />
+    <div class="velcodeHeader-divider short no-print" />
   </svelte:fragment>
 
   <svelte:fragment slot="title">

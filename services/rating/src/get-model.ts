@@ -1,1 +1,1 @@
-import '@hcengineering/model-all/src/show'
+import '@velcode/model-all/src/show'

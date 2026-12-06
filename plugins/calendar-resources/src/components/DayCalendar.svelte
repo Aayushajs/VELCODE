@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event, ReccuringInstance } from '@hcengineering/calendar'
-  import { DocumentUpdate, Ref, Timestamp } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
+  import { Event, ReccuringInstance } from '@velcode/calendar'
+  import { DocumentUpdate, Ref, Timestamp } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
   import ui, {
     ActionIcon,
     CalendarItem,
@@ -34,8 +34,8 @@
     isWeekend,
     resizeObserver,
     ticker
-  } from '@hcengineering/ui'
-  import { showMenu } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { showMenu } from '@velcode/view-resources'
   import { createEventDispatcher, onDestroy, onMount } from 'svelte'
   import type {
     CalendarADGrid,

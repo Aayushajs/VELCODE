@@ -25,9 +25,9 @@ import {
   type Ref,
   type TxOperations,
   type WorkspaceIds
-} from '@hcengineering/core'
-import core from '@hcengineering/model-core'
-import { type StorageAdapter } from '@hcengineering/server-core'
+} from '@velcode/core'
+import core from '@velcode/model-core'
+import { type StorageAdapter } from '@velcode/server-core'
 import { Buffer } from 'buffer'
 
 /**

@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { tooltip } from '@hcengineering/ui'
-  import { getDisplayTime, Timestamp } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { tooltip } from '@velcode/ui'
+  import { getDisplayTime, Timestamp } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
 
   export let date: Timestamp
   export let shortTime = false

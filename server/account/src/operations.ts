@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import {
   type AccountInfo,
   AccountRole,
@@ -35,15 +35,15 @@ import {
   type WorkspaceMemberInfo,
   type WorkspaceUuid,
   type IntegrationKind
-} from '@hcengineering/core'
-import platform, { getMetadata, PlatformError, Severity, Status, translate } from '@hcengineering/platform'
+} from '@velcode/core'
+import platform, { getMetadata, PlatformError, Severity, Status, translate } from '@velcode/platform'
 import {
   decodeToken,
   decodeTokenVerbose,
   generateToken,
   type PermissionsGrant,
   type Token
-} from '@hcengineering/server-token'
+} from '@velcode/server-token'
 
 import { randomUUID } from 'crypto'
 import { isAdminEmail } from './admin'
@@ -80,7 +80,7 @@ import {
   checkInvite,
   cleanEmail,
   confirmEmail,
-  confirmHulyIds,
+  confirmVelcodeIds,
   createAccount,
   createWorkspaceRecord,
   doJoinByInvite,
@@ -378,7 +378,7 @@ export async function signUp (
   } else {
     ctx.warn('Please provide MAIL_URL to enable sign up email confirmations.')
     await confirmEmail(ctx, db, account, email)
-    await confirmHulyIds(ctx, db, account)
+    await confirmVelcodeIds(ctx, db, account)
   }
 
   void setTimezone(ctx, db, account, null, meta)
@@ -506,7 +506,7 @@ export async function validateOtp (
 
         ctx.info('OTP signup success', emailSocialId)
       } else {
-        await confirmHulyIds(ctx, db, targetAccount.uuid)
+        await confirmVelcodeIds(ctx, db, targetAccount.uuid)
 
         ctx.info('OTP login/verification success', emailSocialId)
       }
@@ -1402,7 +1402,7 @@ export async function signUpJoin (
   }
 
   ctx.warn('Please provide MAIL_URL to enable sign up email confirmations.')
-  await confirmHulyIds(ctx, db, account)
+  await confirmVelcodeIds(ctx, db, account)
 
   return await doJoinByInvite(
     ctx,
@@ -1431,7 +1431,7 @@ export async function confirm (
 
   const socialId = await confirmEmail(ctx, db, account, email)
 
-  await confirmHulyIds(ctx, db, account)
+  await confirmVelcodeIds(ctx, db, account)
 
   const person = await db.person.findOne({ uuid: account })
   if (person == null) {
@@ -1883,7 +1883,7 @@ export async function generate2faSecret (
   }
 
   const secret = generateTotpSecret()
-  const app = branding?.title ?? getMetadata(accountPlugin.metadata.ProductName) ?? 'Huly'
+  const app = branding?.title ?? getMetadata(accountPlugin.metadata.ProductName) ?? 'Velcode'
   const url = getTotpUrl(emailSocialId.value, app, secret)
 
   return { secret, url }
@@ -2576,7 +2576,7 @@ export async function ensurePerson (
 ): Promise<{ uuid: PersonUuid, socialId: PersonId }> {
   const { account, workspace, extra } = decodeTokenVerbose(ctx, token)
   const allowedService = verifyAllowedServices(
-    ['tool', 'workspace', 'schedule', 'mail', 'github', 'hulygram'],
+    ['tool', 'workspace', 'schedule', 'mail', 'github', 'velcodegram'],
     extra,
     false
   )
@@ -2689,7 +2689,7 @@ export async function getMailboxSecret (
   }
 ): Promise<MailboxSecret | null> {
   const { extra } = decodeTokenVerbose(ctx, token)
-  verifyAllowedServices(['huly-mail'], extra)
+  verifyAllowedServices(['velcode-mail'], extra)
   return await db.mailboxSecret.findOne({ mailbox: params.mailbox })
 }
 
@@ -2894,7 +2894,7 @@ async function exchangeGuestToken (
   const tokenObj = decodeTokenVerbose(ctx, token)
   if (tokenObj.account == null) {
     // Check if it's old guest token
-    const oldGuestEmail = '#guest@hc.engineering'
+    const oldGuestEmail = '#guest@velcode.example'
     const { linkId, guest, email, workspace: workspaceDataId } = tokenObj as any
 
     if (linkId == null || guest == null || email !== oldGuestEmail || workspaceDataId == null) {
@@ -2966,7 +2966,7 @@ async function addEmailSocialId (
   return await sendOtp(ctx, db, branding, targetSocialId)
 }
 
-async function addHulyAssistantSocialId (
+async function addVelcodeAssistantSocialId (
   ctx: MeasureContext,
   db: AccountDB,
   branding: Branding | null,
@@ -2974,10 +2974,10 @@ async function addHulyAssistantSocialId (
 ): Promise<PersonId> {
   const { account } = decodeTokenVerbose(ctx, token)
 
-  return await addSocialIdBase(db, account, SocialIdType.HULY_ASSISTANT, account, true)
+  return await addSocialIdBase(db, account, SocialIdType.VELCODE_ASSISTANT, account, true)
 }
 
-export async function refreshHulyAssistantToken (
+export async function refreshVelcodeAssistantToken (
   ctx: MeasureContext,
   db: AccountDB,
   branding: Branding | null,
@@ -2985,12 +2985,12 @@ export async function refreshHulyAssistantToken (
 ): Promise<void> {
   const { account } = decodeTokenVerbose(ctx, token)
 
-  const assistantSocialId = await db.socialId.findOne({ type: SocialIdType.HULY_ASSISTANT, personUuid: account })
+  const assistantSocialId = await db.socialId.findOne({ type: SocialIdType.VELCODE_ASSISTANT, personUuid: account })
   if (assistantSocialId == null) {
     throw new PlatformError(
       new Status(Severity.ERROR, platform.status.SocialIdNotFound, {
         value: account,
-        type: SocialIdType.HULY_ASSISTANT
+        type: SocialIdType.VELCODE_ASSISTANT
       })
     )
   }
@@ -3047,12 +3047,12 @@ export async function releaseSocialId (
   }
 
   if (!allowedService) {
-    // User should always have at least one Huly and one "login" social id
+    // User should always have at least one Velcode and one "login" social id
     // so do not allow releasing last ones
     const socialIds = await db.socialId.find({ personUuid, verifiedOn: { $gt: 0 }, isDeleted: { $ne: true } })
     const afterRemoval = socialIds.filter((it) => it.type !== type || it.value !== value)
 
-    if (afterRemoval.filter((it) => it.type === SocialIdType.HULY).length === 0) {
+    if (afterRemoval.filter((it) => it.type === SocialIdType.VELCODE).length === 0) {
       throw new PlatformError(new Status(Severity.ERROR, platform.status.Forbidden, {}))
     }
 
@@ -3096,7 +3096,7 @@ export async function deleteAccount (
 // Social ids that resolve to an account on their own, and therefore hand over the ability to
 // authenticate as its owner once they are re-pointed. Password recovery and OTP login look an
 // account up by social id value alone (see requestPasswordReset, loginOtp).
-const loginCapableSocialTypes = [SocialIdType.EMAIL, SocialIdType.HULY]
+const loginCapableSocialTypes = [SocialIdType.EMAIL, SocialIdType.VELCODE]
 
 /**
  * Merging re-points the secondary person's social ids onto the primary person, so an unrestricted
@@ -3648,8 +3648,8 @@ export type AccountMethods =
   | 'getAccountInfo'
   | 'isReadOnlyGuest'
   | 'addEmailSocialId'
-  | 'addHulyAssistantSocialId'
-  | 'refreshHulyAssistantToken'
+  | 'addVelcodeAssistantSocialId'
+  | 'refreshVelcodeAssistantToken'
   | 'releaseSocialId'
   | 'deleteAccount'
   | 'canMergeSpecifiedPersons'
@@ -3720,8 +3720,8 @@ export function getMethods (hasSignUp: boolean = true): Partial<Record<AccountMe
     ensurePerson: wrap(ensurePerson),
     exchangeGuestToken: wrap(exchangeGuestToken),
     addEmailSocialId: wrap(addEmailSocialId),
-    addHulyAssistantSocialId: wrap(addHulyAssistantSocialId),
-    refreshHulyAssistantToken: wrap(refreshHulyAssistantToken),
+    addVelcodeAssistantSocialId: wrap(addVelcodeAssistantSocialId),
+    refreshVelcodeAssistantToken: wrap(refreshVelcodeAssistantToken),
     releaseSocialId: wrap(releaseSocialId),
     deleteAccount: wrap(deleteAccount),
     canMergeSpecifiedPersons: wrap(canMergeSpecifiedPersons),

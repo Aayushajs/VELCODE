@@ -14,12 +14,12 @@
 -->
 
 <script lang="ts">
-  import documents, { DocumentCategory, DocumentTemplate } from '@hcengineering/controlled-documents'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import documents, { DocumentCategory, DocumentTemplate } from '@velcode/controlled-documents'
+  import { createQuery, getClient } from '@velcode/presentation'
   import { createEventDispatcher } from 'svelte'
 
-  import { Ref } from '@hcengineering/core'
-  import { DropdownLabelsPopup } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { DropdownLabelsPopup } from '@velcode/ui'
 
   export let object: DocumentTemplate
 

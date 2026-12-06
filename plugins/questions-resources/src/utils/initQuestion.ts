@@ -2,11 +2,11 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import type { Question, Rank } from '@hcengineering/questions'
-import { type Class, type Ref } from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
-import type { ThemeOptions } from '@hcengineering/theme'
+import type { Question, Rank } from '@velcode/questions'
+import { type Class, type Ref } from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
+import type { ThemeOptions } from '@velcode/theme'
 import { LexoRank } from 'lexorank'
 import type { CreateQuestionData } from './createQuestion'
 import { getQuestionMixin } from './getQuestionMixin'

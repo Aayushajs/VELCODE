@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Widget } from '@hcengineering/workbench'
-  import { Label, Component } from '@hcengineering/ui'
+  import { Widget } from '@velcode/workbench'
+  import { Label, Component } from '@velcode/ui'
 
   import AppItem from '../../AppItem.svelte'
 

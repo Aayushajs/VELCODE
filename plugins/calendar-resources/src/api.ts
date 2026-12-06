@@ -13,17 +13,17 @@
 // limitations under the License.
 //
 
-import { getMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
-import login from '@hcengineering/login'
-import { type Integration } from '@hcengineering/account-client'
+import { getMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
+import login from '@velcode/login'
+import { type Integration } from '@velcode/account-client'
 import {
   type IntegrationClient,
   getIntegrationClient as getIntegrationClientRaw,
   request
-} from '@hcengineering/integration-client'
+} from '@velcode/integration-client'
 import calendar from './plugin'
-import { calendarIntegrationKind } from '@hcengineering/calendar'
+import { calendarIntegrationKind } from '@velcode/calendar'
 
 export async function signout (integration: Integration, client: IntegrationClient): Promise<void> {
   const url = getMetadata(calendar.metadata.CalendarServiceURL)

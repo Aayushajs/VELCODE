@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import calendar from '@hcengineering/calendar'
-  import { Organization } from '@hcengineering/contact'
-  import { DateRangeMode, Doc, FindOptions, Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { Applicant, Review } from '@hcengineering/recruit'
-  import { Button, DatePresenter, IconAdd, Label, Scroller, showPopup } from '@hcengineering/ui'
-  import { Table } from '@hcengineering/view-resources'
+  import calendar from '@velcode/calendar'
+  import { Organization } from '@velcode/contact'
+  import { DateRangeMode, Doc, FindOptions, Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { Applicant, Review } from '@velcode/recruit'
+  import { Button, DatePresenter, IconAdd, Label, Scroller, showPopup } from '@velcode/ui'
+  import { Table } from '@velcode/view-resources'
   import recruit from '../../plugin'
   import FileDuo from '../icons/FileDuo.svelte'
   import SectionEmpty from '../SectionEmpty.svelte'

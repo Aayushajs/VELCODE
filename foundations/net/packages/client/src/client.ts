@@ -1,4 +1,4 @@
-import { BackRPCClient, type BackRPCResponseSend } from '@hcengineering/network-backrpc'
+import { BackRPCClient, type BackRPCResponseSend } from '@velcode/network-backrpc'
 import {
   agentDirectRef,
   EndpointKind,
@@ -21,7 +21,7 @@ import {
   type TickManager,
   NetworkEventKind,
   createProxy
-} from '@hcengineering/network-core'
+} from '@velcode/network-core'
 import { v4 as uuidv4 } from 'uuid'
 import { ContainerConnectionImpl, NetworkDirectConnectionImpl, RoutedNetworkAgentConnectionImpl } from './agent'
 import { opNames } from './types'
@@ -78,7 +78,7 @@ interface ContainerRef {
 }
 
 /**
- * Huly Network client
+ * Velcode Network client
  *
  * Some methods are omit clientId parameter.
  */

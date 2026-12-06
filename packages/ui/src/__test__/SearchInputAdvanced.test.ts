@@ -18,14 +18,14 @@ describe('encodeSearch', () => {
     expect(encodeSearch('title:loader', 'all')).toBe('searchTitle:loader')
   })
   it('aliases id: → identifier:', () => {
-    expect(encodeSearch('id:HULY-', 'all')).toBe('identifier:HULY-')
-    expect(encodeSearch('id:HULY-51', 'title')).toBe('identifier:HULY-51')
+    expect(encodeSearch('id:VELCODE-', 'all')).toBe('identifier:VELCODE-')
+    expect(encodeSearch('id:VELCODE-51', 'title')).toBe('identifier:VELCODE-51')
   })
   it('aliases comments: → comments.message:', () => {
     expect(encodeSearch('comments:foo', 'all')).toBe('comments.message:foo')
   })
   it('preserves prefix-targeted terms when multiple are typed', () => {
-    expect(encodeSearch('title:loader id:HULY-', 'all')).toBe('searchTitle:loader identifier:HULY-')
+    expect(encodeSearch('title:loader id:VELCODE-', 'all')).toBe('searchTitle:loader identifier:VELCODE-')
   })
 
   // ─── Edge cases ─────────────────────────────────────────────────────────
@@ -36,7 +36,7 @@ describe('encodeSearch', () => {
   it('passes ES-native field syntax through unchanged', () => {
     // Power users who already know ES fields can bypass the alias.
     expect(encodeSearch('searchTitle:loader', 'all')).toBe('searchTitle:loader')
-    expect(encodeSearch('identifier:HULY-1', 'all')).toBe('identifier:HULY-1')
+    expect(encodeSearch('identifier:VELCODE-1', 'all')).toBe('identifier:VELCODE-1')
   })
   it('treats unknown prefixes as bare terms (no field-routing)', () => {
     // `POC:` is not a known prefix; the user typed a colon in their text,
@@ -76,7 +76,7 @@ describe('encodeSearch', () => {
   it('leaves clean prefix values bare so the wire string stays readable', () => {
     // No reserved chars → no wrap. Preserves the simple common case.
     expect(encodeSearch('title:loader', 'all')).toBe('searchTitle:loader')
-    expect(encodeSearch('id:HULY-51', 'all')).toBe('identifier:HULY-51')
+    expect(encodeSearch('id:VELCODE-51', 'all')).toBe('identifier:VELCODE-51')
     expect(encodeSearch('comments:fixed', 'all')).toBe('comments.message:fixed')
   })
   it('passes quoted prefix values through as phrase literals', () => {
@@ -87,7 +87,7 @@ describe('encodeSearch', () => {
   it('preserves boolean operators between prefix clauses', () => {
     // Power-user syntax: AND/OR between prefix-targeted clauses must
     // pass through, only the values get wrapped when needed.
-    expect(encodeSearch('title:C++ OR id:HULY-1', 'all')).toBe('searchTitle:(C\\+\\+) OR identifier:HULY-1')
+    expect(encodeSearch('title:C++ OR id:VELCODE-1', 'all')).toBe('searchTitle:(C\\+\\+) OR identifier:VELCODE-1')
   })
 
   // ─── Colon-in-value handling ─────────────────────────────────────────────
@@ -164,7 +164,7 @@ describe('encodeSearch', () => {
   })
 
   // ─── Leading-hyphen escape (Lucene NOT-operator) ─────────────────────────
-  // `-` mid-token (HULY-51, bug-fix) is tolerated by ES, but a leading
+  // `-` mid-token (VELCODE-51, bug-fix) is tolerated by ES, but a leading
   // '-' is interpreted as the Lucene NOT operator. Field-targeted values
   // with leading '-' need to be wrap+escaped; orphan tokens with leading
   // '-' need at minimum the minus escaped so they stay literal.
@@ -177,7 +177,7 @@ describe('encodeSearch', () => {
   })
   it('preserves mid-token hyphens in field values and orphan tokens', () => {
     // Regression: identifier-style values keep their internal hyphens.
-    expect(encodeSearch('id:HULY-51', 'all')).toBe('identifier:HULY-51')
+    expect(encodeSearch('id:VELCODE-51', 'all')).toBe('identifier:VELCODE-51')
     // Regression: orphan token with mid-hyphen passes through untouched.
     expect(encodeSearch('title:meeting bug-fix', 'all')).toBe('searchTitle:meeting bug-fix')
   })
@@ -189,7 +189,7 @@ describe('encodeSearch', () => {
   it('routes field-clauses with a space after the colon', () => {
     expect(encodeSearch('title: foo', 'all')).toBe('searchTitle:foo')
     expect(encodeSearch('title :  foo', 'all')).toBe('searchTitle:foo')
-    expect(encodeSearch('id: HULY-1', 'all')).toBe('identifier:HULY-1')
+    expect(encodeSearch('id: VELCODE-1', 'all')).toBe('identifier:VELCODE-1')
   })
 
   // ─── Mixed-case ES-native + user prefixes ─────────────────────────────────
@@ -197,7 +197,7 @@ describe('encodeSearch', () => {
   // field name; otherwise the case-sensitive tokenizer/adapter miss it and
   // the colon gets escaped → 0 hits.
   it('canonicalises mixed-case field prefixes', () => {
-    expect(encodeSearch('Identifier:HULY-1', 'all')).toBe('identifier:HULY-1')
+    expect(encodeSearch('Identifier:VELCODE-1', 'all')).toBe('identifier:VELCODE-1')
     expect(encodeSearch('SearchTitle:foo', 'all')).toBe('searchTitle:foo')
     expect(encodeSearch('TITLE:foo', 'all')).toBe('searchTitle:foo')
   })

@@ -12,9 +12,9 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { themeStore } from '@hcengineering/ui'
-  import { translate } from '@hcengineering/platform'
-  import { Timestamp } from '@hcengineering/core'
+  import { themeStore } from '@velcode/ui'
+  import { translate } from '@velcode/platform'
+  import { Timestamp } from '@velcode/core'
 
   import ui from '../plugin'
 

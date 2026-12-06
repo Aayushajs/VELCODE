@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import type { AccountClient } from '@hcengineering/account-client'
-import contact, { type SocialIdentityRef } from '@hcengineering/contact'
+import type { AccountClient } from '@velcode/account-client'
+import contact, { type SocialIdentityRef } from '@velcode/contact'
 import {
   buildSocialIdString,
   type MeasureMetricsContext,
   type PersonInfo,
   type TxOperations
-} from '@hcengineering/core'
+} from '@velcode/core'
 
 export interface EnsureMissingSocialIdentitiesResult {
   skippedPersons: number

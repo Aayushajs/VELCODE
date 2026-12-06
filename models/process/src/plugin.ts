@@ -11,13 +11,13 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type CardSection } from '@hcengineering/card'
-import { type Doc, type Ref } from '@hcengineering/core'
-import { mergeIds, type IntlString } from '@hcengineering/platform'
-import { type PresentationMiddlewareFactory } from '@hcengineering/presentation/src/pipeline'
-import { processId } from '@hcengineering/process'
-import process from '@hcengineering/process-resources/src/plugin'
-import { type Action, type ViewAction } from '@hcengineering/view'
+import { type CardSection } from '@velcode/card'
+import { type Doc, type Ref } from '@velcode/core'
+import { mergeIds, type IntlString } from '@velcode/platform'
+import { type PresentationMiddlewareFactory } from '@velcode/presentation/src/pipeline'
+import { processId } from '@velcode/process'
+import process from '@velcode/process-resources/src/plugin'
+import { type Action, type ViewAction } from '@velcode/view'
 
 export default mergeIds(processId, process, {
   app: {

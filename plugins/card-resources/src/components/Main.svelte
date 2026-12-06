@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, IconWithEmoji } from '@hcengineering/presentation'
-  import { location } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { SpecialView } from '@hcengineering/workbench-resources'
+  import { MasterTag } from '@velcode/card'
+  import { Class, Doc, Ref, Space } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, IconWithEmoji } from '@velcode/presentation'
+  import { location } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { SpecialView } from '@velcode/workbench-resources'
   import { onDestroy } from 'svelte'
   import card from '../plugin'
 

@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref, Class } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import { Doc, Ref, Class } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
   import {
     Component,
     defineSeparators,
@@ -25,15 +25,15 @@
     Location,
     restoreLocation,
     deviceOptionsStore as deviceInfo
-  } from '@hcengineering/ui'
-  import { NavigatorModel, SpecialNavModel } from '@hcengineering/workbench'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
+  } from '@velcode/ui'
+  import { NavigatorModel, SpecialNavModel } from '@velcode/workbench'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
   import { onMount, onDestroy } from 'svelte'
-  import { chunterId } from '@hcengineering/chunter'
-  import view, { decodeObjectURI } from '@hcengineering/view'
-  import { parseLinkId, getObjectLinkId } from '@hcengineering/view-resources'
-  import { ActivityMessage } from '@hcengineering/activity'
-  import { loadSavedAttachments } from '@hcengineering/attachment-resources'
+  import { chunterId } from '@velcode/chunter'
+  import view, { decodeObjectURI } from '@velcode/view'
+  import { parseLinkId, getObjectLinkId } from '@velcode/view-resources'
+  import { ActivityMessage } from '@velcode/activity'
+  import { loadSavedAttachments } from '@velcode/attachment-resources'
 
   import ChatNavigator from './navigator/ChatNavigator.svelte'
   import ChannelView from '../ChannelView.svelte'
@@ -165,7 +165,7 @@
   onDestroy(() => ($deviceInfo.replacedPanel = undefined))
 </script>
 
-<div class="hulyPanels-container">
+<div class="velcodePanels-container">
   {#if $deviceInfo.navigator.visible}
     <div
       class="antiPanel-navigator {$deviceInfo.navigator.direction === 'horizontal'
@@ -173,7 +173,7 @@
         : 'landscape'} border-left"
       class:fly={$deviceInfo.navigator.float}
     >
-      <div class="antiPanel-wrap__content hulyNavPanel-container">
+      <div class="antiPanel-wrap__content velcodeNavPanel-container">
         <ChatNavigator {object} {currentSpecial} on:select={handleChannelSelected} />
       </div>
       {#if !($deviceInfo.isMobile && $deviceInfo.isPortrait && $deviceInfo.minWidth)}
@@ -189,7 +189,7 @@
       short
     />
   {/if}
-  <div bind:this={replacedPanel} class="hulyComponent">
+  <div bind:this={replacedPanel} class="velcodeComponent">
     {#if currentSpecial}
       <Component
         is={currentSpecial.component}

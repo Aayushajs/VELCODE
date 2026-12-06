@@ -12,19 +12,19 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import card, { Card as TypeCard, CardSpace, type CreateCardExtension, MasterTag } from '@hcengineering/card'
-  import presentation, { Card, createQuery, getClient, SpaceSelector } from '@hcengineering/presentation'
+  import card, { Card as TypeCard, CardSpace, type CreateCardExtension, MasterTag } from '@velcode/card'
+  import presentation, { Card, createQuery, getClient, SpaceSelector } from '@velcode/presentation'
   import { createEventDispatcher } from 'svelte'
-  import core, { Data, generateId, Ref, Markup, getCurrentAccount } from '@hcengineering/core'
-  import { getResource, translate, getEmbeddedLabel } from '@hcengineering/platform'
-  import { Label, Modal, ModernEditbox, languageStore } from '@hcengineering/ui'
-  import { EmptyMarkup } from '@hcengineering/text'
-  import { permissionsStore } from '@hcengineering/contact-resources'
-  import view from '@hcengineering/view'
+  import core, { Data, generateId, Ref, Markup, getCurrentAccount } from '@velcode/core'
+  import { getResource, translate, getEmbeddedLabel } from '@velcode/platform'
+  import { Label, Modal, ModernEditbox, languageStore } from '@velcode/ui'
+  import { EmptyMarkup } from '@velcode/text'
+  import { permissionsStore } from '@velcode/contact-resources'
+  import view from '@velcode/view'
 
   import { createCard, getRootType, isBaseTypeWithSubtypes } from '../utils'
   import { TypeSelector } from '../index'
-  import { canCreateObject } from '@hcengineering/view-resources'
+  import { canCreateObject } from '@velcode/view-resources'
 
   export let title: string = ''
   export let type: Ref<MasterTag> | null = card.types.Document

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
-  import { State } from '@hcengineering/process'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
+  import { State } from '@velcode/process'
   import plugin from '../plugin'
 
   export let value: Ref<State>

@@ -3,8 +3,8 @@
 -->
 
 <script lang="ts">
-  import type { Training, TrainingRequest } from '@hcengineering/training'
-  import { AttributeBarEditor, Card, createQuery, KeyedAttribute } from '@hcengineering/presentation'
+  import type { Training, TrainingRequest } from '@velcode/training'
+  import { AttributeBarEditor, Card, createQuery, KeyedAttribute } from '@velcode/presentation'
   import training from '../plugin'
   import { canChangeTrainingRequestOwner, changeTrainingRequestOwner } from '../utils'
   import PanelTitle from './PanelTitle.svelte'

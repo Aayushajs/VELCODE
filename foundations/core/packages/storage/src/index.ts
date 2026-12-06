@@ -19,8 +19,8 @@ import {
   type MeasureContext,
   type StorageIterator,
   type WorkspaceDataId
-} from '@hcengineering/core'
-import { PlatformError, unknownError } from '@hcengineering/platform'
+} from '@velcode/core'
+import { PlatformError, unknownError } from '@velcode/platform'
 import { type Readable } from 'stream'
 
 export type ListBlobResult = Omit<Blob, 'contentType' | 'version'> & { contentType?: string }

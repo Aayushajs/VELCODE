@@ -3,12 +3,12 @@
 -->
 
 <script lang="ts">
-  import contact, { type Employee } from '@hcengineering/contact'
-  import { UserInfo } from '@hcengineering/contact-resources'
-  import { type Ref, SortingOrder } from '@hcengineering/core'
-  import { createQuery, DocPopup } from '@hcengineering/presentation'
-  import { StateTag, StateType } from '@hcengineering/ui'
-  import type { TrainingRequest } from '@hcengineering/training'
+  import contact, { type Employee } from '@velcode/contact'
+  import { UserInfo } from '@velcode/contact-resources'
+  import { type Ref, SortingOrder } from '@velcode/core'
+  import { createQuery, DocPopup } from '@velcode/presentation'
+  import { StateTag, StateType } from '@velcode/ui'
+  import type { TrainingRequest } from '@velcode/training'
   import {
     compareCompletionMapValueState,
     type CompletionMap,

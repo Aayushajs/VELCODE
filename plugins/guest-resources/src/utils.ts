@@ -1,17 +1,13 @@
-import {
-  type AccountClient,
-  type WorkspaceLoginInfo,
-  getClient as getAccountClientRaw
-} from '@hcengineering/account-client'
-import client from '@hcengineering/client'
-import { type Doc, AccountRole } from '@hcengineering/core'
-import login from '@hcengineering/login'
-import { getMetadata, getResource, setMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
-import { getCurrentLocation, navigate } from '@hcengineering/ui'
-import view from '@hcengineering/view'
-import { getObjectLinkFragment } from '@hcengineering/view-resources'
-import { workbenchId } from '@hcengineering/workbench'
+import { type AccountClient, type WorkspaceLoginInfo, getClient as getAccountClientRaw } from '@velcode/account-client'
+import client from '@velcode/client'
+import { type Doc, AccountRole } from '@velcode/core'
+import login from '@velcode/login'
+import { getMetadata, getResource, setMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
+import { getCurrentLocation, navigate } from '@velcode/ui'
+import view from '@velcode/view'
+import { getObjectLinkFragment } from '@velcode/view-resources'
+import { workbenchId } from '@velcode/workbench'
 
 function getAccountClient (token: string | undefined | null): AccountClient {
   const accountsUrl = getMetadata(login.metadata.AccountsUrl)

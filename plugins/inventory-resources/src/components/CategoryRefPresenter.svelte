@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import inventory, { Category } from '@hcengineering/inventory'
-  import { createQuery } from '@hcengineering/presentation'
+  import { Ref } from '@velcode/core'
+  import inventory, { Category } from '@velcode/inventory'
+  import { createQuery } from '@velcode/presentation'
   import CategoryPresenter from './CategoryPresenter.svelte'
 
   export let value: Ref<Category>

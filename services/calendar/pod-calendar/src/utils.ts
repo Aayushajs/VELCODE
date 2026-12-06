@@ -13,19 +13,10 @@
 // limitations under the License.
 //
 
-import { AccountClient, IntegrationSecretKey } from '@hcengineering/account-client'
-import { Event, RecurringRule, calendarIntegrationKind } from '@hcengineering/calendar'
-import {
-  Doc,
-  Hierarchy,
-  MeasureContext,
-  Mixin,
-  Ref,
-  systemAccountUuid,
-  Timestamp,
-  WorkspaceUuid
-} from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
+import { AccountClient, IntegrationSecretKey } from '@velcode/account-client'
+import { Event, RecurringRule, calendarIntegrationKind } from '@velcode/calendar'
+import { Doc, Hierarchy, MeasureContext, Mixin, Ref, systemAccountUuid, Timestamp, WorkspaceUuid } from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
 import { Credentials, OAuth2Client } from 'google-auth-library'
 import { calendar_v3, google } from 'googleapis'
 import config from './config'

@@ -4,10 +4,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, onMount } from 'svelte'
-  import { Button, Label, themeStore } from '@hcengineering/ui'
-  import type { Issue } from '@hcengineering/tracker'
+  import { Button, Label, themeStore } from '@velcode/ui'
+  import type { Issue } from '@velcode/tracker'
   import type { PrimaryEdit, CascadeShift } from './lib/types'
-  import { computeCascadeBodyHeight } from '@hcengineering/gantt'
+  import { computeCascadeBodyHeight } from '@velcode/gantt'
   import tracker from '../../plugin'
 
   /**

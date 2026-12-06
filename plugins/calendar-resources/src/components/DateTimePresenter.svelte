@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
-  import { DateRangeMode } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import { DAY, DateRangePresenter, HOUR, MINUTE, themeStore } from '@hcengineering/ui'
+  import { Event } from '@velcode/calendar'
+  import { DateRangeMode } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import { DAY, DateRangePresenter, HOUR, MINUTE, themeStore } from '@velcode/ui'
   import calendar from '../plugin'
 
   export let value: Event

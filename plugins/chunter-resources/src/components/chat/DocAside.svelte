@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Class, Doc, Mixin, Ref, Space } from '@hcengineering/core'
+  import core, { Class, Doc, Mixin, Ref, Space } from '@velcode/core'
   import {
     AttributeBarEditor,
     getClient,
     getFiltredKeys,
     isCollectionAttr,
     KeyedAttribute
-  } from '@hcengineering/presentation'
-  import { Scroller } from '@hcengineering/ui'
-  import { ClassAttributeBar, getDocMixins } from '@hcengineering/view-resources'
-  import { ObjectChatPanel } from '@hcengineering/chunter'
+  } from '@velcode/presentation'
+  import { Scroller } from '@velcode/ui'
+  import { ClassAttributeBar, getDocMixins } from '@velcode/view-resources'
+  import { ObjectChatPanel } from '@velcode/chunter'
 
   export let object: Doc
   export let objectChatPanel: ObjectChatPanel | undefined

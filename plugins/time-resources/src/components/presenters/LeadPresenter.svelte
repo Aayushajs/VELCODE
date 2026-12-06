@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { getName } from '@hcengineering/contact'
-  import core, { Space } from '@hcengineering/core'
-  import lead, { Customer, Lead } from '@hcengineering/lead'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
+  import { getName } from '@velcode/contact'
+  import core, { Space } from '@velcode/core'
+  import lead, { Customer, Lead } from '@velcode/lead'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
 
   export let value: Lead
   export let withoutSpace: boolean

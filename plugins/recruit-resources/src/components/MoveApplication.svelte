@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { ExpandRightDouble } from '@hcengineering/contact-resources'
-  import { FindOptions, Status as TaskStatus } from '@hcengineering/core'
-  import { OK, Severity, Status } from '@hcengineering/platform'
-  import presentation, { Card, SpaceSelect, createQuery, getClient } from '@hcengineering/presentation'
-  import type { Applicant, Vacancy } from '@hcengineering/recruit'
-  import { getStates } from '@hcengineering/task'
-  import { typeStore } from '@hcengineering/task-resources'
+  import contact from '@velcode/contact'
+  import { ExpandRightDouble } from '@velcode/contact-resources'
+  import { FindOptions, Status as TaskStatus } from '@velcode/core'
+  import { OK, Severity, Status } from '@velcode/platform'
+  import presentation, { Card, SpaceSelect, createQuery, getClient } from '@velcode/presentation'
+  import type { Applicant, Vacancy } from '@velcode/recruit'
+  import { getStates } from '@velcode/task'
+  import { typeStore } from '@velcode/task-resources'
   import ui, {
     Button,
     ColorPopup,
@@ -35,9 +35,9 @@
     getPlatformColorDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import { statusStore } from '@hcengineering/view-resources'
-  import { moveToSpace } from '@hcengineering/view-resources/src/utils'
+  } from '@velcode/ui'
+  import { statusStore } from '@velcode/view-resources'
+  import { moveToSpace } from '@velcode/view-resources/src/utils'
   import { createEventDispatcher } from 'svelte'
   import recruit from '../plugin'
   import ApplicationPresenter from './ApplicationPresenter.svelte'

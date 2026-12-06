@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { closeWidget, minimizeSidebar, WidgetState } from '@hcengineering/workbench-resources'
-  import { createQuery } from '@hcengineering/presentation'
-  import { MeetingMinutes, MeetingStatus, Room } from '@hcengineering/love'
-  import { Loading } from '@hcengineering/ui'
+  import { closeWidget, minimizeSidebar, WidgetState } from '@velcode/workbench-resources'
+  import { createQuery } from '@velcode/presentation'
+  import { MeetingMinutes, MeetingStatus, Room } from '@velcode/love'
+  import { Loading } from '@velcode/ui'
 
   import love from '../../../plugin'
   import VideoTab from './VideoTab.svelte'

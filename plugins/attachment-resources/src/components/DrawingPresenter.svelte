@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { type Drawing } from '@hcengineering/attachment'
-  import { DateRangeMode } from '@hcengineering/core'
-  import { DatePresenter, IconScribble } from '@hcengineering/ui'
-  import { PersonIdPresenter } from '@hcengineering/view-resources'
+  import { type Drawing } from '@velcode/attachment'
+  import { DateRangeMode } from '@velcode/core'
+  import { DatePresenter, IconScribble } from '@velcode/ui'
+  import { PersonIdPresenter } from '@velcode/view-resources'
 
   export let value: Drawing
 </script>

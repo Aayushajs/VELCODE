@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import { AttributeModel } from '@hcengineering/view'
-  import activity, { DocAttributeUpdates, DocUpdateMessageViewlet } from '@hcengineering/activity'
+  import { Label } from '@velcode/ui'
+  import { AttributeModel } from '@velcode/view'
+  import activity, { DocAttributeUpdates, DocUpdateMessageViewlet } from '@velcode/activity'
 
   import ChangeAttributesTemplate from './ChangeAttributesTemplate.svelte'
 

@@ -43,7 +43,7 @@ import {
   ThreadMeta,
   FindMessagesMetaParams,
   BlobID
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 
 export interface DbAdapter {
   // MessageMeta

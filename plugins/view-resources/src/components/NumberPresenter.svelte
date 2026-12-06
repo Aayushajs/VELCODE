@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { IntlString } from '@hcengineering/platform'
+  import { IntlString } from '@velcode/platform'
   import NumberEditor from './NumberEditor.svelte'
-  import { AnyAttribute } from '@hcengineering/core'
+  import { AnyAttribute } from '@velcode/core'
 
   export let value: number | undefined
   export let label: IntlString

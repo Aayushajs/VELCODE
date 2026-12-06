@@ -13,22 +13,22 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WorkbenchTab } from '@hcengineering/workbench'
+  import { WorkbenchTab } from '@velcode/workbench'
   import {
     getNotificationsCount,
     InboxNotificationsClientImpl,
     isActivityNotification,
     isMentionNotification,
     NotifyMarker
-  } from '@hcengineering/notification-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { InboxNotification } from '@hcengineering/notification'
+  } from '@velcode/notification-resources'
+  import { getClient } from '@velcode/presentation'
+  import { InboxNotification } from '@velcode/notification'
   import { onDestroy } from 'svelte'
-  import { concatLink, Doc, Ref } from '@hcengineering/core'
-  import view, { decodeObjectURI } from '@hcengineering/view'
-  import { chunterId } from '@hcengineering/chunter'
-  import { parseLinkId } from '@hcengineering/view-resources'
-  import { parseLocation } from '@hcengineering/ui'
+  import { concatLink, Doc, Ref } from '@velcode/core'
+  import view, { decodeObjectURI } from '@velcode/view'
+  import { chunterId } from '@velcode/chunter'
+  import { parseLinkId } from '@velcode/view-resources'
+  import { parseLocation } from '@velcode/ui'
 
   import chunter from '../plugin'
 

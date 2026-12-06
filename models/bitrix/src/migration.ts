@@ -19,9 +19,9 @@ import {
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
+} from '@velcode/model'
 import bitrix from './plugin'
-import { bitrixId } from '@hcengineering/bitrix'
+import { bitrixId } from '@velcode/bitrix'
 
 export const bitrixOperation: MigrateOperation = {
   async migrate (client: MigrationClient): Promise<void> {},

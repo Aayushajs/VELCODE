@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { TypeDate } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { DateRangePresenter } from '@hcengineering/ui'
+  import { TypeDate } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { DateRangePresenter } from '@velcode/ui'
 
   export let value: number | null | undefined
   export let type: TypeDate | undefined

@@ -2,8 +2,8 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 -->
 <script lang="ts">
-  import type { Issue } from '@hcengineering/tracker'
-  import { statusStore } from '@hcengineering/view-resources'
+  import type { Issue } from '@velcode/tracker'
+  import { statusStore } from '@velcode/view-resources'
 
   export let issue: Issue
 

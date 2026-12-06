@@ -1,4 +1,4 @@
-import card, { type MasterTag } from '@hcengineering/card'
+import card, { type MasterTag } from '@velcode/card'
 import core, {
   type AnyAttribute,
   type ArrOf,
@@ -13,9 +13,9 @@ import core, {
   type Ref,
   type RefTo,
   type Type
-} from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import { type AttributeSlotModel, type Process, type SlotModel, type Transition } from '@hcengineering/process'
+} from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import { type AttributeSlotModel, type Process, type SlotModel, type Transition } from '@velcode/process'
 import { deepEqual } from 'fast-equals'
 import processPlugin from './plugin'
 

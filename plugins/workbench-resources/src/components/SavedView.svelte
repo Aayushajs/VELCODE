@@ -1,8 +1,8 @@
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { AccountRole, Ref, getCurrentAccount, toIdMap } from '@hcengineering/core'
-  import { copyTextToClipboard, createQuery, getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
+  import contact from '@velcode/contact'
+  import { AccountRole, Ref, getCurrentAccount, toIdMap } from '@velcode/core'
+  import { copyTextToClipboard, createQuery, getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting'
   import {
     Action,
     IconAdd,
@@ -16,8 +16,8 @@
     locationToUrl,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
-  import view, { Filter, FilteredView, ViewOptions, Viewlet } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view, { Filter, FilteredView, ViewOptions, Viewlet } from '@velcode/view'
   import {
     EditBoxPopup,
     TreeItem,
@@ -31,7 +31,7 @@
     setFilters,
     setViewOptions,
     viewOptionStore
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import copy from 'fast-copy'
   import { createEventDispatcher } from 'svelte'
   import TodoCheck from './icons/TodoCheck.svelte'

@@ -28,13 +28,8 @@ import {
   type SessionData,
   type Timestamp,
   type Tx
-} from '@hcengineering/core'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type ServerFindOptions
-} from '@hcengineering/server-core'
+} from '@velcode/core'
+import { BaseMiddleware, type Middleware, type PipelineContext, type ServerFindOptions } from '@velcode/server-core'
 
 interface Query {
   key: string

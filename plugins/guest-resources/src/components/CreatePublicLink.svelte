@@ -13,18 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Timestamp } from '@hcengineering/core'
-  import { PublicLink, createPublicLink } from '@hcengineering/guest'
-  import presentaion, {
-    Card,
-    MessageBox,
-    copyTextToClipboard,
-    createQuery,
-    getClient
-  } from '@hcengineering/presentation'
-  import { Button, Loading, showPopup, ticker } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { getObjectLinkFragment } from '@hcengineering/view-resources'
+  import { Doc, Timestamp } from '@velcode/core'
+  import { PublicLink, createPublicLink } from '@velcode/guest'
+  import presentaion, { Card, MessageBox, copyTextToClipboard, createQuery, getClient } from '@velcode/presentation'
+  import { Button, Loading, showPopup, ticker } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { getObjectLinkFragment } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import guest from '../plugin'
 

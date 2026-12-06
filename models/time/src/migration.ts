@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { TxOperations } from '@hcengineering/core'
+import { TxOperations } from '@velcode/core'
 import {
   type MigrateOperation,
   type MigrationClient,
@@ -22,10 +22,10 @@ import {
   tryMigrate,
   tryUpgrade,
   createDefaultSpace
-} from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import tags from '@hcengineering/tags'
-import { timeId, ToDoPriority } from '@hcengineering/time'
+} from '@velcode/model'
+import core from '@velcode/model-core'
+import tags from '@velcode/tags'
+import { timeId, ToDoPriority } from '@velcode/time'
 import { DOMAIN_TIME } from '.'
 import time from './plugin'
 

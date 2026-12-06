@@ -1,8 +1,8 @@
 <script lang="ts">
-  import calendarPlugin from '@hcengineering/calendar'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { PersonPresenter } from '@hcengineering/contact-resources'
-  import { Chevron, Label } from '@hcengineering/ui'
+  import calendarPlugin from '@velcode/calendar'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { PersonPresenter } from '@velcode/contact-resources'
+  import { Chevron, Label } from '@velcode/ui'
   import { EventPersonMapping } from '../../../types'
   import TimePresenter from '../../presenters/TimePresenter.svelte'
   import { isVisibleMe } from '../utils'

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Association, AssociationQuery, Doc } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import core, { Association, AssociationQuery, Doc } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
   import { createEventDispatcher } from 'svelte'
 
   import RelationEditor from './RelationEditor.svelte'

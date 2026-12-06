@@ -14,8 +14,8 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Button, Label, Toggle } from '@hcengineering/ui'
-  import globalProfile from '@hcengineering/global-profile'
+  import { Button, Label, Toggle } from '@velcode/ui'
+  import globalProfile from '@velcode/global-profile'
   import ProfileField from './ProfileField.svelte'
 
   export let firstName: string = ''

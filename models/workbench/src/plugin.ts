@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { type Doc, type Ref, type Space } from '@hcengineering/core'
-import { type IntlString, type Resource, mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { workbenchId } from '@hcengineering/workbench'
-import workbench from '@hcengineering/workbench-resources/src/plugin'
-import type { ActionCategory, ViewActionAvailabilityFunction } from '@hcengineering/view'
+import { type Doc, type Ref, type Space } from '@velcode/core'
+import { type IntlString, type Resource, mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { workbenchId } from '@velcode/workbench'
+import workbench from '@velcode/workbench-resources/src/plugin'
+import type { ActionCategory, ViewActionAvailabilityFunction } from '@velcode/view'
 
 export default mergeIds(workbenchId, workbench, {
   component: {

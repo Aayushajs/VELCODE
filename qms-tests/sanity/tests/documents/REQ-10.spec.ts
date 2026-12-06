@@ -30,7 +30,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
     await allure.description(
       'Requirement\nUser is the owner of the workspace and can create roles and setup permissions'
     )
-    await allure.tms('TESTS-341', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-341')
+    await allure.tms('TESTS-341', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-341')
     await test.step('2. Check user role', async () => {
       const settingsPage = new SettingsPage(page)
       await settingsPage.openProfileMenu()
@@ -54,7 +54,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
     await allure.description(
       'Requirement\nUser is a space manager and can create a new document from the New Doc blue button'
     )
-    await allure.tms('TESTS-347', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-347')
+    await allure.tms('TESTS-347', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-347')
     await test.step('2. create new document as manager role', async () => {
       const completeDocument: NewDocument = {
         template: 'HR (HR)',
@@ -89,7 +89,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
     await allure.description(
       'Requirement\nUser is not a part of space members and cannot see or edit any document from that space'
     )
-    await allure.tms('TESTS-402', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-402')
+    await allure.tms('TESTS-402', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-402')
     await test.step('2. check if non member can see space', async () => {
       const folderName = faker.word.words(1)
       const documentContentPage = new DocumentContentPage(page)
@@ -105,7 +105,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
     await allure.description(
       'Requirement\nUser is only part as a member and cannot see or edit any document from that space'
     )
-    await allure.tms('TESTS-403', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-403')
+    await allure.tms('TESTS-403', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-403')
     await test.step('2. check if non member edit or create a new doc in space', async () => {
       const folderName = faker.word.words(1)
       const documentContentPage = new DocumentContentPage(page)
@@ -124,7 +124,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
 
   test('TESTS-404. As a space member only, I cannot create any doc from that space', async ({ page, browser }) => {
     await allure.description('Requirement\nUser is not able to create any document from that space')
-    await allure.tms('TESTS-404', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-404')
+    await allure.tms('TESTS-404', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-404')
     const folderName = faker.word.words(1)
     const userThirdPage = await getThirdPage(browser)
     const documentContentPage = new DocumentContentPage(page)
@@ -150,7 +150,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
       title: `Complete document-${generateId()}`,
       description: `Complete document description-${generateId()}`
     }
-    await allure.tms('TESTS-405', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-405')
+    await allure.tms('TESTS-405', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-405')
     await test.step('2. cCheck if user can not create documents as a space member', async () => {
       const folderName = faker.word.words(1)
       const documentContentPage = new DocumentContentPage(page)
@@ -175,7 +175,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents ensure that documents of ex
     await allure.description(
       'Requirement\nUser is not a part of space members and cannot see or edit any document from that space'
     )
-    await allure.tms('TESTS-390', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-390')
+    await allure.tms('TESTS-390', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-390')
     const folderName = faker.word.words(1)
     const userSecondPage = await getSecondPage(browser)
     const documentContentPage = new DocumentContentPage(page)

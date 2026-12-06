@@ -14,14 +14,14 @@
 // limitations under the License.
 //
 
-import { type Ref } from '@hcengineering/core'
-import { type IntlString, type Resource, mergeIds } from '@hcengineering/platform'
-import { telegramId } from '@hcengineering/telegram'
-import telegram from '@hcengineering/telegram-resources/src/plugin'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import type { DocUpdateMessageViewlet } from '@hcengineering/activity'
-import { type TemplateFieldFunc } from '@hcengineering/templates'
-import { type NotificationGroup } from '@hcengineering/notification'
+import { type Ref } from '@velcode/core'
+import { type IntlString, type Resource, mergeIds } from '@velcode/platform'
+import { telegramId } from '@velcode/telegram'
+import telegram from '@velcode/telegram-resources/src/plugin'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import type { DocUpdateMessageViewlet } from '@velcode/activity'
+import { type TemplateFieldFunc } from '@velcode/templates'
+import { type NotificationGroup } from '@velcode/notification'
 
 export default mergeIds(telegramId, telegram, {
   string: {

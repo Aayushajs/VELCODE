@@ -14,7 +14,7 @@
 // limitations under the License.
 //
 
-import { getClient as getAccountClient } from '@hcengineering/account-client'
+import { getClient as getAccountClient } from '@velcode/account-client'
 import type {
   Account,
   AccountRole,
@@ -25,26 +25,19 @@ import type {
   Space,
   TxOperations,
   WorkspaceInfoWithStatus
-} from '@hcengineering/core'
-import core, { hasAccountRole } from '@hcengineering/core'
-import login from '@hcengineering/login'
-import { getMetadata, getResource, setMetadata } from '@hcengineering/platform'
+} from '@velcode/core'
+import core, { hasAccountRole } from '@velcode/core'
+import login from '@velcode/login'
+import { getMetadata, getResource, setMetadata } from '@velcode/platform'
 import presentation, {
   clearWorkspaceFaviconCache,
   closeClient,
   getClient,
   setPresentationCookie
-} from '@hcengineering/presentation'
-import {
-  closePanel,
-  getCurrentLocation,
-  type Location,
-  location,
-  navigate,
-  setMetadataLocalStorage
-} from '@hcengineering/ui'
-import view from '@hcengineering/view'
-import workbench, { type Application, type NavigatorModel } from '@hcengineering/workbench'
+} from '@velcode/presentation'
+import { closePanel, getCurrentLocation, type Location, location, navigate, setMetadataLocalStorage } from '@velcode/ui'
+import view from '@velcode/view'
+import workbench, { type Application, type NavigatorModel } from '@velcode/workbench'
 import { derived, writable } from 'svelte/store'
 
 export const workspaceCreating = writable<number | undefined>(undefined)

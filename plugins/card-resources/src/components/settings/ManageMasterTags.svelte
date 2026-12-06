@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import { clearSettingsStore } from '@hcengineering/setting-resources'
+  import { MasterTag } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import { clearSettingsStore } from '@velcode/setting-resources'
   import {
     Icon,
     IconOpenedArrow,
@@ -25,10 +25,10 @@
     getCurrentResolvedLocation,
     navigate,
     resolvedLocationStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onDestroy } from 'svelte'
   import card from '../../plugin'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
 
   export let categoryName: string
 
@@ -64,15 +64,15 @@
 
 {#each tags as tag}
   <button
-    class="hulyTaskNavLink-container font-regular-14"
+    class="velcodeTaskNavLink-container font-regular-14"
     class:selected={tag._id === selectedTagId}
     on:click={() => {
       selectProjectType(tag._id)
     }}
   >
-    <div class="hulyTaskNavLink-avatar">
+    <div class="velcodeTaskNavLink-avatar">
       {#if tag.icon}
-        <div class="hulyTaskNavLink-icon">
+        <div class="velcodeTaskNavLink-icon">
           <Icon
             icon={tag.icon === view.ids.IconWithEmoji ? IconWithEmoji : (tag.icon ?? card.icon.MasterTag)}
             iconProps={tag.icon === view.ids.IconWithEmoji ? { icon: tag.color } : {}}
@@ -82,11 +82,11 @@
         </div>
       {/if}
     </div>
-    <div class="hulyTaskNavLink-content">
-      <span class="hulyTaskNavLink-content__title"><Label label={tag.label} /></span>
+    <div class="velcodeTaskNavLink-content">
+      <span class="velcodeTaskNavLink-content__title"><Label label={tag.label} /></span>
     </div>
     {#if tag._id === selectedTagId}
-      <div class="hulyTaskNavLink-icon right">
+      <div class="velcodeTaskNavLink-icon right">
         <IconOpenedArrow size={'small'} />
       </div>
     {/if}
@@ -94,7 +94,7 @@
 {/each}
 
 <style lang="scss">
-  .hulyTaskNavLink-container {
+  .velcodeTaskNavLink-container {
     display: flex;
     align-items: center;
     flex-shrink: 0;
@@ -109,7 +109,7 @@
     &.selected {
       cursor: auto;
     }
-    .hulyTaskNavLink-avatar {
+    .velcodeTaskNavLink-avatar {
       display: flex;
       justify-content: center;
       align-items: center;
@@ -120,7 +120,7 @@
       background-color: var(--global-ui-BackgroundColor);
       border-radius: 0.375rem;
     }
-    .hulyTaskNavLink-icon {
+    .velcodeTaskNavLink-icon {
       flex-shrink: 0;
       width: 1rem;
       height: 1rem;
@@ -130,7 +130,7 @@
         visibility: hidden;
       }
     }
-    .hulyTaskNavLink-content {
+    .velcodeTaskNavLink-content {
       display: flex;
       flex-direction: column;
       gap: 0.125rem;
@@ -155,14 +155,14 @@
     &.selected {
       background-color: var(--global-ui-highlight-BackgroundColor);
 
-      .hulyTaskNavLink-icon {
+      .velcodeTaskNavLink-icon {
         color: var(--global-accent-TextColor);
 
         &.right {
           visibility: visible;
         }
       }
-      .hulyTaskNavLink-content .hulyTaskNavLink-content__title {
+      .velcodeTaskNavLink-content .velcodeTaskNavLink-content__title {
         font-weight: 700;
         color: var(--global-accent-TextColor);
       }

@@ -1,7 +1,7 @@
 //
 // Copyright © 2023 Hardcore Engineering Inc.
 //
-import chunter, { ChatMessage } from '@hcengineering/chunter'
+import chunter, { ChatMessage } from '@velcode/chunter'
 import core, {
   PersonId,
   AttachedData,
@@ -11,9 +11,9 @@ import core, {
   Ref,
   TxOperations,
   withContext
-} from '@hcengineering/core'
-import github, { DocSyncInfo, GithubIntegrationRepository, GithubProject } from '@hcengineering/github'
-import { LiveQuery } from '@hcengineering/query'
+} from '@velcode/core'
+import github, { DocSyncInfo, GithubIntegrationRepository, GithubProject } from '@velcode/github'
+import { LiveQuery } from '@velcode/query'
 import { deepEqual } from 'fast-equals'
 import {
   ContainerFocus,
@@ -34,7 +34,7 @@ import {
   isGHWriteAllowed
 } from './utils'
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import { IssueComment, IssueCommentCreatedEvent, IssueCommentEvent } from '@octokit/webhooks-types'
 import config from '../config'
 
@@ -384,8 +384,8 @@ export class CommentSyncManager implements DocSyncManager {
     }
   }
 
-  isHulyLinkComment (message: string): boolean {
-    return message.includes('<p>Connected to') && message.includes('Huly&reg;')
+  isVelcodeLinkComment (message: string): boolean {
+    return message.includes('<p>Connected to') && message.includes('Velcode&reg;')
   }
 
   private async createComment (
@@ -401,7 +401,7 @@ export class CommentSyncManager implements DocSyncManager {
       attachments: 0
     }
     // Check if it is Connected message.
-    if ((comment as any).performed_via_github_app !== undefined && this.isHulyLinkComment(comment.body)) {
+    if ((comment as any).performed_via_github_app !== undefined && this.isVelcodeLinkComment(comment.body)) {
       // No need to create comment on platform.
       return
     }

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { AccountClient, Integration } from '@hcengineering/account-client'
-import { calendarIntegrationKind } from '@hcengineering/calendar'
+import { AccountClient, Integration } from '@velcode/account-client'
+import { calendarIntegrationKind } from '@velcode/calendar'
 
 export async function getIntegrations (client: AccountClient): Promise<Integration[]> {
   return (await client.listIntegrations({ kind: calendarIntegrationKind })) ?? []

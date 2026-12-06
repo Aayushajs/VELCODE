@@ -13,14 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  type Class,
-  type Doc,
-  type FullTextSearchContext,
-  type Hierarchy,
-  type ModelDb,
-  type Ref
-} from '@hcengineering/core'
+import { type Class, type Doc, type FullTextSearchContext, type Hierarchy, type ModelDb, type Ref } from '@velcode/core'
 
 /**
  * @public

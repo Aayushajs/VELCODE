@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card, MasterTag } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { AnySvelteComponent, tooltip } from '@hcengineering/ui'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { Card, MasterTag } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { Asset, getEmbeddedLabel } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { AnySvelteComponent, tooltip } from '@velcode/ui'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
 
   import card from '../plugin'
   import { getCardIds, getCardVersion } from '../cardUtils'

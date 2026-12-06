@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { addStringsLoader, loadMetadata } from '@hcengineering/platform'
-import globalProfile, { globalProfileId } from '@hcengineering/global-profile'
+import { addStringsLoader, loadMetadata } from '@velcode/platform'
+import globalProfile, { globalProfileId } from '@velcode/global-profile'
 
 addStringsLoader(globalProfileId, async (lang: string) => await import(`../lang/${lang}.json`))
 

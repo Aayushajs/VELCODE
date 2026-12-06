@@ -1,7 +1,7 @@
-import { AccountUuid, MarkupBlobRef, Ref } from '@hcengineering/core'
-import document, { Document, getFirstRank, Teamspace } from '@hcengineering/document'
-import { makeRank } from '@hcengineering/rank'
-import { markdownToMarkup } from '@hcengineering/text-markdown'
+import { AccountUuid, MarkupBlobRef, Ref } from '@velcode/core'
+import document, { Document, getFirstRank, Teamspace } from '@velcode/document'
+import { makeRank } from '@velcode/rank'
+import { markdownToMarkup } from '@velcode/text-markdown'
 import {
   BaseFunctionsArgs,
   RunnableFunctionWithoutParse,

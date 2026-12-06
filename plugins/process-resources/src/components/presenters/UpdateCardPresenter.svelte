@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { AnyAttribute } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { MethodParams, Process, Step } from '@hcengineering/process'
-  import { Icon, IconError, Label, tooltip } from '@hcengineering/ui'
+  import { Card } from '@velcode/card'
+  import { AnyAttribute } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { MethodParams, Process, Step } from '@velcode/process'
+  import { Icon, IconError, Label, tooltip } from '@velcode/ui'
   import plugin from '../../plugin'
   import UpdateAttributePresenter from './UpdateAttributePresenter.svelte'
 

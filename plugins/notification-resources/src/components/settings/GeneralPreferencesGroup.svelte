@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import notification, { NotificationProvider } from '@hcengineering/notification'
-  import core, { Ref } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
+  import { getClient } from '@velcode/presentation'
+  import notification, { NotificationProvider } from '@velcode/notification'
+  import core, { Ref } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
 
   import { providersSettings } from '../../utils'
   import ProviderPreferences from './ProviderPreferences.svelte'

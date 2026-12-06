@@ -1,1 +1,1 @@
-export { RateLimiter } from '@hcengineering/core'
+export { RateLimiter } from '@velcode/core'

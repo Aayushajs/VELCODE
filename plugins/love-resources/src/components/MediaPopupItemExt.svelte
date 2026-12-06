@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Avatar, getPersonByPersonRefStore } from '@hcengineering/contact-resources'
-  import { Button } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Avatar, getPersonByPersonRefStore } from '@velcode/contact-resources'
+  import { Button } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import love from '../plugin'
   import { currentRoom, infos, myInfo, myOffice } from '../stores'
@@ -48,10 +48,10 @@
       <div class="flex-between items-start flex-gap-2 mt-2">
         <!-- Avatars -->
         {#if overLimit}
-          <div class="hulyCombineAvatars-container">
+          <div class="velcodeCombineAvatars-container">
             {#each participants.slice(0, limit) as participant, i (participant._id)}
               <div
-                class="hulyCombineAvatar x-small"
+                class="velcodeCombineAvatar x-small"
                 data-over={i === limit - 1 && overLimit ? `+${participants.length - limit + 1}` : undefined}
               >
                 <Avatar

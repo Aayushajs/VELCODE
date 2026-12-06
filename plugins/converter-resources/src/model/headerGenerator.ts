@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, Hierarchy, Ref } from '@hcengineering/core'
-import { translate, type IntlString } from '@hcengineering/platform'
-import type { AttributeModel } from '@hcengineering/view'
+import type { Class, Doc, Hierarchy, Ref } from '@velcode/core'
+import { translate, type IntlString } from '@velcode/platform'
+import type { AttributeModel } from '@velcode/view'
 import { isIntlString } from '../formatter/utils'
 
 /**

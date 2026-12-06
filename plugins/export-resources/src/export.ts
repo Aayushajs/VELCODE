@@ -10,12 +10,12 @@
 //
 // See the License for the specific language governing permissions and
 // limitations under the License.
-import { type Class, type Doc, type DocumentQuery, type Ref } from '@hcengineering/core'
-import presentation from '@hcengineering/presentation'
-import { addNotification, NotificationSeverity } from '@hcengineering/ui'
-import { getMetadata, translate } from '@hcengineering/platform'
-import { type RelationDefinition } from '@hcengineering/export'
-import { getCurrentLanguage } from '@hcengineering/theme'
+import { type Class, type Doc, type DocumentQuery, type Ref } from '@velcode/core'
+import presentation from '@velcode/presentation'
+import { addNotification, NotificationSeverity } from '@velcode/ui'
+import { getMetadata, translate } from '@velcode/platform'
+import { type RelationDefinition } from '@velcode/export'
+import { getCurrentLanguage } from '@velcode/theme'
 import ExportNotification from './components/ExportNotification.svelte'
 import plugin from './plugin'
 

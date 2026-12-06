@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Contact } from '@hcengineering/contact'
-  import { DocumentUpdate, Ref } from '@hcengineering/core'
-  import { Floor, GRID_WIDTH, Room, getFreeSpace } from '@hcengineering/love'
-  import { getClient } from '@hcengineering/presentation'
+  import { Contact } from '@velcode/contact'
+  import { DocumentUpdate, Ref } from '@velcode/core'
+  import { Floor, GRID_WIDTH, Room, getFreeSpace } from '@velcode/love'
+  import { getClient } from '@velcode/presentation'
   import {
     ButtonIcon,
     DropdownLabels,
@@ -26,7 +26,7 @@
     Scroller,
     eventToHTMLElement,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import lovePlg from '../plugin'
   import { floors, lockedRoom, selectedFloor } from '../stores'
@@ -302,7 +302,7 @@
   })
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <DropdownLabels
       {items}
@@ -315,7 +315,7 @@
     />
     <svelte:fragment slot="actions">
       <ButtonIcon icon={IconAdd} size={'small'} on:click={addRoom} />
-      <div class="hulyHeader-divider short" />
+      <div class="velcodeHeader-divider short" />
       <ModernButton
         label={lovePlg.string.FinalizeEditing}
         kind={'primary'}
@@ -324,7 +324,7 @@
       />
     </svelte:fragment>
   </Header>
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     <Scroller bind:divScroll padding={'1rem'} bottomPadding={'1rem'} horizontal>
       <FloorGrid
         bind:floorContainer

@@ -12,10 +12,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { type OfficeSettings } from '@hcengineering/setting'
-  import { Breadcrumb, Header, Label, Scroller, Toggle } from '@hcengineering/ui'
+  import core from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import setting, { type OfficeSettings } from '@velcode/setting'
+  import { Breadcrumb, Header, Label, Scroller, Toggle } from '@velcode/ui'
   import settingsRes from '../plugin'
 
   let loading = true
@@ -76,18 +76,18 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb label={settingsRes.string.OfficeSettings} size={'large'} isCurrent />
   </Header>
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     {#if loading}
       <div class="w-full h-full flex-col-center justify-center">
         <!-- Loading... -->
       </div>
     {:else}
       <Scroller align={'center'} padding={'var(--spacing-3)'} bottomPadding={'var(--spacing-3)'}>
-        <div class="hulyComponent-content flex-col flex-gap-4">
+        <div class="velcodeComponent-content flex-col flex-gap-4">
           <div class="title"><Label label={settingsRes.string.OfficeDefaultSettings} /></div>
 
           <div class="flex-col flex-gap-4 mt-6">

@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { SpaceMembers } from '@hcengineering/contact-resources'
-  import contact from '@hcengineering/contact-resources/src/plugin'
-  import core from '@hcengineering/core'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { TemplateCategory } from '@hcengineering/templates'
-  import { EditBox, Grid, Label } from '@hcengineering/ui'
-  import { BooleanPresenter } from '@hcengineering/view-resources'
+  import { SpaceMembers } from '@velcode/contact-resources'
+  import contact from '@velcode/contact-resources/src/plugin'
+  import core from '@velcode/core'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { TemplateCategory } from '@velcode/templates'
+  import { EditBox, Grid, Label } from '@velcode/ui'
+  import { BooleanPresenter } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import templates from '../plugin'
 

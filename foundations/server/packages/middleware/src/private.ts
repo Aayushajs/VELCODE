@@ -31,14 +31,9 @@ import core, {
   type TxCUD,
   TxProcessor,
   systemAccountUuid
-} from '@hcengineering/core'
-import platform, { PlatformError, Severity, Status } from '@hcengineering/platform'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type TxMiddlewareResult
-} from '@hcengineering/server-core'
+} from '@velcode/core'
+import platform, { PlatformError, Severity, Status } from '@velcode/platform'
+import { BaseMiddleware, type Middleware, type PipelineContext, type TxMiddlewareResult } from '@velcode/server-core'
 export const DOMAIN_PREFERENCE = 'preference' as Domain
 
 /**

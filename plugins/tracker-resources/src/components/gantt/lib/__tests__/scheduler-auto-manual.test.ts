@@ -4,9 +4,9 @@
 //
 
 import { simulateCascade } from '../scheduler'
-import { newCascadeToken } from '@hcengineering/gantt'
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+import { newCascadeToken } from '@velcode/gantt'
+import type { Issue, IssueRelation } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 import type { PrimaryEdit } from '../types'
 
 function issue (

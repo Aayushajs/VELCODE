@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Icon, Label } from '@hcengineering/ui'
-  import { GithubIntegrationRepository } from '@hcengineering/github'
+  import { Ref } from '@velcode/core'
+  import { Icon, Label } from '@velcode/ui'
+  import { GithubIntegrationRepository } from '@velcode/github'
   import github from '../plugin'
   import { integrationRepositories } from './utils'
 

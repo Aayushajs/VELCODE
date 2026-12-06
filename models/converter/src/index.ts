@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { type Builder, Mixin } from '@hcengineering/model'
-import core, { TClass } from '@hcengineering/model-core'
-import converter, { type MarkdownValueFormatter, type ValueFormatter } from '@hcengineering/converter'
-import type { Resource } from '@hcengineering/platform'
+import { type Builder, Mixin } from '@velcode/model'
+import core, { TClass } from '@velcode/model-core'
+import converter, { type MarkdownValueFormatter, type ValueFormatter } from '@velcode/converter'
+import type { Resource } from '@velcode/platform'
 
-export { converterId } from '@hcengineering/converter'
+export { converterId } from '@velcode/converter'
 
 @Mixin(converter.mixin.MarkdownValueFormatter, core.class.Class)
 export class TMarkdownValueFormatter extends TClass implements MarkdownValueFormatter {

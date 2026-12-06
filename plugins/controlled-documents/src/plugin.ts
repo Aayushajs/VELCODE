@@ -9,11 +9,11 @@ import {
   type Permission,
   Role,
   Sequence
-} from '@hcengineering/core'
-import type { Asset, Plugin, Resource } from '@hcengineering/platform'
-import { IntlString, plugin } from '@hcengineering/platform'
-import type { AnyComponent, ResolvedLocation, Location } from '@hcengineering/ui/src/types'
-import { Action, Viewlet } from '@hcengineering/view'
+} from '@velcode/core'
+import type { Asset, Plugin, Resource } from '@velcode/platform'
+import { IntlString, plugin } from '@velcode/platform'
+import type { AnyComponent, ResolvedLocation, Location } from '@velcode/ui/src/types'
+import { Action, Viewlet } from '@velcode/view'
 
 import type {
   ChangeControl,
@@ -41,7 +41,7 @@ import type {
   ProjectDocument,
   ControlledDocumentSnapshot
 } from './types'
-import type { NotificationType } from '@hcengineering/notification'
+import type { NotificationType } from '@velcode/notification'
 
 /**
  * @public
@@ -137,7 +137,7 @@ export const documentsPlugin = plugin(documentsId, {
   function: {
     CanChangeDocumentOwner: '' as Resource<(doc?: Doc | Doc[]) => Promise<boolean>>,
     CanDeleteDocumentCategory: '' as Resource<(doc?: Doc | Doc[]) => Promise<boolean>>,
-    FormatDocumentMarkdownValue: '' as Resource<import('@hcengineering/converter').ValueFormatter>
+    FormatDocumentMarkdownValue: '' as Resource<import('@velcode/converter').ValueFormatter>
   },
   icon: {
     Approvals: '' as Asset,

@@ -11,7 +11,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import cardPlugin, { type Card } from '@hcengineering/card'
+import cardPlugin, { type Card } from '@velcode/card'
 import core, {
   generateId,
   getCurrentAccount,
@@ -27,10 +27,10 @@ import core, {
   type TxMixin,
   type TxResult,
   type TxUpdateDoc
-} from '@hcengineering/core'
-import { translate } from '@hcengineering/platform'
-import { BasePresentationMiddleware, type PresentationMiddleware } from '@hcengineering/presentation'
-import { ExecutionStatus, isUpdateTx, type ApproveRequest, type ProcessToDo } from '@hcengineering/process'
+} from '@velcode/core'
+import { translate } from '@velcode/platform'
+import { BasePresentationMiddleware, type PresentationMiddleware } from '@velcode/presentation'
+import { ExecutionStatus, isUpdateTx, type ApproveRequest, type ProcessToDo } from '@velcode/process'
 import process from './plugin'
 import { createExecution, getNextStateUserInput, pickTransition, requestResult } from './utils'
 

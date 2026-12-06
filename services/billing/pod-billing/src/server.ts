@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { MeasureContext } from '@hcengineering/core'
-import { StorageConfig } from '@hcengineering/server-core'
+import { MeasureContext } from '@velcode/core'
+import { StorageConfig } from '@velcode/server-core'
 
 import {
   handleListLiveKitSessions,

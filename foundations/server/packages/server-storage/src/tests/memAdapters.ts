@@ -1,12 +1,6 @@
-import core, {
-  WorkspaceIds,
-  WorkspaceUuid,
-  type Blob,
-  type MeasureContext,
-  type WorkspaceDataId
-} from '@hcengineering/core'
-import { getDataId } from '@hcengineering/server-core'
-import type { BlobStorageIterator, BucketInfo, StorageAdapter, UploadedObjectInfo } from '@hcengineering/storage'
+import core, { WorkspaceIds, WorkspaceUuid, type Blob, type MeasureContext, type WorkspaceDataId } from '@velcode/core'
+import { getDataId } from '@velcode/server-core'
+import type { BlobStorageIterator, BucketInfo, StorageAdapter, UploadedObjectInfo } from '@velcode/storage'
 import { Readable } from 'stream'
 
 export class MemStorageAdapter implements StorageAdapter {

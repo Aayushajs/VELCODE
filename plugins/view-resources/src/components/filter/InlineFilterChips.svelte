@@ -13,9 +13,9 @@
   mount this together with <FilterBar hideChips=true ...>.
 -->
 <script lang="ts">
-  import type { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import type { PopupResult } from '@hcengineering/ui'
-  import { Button, IconClose, Label, eventToHTMLElement, resizeObserver, showPopup, tooltip } from '@hcengineering/ui'
+  import type { Class, Doc, Ref, Space } from '@velcode/core'
+  import type { PopupResult } from '@velcode/ui'
+  import { Button, IconClose, Label, eventToHTMLElement, resizeObserver, showPopup, tooltip } from '@velcode/ui'
   import { onDestroy, tick } from 'svelte'
   import { filterStore, removeFilter, setFilters } from '../../filter'
   import view from '../../plugin'

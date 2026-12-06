@@ -18,10 +18,10 @@
     DocumentState,
     ProjectDocumentTree,
     getDocumentName
-  } from '@hcengineering/controlled-documents'
-  import { type Doc, type Ref } from '@hcengineering/core'
-  import { type Action } from '@hcengineering/ui'
-  import { TreeItem } from '@hcengineering/view-resources'
+  } from '@velcode/controlled-documents'
+  import { type Doc, type Ref } from '@velcode/core'
+  import { type Action } from '@velcode/ui'
+  import { TreeItem } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   export let tree = new ProjectDocumentTree()

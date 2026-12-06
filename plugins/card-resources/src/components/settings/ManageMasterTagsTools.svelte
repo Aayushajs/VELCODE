@@ -13,15 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { clearSettingsStore } from '@hcengineering/setting-resources'
-  import {
-    ButtonIcon,
-    getCurrentResolvedLocation,
-    IconAdd,
-    IconAttachment,
-    navigate,
-    showPopup
-  } from '@hcengineering/ui'
+  import { clearSettingsStore } from '@velcode/setting-resources'
+  import { ButtonIcon, getCurrentResolvedLocation, IconAdd, IconAttachment, navigate, showPopup } from '@velcode/ui'
   import card from '../../plugin'
   import CreateTag from '../CreateTag.svelte'
 

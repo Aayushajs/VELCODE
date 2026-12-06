@@ -1,11 +1,11 @@
 <script lang="ts">
   import GithubRepositories from './GithubRepositories.svelte'
 
-  import { toIdMap, WithLookup } from '@hcengineering/core'
-  import { GithubIntegration } from '@hcengineering/github'
-  import { getClient } from '@hcengineering/presentation'
-  import { Project } from '@hcengineering/tracker'
-  import { Scroller } from '@hcengineering/ui'
+  import { toIdMap, WithLookup } from '@velcode/core'
+  import { GithubIntegration } from '@velcode/github'
+  import { getClient } from '@velcode/presentation'
+  import { Project } from '@velcode/tracker'
+  import { Scroller } from '@velcode/ui'
   import github from '../plugin'
 
   export let integrations: WithLookup<GithubIntegration>[] = []

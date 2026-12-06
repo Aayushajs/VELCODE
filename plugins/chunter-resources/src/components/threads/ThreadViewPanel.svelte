@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { ActivityMessage } from '@hcengineering/activity'
-  import { location as locationStore } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { ActivityMessage } from '@velcode/activity'
+  import { location as locationStore } from '@velcode/ui'
 
   import ThreadView from './ThreadView.svelte'
 

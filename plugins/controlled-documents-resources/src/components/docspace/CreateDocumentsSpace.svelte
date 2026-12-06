@@ -15,7 +15,7 @@
 <script lang="ts">
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher } from 'svelte'
-  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@hcengineering/contact-resources'
+  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@velcode/contact-resources'
   import core, {
     Data,
     DocumentUpdate,
@@ -28,15 +28,15 @@
     Class,
     notEmpty,
     AccountUuid
-  } from '@hcengineering/core'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { StyledTextBox } from '@hcengineering/text-editor-resources'
-  import { EditBox, Label, Toggle } from '@hcengineering/ui'
-  import { SpaceTypeSelector } from '@hcengineering/view-resources'
-  import documents, { DocumentSpace, DocumentSpaceType } from '@hcengineering/controlled-documents'
+  } from '@velcode/core'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { StyledTextBox } from '@velcode/text-editor-resources'
+  import { EditBox, Label, Toggle } from '@velcode/ui'
+  import { SpaceTypeSelector } from '@velcode/view-resources'
+  import documents, { DocumentSpace, DocumentSpaceType } from '@velcode/controlled-documents'
 
   import documentsRes from '../../plugin'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
 
   export let docSpace: DocumentSpace | undefined = undefined
   export let clazz: Ref<Class<DocumentSpace>> = documents.class.OrgSpace

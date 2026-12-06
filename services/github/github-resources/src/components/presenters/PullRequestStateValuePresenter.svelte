@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import { GithubPullRequestState } from '@hcengineering/github'
+  import { Label } from '@velcode/ui'
+  import { GithubPullRequestState } from '@velcode/github'
   import github from '../../plugin'
 
   export let value: GithubPullRequestState

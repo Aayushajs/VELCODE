@@ -22,7 +22,7 @@ import {
   UpdateNotificationContextEvent,
   RemovePatchEvent,
   RemoveCollaboratorsEvent
-} from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-sdk-types'
 import {
   type AccountUuid,
   type ActivityCollaboratorsUpdate,
@@ -30,8 +30,8 @@ import {
   MessageType,
   NotificationType,
   SubscriptionLabelID
-} from '@hcengineering/communication-types'
-import { groupByArray } from '@hcengineering/core'
+} from '@velcode/communication-types'
+import { groupByArray } from '@velcode/core'
 
 import type { TriggerCtx, TriggerFn, Triggers } from '../types'
 import { getAddCollaboratorsMessageContent, getRemoveCollaboratorsMessageContent } from './utils'

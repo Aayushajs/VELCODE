@@ -11,7 +11,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { Contact, Employee } from '@hcengineering/contact'
+import { Contact, Employee } from '@velcode/contact'
 import type {
   AttachedDoc,
   Class,
@@ -24,13 +24,13 @@ import type {
   Ref,
   SystemSpace,
   Timestamp
-} from '@hcengineering/core'
-import { NotificationType } from '@hcengineering/notification'
-import type { Asset, IntlString, Metadata, Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { Preference } from '@hcengineering/preference'
-import { Handler, IntegrationType } from '@hcengineering/setting'
-import { AnyComponent, ComponentExtensionId } from '@hcengineering/ui'
+} from '@velcode/core'
+import { NotificationType } from '@velcode/notification'
+import type { Asset, IntlString, Metadata, Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { Preference } from '@velcode/preference'
+import { Handler, IntegrationType } from '@velcode/setting'
+import { AnyComponent, ComponentExtensionId } from '@velcode/ui'
 
 /**
  * @public

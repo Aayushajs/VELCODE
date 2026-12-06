@@ -28,8 +28,8 @@
 <script lang="ts">
   import { createEventDispatcher, onDestroy } from 'svelte'
   import type { DragTarget } from './lib/types'
-  import type { LayoutMode } from '@hcengineering/gantt'
-  import { classifyPointer, LONG_PRESS_MS, MOVE_THRESHOLD_PX } from '@hcengineering/gantt'
+  import type { LayoutMode } from '@velcode/gantt'
+  import { classifyPointer, LONG_PRESS_MS, MOVE_THRESHOLD_PX } from '@velcode/gantt'
 
   /** Left edge of the bar in canvas pixels. */
   export let x: number

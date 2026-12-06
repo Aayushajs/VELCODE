@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import type { DocumentQuery, Doc } from '@hcengineering/core'
-import type { Filter, FilterMode } from '@hcengineering/view'
+import type { DocumentQuery, Doc } from '@velcode/core'
+import type { Filter, FilterMode } from '@velcode/view'
 import { makeFilterQuery } from '../filter/query-builder'
 
 const mockResult = async (filter: Filter): Promise<{ $in: unknown }> => ({ $in: filter.value })

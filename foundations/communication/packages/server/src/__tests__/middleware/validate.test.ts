@@ -11,9 +11,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { MeasureContext, WorkspaceUuid } from '@hcengineering/core'
-import { MessageEventType, NotificationEventType, SessionData } from '@hcengineering/communication-sdk-types'
-import { AccountUuid, CardID, CardType, Markdown, SocialID } from '@hcengineering/communication-types'
+import { MeasureContext, WorkspaceUuid } from '@velcode/core'
+import { MessageEventType, NotificationEventType, SessionData } from '@velcode/communication-sdk-types'
+import { AccountUuid, CardID, CardType, Markdown, SocialID } from '@velcode/communication-types'
 
 import { ValidateMiddleware } from '../../middleware/validate'
 import { Enriched, Middleware, MiddlewareContext } from '../../types'
@@ -68,7 +68,7 @@ describe('ValidateMiddleware', () => {
       workspace,
       metadata: {
         accountsUrl: 'http://accounts',
-        hulylakeUrl: 'http://hulylake',
+        velcodelakeUrl: 'http://velcodelake',
         secret: 'secret',
         messagesPerBlob: 100
       },
@@ -411,7 +411,7 @@ describe('ValidateMiddleware', () => {
             attachments: [
               {
                 id: '550e8400-e29b-41d4-a716-446655440000',
-                mimeType: 'application/vnd.huly.link-preview',
+                mimeType: 'application/vnd.velcode.link-preview',
                 params: {
                   url: 'https://example.com',
                   host: 'example.com'

@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { onDestroy } from 'svelte'
-  import { Ref } from '@hcengineering/core'
-  import { Button, location } from '@hcengineering/ui'
-  import type { TestPlan } from '@hcengineering/test-management'
-  import testManagement from '@hcengineering/test-management'
+  import { Ref } from '@velcode/core'
+  import { Button, location } from '@velcode/ui'
+  import type { TestPlan } from '@velcode/test-management'
+  import testManagement from '@velcode/test-management'
 
   import { showCreateTestRunPanel } from '../../utils'
   import { getTestPlanIdFromLocation } from '../../navigation'

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActivityCollaboratorsUpdate } from '@hcengineering/communication-types'
-  import { Card } from '@hcengineering/card'
-  import { getClient } from '@hcengineering/presentation'
-  import contact, { Person } from '@hcengineering/contact'
-  import { Icon, Label } from '@hcengineering/ui'
+  import { ActivityCollaboratorsUpdate } from '@velcode/communication-types'
+  import { Card } from '@velcode/card'
+  import { getClient } from '@velcode/presentation'
+  import contact, { Person } from '@velcode/contact'
+  import { Icon, Label } from '@velcode/ui'
 
   import communication from '../../../plugin'
   import CollaboratorPresenter from '../../CollaboratorPresenter.svelte'

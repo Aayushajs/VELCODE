@@ -1,10 +1,10 @@
 <script lang="ts">
   import { onMount } from 'svelte'
-  import { getCurrentLocation, Label, Loading, TimeLeft } from '@hcengineering/ui'
-  import { logIn } from '@hcengineering/workbench'
-  import { trackOAuthCompletion } from '@hcengineering/analytics-providers'
-  import { type LoginInfoRequest, type LoginInfoByToken } from '@hcengineering/account-client'
-  import platform, { OK, PlatformError, Status, unknownError } from '@hcengineering/platform'
+  import { getCurrentLocation, Label, Loading, TimeLeft } from '@velcode/ui'
+  import { logIn } from '@velcode/workbench'
+  import { trackOAuthCompletion } from '@velcode/analytics-providers'
+  import { type LoginInfoRequest, type LoginInfoByToken } from '@velcode/account-client'
+  import platform, { OK, PlatformError, Status, unknownError } from '@velcode/platform'
 
   import type { Field } from '../types'
   import {

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Association } from '@hcengineering/core'
-  import { getEmbeddedLabel, IntlString } from '@hcengineering/platform'
-  import presentation, { getClient, MessageBox } from '@hcengineering/presentation'
-  import { Button, DropdownIntlItem, EditBox, IconDelete, Label, Modal, showPopup, Toggle } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import core, { Association } from '@velcode/core'
+  import { getEmbeddedLabel, IntlString } from '@velcode/platform'
+  import presentation, { getClient, MessageBox } from '@velcode/presentation'
+  import { Button, DropdownIntlItem, EditBox, IconDelete, Label, Modal, showPopup, Toggle } from '@velcode/ui'
+  import view from '@velcode/view'
   import setting from '../plugin'
   import { clearSettingsStore } from '../store'
 
@@ -83,7 +83,7 @@
   <svelte:fragment slot="actions">
     <Button icon={IconDelete} kind={'dangerous'} on:click={remove} />
   </svelte:fragment>
-  <div class="hulyModal-content__settingsSet">
+  <div class="velcodeModal-content__settingsSet">
     <div class="flex flex-gap-4">
       <div class="flex-col p-4 flex-gap-2">
         <div class="flex-col-center">A</div>

@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import type { NotificationGroup, NotificationType } from '@hcengineering/notification'
-import { trainingId } from '@hcengineering/training'
-import training from '@hcengineering/training-resources/src/plugin'
-import { mergeIds, type Resource } from '@hcengineering/platform'
-import { type Doc, type Ref } from '@hcengineering/core'
-import { type Location, type ResolvedLocation } from '@hcengineering/ui/src/types'
-import { type Application } from '@hcengineering/workbench'
-import { type ActionCategory } from '@hcengineering/view'
+import type { NotificationGroup, NotificationType } from '@velcode/notification'
+import { trainingId } from '@velcode/training'
+import training from '@velcode/training-resources/src/plugin'
+import { mergeIds, type Resource } from '@velcode/platform'
+import { type Doc, type Ref } from '@velcode/core'
+import { type Location, type ResolvedLocation } from '@velcode/ui/src/types'
+import { type Application } from '@velcode/workbench'
+import { type ActionCategory } from '@velcode/view'
 
 export default mergeIds(trainingId, training, {
   app: {
@@ -48,7 +48,7 @@ export default mergeIds(trainingId, training, {
   //  For unknown reasons in plugins/*-resources we can declare component resources that depend on Svelte,
   //  but not function (incl. location resolver) resources that depend on UI (particularly on Location and ResolvedLocation).
   //  The build fails saying:
-  //    > The inferred type of 'default' cannot be named without a reference to '[..]/node_modules/@hcengineering/ui/src'.
+  //    > The inferred type of 'default' cannot be named without a reference to '[..]/node_modules/@velcode/ui/src'.
   //    > This is likely not portable. A type annotation is necessary.
 
   function: {

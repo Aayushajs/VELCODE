@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import task from '@hcengineering/task'
-  import { Issue } from '@hcengineering/tracker'
-  import { ButtonKind, ButtonSize, DueDatePresenter } from '@hcengineering/ui'
-  import { statusStore } from '@hcengineering/view-resources'
+  import { WithLookup } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import task from '@velcode/task'
+  import { Issue } from '@velcode/tracker'
+  import { ButtonKind, ButtonSize, DueDatePresenter } from '@velcode/ui'
+  import { statusStore } from '@velcode/view-resources'
 
   export let value: WithLookup<Issue>
   export let kind: ButtonKind = 'link'

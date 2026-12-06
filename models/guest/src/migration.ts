@@ -1,10 +1,5 @@
-import { guestId } from '@hcengineering/guest'
-import {
-  tryMigrate,
-  type MigrateOperation,
-  type MigrationClient,
-  type MigrationUpgradeClient
-} from '@hcengineering/model'
+import { guestId } from '@velcode/guest'
+import { tryMigrate, type MigrateOperation, type MigrationClient, type MigrationUpgradeClient } from '@velcode/model'
 
 export const guestOperation: MigrateOperation = {
   async migrate (client: MigrationClient, mode): Promise<void> {

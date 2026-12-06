@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DateRangeMode } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
+  import { DateRangeMode } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
   import { afterUpdate, createEventDispatcher } from 'svelte'
   import ui from '../../plugin'
   import { showPopup } from '../../popups'

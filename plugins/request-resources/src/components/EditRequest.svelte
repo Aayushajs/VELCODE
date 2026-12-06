@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Request } from '@hcengineering/request'
-  import { Label } from '@hcengineering/ui'
-  import { DocNavLink, ObjectPresenter } from '@hcengineering/view-resources'
+  import { Request } from '@velcode/request'
+  import { Label } from '@velcode/ui'
+  import { DocNavLink, ObjectPresenter } from '@velcode/view-resources'
   import { createEventDispatcher, onMount } from 'svelte'
   import request from '../plugin'
   import RequestActions from './RequestActions.svelte'
   import RequestDetail from './RequestDetail.svelte'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Doc } from '@hcengineering/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Doc } from '@velcode/core'
 
   export let object: Request
 

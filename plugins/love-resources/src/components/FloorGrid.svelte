@@ -14,8 +14,8 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, afterUpdate, onMount } from 'svelte'
-  import { resizeObserver, isSafari, deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
-  import { GRID_WIDTH } from '@hcengineering/love'
+  import { resizeObserver, isSafari, deviceOptionsStore as deviceInfo } from '@velcode/ui'
+  import { GRID_WIDTH } from '@velcode/love'
 
   export let floorContainer: HTMLDivElement
   export let marginInline: string = 'auto'

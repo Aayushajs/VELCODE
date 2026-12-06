@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import calendar, { AccessLevel, generateEventId } from '@hcengineering/calendar'
-  import { EventReminders } from '@hcengineering/calendar-resources'
-  import contact, { getCurrentEmployee } from '@hcengineering/contact'
-  import { Ref, getCurrentAccount } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { closePopup, showPopup } from '@hcengineering/ui'
-  import { deleteObjects } from '@hcengineering/view-resources'
-  import { TimeEvents, ToDo, WorkSlot } from '@hcengineering/time'
+  import calendar, { AccessLevel, generateEventId } from '@velcode/calendar'
+  import { EventReminders } from '@velcode/calendar-resources'
+  import contact, { getCurrentEmployee } from '@velcode/contact'
+  import { Ref, getCurrentAccount } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { closePopup, showPopup } from '@velcode/ui'
+  import { deleteObjects } from '@velcode/view-resources'
+  import { TimeEvents, ToDo, WorkSlot } from '@velcode/time'
   import time from '../plugin'
   import Workslots from './Workslots.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
   import { findPrimaryCalendar } from '../utils'
 
   export let todo: ToDo

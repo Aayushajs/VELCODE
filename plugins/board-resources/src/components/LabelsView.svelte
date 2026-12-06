@@ -1,6 +1,6 @@
 <script lang="ts">
-  import tags from '@hcengineering/tags'
-  import { Component } from '@hcengineering/ui'
+  import tags from '@velcode/tags'
+  import { Component } from '@velcode/ui'
   import board from '../plugin'
 </script>
 

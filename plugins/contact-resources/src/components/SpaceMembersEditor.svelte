@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountUuid, AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { Button, ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { AccountUuid, AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { Button, ButtonKind, ButtonSize } from '@velcode/ui'
+  import view from '@velcode/view'
   import AccountArrayEditor from './AccountArrayEditor.svelte'
 
   export let label: IntlString

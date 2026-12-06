@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { PermissionsStore } from '@hcengineering/contact'
+  import contact, { PermissionsStore } from '@velcode/contact'
   import core, {
     AnyAttribute,
     Association,
@@ -30,19 +30,11 @@
     WithLookup,
     getObjectValue,
     mergeQueries
-  } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { createQuery, getClient, reduceCalls, updateAttribute } from '@hcengineering/presentation'
-  import ui, {
-    Button,
-    Label,
-    Loading,
-    eventToHTMLElement,
-    lazyObserver,
-    resizeObserver,
-    showPopup
-  } from '@hcengineering/ui'
-  import { AttributeModel, BuildModelKey, BuildModelOptions, ViewOptionModel, ViewOptions } from '@hcengineering/view'
+  } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { createQuery, getClient, reduceCalls, updateAttribute } from '@velcode/presentation'
+  import ui, { Button, Label, Loading, eventToHTMLElement, lazyObserver, resizeObserver, showPopup } from '@velcode/ui'
+  import { AttributeModel, BuildModelKey, BuildModelOptions, ViewOptionModel, ViewOptions } from '@velcode/view'
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher, onDestroy, onMount } from 'svelte'
   import { Readable } from 'svelte/store'

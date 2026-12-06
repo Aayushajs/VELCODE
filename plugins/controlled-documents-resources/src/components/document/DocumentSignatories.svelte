@@ -13,18 +13,18 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee, Person, formatName } from '@hcengineering/contact'
-  import { employeeByIdStore } from '@hcengineering/contact-resources'
+  import { Employee, Person, formatName } from '@velcode/contact'
+  import { employeeByIdStore } from '@velcode/contact-resources'
   import documents, {
     ControlledDocument,
     DocumentRequest,
     DocumentValidationState,
     emptyBundle
-  } from '@hcengineering/controlled-documents'
-  import { Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label, Scroller } from '@hcengineering/ui'
+  } from '@velcode/controlled-documents'
+  import { Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Label, Scroller } from '@velcode/ui'
 
   import documentsRes from '../../plugin'
   import {

@@ -14,16 +14,16 @@
 -->
 
 <script lang="ts">
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import type { DocumentQuery, IdMap, Ref, WithLookup } from '@hcengineering/core'
-  import { SortingOrder, toIdMap } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import type { TagElement } from '@hcengineering/tags'
-  import tags from '@hcengineering/tags'
-  import type { ToDo, WorkSlot } from '@hcengineering/time'
-  import type { Project } from '@hcengineering/tracker'
-  import tracker from '@hcengineering/tracker'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import type { DocumentQuery, IdMap, Ref, WithLookup } from '@velcode/core'
+  import { SortingOrder, toIdMap } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import type { TagElement } from '@velcode/tags'
+  import tags from '@velcode/tags'
+  import type { ToDo, WorkSlot } from '@velcode/time'
+  import type { Project } from '@velcode/tracker'
+  import tracker from '@velcode/tracker'
   import {
     ButtonIcon,
     Header,
@@ -35,8 +35,8 @@
     defaultSP,
     deviceOptionsStore as deviceInfo,
     todosSP
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view-resources/src/plugin'
+  } from '@velcode/ui'
+  import view from '@velcode/view-resources/src/plugin'
   import type { ToDosMode } from '..'
   import time from '../plugin'
   import { getNearest } from '../utils'

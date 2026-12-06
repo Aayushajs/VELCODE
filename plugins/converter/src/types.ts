@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, DocumentQuery, Hierarchy, Ref } from '@hcengineering/core'
-import type { Resource } from '@hcengineering/platform'
-import type { AttributeModel, BuildModelKey, Viewlet } from '@hcengineering/view'
+import type { Class, Doc, DocumentQuery, Hierarchy, Ref } from '@velcode/core'
+import type { Resource } from '@velcode/platform'
+import type { AttributeModel, BuildModelKey, Viewlet } from '@velcode/view'
 
 /**
  * Value formatter function for custom field extraction during markdown/export

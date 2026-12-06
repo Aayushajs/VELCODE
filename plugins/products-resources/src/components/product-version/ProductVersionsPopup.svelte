@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Product, ProductVersion } from '@hcengineering/products'
-  import core, { FindOptions, SortingOrder } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Label, Loading } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { DocNavLink, ObjectPresenter, Table } from '@hcengineering/view-resources'
+  import type { Product, ProductVersion } from '@velcode/products'
+  import core, { FindOptions, SortingOrder } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Label, Loading } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference } from '@velcode/view'
+  import { DocNavLink, ObjectPresenter, Table } from '@velcode/view-resources'
   import products from '../../plugin'
 
   export let value: Product

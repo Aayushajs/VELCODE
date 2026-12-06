@@ -2,8 +2,8 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { FilteredView, Viewlet } from '@hcengineering/view'
-import type { Ref } from '@hcengineering/core'
+import type { FilteredView, Viewlet } from '@velcode/view'
+import type { Ref } from '@velcode/core'
 import { filterGanttFilteredViews, viewSelectionOptions } from '../saved-views'
 
 const GANTT = 'gantt-id' as Ref<Viewlet>

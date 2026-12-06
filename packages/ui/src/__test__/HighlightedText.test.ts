@@ -28,9 +28,9 @@ describe('splitHighlightSegments', () => {
     ])
   })
   it('strips id: prefix from the query before matching', () => {
-    expect(splitHighlightSegments('HULY-51 something', 'id:HULY-')).toEqual([
+    expect(splitHighlightSegments('VELCODE-51 something', 'id:VELCODE-')).toEqual([
       { text: '', match: false },
-      { text: 'HULY-', match: true },
+      { text: 'VELCODE-', match: true },
       { text: '51 something', match: false }
     ])
   })

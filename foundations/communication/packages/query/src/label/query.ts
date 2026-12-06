@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { FindLabelsParams, Label } from '@hcengineering/communication-types'
+import type { FindLabelsParams, Label } from '@velcode/communication-types'
 import {
   CardEventType,
   CreateLabelEvent,
@@ -25,8 +25,8 @@ import {
   RemoveCardEvent,
   RemoveLabelEvent,
   UpdateCardTypeEvent
-} from '@hcengineering/communication-sdk-types'
-import { type HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+} from '@velcode/communication-sdk-types'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 import { QueryResult } from '../result'
 import { type Query, type QueryId, QueryOptions } from '../types'
@@ -41,7 +41,7 @@ export class LabelsQuery implements Query<Label, FindLabelsParams> {
 
   constructor (
     private readonly client: FindClient,
-    private readonly hulylake: HulylakeWorkspaceClient,
+    private readonly velcodelake: VelcodelakeWorkspaceClient,
     public readonly id: QueryId,
     public readonly params: FindLabelsParams,
     public readonly options: QueryOptions | undefined,

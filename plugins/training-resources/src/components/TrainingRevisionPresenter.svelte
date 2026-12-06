@@ -3,9 +3,9 @@
 -->
 
 <script lang="ts">
-  import type { Training } from '@hcengineering/training'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
+  import type { Training } from '@velcode/training'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
 
   export let value: Training
 

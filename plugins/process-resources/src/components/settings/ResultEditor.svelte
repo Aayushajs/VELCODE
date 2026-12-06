@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Type } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Process, UserResult } from '@hcengineering/process'
-  import { Button, EditBox, IconClose, Label } from '@hcengineering/ui'
+  import core, { Type } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Process, UserResult } from '@velcode/process'
+  import { Button, EditBox, IconClose, Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { generateContextId } from '../../utils'
   import ResultTypeSelector from './ResultTypeSelector.svelte'

@@ -13,13 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  type AttrValue,
-  type MarkupMark,
-  type MarkupNode,
-  MarkupMarkType,
-  MarkupNodeType
-} from '@hcengineering/text-core'
+import { type AttrValue, type MarkupMark, type MarkupNode, MarkupMarkType, MarkupNodeType } from '@velcode/text-core'
 import { Parser } from 'htmlparser2'
 
 // eslint-disable-next-line @typescript-eslint/no-empty-interface

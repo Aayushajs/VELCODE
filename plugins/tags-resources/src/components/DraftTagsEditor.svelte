@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { TagReference } from '@hcengineering/tags'
-  import { Button, ButtonKind, Icon, Label, getEventPopupPositionElement, showPopup } from '@hcengineering/ui'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { TagReference } from '@velcode/tags'
+  import { Button, ButtonKind, Icon, Label, getEventPopupPositionElement, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tagsPlugin from '../plugin'
   import DraftTagsPopup from './DraftTagsPopup.svelte'

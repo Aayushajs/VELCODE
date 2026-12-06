@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { recruitId, Vacancy } from '@hcengineering/recruit'
-  import { Button, Icon, IconAdd, Label, Loading, Scroller, showPopup } from '@hcengineering/ui'
-  import { Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { NavLink, Table, ViewletsSettingButton } from '@hcengineering/view-resources'
+  import type { Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { recruitId, Vacancy } from '@velcode/recruit'
+  import { Button, Icon, IconAdd, Label, Loading, Scroller, showPopup } from '@velcode/ui'
+  import { Viewlet, ViewletPreference } from '@velcode/view'
+  import { NavLink, Table, ViewletsSettingButton } from '@velcode/view-resources'
   import recruit from '../plugin'
   import CreateApplication from './CreateApplication.svelte'
   import IconApplication from './icons/Application.svelte'

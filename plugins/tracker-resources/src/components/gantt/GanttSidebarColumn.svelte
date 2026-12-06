@@ -14,18 +14,18 @@
    * progress, deadline) render a placeholder — see header sortable=false
    * for the matching no-op cycle behaviour.
    */
-  import type { Ref } from '@hcengineering/core'
-  import type { Issue, IssueRelation } from '@hcengineering/tracker'
-  import { IssuePriority } from '@hcengineering/tracker'
-  import { HighlightedText, Label } from '@hcengineering/ui'
-  import { rawSearchTextStore, searchHighlightEnabledStore } from '@hcengineering/view-resources'
+  import type { Ref } from '@velcode/core'
+  import type { Issue, IssueRelation } from '@velcode/tracker'
+  import { IssuePriority } from '@velcode/tracker'
+  import { HighlightedText, Label } from '@velcode/ui'
+  import { rawSearchTextStore, searchHighlightEnabledStore } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../../plugin'
   import StatusBadge from './StatusBadge.svelte'
   import IssuePresenter from '../issues/IssuePresenter.svelte'
   import { formatPredecessors } from './lib/predecessor-format'
   import type { LayoutRow } from './lib/types'
-  import type { SidebarColumnKey } from '@hcengineering/gantt'
+  import type { SidebarColumnKey } from '@velcode/gantt'
 
   export let column: SidebarColumnKey
   export let row: LayoutRow

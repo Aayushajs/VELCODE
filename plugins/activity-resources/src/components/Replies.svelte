@@ -13,19 +13,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { Avatar, getPersonByPersonRefStore } from '@hcengineering/contact-resources'
-  import { Doc, IdMap, notEmpty, Ref, WithLookup } from '@hcengineering/core'
-  import { Label, TimeSince } from '@hcengineering/ui'
-  import activity, { ActivityMessage } from '@hcengineering/activity'
+  import { Person } from '@velcode/contact'
+  import { Avatar, getPersonByPersonRefStore } from '@velcode/contact-resources'
+  import { Doc, IdMap, notEmpty, Ref, WithLookup } from '@velcode/core'
+  import { Label, TimeSince } from '@velcode/ui'
+  import activity, { ActivityMessage } from '@velcode/activity'
   import notification, {
     ActivityInboxNotification,
     DocNotifyContext,
     InboxNotification,
     InboxNotificationsClient
-  } from '@hcengineering/notification'
-  import { getResource } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
+  } from '@velcode/notification'
+  import { getResource } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
 
   export let object: ActivityMessage
   export let embedded = false

@@ -14,19 +14,19 @@ import bp from 'body-parser'
 import cors from 'cors'
 import express from 'express'
 
-import { Analytics } from '@hcengineering/analytics'
-import { PersonId, BrandingMap, MeasureContext } from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import serverClient from '@hcengineering/server-client'
-import serverCore from '@hcengineering/server-core'
-import { decodeToken } from '@hcengineering/server-token'
+import { Analytics } from '@velcode/analytics'
+import { PersonId, BrandingMap, MeasureContext } from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import serverClient from '@velcode/server-client'
+import serverCore from '@velcode/server-core'
+import { decodeToken } from '@velcode/server-token'
 
 /**
  * @public
  */
 export async function start (ctx: MeasureContext, brandingMap: BrandingMap): Promise<() => Promise<void>> {
   // Create an authenticated Octokit client authenticated as a GitHub App
-  ctx.info('Running Huly Github integration', { appId: config.AppID, clientID: config.ClientID })
+  ctx.info('Running Velcode Github integration', { appId: config.AppID, clientID: config.ClientID })
 
   setMetadata(serverCore.metadata.FrontUrl, config.FrontURL)
   setMetadata(serverClient.metadata.Endpoint, config.AccountsURL)

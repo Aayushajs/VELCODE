@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { EnumOf } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { DropdownLabels, DropdownTextItem, tooltip } from '@hcengineering/ui'
+  import core, { EnumOf } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { DropdownLabels, DropdownTextItem, tooltip } from '@velcode/ui'
   import StringPresenter from './StringPresenter.svelte'
 
   export let value: string

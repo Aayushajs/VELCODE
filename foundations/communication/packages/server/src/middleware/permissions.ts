@@ -20,9 +20,9 @@ import {
   NotificationEventType,
   PeerEventType,
   type SessionData
-} from '@hcengineering/communication-sdk-types'
-import { AccountRole, systemAccountUuid } from '@hcengineering/core'
-import type { AccountUuid, CardID, MessageID, SocialID } from '@hcengineering/communication-types'
+} from '@velcode/communication-sdk-types'
+import { AccountRole, systemAccountUuid } from '@velcode/core'
+import type { AccountUuid, CardID, MessageID, SocialID } from '@velcode/communication-types'
 
 import { ApiError } from '../error'
 import type { Enriched, Middleware, MiddlewareContext } from '../types'

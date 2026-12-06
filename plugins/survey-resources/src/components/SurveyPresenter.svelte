@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { Icon, Label } from '@hcengineering/ui'
-  import survey, { Survey, Poll } from '@hcengineering/survey'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { Icon, Label } from '@velcode/ui'
+  import survey, { Survey, Poll } from '@velcode/survey'
   import { hasText } from '../utils'
 
   export let value: Survey | Poll | undefined | null

@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { Permission, Ref, Space } from '@hcengineering/core'
-import { ColorDefinition } from '@hcengineering/ui'
-import { type Card } from '@hcengineering/card'
+import { Permission, Ref, Space } from '@velcode/core'
+import { ColorDefinition } from '@velcode/ui'
+import { type Card } from '@velcode/card'
 
 import { Person } from './index'
 

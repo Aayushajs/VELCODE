@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 /* eslint-disable @typescript-eslint/no-unused-vars */
-import { getAccountDB } from '@hcengineering/account'
-import calendar from '@hcengineering/calendar'
-import chunter, { type ChatMessage } from '@hcengineering/chunter'
-import { loadCollabYdoc, saveCollabYdoc, yDocToBuffer } from '@hcengineering/collaboration'
-import contact from '@hcengineering/contact'
+import { getAccountDB } from '@velcode/account'
+import calendar from '@velcode/calendar'
+import chunter, { type ChatMessage } from '@velcode/chunter'
+import { loadCollabYdoc, saveCollabYdoc, yDocToBuffer } from '@velcode/collaboration'
+import contact from '@velcode/contact'
 import core, {
   type ArrOf,
   type BackupClient,
@@ -60,20 +60,20 @@ import core, {
   updateAttribute,
   platformNow,
   platformNowDiff
-} from '@hcengineering/core'
-import activity, { DOMAIN_ACTIVITY } from '@hcengineering/model-activity'
-import { DOMAIN_SPACE } from '@hcengineering/model-core'
-import recruitModel, { defaultApplicantStatuses } from '@hcengineering/model-recruit'
-import { getMongoClient, getWorkspaceMongoDB } from '@hcengineering/mongo'
-import recruit, { type Applicant, type Vacancy } from '@hcengineering/recruit'
-import { getTransactorEndpoint } from '@hcengineering/server-client'
-import { type StorageAdapter } from '@hcengineering/server-core'
-import { generateToken } from '@hcengineering/server-token'
-import { connect } from '@hcengineering/server-tool'
-import tags, { type TagCategory, type TagElement, type TagReference } from '@hcengineering/tags'
-import task, { type ProjectType, type Task, type TaskType } from '@hcengineering/task'
-// import { updateYDocContent } from '@hcengineering/text-ydoc'
-import tracker from '@hcengineering/tracker'
+} from '@velcode/core'
+import activity, { DOMAIN_ACTIVITY } from '@velcode/model-activity'
+import { DOMAIN_SPACE } from '@velcode/model-core'
+import recruitModel, { defaultApplicantStatuses } from '@velcode/model-recruit'
+import { getMongoClient, getWorkspaceMongoDB } from '@velcode/mongo'
+import recruit, { type Applicant, type Vacancy } from '@velcode/recruit'
+import { getTransactorEndpoint } from '@velcode/server-client'
+import { type StorageAdapter } from '@velcode/server-core'
+import { generateToken } from '@velcode/server-token'
+import { connect } from '@velcode/server-tool'
+import tags, { type TagCategory, type TagElement, type TagReference } from '@velcode/tags'
+import task, { type ProjectType, type Task, type TaskType } from '@velcode/task'
+// import { updateYDocContent } from '@velcode/text-ydoc'
+import tracker from '@velcode/tracker'
 import { deepEqual } from 'fast-equals'
 import { type Db } from 'mongodb'
 

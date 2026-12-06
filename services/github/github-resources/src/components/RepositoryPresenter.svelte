@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { GithubIntegrationRepository } from '@hcengineering/github'
-  import { translateCB } from '@hcengineering/platform'
-  import { Icon, themeStore } from '@hcengineering/ui'
+  import { WithLookup } from '@velcode/core'
+  import { GithubIntegrationRepository } from '@velcode/github'
+  import { translateCB } from '@velcode/platform'
+  import { Icon, themeStore } from '@velcode/ui'
   import github from '../plugin'
 
   export let value: WithLookup<GithubIntegrationRepository> | undefined

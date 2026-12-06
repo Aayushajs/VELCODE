@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { Data, generateId } from '@hcengineering/core'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { Survey } from '@hcengineering/survey'
-  import { createFocusManager, EditBox, FocusHandler } from '@hcengineering/ui'
+  import { Data, generateId } from '@velcode/core'
+  import { Card, getClient } from '@velcode/presentation'
+  import { Survey } from '@velcode/survey'
+  import { createFocusManager, EditBox, FocusHandler } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import survey from '../plugin'
 

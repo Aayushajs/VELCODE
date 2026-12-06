@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { type Doc } from '@hcengineering/core'
-  import { encodeDocumentId } from '@hcengineering/collaborator-client'
-  import { getAttribute, getClient, KeyedAttribute } from '@hcengineering/presentation'
-  import { CollaborationIds } from '@hcengineering/text-editor'
+  import { type Doc } from '@velcode/core'
+  import { encodeDocumentId } from '@velcode/collaborator-client'
+  import { getAttribute, getClient, KeyedAttribute } from '@velcode/presentation'
+  import { CollaborationIds } from '@velcode/text-editor'
   import { onDestroy, setContext } from 'svelte'
 
   import { createTiptapCollaborationData } from '../provider/utils'

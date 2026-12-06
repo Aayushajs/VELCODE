@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { AccountUuid, Class, Ref, WorkspaceUuid } from '@hcengineering/core'
-import { ChunterSpace } from '@hcengineering/chunter'
-import { ActivityMessage } from '@hcengineering/activity'
-import { Integration } from '@hcengineering/account-client'
+import { AccountUuid, Class, Ref, WorkspaceUuid } from '@velcode/core'
+import { ChunterSpace } from '@velcode/chunter'
+import { ActivityMessage } from '@velcode/activity'
+import { Integration } from '@velcode/account-client'
 
 export type ChannelId = string & { __channelId: true }
 

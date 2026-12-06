@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import client, { clientId } from '@hcengineering/client'
-import { type Client, type LoadModelResponse, type Tx } from '@hcengineering/core'
-import { addLocation, getMetadata, getResource, setMetadata } from '@hcengineering/platform'
+import client, { clientId } from '@velcode/client'
+import { type Client, type LoadModelResponse, type Tx } from '@velcode/core'
+import { addLocation, getMetadata, getResource, setMetadata } from '@velcode/platform'
 import crypto from 'node:crypto'
 import plugin from './plugin'
 
@@ -46,7 +46,7 @@ export async function createClient (
     })
     return socket
   })
-  addLocation(clientId, () => import('@hcengineering/client-resources'))
+  addLocation(clientId, () => import('@velcode/client-resources'))
 
   if (model !== undefined) {
     let prev = ''

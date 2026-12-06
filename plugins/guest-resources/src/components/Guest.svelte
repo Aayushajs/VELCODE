@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import core, { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import { getMetadata, getResource } from '@hcengineering/platform'
-  import presentation, { ActionContext, decodeTokenPayload, getClient } from '@hcengineering/presentation'
+  import { Analytics } from '@velcode/analytics'
+  import core, { Class, Doc, Ref, Space } from '@velcode/core'
+  import { getMetadata, getResource } from '@velcode/platform'
+  import presentation, { ActionContext, decodeTokenPayload, getClient } from '@velcode/presentation'
   import {
     AnyComponent,
     Component,
@@ -35,11 +35,11 @@
     getCurrentLocation,
     setResolvedLocation,
     showPanel
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { ListSelectionProvider, parseLinkId, restrictionStore, updateFocus } from '@hcengineering/view-resources'
-  import workbench, { Application, NavigatorModel, SpecialNavModel, ViewConfiguration } from '@hcengineering/workbench'
-  import { SpaceView, buildNavModel } from '@hcengineering/workbench-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { ListSelectionProvider, parseLinkId, restrictionStore, updateFocus } from '@velcode/view-resources'
+  import workbench, { Application, NavigatorModel, SpecialNavModel, ViewConfiguration } from '@velcode/workbench'
+  import { SpaceView, buildNavModel } from '@velcode/workbench-resources'
   import { workbenchGuestSeparators } from '..'
   import guest from '../plugin'
   import { checkAccess } from '../utils'

@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, DocumentQuery, Enum, Ref } from '@hcengineering/core'
-  import { ObjectPopup } from '@hcengineering/presentation'
+  import type { Class, DocumentQuery, Enum, Ref } from '@velcode/core'
+  import { ObjectPopup } from '@velcode/presentation'
   import { createEventDispatcher } from 'svelte'
 
   export let _class: Ref<Class<Enum>>

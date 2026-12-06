@@ -25,9 +25,9 @@ import type {
   LoginInfoRequest,
   LoginInfoByToken,
   LoginInfoRequestData
-} from '@hcengineering/account-client'
-import { getClient as getAccountClientRaw } from '@hcengineering/account-client'
-import { Analytics } from '@hcengineering/analytics'
+} from '@velcode/account-client'
+import { getClient as getAccountClientRaw } from '@velcode/account-client'
+import { Analytics } from '@velcode/analytics'
 import {
   AccountRole,
   concatLink,
@@ -37,8 +37,8 @@ import {
   type WorkspaceUuid,
   type WorkspaceInfoWithStatus,
   type WorkspaceUserOperation
-} from '@hcengineering/core'
-import { loginId } from '@hcengineering/login'
+} from '@velcode/core'
+import { loginId } from '@velcode/login'
 import platform, {
   OK,
   PlatformError,
@@ -49,8 +49,8 @@ import platform, {
   translate,
   unknownError,
   unknownStatus
-} from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
+} from '@velcode/platform'
+import presentation from '@velcode/presentation'
 import {
   getCurrentLocation,
   isSameSegments,
@@ -59,8 +59,8 @@ import {
   navigate,
   setMetadataLocalStorage,
   type Location
-} from '@hcengineering/ui'
-import { logIn, workbenchId } from '@hcengineering/workbench'
+} from '@velcode/ui'
+import { logIn, workbenchId } from '@velcode/workbench'
 
 import { LoginEvents } from './analytics'
 import { type Pages } from './index'

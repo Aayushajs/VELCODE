@@ -1,15 +1,15 @@
-import { type AccountClient } from '@hcengineering/account-client'
-import { calendarIntegrationKind } from '@hcengineering/calendar'
+import { type AccountClient } from '@velcode/account-client'
+import { calendarIntegrationKind } from '@velcode/calendar'
 import {
   type PersonId,
   type WorkspaceInfoWithStatus,
   type WorkspaceUuid,
   isActiveMode,
   systemAccountUuid
-} from '@hcengineering/core'
-import { getClient as getKvsClient } from '@hcengineering/kvs-client'
-import { getAccountClient } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import { getClient as getKvsClient } from '@velcode/kvs-client'
+import { getAccountClient } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
 import type { Db } from 'mongodb'
 
 interface Credentials {

@@ -14,9 +14,9 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { copyTextToClipboard } from '@hcengineering/presentation'
-  import { Button, Chevron, IconCheck, IconCopy } from '@hcengineering/ui'
-  import diffview, { DiffFile } from '@hcengineering/diffview'
+  import { copyTextToClipboard } from '@velcode/presentation'
+  import { Button, Chevron, IconCheck, IconCopy } from '@velcode/ui'
+  import diffview, { DiffFile } from '@velcode/diffview'
 
   import { formatFileName, isDevNullName } from '../utils'
 

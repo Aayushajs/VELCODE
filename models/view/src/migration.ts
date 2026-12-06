@@ -20,11 +20,11 @@ import {
   type MigrationDocumentQuery,
   type MigrationUpgradeClient,
   tryMigrate
-} from '@hcengineering/model'
-import { DOMAIN_PREFERENCE } from '@hcengineering/preference'
-import view, { type Filter, type FilteredView, type ViewletPreference, viewId } from '@hcengineering/view'
-import { getSocialIdFromOldAccount, getSocialKeyByOldAccount, getUniqueAccounts } from '@hcengineering/model-core'
-import core, { type AccountUuid, type PersonId } from '@hcengineering/core'
+} from '@velcode/model'
+import { DOMAIN_PREFERENCE } from '@velcode/preference'
+import view, { type Filter, type FilteredView, type ViewletPreference, viewId } from '@velcode/view'
+import { getSocialIdFromOldAccount, getSocialKeyByOldAccount, getUniqueAccounts } from '@velcode/model-core'
+import core, { type AccountUuid, type PersonId } from '@velcode/core'
 
 import { DOMAIN_VIEW } from '.'
 

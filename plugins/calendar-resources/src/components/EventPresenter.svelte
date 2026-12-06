@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
-  import { DateRangeMode, Doc } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { DatePresenter, DateTimeRangePresenter, Label, showPopup, DateRangePresenter } from '@hcengineering/ui'
-  import view, { ObjectEditor } from '@hcengineering/view'
+  import { Event } from '@velcode/calendar'
+  import { DateRangeMode, Doc } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { DatePresenter, DateTimeRangePresenter, Label, showPopup, DateRangePresenter } from '@velcode/ui'
+  import view, { ObjectEditor } from '@velcode/view'
   import calendar from '../plugin'
 
   export let value: Event

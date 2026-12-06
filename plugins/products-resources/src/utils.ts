@@ -19,12 +19,12 @@ import core, {
   type Space,
   checkPermission,
   getCurrentAccount
-} from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import { showPopup } from '@hcengineering/ui'
-import { type KeyFilter } from '@hcengineering/view'
-import documents from '@hcengineering/controlled-documents'
-import products, { ProductVersionState, type Product, type ProductVersion } from '@hcengineering/products'
+} from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import { showPopup } from '@velcode/ui'
+import { type KeyFilter } from '@velcode/view'
+import documents from '@velcode/controlled-documents'
+import products, { ProductVersionState, type Product, type ProductVersion } from '@velcode/products'
 
 import CreateProductVersion from './components/product-version/CreateProductVersion.svelte'
 

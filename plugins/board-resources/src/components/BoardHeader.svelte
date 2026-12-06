@@ -1,8 +1,8 @@
 <script lang="ts">
-  import core, { Ref, Space, WithLookup } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Button, Icon, TabList, getCurrentResolvedLocation, location, navigate } from '@hcengineering/ui'
-  import { Viewlet } from '@hcengineering/view'
+  import core, { Ref, Space, WithLookup } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Button, Icon, TabList, getCurrentResolvedLocation, location, navigate } from '@velcode/ui'
+  import { Viewlet } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import board from '../plugin'
 

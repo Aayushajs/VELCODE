@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { type WorkspaceMemberStatus, trimWorkspaceMemberStatusMessage } from '@hcengineering/contact'
-  import core, { getCurrentAccount } from '@hcengineering/core'
-  import EmojiPopup from '@hcengineering/emoji-resources/src/components/EmojiPopup.svelte'
-  import { translate, type IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
+  import contact, { type WorkspaceMemberStatus, trimWorkspaceMemberStatusMessage } from '@velcode/contact'
+  import core, { getCurrentAccount } from '@velcode/core'
+  import EmojiPopup from '@velcode/emoji-resources/src/components/EmojiPopup.svelte'
+  import { translate, type IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
   import { createEventDispatcher, onMount } from 'svelte'
-  import { getCurrentLanguage } from '@hcengineering/theme'
+  import { getCurrentLanguage } from '@velcode/theme'
   import {
     Button,
     DatePopup,
@@ -31,7 +31,7 @@
     eventToHTMLElement,
     showPopup,
     closePopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
 
   import contactPlugin from '../plugin'
 

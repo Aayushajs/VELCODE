@@ -1,8 +1,8 @@
-import { type IntegrationKind, type PersonId, type WorkspaceUuid, systemAccountUuid } from '@hcengineering/core'
-import { getAccountClient } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
-import { type Integration } from '@hcengineering/account-client'
-import { getDBClient } from '@hcengineering/postgres'
+import { type IntegrationKind, type PersonId, type WorkspaceUuid, systemAccountUuid } from '@velcode/core'
+import { getAccountClient } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
+import { type Integration } from '@velcode/account-client'
+import { getDBClient } from '@velcode/postgres'
 
 const GITHUB_INTEGRATION: IntegrationKind = 'github' as any
 

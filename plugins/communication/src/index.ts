@@ -11,9 +11,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { Asset, IntlString, Metadata, plugin, Plugin } from '@hcengineering/platform'
-import { CardSection, MasterTag } from '@hcengineering/card'
-import { Class, Ref } from '@hcengineering/core'
+import { Asset, IntlString, Metadata, plugin, Plugin } from '@velcode/platform'
+import { CardSection, MasterTag } from '@velcode/card'
+import { Class, Ref } from '@velcode/core'
 
 import { GuestCommunicationSettings, Applet, CustomActivityPresenter, MessageAction, PollAnswer } from './types'
 

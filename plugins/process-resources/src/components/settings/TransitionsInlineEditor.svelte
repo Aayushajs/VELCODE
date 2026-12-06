@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref } from '@hcengineering/core'
-  import { Process, Transition } from '@hcengineering/process'
-  import { Button, getCurrentLocation, IconAdd, Label, navigate, showPopup } from '@hcengineering/ui'
+  import { Doc, Ref } from '@velcode/core'
+  import { Process, Transition } from '@velcode/process'
+  import { Button, getCurrentLocation, IconAdd, Label, navigate, showPopup } from '@velcode/ui'
   import plugin from '../../plugin'
   import AddTransitionPopup from './AddTransitionPopup.svelte'
   import TransitionPresenter from './TransitionPresenter.svelte'
   import TriggerPresenter from './TriggerPresenter.svelte'
-  import { SortableDocList } from '@hcengineering/view-resources'
+  import { SortableDocList } from '@velcode/view-resources'
 
   export let process: Process
   export let readonly: boolean
@@ -43,7 +43,7 @@
 
 <!-- svelte-ignore a11y-click-events-have-key-events -->
 <!-- svelte-ignore a11y-no-static-element-interactions -->
-<div class="hulyTableAttr-container box">
+<div class="velcodeTableAttr-container box">
   <div class="header w-full p-4">
     <Label label={plugin.string.Transitions} />
   </div>

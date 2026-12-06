@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { AccountUuid, Collaborator, FindCollaboratorsParams } from '@hcengineering/communication-types'
+import type { AccountUuid, Collaborator, FindCollaboratorsParams } from '@velcode/communication-types'
 import {
   AddCollaboratorsEvent,
   CardEventType,
@@ -24,8 +24,8 @@ import {
   type QueryCallback,
   RemoveCardEvent,
   RemoveCollaboratorsEvent
-} from '@hcengineering/communication-sdk-types'
-import { type HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+} from '@velcode/communication-sdk-types'
+import { type VelcodelakeWorkspaceClient } from '@velcode/velcodelake-client'
 
 import { QueryResult } from '../result'
 import { QueryOptions, type Query, type QueryId } from '../types'
@@ -36,7 +36,7 @@ export class CollaboratorsQuery implements Query<Collaborator, FindCollaborators
 
   constructor (
     private readonly client: FindClient,
-    private readonly hulylake: HulylakeWorkspaceClient,
+    private readonly velcodelake: VelcodelakeWorkspaceClient,
     public readonly id: QueryId,
     public readonly params: FindCollaboratorsParams,
     public readonly options: QueryOptions | undefined,

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { isWorkspaceLoginInfo } from '@hcengineering/account-client'
+import { isWorkspaceLoginInfo } from '@velcode/account-client'
 import {
   AIEventRequest,
   ConnectMeetingRequest,
@@ -25,7 +25,7 @@ import {
   SummarizeMessagesResponse,
   TranslateRequest,
   TranslateResponse
-} from '@hcengineering/ai-bot'
+} from '@velcode/ai-bot'
 import core, {
   AccountUuid,
   MeasureContext,
@@ -36,25 +36,25 @@ import core, {
   toIdMap,
   type WorkspaceIds,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { Room } from '@hcengineering/love'
-import { WorkspaceInfoRecord } from '@hcengineering/server-ai-bot'
-import { getAccountClient } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
-import { htmlToMarkup, jsonToHTML, jsonToMarkup, markupToJSON } from '@hcengineering/text'
+} from '@velcode/core'
+import { Room } from '@velcode/love'
+import { WorkspaceInfoRecord } from '@velcode/server-ai-bot'
+import { getAccountClient } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
+import { htmlToMarkup, jsonToHTML, jsonToMarkup, markupToJSON } from '@velcode/text'
 import { encodingForModel, getEncoding } from 'js-tiktoken'
 import OpenAI from 'openai'
 
-import chunter from '@hcengineering/chunter'
-import { StorageAdapter } from '@hcengineering/server-core'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import { markdownToMarkup, markupToMarkdown } from '@hcengineering/text-markdown'
+import chunter from '@velcode/chunter'
+import { StorageAdapter } from '@velcode/server-core'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import { markdownToMarkup, markupToMarkdown } from '@velcode/text-markdown'
 import config from './config'
 import { DbStorage } from './storage'
 import { tryAssignToWorkspace } from './utils/account'
 import { summarizeMessages, translateHtml } from './utils/openai'
 import { WorkspaceClient } from './workspace/workspaceClient'
-import contact, { Contact, getName, SocialIdentityRef } from '@hcengineering/contact'
+import contact, { Contact, getName, SocialIdentityRef } from '@velcode/contact'
 
 const CLOSE_INTERVAL_MS = 10 * 60 * 1000 // 10 minutes
 

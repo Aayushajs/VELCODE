@@ -32,8 +32,8 @@ import core, {
   type Space,
   type Tx,
   TxFactory
-} from '@hcengineering/core'
-import type { PipelineContext, TxMiddlewareResult } from '@hcengineering/server-core'
+} from '@velcode/core'
+import type { PipelineContext, TxMiddlewareResult } from '@velcode/server-core'
 import { TxOrderingMiddleware } from '../txOrdering'
 
 interface TestDoc extends Doc {

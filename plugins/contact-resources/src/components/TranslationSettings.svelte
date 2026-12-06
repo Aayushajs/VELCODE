@@ -12,12 +12,12 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import core, { Data } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Breadcrumb, Header, Label, Toggle } from '@hcengineering/ui'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import view from '@hcengineering/view'
-  import { getCurrentEmployee, Translation } from '@hcengineering/contact'
+  import core, { Data } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Breadcrumb, Header, Label, Toggle } from '@velcode/ui'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import view from '@velcode/view'
+  import { getCurrentEmployee, Translation } from '@velcode/contact'
 
   import contact from '../plugin'
   import LanguageEditor from './LanguageEditor.svelte'
@@ -51,7 +51,7 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={view.icon.Translate} label={contact.string.AutoTranslation} size={'large'} isCurrent />
   </Header>

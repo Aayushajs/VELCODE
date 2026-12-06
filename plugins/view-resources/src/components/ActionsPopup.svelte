@@ -22,8 +22,8 @@
     TxWorkspaceEvent,
     WithLookup,
     WorkspaceEvent
-  } from '@hcengineering/core'
-  import { getResource, translate, translateCB } from '@hcengineering/platform'
+  } from '@velcode/core'
+  import { getResource, translate, translateCB } from '@velcode/platform'
   import {
     ActionContext,
     SearchResult,
@@ -35,7 +35,7 @@
     searchFor,
     type ObjectSearchCategory,
     type SearchItem
-  } from '@hcengineering/presentation'
+  } from '@velcode/presentation'
   import ui, {
     Button,
     Component,
@@ -49,8 +49,8 @@
     formatKey,
     resizeObserver,
     themeStore
-  } from '@hcengineering/ui'
-  import { Action, ActionCategory, ViewContext } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { Action, ActionCategory, ViewContext } from '@velcode/view'
   import { createEventDispatcher, onMount, tick } from 'svelte'
   import { filterActions, getSelection, normalizeActionContext } from '../actions'
   import { withCurrentSpace } from '../actionSpace'
@@ -59,7 +59,7 @@
   import { openDoc } from '../utils'
   import ObjectPresenter from './ObjectPresenter.svelte'
 
-  import { contextStore } from '@hcengineering/presentation'
+  import { contextStore } from '@velcode/presentation'
   import ChevronDown from './icons/ChevronDown.svelte'
   import ChevronUp from './icons/ChevronUp.svelte'
 

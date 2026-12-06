@@ -63,7 +63,7 @@ import core, {
   type TxUpdateDoc,
   type WithLookup,
   type WorkspaceIds
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   calcHashHash,
   type DbAdapter,
@@ -73,7 +73,7 @@ import {
   type ServerFindOptions,
   type StorageAdapter,
   type TxAdapter
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import {
   ObjectId,
   type AbstractCursor,

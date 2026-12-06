@@ -13,18 +13,18 @@
 // limitations under the License.
 //
 
-import { Mixin, type Builder } from '@hcengineering/model'
-import { TTemplateField } from '@hcengineering/model-templates'
-import { type Resource } from '@hcengineering/platform'
-import serverTemplates, { type TemplateFieldServerFunc } from '@hcengineering/server-templates'
-import templates, { type TemplateField } from '@hcengineering/templates'
+import { Mixin, type Builder } from '@velcode/model'
+import { TTemplateField } from '@velcode/model-templates'
+import { type Resource } from '@velcode/platform'
+import serverTemplates, { type TemplateFieldServerFunc } from '@velcode/server-templates'
+import templates, { type TemplateField } from '@velcode/templates'
 
 @Mixin(serverTemplates.mixin.ServerTemplateField, templates.class.TemplateField)
 export class TServerTemplateField extends TTemplateField implements TemplateField {
   serverFunc!: Resource<TemplateFieldServerFunc>
 }
 
-export { serverTemplatesId } from '@hcengineering/server-templates'
+export { serverTemplatesId } from '@velcode/server-templates'
 
 export function createModel (builder: Builder): void {
   builder.createModel(TServerTemplateField)

@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { AccessLevel, Calendar, getPrimaryCalendar, PrimaryCalendar } from '@hcengineering/calendar'
-  import { getCurrentAccount, Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Dropdown, Icon } from '@hcengineering/ui'
+  import { AccessLevel, Calendar, getPrimaryCalendar, PrimaryCalendar } from '@velcode/calendar'
+  import { getCurrentAccount, Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Dropdown, Icon } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import calendar from '../plugin'
 

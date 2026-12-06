@@ -1,13 +1,13 @@
 <script lang="ts">
-  import tags, { TagElement } from '@hcengineering/tags'
-  import { Button, Component, getCurrentResolvedLocation, navigate, showPopup } from '@hcengineering/ui'
+  import tags, { TagElement } from '@velcode/tags'
+  import { Button, Component, getCurrentResolvedLocation, navigate, showPopup } from '@velcode/ui'
   import recruit from '../plugin'
-  import { buildFilterKey, setFilters } from '@hcengineering/view-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { Filter } from '@hcengineering/view'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { buildFilterKey, setFilters } from '@velcode/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { Filter } from '@velcode/view'
+  import { getEmbeddedLabel } from '@velcode/platform'
   import OptimizeSkills from './OptimizeSkills.svelte'
-  import { selectedTagElements } from '@hcengineering/tags-resources'
+  import { selectedTagElements } from '@velcode/tags-resources'
 
   function setFilterTag (tag: TagElement) {
     const client = getClient()

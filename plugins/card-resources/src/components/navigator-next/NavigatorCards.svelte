@@ -14,15 +14,15 @@
 -->
 
 <script lang="ts">
-  import cardPlugin, { Card, CardSpace, FavoriteCard, MasterTag } from '@hcengineering/card'
-  import { Ref, WithLookup } from '@hcengineering/core'
-  import { createQuery, createNotificationContextsQuery, getClient } from '@hcengineering/presentation'
-  import view from '@hcengineering/view'
-  import { Label, NotificationContext, NotificationType, SortingOrder } from '@hcengineering/communication-types'
-  import { NavGroup } from '@hcengineering/ui'
-  import preference from '@hcengineering/preference'
+  import cardPlugin, { Card, CardSpace, FavoriteCard, MasterTag } from '@velcode/card'
+  import { Ref, WithLookup } from '@velcode/core'
+  import { createQuery, createNotificationContextsQuery, getClient } from '@velcode/presentation'
+  import view from '@velcode/view'
+  import { Label, NotificationContext, NotificationType, SortingOrder } from '@velcode/communication-types'
+  import { NavGroup } from '@velcode/ui'
+  import preference from '@velcode/preference'
   import { createEventDispatcher } from 'svelte'
-  import { labelsStore } from '@hcengineering/communication-resources'
+  import { labelsStore } from '@velcode/communication-resources'
 
   import type { CardsNavigatorConfig } from '../../types'
   import NavigatorCard from './NavigatorCard.svelte'

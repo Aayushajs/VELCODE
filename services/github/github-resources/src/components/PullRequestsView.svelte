@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { DocumentQuery, Ref, Space, WithLookup } from '@hcengineering/core'
-  import { IntlString, translateCB } from '@hcengineering/platform'
-  import { IModeSelector, themeStore } from '@hcengineering/ui'
-  import { ViewOptions, Viewlet } from '@hcengineering/view'
-  import { FilterBar, SpaceHeader, ViewletContentView, ViewletSettingButton } from '@hcengineering/view-resources'
-  import { GithubPullRequest } from '@hcengineering/github'
+  import { DocumentQuery, Ref, Space, WithLookup } from '@velcode/core'
+  import { IntlString, translateCB } from '@velcode/platform'
+  import { IModeSelector, themeStore } from '@velcode/ui'
+  import { ViewOptions, Viewlet } from '@velcode/view'
+  import { FilterBar, SpaceHeader, ViewletContentView, ViewletSettingButton } from '@velcode/view-resources'
+  import { GithubPullRequest } from '@velcode/github'
   import github from '../plugin'
 
   export let space: Ref<Space> | undefined = undefined

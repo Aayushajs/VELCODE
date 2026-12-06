@@ -1,7 +1,7 @@
-import { type Employee } from '@hcengineering/contact'
-import { type Ref, type WorkspaceDataId, type WorkspaceUuid } from '@hcengineering/core'
-import { type DocumentSpace } from '@hcengineering/controlled-documents'
-import { type StorageAdapter } from '@hcengineering/server-core'
+import { type Employee } from '@velcode/contact'
+import { type Ref, type WorkspaceDataId, type WorkspaceUuid } from '@velcode/core'
+import { type DocumentSpace } from '@velcode/controlled-documents'
+import { type StorageAdapter } from '@velcode/server-core'
 
 import { type HtmlConversionBackend } from './convert/convert'
 

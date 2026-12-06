@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { chunterId, type ThreadMessage } from '@hcengineering/chunter'
+import { chunterId, type ThreadMessage } from '@velcode/chunter'
 import core, {
   TxOperations,
   type Class,
@@ -23,19 +23,19 @@ import core, {
   type Space,
   DOMAIN_TX,
   notEmpty
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   tryMigrate,
   tryUpgrade,
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
-import activity, { migrateMessagesSpace, DOMAIN_ACTIVITY } from '@hcengineering/model-activity'
-import notification from '@hcengineering/notification'
-import contact, { getAllAccounts } from '@hcengineering/contact'
-import { DOMAIN_DOC_NOTIFY, DOMAIN_NOTIFICATION } from '@hcengineering/model-notification'
-import { type DocUpdateMessage } from '@hcengineering/activity'
+} from '@velcode/model'
+import activity, { migrateMessagesSpace, DOMAIN_ACTIVITY } from '@velcode/model-activity'
+import notification from '@velcode/notification'
+import contact, { getAllAccounts } from '@velcode/contact'
+import { DOMAIN_DOC_NOTIFY, DOMAIN_NOTIFICATION } from '@velcode/model-notification'
+import { type DocUpdateMessage } from '@velcode/activity'
 
 import { DOMAIN_CHUNTER } from './index'
 import chunter from './plugin'

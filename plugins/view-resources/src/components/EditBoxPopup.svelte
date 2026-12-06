@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
+  import type { IntlString } from '@velcode/platform'
   import { createEventDispatcher } from 'svelte'
-  import { Button, EditBox, IconCheck, resizeObserver } from '@hcengineering/ui'
-  import type { EditStyle } from '@hcengineering/ui'
+  import { Button, EditBox, IconCheck, resizeObserver } from '@velcode/ui'
+  import type { EditStyle } from '@velcode/ui'
 
   export let value: string | number | undefined
   export let format: 'text' | 'password' | 'number'

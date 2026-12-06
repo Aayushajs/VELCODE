@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AnyAttribute, Doc, getObjectValue } from '@hcengineering/core'
-  import notification from '@hcengineering/notification'
-  import { getClient, updateAttribute } from '@hcengineering/presentation'
-  import { CheckBox, Component, IconCircles, tooltip, deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
-  import { AttributeModel } from '@hcengineering/view'
+  import { AnyAttribute, Doc, getObjectValue } from '@velcode/core'
+  import notification from '@velcode/notification'
+  import { getClient, updateAttribute } from '@velcode/presentation'
+  import { CheckBox, Component, IconCircles, tooltip, deviceOptionsStore as deviceInfo } from '@velcode/ui'
+  import { AttributeModel } from '@velcode/view'
   import { createEventDispatcher, onMount } from 'svelte'
   import view from '../../plugin'
   import GrowPresenter from './GrowPresenter.svelte'

@@ -7,20 +7,20 @@ import core, {
   type TxCreateDoc,
   type TxCUD,
   TxProcessor
-} from '@hcengineering/core'
-import { type Card } from '@hcengineering/card'
-import { type TriggerControl } from '@hcengineering/server-core'
-import activity from '@hcengineering/activity'
-import { type ActivityControl } from '@hcengineering/server-activity'
-import { MessageEventType, type CreateMessageEvent } from '@hcengineering/communication-sdk-types'
+} from '@velcode/core'
+import { type Card } from '@velcode/card'
+import { type TriggerControl } from '@velcode/server-core'
+import activity from '@velcode/activity'
+import { type ActivityControl } from '@velcode/server-activity'
+import { MessageEventType, type CreateMessageEvent } from '@velcode/communication-sdk-types'
 import {
   type ActivityAttributeUpdate,
   type ActivityMessageExtra,
   type ActivityUpdate,
   ActivityUpdateType,
   MessageType
-} from '@hcengineering/communication-types'
-import { translate } from '@hcengineering/platform'
+} from '@velcode/communication-types'
+import { translate } from '@velcode/platform'
 
 import { getNewActivityUpdates } from './utils'
 

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { AccountClient } from '@hcengineering/account-client'
+import { AccountClient } from '@velcode/account-client'
 import calendar, {
   AccessLevel,
   Calendar,
@@ -23,8 +23,8 @@ import calendar, {
   ReccuringInstance,
   Visibility,
   calendarIntegrationKind
-} from '@hcengineering/calendar'
-import contact, { Contact, getPersonRefsBySocialIds, Person } from '@hcengineering/contact'
+} from '@velcode/calendar'
+import contact, { Contact, getPersonRefsBySocialIds, Person } from '@velcode/contact'
 import core, {
   AttachedData,
   Data,
@@ -38,9 +38,9 @@ import core, {
   SocialIdType,
   TxOperations,
   TxProcessor
-} from '@hcengineering/core'
-import setting from '@hcengineering/setting'
-import { htmlToMarkup } from '@hcengineering/text'
+} from '@velcode/core'
+import setting from '@velcode/setting'
+import { htmlToMarkup } from '@velcode/text'
 import { deepEqual } from 'fast-equals'
 import { calendar_v3 } from 'googleapis'
 import { getClient } from './client'

@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import presentation from '@hcengineering/model-presentation'
-import uploader from '@hcengineering/uploader'
-import workbench from '@hcengineering/workbench'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import presentation from '@velcode/model-presentation'
+import uploader from '@velcode/uploader'
+import workbench from '@velcode/workbench'
 
 import recorder from './plugin'
 
-export { recorderId } from '@hcengineering/recorder'
+export { recorderId } from '@velcode/recorder'
 export { recorder as default }
 export * from './migration'
 

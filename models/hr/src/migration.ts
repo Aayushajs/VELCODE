@@ -21,9 +21,9 @@ import {
   type Doc,
   DOMAIN_MODEL_TX,
   type TxCUD
-} from '@hcengineering/core'
-import contact, { type Employee, type Person } from '@hcengineering/contact'
-import { type Department, type Staff } from '@hcengineering/hr'
+} from '@velcode/core'
+import contact, { type Employee, type Person } from '@velcode/contact'
+import { type Department, type Staff } from '@velcode/hr'
 import {
   migrateSpace,
   tryMigrate,
@@ -31,9 +31,9 @@ import {
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
-import core, { DOMAIN_SPACE, getAccountsFromTxes } from '@hcengineering/model-core'
-import { DOMAIN_CONTACT } from '@hcengineering/model-contact'
+} from '@velcode/model'
+import core, { DOMAIN_SPACE, getAccountsFromTxes } from '@velcode/model-core'
+import { DOMAIN_CONTACT } from '@velcode/model-contact'
 
 import hr, { DOMAIN_HR, hrId } from './index'
 

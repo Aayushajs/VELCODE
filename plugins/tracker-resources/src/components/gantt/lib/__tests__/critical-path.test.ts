@@ -4,8 +4,8 @@
 //
 
 import { computeCriticalPath } from '../critical-path'
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+import type { Issue, IssueRelation } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 
 function issue (id: string, start?: number, due?: number): Issue {
   return {

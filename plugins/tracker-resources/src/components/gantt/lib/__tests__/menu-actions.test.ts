@@ -3,17 +3,17 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Issue } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
-import * as ui from '@hcengineering/ui'
-import * as presentation from '@hcengineering/presentation'
+import type { Issue } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
+import * as ui from '@velcode/ui'
+import * as presentation from '@velcode/presentation'
 
 import { ganttExtraActions, openSetStartDate } from '../menu-actions'
 
 // Side-effect-heavy dependencies are stubbed before importing menu-actions
 // so the test runs in the node jest env (no svelte loader, no DOM).
 jest.mock(
-  '@hcengineering/ui',
+  '@velcode/ui',
   () => ({
     DatePopup: 'DatePopup',
     NotificationSeverity: { Error: 'Error' },
@@ -22,9 +22,9 @@ jest.mock(
   }),
   { virtual: true }
 )
-jest.mock('@hcengineering/ui/src/components/icons/Calendar.svelte', () => 'CalendarIcon', { virtual: true })
+jest.mock('@velcode/ui/src/components/icons/Calendar.svelte', () => 'CalendarIcon', { virtual: true })
 jest.mock(
-  '@hcengineering/presentation',
+  '@velcode/presentation',
   () => ({
     getClient: jest.fn(() => ({
       updateDoc: jest.fn(async () => 'ok')
@@ -33,7 +33,7 @@ jest.mock(
   { virtual: true }
 )
 jest.mock(
-  '@hcengineering/platform',
+  '@velcode/platform',
   () => ({
     translate: jest.fn(async (s: unknown) => `translated:${String(s)}`)
   }),

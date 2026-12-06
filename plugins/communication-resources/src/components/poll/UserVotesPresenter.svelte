@@ -12,10 +12,10 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { UserVote } from '@hcengineering/communication'
-  import { employeeByAccountStore, CombineAvatars } from '@hcengineering/contact-resources'
-  import { notEmpty } from '@hcengineering/core'
-  import contact from '@hcengineering/contact'
+  import { UserVote } from '@velcode/communication'
+  import { employeeByAccountStore, CombineAvatars } from '@velcode/contact-resources'
+  import { notEmpty } from '@velcode/core'
+  import contact from '@velcode/contact'
 
   export let value: UserVote[]
 

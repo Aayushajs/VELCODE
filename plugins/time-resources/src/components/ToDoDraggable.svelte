@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import type { WithLookup } from '@hcengineering/core'
-  import type { ToDo } from '@hcengineering/time'
+  import type { IntlString } from '@velcode/platform'
+  import type { WithLookup } from '@velcode/core'
+  import type { ToDo } from '@velcode/time'
   import { createEventDispatcher } from 'svelte'
   import { dragging } from '../dragging'
   import time from '../plugin'
@@ -101,7 +101,7 @@
 
 <!-- svelte-ignore a11y-no-static-element-interactions -->
 <div
-  class="hulyToDoLine-draggable {draggingOverClass} step-tb125"
+  class="velcodeToDoLine-draggable {draggingOverClass} step-tb125"
   class:dragging={isDragging}
   draggable={true}
   on:dragstart={handleDragStart}

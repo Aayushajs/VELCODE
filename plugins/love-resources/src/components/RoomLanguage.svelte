@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Room } from '@hcengineering/love'
+  import { Room } from '@velcode/love'
 
   import { languagesDisplayData } from '../types'
 

@@ -33,7 +33,7 @@ import {
   type SessionData,
   type Timestamp,
   type Tx
-} from '@hcengineering/core'
+} from '@velcode/core'
 import type { Middleware, PipelineContext, TxMiddlewareResult } from './types'
 
 export const emptyFindResult = Promise.resolve(toFindResult([]))

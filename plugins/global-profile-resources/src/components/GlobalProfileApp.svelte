@@ -27,12 +27,12 @@
     TooltipInstance,
     getLocation as getPlatformLocation,
     Loading
-  } from '@hcengineering/ui'
-  import { PersonWithProfile } from '@hcengineering/account-client'
-  import { type AccountUuid, type PersonUuid } from '@hcengineering/core'
-  import globalProfile from '@hcengineering/global-profile'
-  import view from '@hcengineering/view'
-  import { getMetadata } from '@hcengineering/platform'
+  } from '@velcode/ui'
+  import { PersonWithProfile } from '@velcode/account-client'
+  import { type AccountUuid, type PersonUuid } from '@velcode/core'
+  import globalProfile from '@velcode/global-profile'
+  import view from '@velcode/view'
+  import { getMetadata } from '@velcode/platform'
 
   import { getAvatarText, getDisplayName, getLocation, getAccountClient, getAvatarColorForId } from '../utils'
   import EditProfilePopup from './EditGlobalProfilePopup.svelte'

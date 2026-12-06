@@ -2,9 +2,9 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import { type Ref } from '@hcengineering/core'
-import { type Department } from '@hcengineering/hr'
-import { type WorkingDaysConfig } from '@hcengineering/tracker'
+import { type Ref } from '@velcode/core'
+import { type Department } from '@velcode/hr'
+import { type WorkingDaysConfig } from '@velcode/tracker'
 import {
   DEFAULT_WEEKDAY_MASK,
   applyDepartmentSelection,

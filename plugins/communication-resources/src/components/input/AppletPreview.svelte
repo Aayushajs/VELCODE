@@ -14,8 +14,8 @@
 -->
 
 <script lang="ts">
-  import { Component, showPopup } from '@hcengineering/ui'
-  import { Applet } from '@hcengineering/communication'
+  import { Component, showPopup } from '@velcode/ui'
+  import { Applet } from '@velcode/communication'
   import { createEventDispatcher } from 'svelte'
 
   import { AppletDraft } from '../../types'

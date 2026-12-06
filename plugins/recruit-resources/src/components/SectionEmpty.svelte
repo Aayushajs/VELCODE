@@ -16,8 +16,8 @@
 -->
 
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import { Icon, Label } from '@hcengineering/ui'
+  import type { IntlString } from '@velcode/platform'
+  import { Icon, Label } from '@velcode/ui'
   import type { ComponentProps } from 'svelte'
 
   export let icon: ComponentProps<Icon>['icon']

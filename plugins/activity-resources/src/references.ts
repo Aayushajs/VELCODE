@@ -6,11 +6,11 @@ import core, {
   type RelatedDocument,
   type Space,
   type TxOperations
-} from '@hcengineering/core'
-import activity, { type ActivityReference } from '@hcengineering/activity'
-import { type IntlString, translate } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
-import contact from '@hcengineering/contact'
+} from '@velcode/core'
+import activity, { type ActivityReference } from '@velcode/activity'
+import { type IntlString, translate } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
+import contact from '@velcode/contact'
 
 async function updateReferencesList (
   client: TxOperations,

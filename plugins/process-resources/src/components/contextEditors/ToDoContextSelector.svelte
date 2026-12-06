@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
+  import { getClient } from '@velcode/presentation'
   import {
     ContextId,
     createContext,
@@ -23,7 +23,7 @@
     ProcessToDo,
     SelectedContext,
     SelectedExecutionContext
-  } from '@hcengineering/process'
+  } from '@velcode/process'
   import ui, {
     Button,
     ButtonKind,
@@ -33,12 +33,12 @@
     SelectPopup,
     SelectPopupValueType,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
   import ExecutionContextPresenter from '../attributeEditors/ExecutionContextPresenter.svelte'
   import ProcessContextPresenter from './ProcessContextPresenter.svelte'
-  import { Class, Ref } from '@hcengineering/core'
+  import { Class, Ref } from '@velcode/core'
 
   export let readonly: boolean
   export let process: Process

@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee, Person, getWorkspaceMemberStatusSubtitle } from '@hcengineering/contact'
-  import { AccountUuid, Class, Doc, Ref } from '@hcengineering/core'
-  import { ComponentExtensions, createQuery, getClient, hasResource } from '@hcengineering/presentation'
-  import { ButtonIcon, Component, navigate } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { getObjectLinkFragment } from '@hcengineering/view-resources'
+  import { Employee, Person, getWorkspaceMemberStatusSubtitle } from '@velcode/contact'
+  import { AccountUuid, Class, Doc, Ref } from '@velcode/core'
+  import { ComponentExtensions, createQuery, getClient, hasResource } from '@velcode/presentation'
+  import { ButtonIcon, Component, navigate } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { getObjectLinkFragment } from '@velcode/view-resources'
 
-  import rating, { type PersonRating } from '@hcengineering/rating'
+  import rating, { type PersonRating } from '@velcode/rating'
   import { EmployeePresenter, getPersonByPersonRefStore } from '../../index'
   import contact from '../../plugin'
   import { employeeByIdStore } from '../../utils'

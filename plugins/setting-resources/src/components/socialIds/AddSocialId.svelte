@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { SocialIdentityProvider } from '@hcengineering/contact'
-  import { ModernDialog } from '@hcengineering/ui'
-  import { getCurrentLanguage } from '@hcengineering/theme'
-  import { IntlString, translate } from '@hcengineering/platform'
+  import { SocialIdentityProvider } from '@velcode/contact'
+  import { ModernDialog } from '@velcode/ui'
+  import { getCurrentLanguage } from '@velcode/theme'
+  import { IntlString, translate } from '@velcode/platform'
 
   import setting from '../../plugin'
 

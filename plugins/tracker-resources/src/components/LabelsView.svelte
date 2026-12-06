@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import tags, { TagElement } from '@hcengineering/tags'
-  import { selectedTagElements } from '@hcengineering/tags-resources'
-  import { Component, getCurrentResolvedLocation, navigate } from '@hcengineering/ui'
-  import { Filter } from '@hcengineering/view'
-  import { buildFilterKey, setFilters } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import tags, { TagElement } from '@velcode/tags'
+  import { selectedTagElements } from '@velcode/tags-resources'
+  import { Component, getCurrentResolvedLocation, navigate } from '@velcode/ui'
+  import { Filter } from '@velcode/view'
+  import { buildFilterKey, setFilters } from '@velcode/view-resources'
   import tracker from '../plugin'
 
   function setFilterTag (tag: TagElement) {

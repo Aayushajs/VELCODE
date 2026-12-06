@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref, WithLookup, type Status } from '@hcengineering/core'
-  import task from '@hcengineering/task'
-  import { Project, type Issue } from '@hcengineering/tracker'
-  import { Button, ButtonKind, ButtonSize, ProgressCircle } from '@hcengineering/ui'
-  import { statusStore } from '@hcengineering/view-resources'
+  import { Doc, Ref, WithLookup, type Status } from '@velcode/core'
+  import task from '@velcode/task'
+  import { Project, type Issue } from '@velcode/tracker'
+  import { Button, ButtonKind, ButtonSize, ProgressCircle } from '@velcode/ui'
+  import { statusStore } from '@velcode/view-resources'
   import { listIssueStatusOrder, relatedIssues, type IssueRef } from '../../../utils'
   import RelatedIssuePopup from './RelatedIssuePopup.svelte'
 

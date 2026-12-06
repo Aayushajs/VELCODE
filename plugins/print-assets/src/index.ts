@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { loadMetadata } from '@hcengineering/platform'
-import print from '@hcengineering/print'
+import { loadMetadata } from '@velcode/platform'
+import print from '@velcode/print'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(print.icon, {

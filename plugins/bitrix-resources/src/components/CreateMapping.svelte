@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { BitrixEntityMapping, BitrixEntityType, mappingTypes } from '@hcengineering/bitrix'
-  import core, { Class, ClassifierKind, Doc, Obj, Ref } from '@hcengineering/core'
-  import { Card, createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { Integration } from '@hcengineering/setting'
-  import { DropdownLabels } from '@hcengineering/ui'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  import { BitrixEntityMapping, BitrixEntityType, mappingTypes } from '@velcode/bitrix'
+  import core, { Class, ClassifierKind, Doc, Obj, Ref } from '@velcode/core'
+  import { Card, createQuery, getClient } from '@velcode/presentation'
+  import setting, { Integration } from '@velcode/setting'
+  import { DropdownLabels } from '@velcode/ui'
+  import { ObjectBox } from '@velcode/view-resources'
   import bitrix from '../plugin'
 
   export let integration: Integration

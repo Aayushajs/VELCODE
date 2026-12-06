@@ -21,10 +21,10 @@ import {
   SocialIdType,
   WorkspaceUuid,
   buildSocialIdString
-} from '@hcengineering/core'
-import { getAccountClient } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
-import { Integration } from '@hcengineering/account-client'
+} from '@velcode/core'
+import { getAccountClient } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
+import { Integration } from '@velcode/account-client'
 
 import { serviceToken } from './utils'
 import { IntegrationInfo } from './types'

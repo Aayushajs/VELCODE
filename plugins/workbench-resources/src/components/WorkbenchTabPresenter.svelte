@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Asset, getResource, translate } from '@hcengineering/platform'
-  import { ComponentExtensions, getClient, reduceCalls } from '@hcengineering/presentation'
+  import { Asset, getResource, translate } from '@velcode/platform'
+  import { ComponentExtensions, getClient, reduceCalls } from '@velcode/presentation'
   import {
     AnySvelteComponent,
     closePanel,
@@ -24,10 +24,10 @@
     locationToUrl,
     ModernTab,
     navigate
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { showMenu } from '@hcengineering/view-resources'
-  import { WorkbenchTab } from '@hcengineering/workbench'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { showMenu } from '@velcode/view-resources'
+  import { WorkbenchTab } from '@velcode/workbench'
 
   import workbench from '../plugin'
   import { closeTab, getTabDataByLocation, getTabLocation, selectTab, tabIdStore, tabsStore } from '../workbench'

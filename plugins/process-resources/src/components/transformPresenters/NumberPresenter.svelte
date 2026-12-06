@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Context, Func, parseContext, Process } from '@hcengineering/process'
+  import { Context, Func, parseContext, Process } from '@velcode/process'
   import plugin from '../../plugin'
   import ContextValuePresenter from '../attributeEditors/ContextValuePresenter.svelte'
 

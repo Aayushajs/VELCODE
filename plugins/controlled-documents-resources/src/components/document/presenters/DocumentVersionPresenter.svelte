@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { Document } from '@hcengineering/controlled-documents'
-  import { Label } from '@hcengineering/ui'
+  import { WithLookup } from '@velcode/core'
+  import { Document } from '@velcode/controlled-documents'
+  import { Label } from '@velcode/ui'
   import document from '../../../plugin'
 
   export let value: WithLookup<Document> | undefined

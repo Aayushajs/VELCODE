@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { MeasureContext, Ref } from '@hcengineering/core'
-import type { PushData, PushSubscription } from '@hcengineering/notification'
+import type { MeasureContext, Ref } from '@velcode/core'
+import type { PushData, PushSubscription } from '@velcode/notification'
 import webpush, { WebPushError } from 'web-push'
 import {
   DEFAULT_PUSH_TTL_SECONDS,

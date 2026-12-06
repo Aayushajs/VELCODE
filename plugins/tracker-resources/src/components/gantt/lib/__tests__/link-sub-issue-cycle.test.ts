@@ -14,8 +14,8 @@
  * `LinkSubIssueActionPopup.svelte` — kept in sync deliberately.
  */
 
-import type { Issue } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+import type { Issue } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 
 function computeIgnoreSet (root: Issue, all: Issue[]): Set<Ref<Issue>> {
   const ignored = new Set<Ref<Issue>>([root._id])

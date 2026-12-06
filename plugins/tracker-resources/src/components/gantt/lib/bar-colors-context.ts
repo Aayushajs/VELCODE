@@ -2,15 +2,15 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-// Builds a project-scoped BarColorContext from live Huly data:
+// Builds a project-scoped BarColorContext from live Velcode data:
 //   - statusCategoryMap : Ref<IssueStatus> stringified → category string
 //   - componentsById    : Ref<Component> stringified → Component doc
 //   - milestonesById    : Ref<Milestone> stringified → Milestone doc
 //   - issues            : the current Gantt issue set (used to compute
 //                          the Top-N assignee classification)
 //
-import type { Ref } from '@hcengineering/core'
-import type { Issue, Component, Milestone } from '@hcengineering/tracker'
+import type { Ref } from '@velcode/core'
+import type { Issue, Component, Milestone } from '@velcode/tracker'
 import type { BarColorContext } from './bar-colors'
 
 const DONE_CATS = new Set(['task:statusCategory:Won', 'task:statusCategory:Lost'])

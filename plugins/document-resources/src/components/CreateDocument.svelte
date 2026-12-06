@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { Data, generateId, Ref } from '@hcengineering/core'
-  import { Document, DocumentEvents, Teamspace } from '@hcengineering/document'
-  import { IconWithEmoji, Card, getClient, SpaceSelector } from '@hcengineering/presentation'
+  import { Analytics } from '@velcode/analytics'
+  import { Data, generateId, Ref } from '@velcode/core'
+  import { Document, DocumentEvents, Teamspace } from '@velcode/document'
+  import { IconWithEmoji, Card, getClient, SpaceSelector } from '@velcode/presentation'
   import {
     Button,
     createFocusManager,
@@ -27,9 +27,9 @@
     getPlatformColorDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { IconPicker, ObjectBox } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { IconPicker, ObjectBox } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   import document from '../plugin'

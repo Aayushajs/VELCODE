@@ -14,7 +14,7 @@
 //
 
 import { type Readable, derived, writable } from 'svelte/store'
-import { type RestrictionState } from '@hcengineering/billing'
+import { type RestrictionState } from '@velcode/billing'
 
 import { subscriptionStore } from './subscription'
 import { computeRestrictionState, isFeatureRestricted } from './restrictionLogic'

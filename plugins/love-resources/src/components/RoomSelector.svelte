@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentEmployee, formatName } from '@hcengineering/contact'
-  import { getPersonByPersonRefStore } from '@hcengineering/contact-resources'
-  import { translate } from '@hcengineering/platform'
-  import { notEmpty, Ref } from '@hcengineering/core'
-  import love, { isOffice, Room } from '@hcengineering/love'
-  import { Dropdown, Icon } from '@hcengineering/ui'
+  import { getCurrentEmployee, formatName } from '@velcode/contact'
+  import { getPersonByPersonRefStore } from '@velcode/contact-resources'
+  import { translate } from '@velcode/platform'
+  import { notEmpty, Ref } from '@velcode/core'
+  import love, { isOffice, Room } from '@velcode/love'
+  import { Dropdown, Icon } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { rooms } from '../stores'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let value: Ref<Room> | undefined
   export let disabled: boolean = false

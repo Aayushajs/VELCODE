@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { PersonId, Ref, WorkspaceUuid, MeasureContext, TxOperations, Doc } from '@hcengineering/core'
-import { PersonSpace } from '@hcengineering/contact'
-import chat from '@hcengineering/chat'
-import mail from '@hcengineering/mail'
+import { PersonId, Ref, WorkspaceUuid, MeasureContext, TxOperations, Doc } from '@velcode/core'
+import { PersonSpace } from '@velcode/contact'
+import chat from '@velcode/chat'
+import mail from '@velcode/mail'
 import { ChannelCache, ChannelCacheFactory } from '../channel'
 
 /* eslint-disable @typescript-eslint/unbound-method */

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import contact from '@hcengineering/contact'
+import activity from '@velcode/activity'
+import contact from '@velcode/contact'
 import {
   AccountRole,
   DOMAIN_MODEL,
@@ -23,13 +23,13 @@ import {
   type ClassCollaborators,
   type Ref,
   type IntegrationKind
-} from '@hcengineering/core'
-import exportPlugin from '@hcengineering/export'
-import { Mixin, Model, Prop, TypeRecord, UX, type Builder } from '@hcengineering/model'
-import core, { TClass, TConfiguration, TDoc } from '@hcengineering/model-core'
-import view, { createAction } from '@hcengineering/model-view'
-import notification from '@hcengineering/notification'
-import type { Asset, IntlString } from '@hcengineering/platform'
+} from '@velcode/core'
+import exportPlugin from '@velcode/export'
+import { Mixin, Model, Prop, TypeRecord, UX, type Builder } from '@velcode/model'
+import core, { TClass, TConfiguration, TDoc } from '@velcode/model-core'
+import view, { createAction } from '@velcode/model-view'
+import notification from '@velcode/notification'
+import type { Asset, IntlString } from '@velcode/platform'
 import {
   DOMAIN_SETTING,
   settingId,
@@ -46,14 +46,14 @@ import {
   type SpaceTypeEditorSection,
   type UserMixin,
   type WorkspaceSetting
-} from '@hcengineering/setting'
-import templates from '@hcengineering/templates'
+} from '@velcode/setting'
+import templates from '@velcode/templates'
 import setting from './plugin'
 
-import workbench, { WidgetType } from '@hcengineering/model-workbench'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
+import workbench, { WidgetType } from '@velcode/model-workbench'
+import { type AnyComponent } from '@velcode/ui/src/types'
 
-export { settingId } from '@hcengineering/setting'
+export { settingId } from '@velcode/setting'
 export { settingOperation } from './migration'
 export { default } from './plugin'
 

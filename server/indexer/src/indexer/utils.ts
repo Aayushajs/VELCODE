@@ -24,13 +24,13 @@ import core, {
   type Ref,
   type Space,
   type VersionableDoc
-} from '@hcengineering/core'
-import { type IndexedDoc } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { type IndexedDoc } from '@velcode/server-core'
 import { type FullTextPipeline } from './types'
-import { type Message } from '@hcengineering/communication-types'
-import cardPlugin, { type Card } from '@hcengineering/card'
+import { type Message } from '@velcode/communication-types'
+import cardPlugin, { type Card } from '@velcode/card'
 
-export { docKey, isFullTextAttribute } from '@hcengineering/core'
+export { docKey, isFullTextAttribute } from '@velcode/core'
 
 /**
  * @public

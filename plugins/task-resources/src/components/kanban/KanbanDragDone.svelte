@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, Status } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import type { Project } from '@hcengineering/task'
-  import task, { getStates } from '@hcengineering/task'
-  import { statusStore } from '@hcengineering/view-resources'
+  import { Ref, Status } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import type { Project } from '@velcode/task'
+  import task, { getStates } from '@velcode/task'
+  import { statusStore } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import { typeStore } from '../..'
   import Lost from '../icons/Lost.svelte'

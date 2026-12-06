@@ -3,12 +3,12 @@
 //
 //
 
-import client, { ClientSocket } from '@hcengineering/client'
-import clientResources from '@hcengineering/client-resources'
-import { Client, ClientConnectEvent, systemAccountUuid, WorkspaceUuid, type MeasureContext } from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import { getTransactorEndpoint } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
+import client, { ClientSocket } from '@velcode/client'
+import clientResources from '@velcode/client-resources'
+import { Client, ClientConnectEvent, systemAccountUuid, WorkspaceUuid, type MeasureContext } from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import { getTransactorEndpoint } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
 import WebSocket from 'ws'
 import config from './config'
 

@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { concatLink, type PersonId, pickPrimarySocialId, TxOperations } from '@hcengineering/core'
+import { concatLink, type PersonId, pickPrimarySocialId, TxOperations } from '@velcode/core'
 import {
   ClickupImporter,
   defaultDocumentPreprocessors,
@@ -20,12 +20,12 @@ import {
   type DocumentConverterOptions,
   type FileUploader,
   FrontFileUploader,
-  HulyFormatImporter,
+  VelcodeFormatImporter,
   importNotion,
   type Logger
-} from '@hcengineering/importer'
-import { setMetadata } from '@hcengineering/platform'
-import serverClientPlugin, { createClient, getAccountClient } from '@hcengineering/server-client'
+} from '@velcode/importer'
+import { setMetadata } from '@velcode/platform'
+import serverClientPlugin, { createClient, getAccountClient } from '@velcode/server-client'
 import { program } from 'commander'
 import { readFileSync } from 'fs'
 import * as yaml from 'js-yaml'
@@ -177,10 +177,10 @@ export function importTool (): void {
       })
     })
 
-  // import /home/anna/xored/huly/platform/dev/import-tool/src/huly/example-workspace --workspace ws1 --user user1 --password 1234
+  // import /home/anna/xored/velcode/platform/dev/import-tool/src/velcode/example-workspace --workspace ws1 --user user1 --password 1234
   program
     .command('import <dir>')
-    .description('import issues in Unified Huly Format')
+    .description('import issues in Unified Velcode Format')
     .option('-u, --user <user>', 'user')
     .option('-p, --password <password>', 'password')
     .option('--token <token>', `API token, used instead of user and password (or set ${API_TOKEN_ENV})`)
@@ -188,7 +188,7 @@ export function importTool (): void {
     .action(async (dir: string, cmd) => {
       const { workspace, user, password, token } = cmd
       await authorize({ user, password, token }, workspace, async (client, uploader) => {
-        const importer = new HulyFormatImporter(client, uploader, new ConsoleLogger())
+        const importer = new VelcodeFormatImporter(client, uploader, new ConsoleLogger())
         await importer.importFolder(dir)
       })
     })
@@ -197,7 +197,7 @@ export function importTool (): void {
     .command('convert-qms-docx <dir>')
     .requiredOption('-o, --out <dir>', 'out')
     .option('-c, --config <file>', 'configPath')
-    .description('convert QMS document into Unified Huly Format')
+    .description('convert QMS document into Unified Velcode Format')
     .action(async (dir: string, cmd) => {
       const { out, configPath } = cmd
       const configSearchPath = configPath ?? join(dir, 'import.yaml')

@@ -3,11 +3,11 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import { createQuery, getClient, MessageBox } from '@hcengineering/presentation'
-  import { Label, addNotification, NotificationSeverity, showPopup } from '@hcengineering/ui'
-  import { translate } from '@hcengineering/platform'
-  import type { Ref } from '@hcengineering/core'
-  import type { Issue, IssueRelation } from '@hcengineering/tracker'
+  import { createQuery, getClient, MessageBox } from '@velcode/presentation'
+  import { Label, addNotification, NotificationSeverity, showPopup } from '@velcode/ui'
+  import { translate } from '@velcode/platform'
+  import type { Ref } from '@velcode/core'
+  import type { Issue, IssueRelation } from '@velcode/tracker'
   import tracker from '../../plugin'
   import { canEditIssue } from '../../utils'
   import DependencyEditor from '../DependencyEditor.svelte'

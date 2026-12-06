@@ -14,19 +14,13 @@
 -->
 
 <script lang="ts">
-  import { getAttributePresenterClass, getClient } from '@hcengineering/presentation'
-  import {
-    Context,
-    ContextId,
-    Process,
-    SelectedExecutionContext,
-    UpdateCriteriaComponent
-  } from '@hcengineering/process'
-  import { AnyComponent, Component } from '@hcengineering/ui'
+  import { getAttributePresenterClass, getClient } from '@velcode/presentation'
+  import { Context, ContextId, Process, SelectedExecutionContext, UpdateCriteriaComponent } from '@velcode/process'
+  import { AnyComponent, Component } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { getContext, getCriteriaEditor, getMockAttribute } from '../../utils'
   import ExecutionContextPresenter from '../attributeEditors/ExecutionContextPresenter.svelte'
-  import { AnyAttribute } from '@hcengineering/core'
+  import { AnyAttribute } from '@velcode/core'
 
   export let process: Process
   export let value: string | undefined

@@ -4,7 +4,7 @@ import {
   GithubPullRequestState,
   GithubReviewDecisionState,
   PullRequestMergeable
-} from '@hcengineering/github'
+} from '@velcode/github'
 
 export const assigneesField = `
   assignees(first: 10) {

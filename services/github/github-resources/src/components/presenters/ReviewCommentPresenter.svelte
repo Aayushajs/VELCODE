@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { EmployeePresenter, SystemAvatar, getPersonByPersonIdCb } from '@hcengineering/contact-resources'
-  import Avatar from '@hcengineering/contact-resources/src/components/Avatar.svelte'
-  import core, { getDisplayTime } from '@hcengineering/core'
-  import { MessageViewer } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
-  import { GithubReviewComment } from '@hcengineering/github'
-  import { Person } from '@hcengineering/contact'
+  import { EmployeePresenter, SystemAvatar, getPersonByPersonIdCb } from '@velcode/contact-resources'
+  import Avatar from '@velcode/contact-resources/src/components/Avatar.svelte'
+  import core, { getDisplayTime } from '@velcode/core'
+  import { MessageViewer } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
+  import { GithubReviewComment } from '@velcode/github'
+  import { Person } from '@velcode/contact'
 
   export let comment: GithubReviewComment
 

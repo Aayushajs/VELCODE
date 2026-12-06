@@ -14,16 +14,16 @@
 -->
 
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { isAppletAttachment, isBlobAttachment } from '@hcengineering/communication-shared'
-  import { BlobParams, LinkPreviewParams, Message, MessageID, BlobID } from '@hcengineering/communication-types'
-  import { generateId, getCurrentAccount, Markup, RateLimiter, Ref } from '@hcengineering/core'
-  import { getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
-  import { clearTyping, setTyping } from '@hcengineering/presence-resources'
-  import { deleteFile, getClient, isLinkPreviewEnabled, uploadFile } from '@hcengineering/presentation'
-  import { areEqualMarkups, isEmptyMarkup } from '@hcengineering/text'
-  import { showPopup, ThrottledCaller } from '@hcengineering/ui'
-  import { FileUploadCallbackParams, getUploadHandlers, UploadHandlerDefinition } from '@hcengineering/uploader'
+  import { Card } from '@velcode/card'
+  import { isAppletAttachment, isBlobAttachment } from '@velcode/communication-shared'
+  import { BlobParams, LinkPreviewParams, Message, MessageID, BlobID } from '@velcode/communication-types'
+  import { generateId, getCurrentAccount, Markup, RateLimiter, Ref } from '@velcode/core'
+  import { getResource, setPlatformStatus, unknownError } from '@velcode/platform'
+  import { clearTyping, setTyping } from '@velcode/presence-resources'
+  import { deleteFile, getClient, isLinkPreviewEnabled, uploadFile } from '@velcode/presentation'
+  import { areEqualMarkups, isEmptyMarkup } from '@velcode/text'
+  import { showPopup, ThrottledCaller } from '@velcode/ui'
+  import { FileUploadCallbackParams, getUploadHandlers, UploadHandlerDefinition } from '@velcode/uploader'
   import { createEventDispatcher, tick } from 'svelte'
 
   import { getDraft, getEmptyDraft, messageToDraft, removeDraft, saveDraft } from '../../draft'

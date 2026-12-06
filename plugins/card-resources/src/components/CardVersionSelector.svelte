@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { Card, cardId } from '@hcengineering/card'
-  import core, { Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Button, DropdownLabels, DropdownTextItem, getCurrentLocation, navigate, showPopup } from '@hcengineering/ui'
+  import { Card, cardId } from '@velcode/card'
+  import core, { Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Button, DropdownLabels, DropdownTextItem, getCurrentLocation, navigate, showPopup } from '@velcode/ui'
   import card from '../plugin'
   import { createNewVersion } from '../utils'
 

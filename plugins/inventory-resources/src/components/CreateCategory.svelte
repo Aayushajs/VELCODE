@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AttachedData, AttachedDoc, Doc, Ref, generateId } from '@hcengineering/core'
-  import { OK, Status } from '@hcengineering/platform'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import type { Category } from '@hcengineering/inventory'
-  import { EditBox, Button, Status as StatusControl } from '@hcengineering/ui'
+  import core, { AttachedData, AttachedDoc, Doc, Ref, generateId } from '@velcode/core'
+  import { OK, Status } from '@velcode/platform'
+  import { Card, getClient } from '@velcode/presentation'
+  import type { Category } from '@velcode/inventory'
+  import { EditBox, Button, Status as StatusControl } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import inventory from '../plugin'
 

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Channel } from '@hcengineering/contact'
-  import { Data } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { translateCB } from '@hcengineering/platform'
-  import { copyTextToClipboard } from '@hcengineering/presentation'
+  import { Channel } from '@velcode/contact'
+  import { Data } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { translateCB } from '@velcode/platform'
+  import { copyTextToClipboard } from '@velcode/presentation'
   import {
     Button,
     FocusHandler,
@@ -31,9 +31,9 @@
     registerFocus,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { ContextMenu } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { ContextMenu } from '@velcode/view-resources'
   import { afterUpdate, createEventDispatcher, onMount } from 'svelte'
   import plugin from '../plugin'
   import IconCopy from './icons/Copy.svelte'

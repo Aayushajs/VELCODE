@@ -13,19 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DateRangeMode, type MixinUpdate, Timestamp } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import {
-    DatePresenter,
-    DropdownLabels,
-    Label,
-    DropdownTextItem,
-    RadioButton,
-    Scroller,
-    Toggle
-  } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import { UserBoxItems } from '@hcengineering/contact-resources'
+  import { DateRangeMode, type MixinUpdate, Timestamp } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { DatePresenter, DropdownLabels, Label, DropdownTextItem, RadioButton, Scroller, Toggle } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import { UserBoxItems } from '@velcode/contact-resources'
   import {
     type Document,
     ControlledDocumentState,
@@ -34,12 +26,12 @@
     type DocumentTraining,
     periodicReviewIntervals,
     ControlledDocument
-  } from '@hcengineering/controlled-documents'
+  } from '@velcode/controlled-documents'
   import {
     NullablePositiveNumberEditor,
     TrainingRefEditor,
     TrainingRequestRolesEditor
-  } from '@hcengineering/training-resources'
+  } from '@velcode/training-resources'
   import { createDocumentTraining, getDocumentTrainingClass, updateDocumentTraining } from '../../docutils'
 
   import documentsRes from '../../plugin'

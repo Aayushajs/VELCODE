@@ -3,9 +3,9 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import { type Doc, type Ref } from '@hcengineering/core'
-import { type Department } from '@hcengineering/hr'
-import { type WorkingDaysConfig } from '@hcengineering/tracker'
+import { type Doc, type Ref } from '@velcode/core'
+import { type Department } from '@velcode/hr'
+import { type WorkingDaysConfig } from '@velcode/tracker'
 import { deepEqual } from 'fast-equals'
 
 /** Mon-Fri — bit 0 = Mon … bit 6 = Sun, see `WorkingDaysConfig.weekdayMask`. */

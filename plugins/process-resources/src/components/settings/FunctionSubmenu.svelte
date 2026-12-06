@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AnyAttribute, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Context, Func, Process, ProcessFunction } from '@hcengineering/process'
-  import { ButtonIcon, eventToHTMLElement, IconSettings, Label, showPopup } from '@hcengineering/ui'
+  import { AnyAttribute, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Context, Func, Process, ProcessFunction } from '@velcode/process'
+  import { ButtonIcon, eventToHTMLElement, IconSettings, Label, showPopup } from '@velcode/ui'
   import plugin from '../../plugin'
 
   export let attribute: AnyAttribute

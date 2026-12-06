@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { type Class, type Doc, type Ref } from '@hcengineering/core'
-import { type Person } from '@hcengineering/contact'
-import { type PresenceData } from '@hcengineering/presence'
+import { type Class, type Doc, type Ref } from '@velcode/core'
+import { type Person } from '@velcode/contact'
+import { type PresenceData } from '@velcode/presence'
 
 export interface Room {
   objectId: Ref<Doc>

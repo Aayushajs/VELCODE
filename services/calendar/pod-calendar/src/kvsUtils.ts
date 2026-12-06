@@ -1,6 +1,6 @@
-import { WorkspaceUuid } from '@hcengineering/core'
-import { KeyValueClient, getClient as getKeyValueClient } from '@hcengineering/kvs-client'
-import { calendarIntegrationKind } from '@hcengineering/calendar'
+import { WorkspaceUuid } from '@velcode/core'
+import { KeyValueClient, getClient as getKeyValueClient } from '@velcode/kvs-client'
+import { calendarIntegrationKind } from '@velcode/calendar'
 
 import config from './config'
 import { GoogleEmail, User } from './types'

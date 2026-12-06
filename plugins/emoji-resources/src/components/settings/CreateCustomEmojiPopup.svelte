@@ -1,12 +1,12 @@
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import { Button, EditBox, Label, Modal, showPopup } from '@hcengineering/ui'
+  import core from '@velcode/core'
+  import { Button, EditBox, Label, Modal, showPopup } from '@velcode/ui'
 
   import { getEmojiByShortCode } from '../../utils'
-  import emojiPlugin, { shortcodeRegex } from '@hcengineering/emoji'
+  import emojiPlugin, { shortcodeRegex } from '@velcode/emoji'
   import { createEventDispatcher } from 'svelte'
-  import { getClient, MessageBox, uploadFile } from '@hcengineering/presentation'
-  import { IntlString } from '@hcengineering/platform'
+  import { getClient, MessageBox, uploadFile } from '@velcode/presentation'
+  import { IntlString } from '@velcode/platform'
 
   const client = getClient()
   const dispatch = createEventDispatcher()

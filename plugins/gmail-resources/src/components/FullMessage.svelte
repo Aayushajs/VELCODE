@@ -14,16 +14,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { NewMessage, SharedMessage } from '@hcengineering/gmail'
-  import { Button, IconArrowLeft, Label, Scroller, tooltip } from '@hcengineering/ui'
+  import { NewMessage, SharedMessage } from '@velcode/gmail'
+  import { Button, IconArrowLeft, Label, Scroller, tooltip } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import gmail from '../plugin'
   import FullMessageContent from './FullMessageContent.svelte'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import attachment, { Attachment } from '@hcengineering/attachment'
-  import { AttachmentPresenter } from '@hcengineering/attachment-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Ref } from '@hcengineering/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import attachment, { Attachment } from '@velcode/attachment'
+  import { AttachmentPresenter } from '@velcode/attachment-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Ref } from '@velcode/core'
 
   export let currentMessage: SharedMessage
   export let newMessage: boolean

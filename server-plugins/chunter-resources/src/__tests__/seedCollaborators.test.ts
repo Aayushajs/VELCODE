@@ -1,29 +1,29 @@
-import { type Tx, type TxCreateDoc } from '@hcengineering/core'
-import { jsonToMarkup, MarkupNodeType } from '@hcengineering/text-core'
+import { type Tx, type TxCreateDoc } from '@velcode/core'
+import { jsonToMarkup, MarkupNodeType } from '@velcode/text-core'
 
 // Imported AFTER the mocks (jest.mock is hoisted by ts-jest, so even these
 // top-level ESM imports see the mocked modules). Avoid `require()` so the file
 // passes `tsc --noEmit` (the package's tsconfig ships @types/jest).
 import { ChunterTrigger } from '../index'
-import coreDefault from '@hcengineering/core'
-import chunter from '@hcengineering/chunter'
+import coreDefault from '@velcode/core'
+import chunter from '@velcode/chunter'
 
 // ------------------------------------------------------------------
-// jest.mock for @hcengineering/core
+// jest.mock for @velcode/core
 //
 // OnChatMessageCreated only reaches the seed branch when
 // getClassCollaborators(...) is defined for both the message's attachedToClass
 // and the targetDoc's class. That helper reads the model DB, which is empty in
 // this unit harness, so we override it to return a truthy mixin.
 //
-// jest.requireActual('@hcengineering/core') cannot be spread ({...actual}) in
+// jest.requireActual('@velcode/core') cannot be spread ({...actual}) in
 // ts-jest: the eager getter evaluation trips a circular-dependency crash in the
 // compiled lib. We delegate through a Proxy and override ONLY the one helper.
 // Everything else (default export `core`, TxProcessor, notEmpty, ...) stays real
 // so getAddCollaboratTxes builds genuine core.class.Collaborator txes.
 // ------------------------------------------------------------------
-jest.mock('@hcengineering/core', () => {
-  const actual = jest.requireActual('@hcengineering/core')
+jest.mock('@velcode/core', () => {
+  const actual = jest.requireActual('@velcode/core')
   const mockGetClassCollaborators = jest.fn(() => ({ provideSecurity: true }))
   return new Proxy(actual, {
     get (target: any, prop: string) {
@@ -33,13 +33,13 @@ jest.mock('@hcengineering/core', () => {
   })
 })
 
-jest.mock('@hcengineering/server-contact', () => ({
+jest.mock('@velcode/server-contact', () => ({
   getAccountBySocialId: jest.fn(async () => undefined),
   getPerson: jest.fn(async () => undefined)
 }))
 
 // ------------------------------------------------------------------
-// jest.mock for @hcengineering/server-notification-resources
+// jest.mock for @velcode/server-notification-resources
 //
 // CRITICAL: getAddCollaboratTxes is NOT mocked — it runs REAL (requireActual),
 // so the test exercises the actual wiring of attachedTo/attachedToClass/space
@@ -47,8 +47,8 @@ jest.mock('@hcengineering/server-contact', () => ({
 //   - getDocCollaborators -> a deterministic seed set ['default-acc']
 //   - createCollaboratorNotifications -> no-op (imported by index.ts)
 // ------------------------------------------------------------------
-jest.mock('@hcengineering/server-notification-resources', () => {
-  const actual = jest.requireActual('@hcengineering/server-notification-resources')
+jest.mock('@velcode/server-notification-resources', () => {
+  const actual = jest.requireActual('@velcode/server-notification-resources')
   return {
     ...actual,
     getDocCollaborators: jest.fn(async () => ['default-acc']),

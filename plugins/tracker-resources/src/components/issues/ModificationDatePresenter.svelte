@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { tooltip } from '@hcengineering/ui'
+  import { tooltip } from '@velcode/ui'
   import tracker from '../../plugin'
 
   export let value: number

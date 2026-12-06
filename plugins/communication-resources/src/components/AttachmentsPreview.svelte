@@ -12,11 +12,11 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Message } from '@hcengineering/communication-types'
-  import { Icon, Label, tooltip } from '@hcengineering/ui'
-  import communication from '@hcengineering/communication'
-  import { isAppletAttachment, isBlobAttachment } from '@hcengineering/communication-shared'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { Message } from '@velcode/communication-types'
+  import { Icon, Label, tooltip } from '@velcode/ui'
+  import communication from '@velcode/communication'
+  import { isAppletAttachment, isBlobAttachment } from '@velcode/communication-shared'
+  import { getEmbeddedLabel } from '@velcode/platform'
 
   import AttachmentsTooltip from './AttachmentsTooltip.svelte'
   import AttachmentName from './AttachmentName.svelte'

@@ -14,11 +14,11 @@
 //
 
 import uploader from './plugin'
-import type { UploadHandlerDefinition, UploadHandler } from '@hcengineering/uploader'
-import { DOMAIN_MODEL } from '@hcengineering/core'
-import { Model } from '@hcengineering/model'
-import { type IntlString, type Asset, type Resource } from '@hcengineering/platform'
-import core, { TDoc } from '@hcengineering/model-core'
+import type { UploadHandlerDefinition, UploadHandler } from '@velcode/uploader'
+import { DOMAIN_MODEL } from '@velcode/core'
+import { Model } from '@velcode/model'
+import { type IntlString, type Asset, type Resource } from '@velcode/platform'
+import core, { TDoc } from '@velcode/model-core'
 
 @Model(uploader.class.UploadHandlerDefinition, core.class.Doc, DOMAIN_MODEL)
 export class TUploadHandler extends TDoc implements UploadHandlerDefinition {

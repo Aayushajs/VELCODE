@@ -1,7 +1,7 @@
-import { Card } from '@hcengineering/card'
-import { CollaboratorClient } from '@hcengineering/collaborator-client'
-import { Doc, MeasureContext, PersonId, Ref, Timestamp, Tx, TxOperations, WorkspaceUuid } from '@hcengineering/core'
-import { Execution, ExecutionError, MethodParams, Trigger, UserResult } from '@hcengineering/process'
+import { Card } from '@velcode/card'
+import { CollaboratorClient } from '@velcode/collaborator-client'
+import { Doc, MeasureContext, PersonId, Ref, Timestamp, Tx, TxOperations, WorkspaceUuid } from '@velcode/core'
+import { Execution, ExecutionError, MethodParams, Trigger, UserResult } from '@velcode/process'
 
 export type ExecuteFunc = (
   params: MethodParams<Doc>,

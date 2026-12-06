@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import '@hcengineering/controlled-documents'
-import { productsId } from '@hcengineering/products'
-import products from '@hcengineering/products-resources/src/plugin'
-import type { Client, Doc, Ref, Role } from '@hcengineering/core'
-import { type Resource, mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import type { Action, ViewAction } from '@hcengineering/view'
+import '@velcode/controlled-documents'
+import { productsId } from '@velcode/products'
+import products from '@velcode/products-resources/src/plugin'
+import type { Client, Doc, Ref, Role } from '@velcode/core'
+import { type Resource, mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import type { Action, ViewAction } from '@velcode/view'
 
 export default mergeIds(productsId, products, {
   action: {

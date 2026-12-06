@@ -14,9 +14,9 @@
 -->
 <script lang="ts">
   import { onDestroy } from 'svelte'
-  import { Ref, Doc } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import task, { Project } from '@hcengineering/task'
+  import { Ref, Doc } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import task, { Project } from '@velcode/task'
   import {
     ModeSelector,
     Separator,
@@ -27,18 +27,18 @@
     Breadcrumbs,
     getPlatformColorDef,
     getPlatformColorForTextDef
-  } from '@hcengineering/ui'
-  import type { BreadcrumbItem } from '@hcengineering/ui'
+  } from '@velcode/ui'
+  import type { BreadcrumbItem } from '@velcode/ui'
   import time from '../../plugin'
   import { teamSeparators } from '../../utils'
   import TeamNavigator from './TeamNavigator.svelte'
   import Agenda from './agenda/Agenda.svelte'
   import Calendar from './calendar/Calendar.svelte'
-  import { IconWithEmoji, getClient } from '@hcengineering/presentation'
-  import view from '@hcengineering/view'
-  import { Analytics } from '@hcengineering/analytics'
-  import tracker, { Project as Proj } from '@hcengineering/tracker'
-  import { TimeEvents } from '@hcengineering/time'
+  import { IconWithEmoji, getClient } from '@velcode/presentation'
+  import view from '@velcode/view'
+  import { Analytics } from '@velcode/analytics'
+  import tracker, { Project as Proj } from '@velcode/tracker'
+  import { TimeEvents } from '@velcode/time'
 
   const client = getClient()
 
@@ -90,7 +90,7 @@
   onDestroy(() => ($deviceInfo.replacedPanel = undefined))
 </script>
 
-<div class="hulyPanels-container">
+<div class="velcodePanels-container">
   {#if $deviceInfo.navigator.visible}
     <TeamNavigator bind:selected={space} />
     <Separator
@@ -102,7 +102,7 @@
       short
     />
   {/if}
-  <div class="hulyComponent" bind:this={replacedPanel}>
+  <div class="velcodeComponent" bind:this={replacedPanel}>
     <Header adaptive={'disabled'}>
       <Breadcrumbs {items} currentOnly />
 

@@ -16,10 +16,10 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
 
-  import core from '@hcengineering/core'
-  import { Card } from '@hcengineering/presentation'
-  import { EditBox } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import core from '@velcode/core'
+  import { Card } from '@velcode/presentation'
+  import { EditBox } from '@velcode/ui'
+  import view from '@velcode/view'
 
   import drive from '../plugin'
 

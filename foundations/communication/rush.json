@@ -10,7 +10,7 @@
   "projectFolderMaxDepth": 2,
   "gitPolicy": {},
   "repository": {
-    "url": "https://github.com/hcengineering/communication",
+    "url": "https://github.com/Aayushajs/VELCODE",
     "defaultBranch": "main",
     "defaultRemote": "origin"
   },
@@ -25,47 +25,47 @@
   "variants": [],
   "projects": [
     {
-      "packageName": "@hcengineering/scripts",
+      "packageName": "@velcode/scripts",
       "projectFolder": "common/scripts",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/communication-types",
+      "packageName": "@velcode/communication-types",
       "projectFolder": "packages/types",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-sdk-types",
+      "packageName": "@velcode/communication-sdk-types",
       "projectFolder": "packages/sdk-types",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-shared",
+      "packageName": "@velcode/communication-shared",
       "projectFolder": "packages/shared",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-rest-client",
+      "packageName": "@velcode/communication-rest-client",
       "projectFolder": "packages/rest-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-cockroach",
+      "packageName": "@velcode/communication-cockroach",
       "projectFolder": "packages/cockroach",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-server",
+      "packageName": "@velcode/communication-server",
       "projectFolder": "packages/server",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-query",
+      "packageName": "@velcode/communication-query",
       "projectFolder": "packages/query",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-client-query",
+      "packageName": "@velcode/communication-client-query",
       "projectFolder": "packages/client-query",
       "shouldPublish": true
     }

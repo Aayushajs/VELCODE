@@ -15,15 +15,15 @@
 //
 -->
 <script lang="ts">
-  import { Card, Tag } from '@hcengineering/card'
-  import { Class, Doc, Mixin, Permission, Ref, TypedSpace } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { CircleButton, eventToHTMLElement, IconAdd, IconDownOutline, SelectPopup, showPopup } from '@hcengineering/ui'
+  import { Card, Tag } from '@velcode/card'
+  import { Class, Doc, Mixin, Permission, Ref, TypedSpace } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { CircleButton, eventToHTMLElement, IconAdd, IconDownOutline, SelectPopup, showPopup } from '@velcode/ui'
 
   import MasterTagSelector from './MasterTagSelector.svelte'
   import CardTagColored from './CardTagColored.svelte'
-  import { PermissionsStore } from '@hcengineering/contact'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
+  import { PermissionsStore } from '@velcode/contact'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
   import card from '../plugin'
 
   export let doc: Card

@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import activity, { ActivityMessage, Reaction } from '@hcengineering/activity'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { showPopup } from '@hcengineering/ui'
-  import { SortingOrder } from '@hcengineering/core'
-  import emojiPlugin from '@hcengineering/emoji'
+  import activity, { ActivityMessage, Reaction } from '@velcode/activity'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { showPopup } from '@velcode/ui'
+  import { SortingOrder } from '@velcode/core'
+  import emojiPlugin from '@velcode/emoji'
 
   import { updateDocReactions } from '../../utils'
 

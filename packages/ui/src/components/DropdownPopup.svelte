@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import { translateCB } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/theme'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import { translateCB } from '@velcode/platform'
+  import { themeStore } from '@velcode/theme'
   import { createEventDispatcher, onMount } from 'svelte'
   import { deviceOptionsStore, IconSearch, resizeObserver } from '..'
   import plugin from '../plugin'

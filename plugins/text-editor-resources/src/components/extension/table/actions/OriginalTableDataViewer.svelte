@@ -14,11 +14,11 @@
 //
 -->
 <script lang="ts">
-  import type { Class, Doc, DocumentQuery, Ref } from '@hcengineering/core'
-  import presentation, { Card } from '@hcengineering/presentation'
-  import textEditor from '@hcengineering/text-editor'
-  import { Component, Loading } from '@hcengineering/ui'
-  import type { BuildModelKey, TableMetadata, Viewlet } from '@hcengineering/view'
+  import type { Class, Doc, DocumentQuery, Ref } from '@velcode/core'
+  import presentation, { Card } from '@velcode/presentation'
+  import textEditor from '@velcode/text-editor'
+  import { Component, Loading } from '@velcode/ui'
+  import type { BuildModelKey, TableMetadata, Viewlet } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
 
   import TableSourceInfo from './TableSourceInfo.svelte'

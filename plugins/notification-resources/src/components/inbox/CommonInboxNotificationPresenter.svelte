@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { BasePreview } from '@hcengineering/activity-resources'
-  import { Doc, Markup } from '@hcengineering/core'
-  import { CommonInboxNotification } from '@hcengineering/notification'
-  import { IntlString, translateCB } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { themeStore } from '@hcengineering/ui'
+  import { BasePreview } from '@velcode/activity-resources'
+  import { Doc, Markup } from '@velcode/core'
+  import { CommonInboxNotification } from '@velcode/notification'
+  import { IntlString, translateCB } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { themeStore } from '@velcode/ui'
 
   export let value: CommonInboxNotification
 

@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { chatId } from '@hcengineering/chat'
-import chat from '@hcengineering/chat-resources/src/plugin'
-import { type Ref } from '@hcengineering/core'
-import { type Application } from '@hcengineering/model-workbench'
-import { mergeIds, type Resource } from '@hcengineering/platform'
-import type { Location, ResolvedLocation } from '@hcengineering/ui'
-import type { LocationData } from '@hcengineering/workbench'
+import { chatId } from '@velcode/chat'
+import chat from '@velcode/chat-resources/src/plugin'
+import { type Ref } from '@velcode/core'
+import { type Application } from '@velcode/model-workbench'
+import { mergeIds, type Resource } from '@velcode/platform'
+import type { Location, ResolvedLocation } from '@velcode/ui'
+import type { LocationData } from '@velcode/workbench'
 
 export default mergeIds(chatId, chat, {
   app: {

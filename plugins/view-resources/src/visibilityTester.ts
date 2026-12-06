@@ -22,8 +22,8 @@ import core, {
   type Doc,
   type Space,
   type TypedSpace
-} from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
+} from '@velcode/core'
+import { getClient } from '@velcode/presentation'
 import { get } from 'svelte/store'
 import { spaceSpace } from './utils'
 

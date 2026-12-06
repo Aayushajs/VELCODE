@@ -1,3 +1,3 @@
 !macro customInit
-  StrCpy $INSTDIR "$LOCALAPPDATA\Programs\TraceXDesktop"
+  StrCpy $INSTDIR "$LOCALAPPDATA\Programs\VelcodeQMSDesktop"
 !macroend

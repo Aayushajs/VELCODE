@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import { Button, IconAdd, Label, Icon } from '@hcengineering/ui'
+  import { Button, IconAdd, Label, Icon } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../../plugin'
 

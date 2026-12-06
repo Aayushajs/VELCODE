@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import core from '@hcengineering/core'
-import lead from '@hcengineering/model-lead'
-import notification from '@hcengineering/notification'
-import serverLead from '@hcengineering/server-lead'
-import serverNotification from '@hcengineering/server-notification'
+import core from '@velcode/core'
+import lead from '@velcode/model-lead'
+import notification from '@velcode/notification'
+import serverLead from '@velcode/server-lead'
+import serverNotification from '@velcode/server-notification'
 
-export { serverLeadId } from '@hcengineering/server-lead'
+export { serverLeadId } from '@velcode/server-lead'
 
 export function createModel (builder: Builder): void {
   builder.mixin(lead.class.Lead, core.class.Class, serverNotification.mixin.HTMLPresenter, {

@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { IntlString } from '@hcengineering/platform'
-  import { Label } from '@hcengineering/ui'
+  import { IntlString } from '@velcode/platform'
+  import { Label } from '@velcode/ui'
 
   export let value: IntlString
 </script>

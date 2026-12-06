@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Class, Doc, Rank, Ref, toRank } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { AttributesBar, KeyedAttribute, createQuery, getAttribute, getClient } from '@hcengineering/presentation'
-  import setting, { settingId } from '@hcengineering/setting'
-  import { Button, Label, getCurrentResolvedLocation, navigate } from '@hcengineering/ui'
+  import core, { Class, Doc, Rank, Ref, toRank } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { AttributesBar, KeyedAttribute, createQuery, getAttribute, getClient } from '@velcode/presentation'
+  import setting, { settingId } from '@velcode/setting'
+  import { Button, Label, getCurrentResolvedLocation, navigate } from '@velcode/ui'
   import { getFiltredKeys, isCollectionAttr, restrictionStore } from '../utils'
 
   export let object: Doc | Record<string, any>

@@ -14,7 +14,7 @@
 -->
 <script lang="ts">
   import { deepEqual } from 'fast-equals'
-  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@hcengineering/contact-resources'
+  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@velcode/contact-resources'
   import core, {
     Data,
     DocumentUpdate,
@@ -27,10 +27,10 @@
     WithLookup,
     notEmpty,
     AccountUuid
-  } from '@hcengineering/core'
-  import document, { Teamspace, DocumentEvents } from '@hcengineering/document'
-  import { Asset } from '@hcengineering/platform'
-  import presentation, { IconWithEmoji, Card, getClient, reduceCalls } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import document, { Teamspace, DocumentEvents } from '@velcode/document'
+  import { Asset } from '@velcode/platform'
+  import presentation, { IconWithEmoji, Card, getClient, reduceCalls } from '@velcode/presentation'
   import {
     Button,
     EditBox,
@@ -41,11 +41,11 @@
     getPlatformColorForTextDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { IconPicker, SpaceTypeSelector } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { IconPicker, SpaceTypeSelector } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   import documentRes from '../../plugin'
 

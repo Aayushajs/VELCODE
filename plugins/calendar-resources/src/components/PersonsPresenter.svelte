@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getName, Person } from '@hcengineering/contact'
-  import { Avatar } from '@hcengineering/contact-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { tooltip } from '@hcengineering/ui'
-  import { openDoc } from '@hcengineering/view-resources'
+  import { getName, Person } from '@velcode/contact'
+  import { Avatar } from '@velcode/contact-resources'
+  import { getClient } from '@velcode/presentation'
+  import { tooltip } from '@velcode/ui'
+  import { openDoc } from '@velcode/view-resources'
   import calendar from '../plugin'
 
   export let value: Person | Person[]

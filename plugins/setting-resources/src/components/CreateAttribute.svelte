@@ -13,19 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, {
-    AnyAttribute,
-    Class,
-    Data,
-    Doc,
-    generateId,
-    IndexKind,
-    PropertyType,
-    Ref,
-    Type
-  } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation, { getClient } from '@hcengineering/presentation'
+  import core, { AnyAttribute, Class, Data, Doc, generateId, IndexKind, PropertyType, Ref, Type } from '@velcode/core'
+  import { Asset, getEmbeddedLabel } from '@velcode/platform'
+  import presentation, { getClient } from '@velcode/presentation'
   import {
     AnyComponent,
     ButtonIcon,
@@ -38,10 +28,10 @@
     ModernEditbox,
     showPopup,
     Toggle
-  } from '@hcengineering/ui'
-  import { DropdownIntlItem } from '@hcengineering/ui/src/types'
-  import view from '@hcengineering/view'
-  import { IconPicker } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { DropdownIntlItem } from '@velcode/ui/src/types'
+  import view from '@velcode/view'
+  import { IconPicker } from '@velcode/view-resources'
   import setting from '../plugin'
   import { clearSettingsStore } from '../store'
   import { debug } from 'console'
@@ -152,8 +142,8 @@
     <ButtonIcon icon={IconDelete} size={'small'} kind={'tertiary'} />
     <ButtonIcon icon={IconCopy} size={'small'} kind={'tertiary'} />
   </svelte:fragment>
-  <div class="hulyModal-content__titleGroup">
-    <div class="hulyChip-item font-medium-12">
+  <div class="velcodeModal-content__titleGroup">
+    <div class="velcodeChip-item font-medium-12">
       <Label label={setting.string.Custom} />
     </div>
     <div class="flex items-center">

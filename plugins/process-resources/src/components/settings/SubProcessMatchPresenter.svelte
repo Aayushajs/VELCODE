@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { Process, State } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  import { getClient } from '@velcode/presentation'
+  import { Process, State } from '@velcode/process'
+  import { Label } from '@velcode/ui'
   import plugin from '../../plugin'
 
   export let params: Record<string, any>

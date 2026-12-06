@@ -1,14 +1,14 @@
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { themeStore } from '@hcengineering/ui'
+  import { WithLookup } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { themeStore } from '@velcode/ui'
   import {
     ControlledDocument,
     ControlledDocumentState,
     Document,
     DocumentState,
     isControlledDocument
-  } from '@hcengineering/controlled-documents'
+  } from '@velcode/controlled-documents'
 
   import DocumentStatusTag from '../common/DocumentStatusTag.svelte'
   import {

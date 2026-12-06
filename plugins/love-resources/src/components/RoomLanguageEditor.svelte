@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Room, RoomLanguage } from '@hcengineering/love'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { Room, RoomLanguage } from '@velcode/love'
+  import { getEmbeddedLabel } from '@velcode/platform'
 
   import RoomLanguageComponent from './RoomLanguage.svelte'
   import {
@@ -11,7 +11,7 @@
     DropdownLabelsPopupIntl,
     eventToHTMLElement,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { languagesDisplayData } from '../types'
   import LanguageIcon from './LanguageIcon.svelte'
 

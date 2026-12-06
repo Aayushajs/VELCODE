@@ -1,8 +1,8 @@
-import { Doc, Ref, TxOperations, AccountUuid } from '@hcengineering/core'
-import notification, { DocNotifyContext } from '@hcengineering/notification'
-import { IntlString } from '@hcengineering/platform'
-import { PersonSpace } from '@hcengineering/contact'
-import github from '@hcengineering/github'
+import { Doc, Ref, TxOperations, AccountUuid } from '@velcode/core'
+import notification, { DocNotifyContext } from '@velcode/notification'
+import { IntlString } from '@velcode/platform'
+import { PersonSpace } from '@velcode/contact'
+import github from '@velcode/github'
 
 export async function createNotification (
   client: TxOperations,

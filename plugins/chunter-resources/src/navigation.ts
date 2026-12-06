@@ -6,24 +6,18 @@ import {
   type Location,
   navigate,
   languageStore
-} from '@hcengineering/ui'
-import { type Ref, type Doc, type Class, generateId, concatLink } from '@hcengineering/core'
-import activity, { type ActivityMessage } from '@hcengineering/activity'
-import {
-  type Channel,
-  type ChatWidgetTab,
-  chunterId,
-  type ChunterSpace,
-  type ThreadMessage
-} from '@hcengineering/chunter'
-import { type DocNotifyContext, notificationId } from '@hcengineering/notification'
-import workbench, { type Widget, workbenchId, type LocationData } from '@hcengineering/workbench'
-import { classIcon, getObjectLinkId, parseLinkId } from '@hcengineering/view-resources'
-import presentation, { getClient } from '@hcengineering/presentation'
-import view, { encodeObjectURI, decodeObjectURI } from '@hcengineering/view'
-import { createWidgetTab, isElementFromSidebar, sidebarStore } from '@hcengineering/workbench-resources'
-import { type Asset, getMetadata, type IntlString, translate } from '@hcengineering/platform'
-import contact from '@hcengineering/contact'
+} from '@velcode/ui'
+import { type Ref, type Doc, type Class, generateId, concatLink } from '@velcode/core'
+import activity, { type ActivityMessage } from '@velcode/activity'
+import { type Channel, type ChatWidgetTab, chunterId, type ChunterSpace, type ThreadMessage } from '@velcode/chunter'
+import { type DocNotifyContext, notificationId } from '@velcode/notification'
+import workbench, { type Widget, workbenchId, type LocationData } from '@velcode/workbench'
+import { classIcon, getObjectLinkId, parseLinkId } from '@velcode/view-resources'
+import presentation, { getClient } from '@velcode/presentation'
+import view, { encodeObjectURI, decodeObjectURI } from '@velcode/view'
+import { createWidgetTab, isElementFromSidebar, sidebarStore } from '@velcode/workbench-resources'
+import { type Asset, getMetadata, type IntlString, translate } from '@velcode/platform'
+import contact from '@velcode/contact'
 import { get } from 'svelte/store'
 
 import { chatSpecials } from './components/chat/utils'

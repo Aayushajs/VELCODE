@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import cardPlugin, { type Card, type MasterTag } from '@hcengineering/card'
-import type { Class, Doc, Ref } from '@hcengineering/core'
-import { navigate, getCurrentResolvedLocation, type Location, type ResolvedLocation } from '@hcengineering/ui'
-import { chatId } from '@hcengineering/chat'
-import { getClient } from '@hcengineering/presentation'
-import { type LocationData } from '@hcengineering/workbench'
-import { encodeObjectURI, decodeObjectURI } from '@hcengineering/view'
-import { accessDeniedStore } from '@hcengineering/view-resources'
+import cardPlugin, { type Card, type MasterTag } from '@velcode/card'
+import type { Class, Doc, Ref } from '@velcode/core'
+import { navigate, getCurrentResolvedLocation, type Location, type ResolvedLocation } from '@velcode/ui'
+import { chatId } from '@velcode/chat'
+import { getClient } from '@velcode/presentation'
+import { type LocationData } from '@velcode/workbench'
+import { encodeObjectURI, decodeObjectURI } from '@velcode/view'
+import { accessDeniedStore } from '@velcode/view-resources'
 
 export function isFavoritesLocation (loc: Location): boolean {
   return loc.path[2] === chatId && loc.path[3] === 'favorites'

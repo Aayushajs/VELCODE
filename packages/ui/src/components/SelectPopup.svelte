@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
+  import type { IntlString } from '@velcode/platform'
   import { createEventDispatcher } from 'svelte'
   import { deviceOptionsStore, resizeObserver } from '..'
   import { createFocusManager } from '../focus'
@@ -33,8 +33,8 @@
     saveCollapsedCategories,
     type SelectPopupRow
   } from '../selectPopupCategories'
-  import { translate } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/theme'
+  import { translate } from '@velcode/platform'
+  import { themeStore } from '@velcode/theme'
 
   export let placeholder: IntlString | undefined = undefined
   export let placeholderParam: any | undefined = undefined

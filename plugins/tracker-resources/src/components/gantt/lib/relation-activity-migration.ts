@@ -3,12 +3,12 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Class, Doc, Ref } from '@hcengineering/core'
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
+import type { Class, Doc, Ref } from '@velcode/core'
+import type { Issue, IssueRelation } from '@velcode/tracker'
 
 /**
  * Minimal projection of the DocUpdateMessage shape this migration touches.
- * Decoupled from `@hcengineering/activity` to keep the helper unit-testable
+ * Decoupled from `@velcode/activity` to keep the helper unit-testable
  * without spinning up the full activity model. The migration entry in
  * `models/tracker/src/migration.ts` keeps its own inline copy of the
  * predicate (cannot import across package layers — models/tracker is

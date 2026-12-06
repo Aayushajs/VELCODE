@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Label, tooltip } from '@hcengineering/ui'
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import { getClient } from '@hcengineering/presentation'
-  import { Doc } from '@hcengineering/core'
-  import { getDocLinkTitle, getDocTitle, ObjectIcon } from '@hcengineering/view-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import contact from '@hcengineering/contact'
+  import { Label, tooltip } from '@velcode/ui'
+  import { DocNotifyContext } from '@velcode/notification'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import { getClient } from '@velcode/presentation'
+  import { Doc } from '@velcode/core'
+  import { getDocLinkTitle, getDocTitle, ObjectIcon } from '@velcode/view-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import contact from '@velcode/contact'
 
   import ActivityMessagePreview from './ActivityMessagePreview.svelte'
 

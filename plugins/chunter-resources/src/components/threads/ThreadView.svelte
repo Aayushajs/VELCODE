@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Breadcrumbs, location as locationStore, Header, BreadcrumbItem, Loading } from '@hcengineering/ui'
+  import { Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Breadcrumbs, location as locationStore, Header, BreadcrumbItem, Loading } from '@velcode/ui'
   import { createEventDispatcher, onDestroy } from 'svelte'
-  import activity, { ActivityMessage, DisplayActivityMessage } from '@hcengineering/activity'
-  import { getMessageFromLoc, messageInFocus } from '@hcengineering/activity-resources'
-  import contact from '@hcengineering/contact'
-  import attachment from '@hcengineering/attachment'
+  import activity, { ActivityMessage, DisplayActivityMessage } from '@velcode/activity'
+  import { getMessageFromLoc, messageInFocus } from '@velcode/activity-resources'
+  import contact from '@velcode/contact'
+  import attachment from '@velcode/attachment'
 
   import chunter from '../../plugin'
   import { getObjectIcon, getChannelName } from '../../utils'

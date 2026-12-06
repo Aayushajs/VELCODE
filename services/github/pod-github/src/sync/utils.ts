@@ -1,4 +1,4 @@
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import core, {
   AttachedDoc,
   Class,
@@ -12,16 +12,16 @@ import core, {
   Status,
   Timestamp,
   TxOperations
-} from '@hcengineering/core'
+} from '@velcode/core'
 import github, {
   DocSyncInfo,
   GithubIntegrationRepository,
   GithubIssueStateReason,
   GithubProject
-} from '@hcengineering/github'
-import { PlatformError, unknownStatus } from '@hcengineering/platform'
-import task from '@hcengineering/task'
-import { IssueStatus } from '@hcengineering/tracker'
+} from '@velcode/github'
+import { PlatformError, unknownStatus } from '@velcode/platform'
+import task from '@velcode/task'
+import { IssueStatus } from '@velcode/tracker'
 import { deepEqual } from 'fast-equals'
 import { Octokit } from 'octokit'
 import { ContainerFocus, githubExternalSyncVersion } from '../types'

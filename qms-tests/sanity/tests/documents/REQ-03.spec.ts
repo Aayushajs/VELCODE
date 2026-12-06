@@ -36,7 +36,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents, ensure that the current re
     await allure.description(
       'Requirement\nUsers need to make a resolve all comments and done documents for the Effective status'
     )
-    await allure.tms('TESTS-325', 'https://front.hc.engineering/workbench/platform/tracker/TESTS-325')
+    await allure.tms('TESTS-325', 'https://front.velcode.example/workbench/platform/tracker/TESTS-325')
     const userSecondPage = await getSecondPage(browser)
     const completeDocument: NewDocument = {
       template: 'HR (HR)',

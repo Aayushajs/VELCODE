@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import type { Opinion } from '@hcengineering/recruit'
-  import recruit from '@hcengineering/recruit'
-  import { closeTooltip, Icon, showPopup } from '@hcengineering/ui'
+  import { getClient } from '@velcode/presentation'
+  import type { Opinion } from '@velcode/recruit'
+  import recruit from '@velcode/recruit'
+  import { closeTooltip, Icon, showPopup } from '@velcode/ui'
   import EditOpinion from './EditOpinion.svelte'
 
   export let value: Opinion

@@ -1,6 +1,6 @@
 <!-- Copyright © 2026 Huly Contributors. Licensed under the Eclipse Public License, Version 2.0. -->
 <script lang="ts">
-  import core, { AccountRole, getCurrentAccount } from '@hcengineering/core'
+  import core, { AccountRole, getCurrentAccount } from '@velcode/core'
   import {
     defaultIdentityColor,
     getClient,
@@ -9,9 +9,9 @@
     normalizeIdentityColor,
     renderWorkspaceIdentity,
     type WorkspaceIdentityImage
-  } from '@hcengineering/presentation'
-  import setting, { type WorkspaceSetting } from '@hcengineering/setting'
-  import { Button, Label, Toggle } from '@hcengineering/ui'
+  } from '@velcode/presentation'
+  import setting, { type WorkspaceSetting } from '@velcode/setting'
+  import { Button, Label, Toggle } from '@velcode/ui'
   import { onDestroy, tick } from 'svelte'
 
   export let workspaceSetting: WorkspaceSetting | undefined

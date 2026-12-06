@@ -11,21 +11,16 @@ import {
   type Ref,
   type WorkspaceIds,
   type Class
-} from '@hcengineering/core'
-import {
-  type MigrateUpdate,
-  type MigrationClient,
-  type MigrationIterator,
-  type ModelLogger
-} from '@hcengineering/model'
+} from '@velcode/core'
+import { type MigrateUpdate, type MigrationClient, type MigrationIterator, type ModelLogger } from '@velcode/model'
 import {
   type Pipeline,
   type StorageAdapter,
   workspaceEvents,
   type PlatformQueueProducer,
   type QueueWorkspaceMessage
-} from '@hcengineering/server-core'
-import { type AccountClient } from '@hcengineering/account-client'
+} from '@velcode/server-core'
+import { type AccountClient } from '@velcode/account-client'
 
 /**
  * Upgrade client implementation.

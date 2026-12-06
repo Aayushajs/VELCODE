@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import contact from '@hcengineering/contact'
-  import type { IntlString } from '@hcengineering/platform'
+  import { Label } from '@velcode/ui'
+  import contact from '@velcode/contact'
+  import type { IntlString } from '@velcode/platform'
 
   export let header: IntlString = contact.string.DeactivatedAccount
 </script>

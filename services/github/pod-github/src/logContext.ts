@@ -1,5 +1,5 @@
-import { Analytics } from '@hcengineering/analytics'
-import type { AccountUuid, MeasureContext, PersonId, WorkspaceUuid } from '@hcengineering/core'
+import { Analytics } from '@velcode/analytics'
+import type { AccountUuid, MeasureContext, PersonId, WorkspaceUuid } from '@velcode/core'
 
 export const githubLogErrorCategory = {
   installationMapping: 'installation-mapping-failed',

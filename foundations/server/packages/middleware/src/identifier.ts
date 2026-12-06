@@ -24,14 +24,9 @@ import core, {
   type TxUpdateDoc,
   TxFactory,
   type TypeIdentifier
-} from '@hcengineering/core'
-import { type TxMixin } from '@hcengineering/core/src'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type TxMiddlewareResult
-} from '@hcengineering/server-core'
+} from '@velcode/core'
+import { type TxMixin } from '@velcode/core/src'
+import { BaseMiddleware, type Middleware, type PipelineContext, type TxMiddlewareResult } from '@velcode/server-core'
 
 /**
  * @public

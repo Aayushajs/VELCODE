@@ -2,10 +2,10 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { Doc, DocumentQuery, Hierarchy, Ref } from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import type { Resource } from '@hcengineering/platform'
-import type { Filter, FilterMode } from '@hcengineering/view'
+import type { Doc, DocumentQuery, Hierarchy, Ref } from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import type { Resource } from '@velcode/platform'
+import type { Filter, FilterMode } from '@velcode/view'
 
 /**
  * Pure (no Svelte) helper extracted from FilterBar.svelte:81-142. Composes
@@ -35,7 +35,7 @@ const defaultResolveResource: ResourceResolver = async <T>(r: Resource<T>) => aw
 
 /**
  * Deep-clone a query so the helper never mutates the caller's `base`.
- * Prefers `hierarchy.clone()` when available (it knows about huly's
+ * Prefers `hierarchy.clone()` when available (it knows about velcode's
  * domain model and may preserve special types); falls back to
  * `structuredClone` (Node 17+, all modern browsers), and finally to a
  * JSON-roundtrip for the simple `DocumentQuery` shape that filters

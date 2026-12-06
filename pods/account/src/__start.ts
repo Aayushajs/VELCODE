@@ -1,11 +1,11 @@
 //
 // Copyright © 2023 Hardcore Engineering Inc.
 //
-import { serveAccount } from '@hcengineering/account-service'
-import { Analytics } from '@hcengineering/analytics'
-import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { newMetrics } from '@hcengineering/core'
-import { initStatisticsContext, loadBrandingMap } from '@hcengineering/server-core'
+import { serveAccount } from '@velcode/account-service'
+import { Analytics } from '@velcode/analytics'
+import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { newMetrics } from '@velcode/core'
+import { initStatisticsContext, loadBrandingMap } from '@velcode/server-core'
 import { join } from 'path'
 
 configureAnalytics('account', process.env.VERSION ?? '0.7.0')

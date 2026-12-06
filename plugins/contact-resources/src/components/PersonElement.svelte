@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee, Person } from '@hcengineering/contact'
-  import { IconSize, LabelAndProps, tooltip } from '@hcengineering/ui'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  import { Employee, Person } from '@velcode/contact'
+  import { IconSize, LabelAndProps, tooltip } from '@velcode/ui'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
+  import { ObjectPresenterType } from '@velcode/view'
 
   import Avatar from './Avatar.svelte'
 

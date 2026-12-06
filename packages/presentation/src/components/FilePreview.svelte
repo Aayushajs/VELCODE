@@ -13,15 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { BlobMetadata, type Blob, type Ref } from '@hcengineering/core'
-  import {
-    Button,
-    Component,
-    Label,
-    resizeObserver,
-    deviceOptionsStore as deviceInfo,
-    Loading
-  } from '@hcengineering/ui'
+  import { BlobMetadata, type Blob, type Ref } from '@velcode/core'
+  import { Button, Component, Label, resizeObserver, deviceOptionsStore as deviceInfo, Loading } from '@velcode/ui'
 
   import presentation from '../plugin'
 

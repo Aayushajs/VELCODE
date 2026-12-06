@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { Component } from '@hcengineering/ui'
-  import activity from '@hcengineering/activity'
-  import { Card } from '@hcengineering/card'
+  import { Component } from '@velcode/ui'
+  import activity from '@velcode/activity'
+  import { Card } from '@velcode/card'
 
   export let doc: Card
   export let readonly: boolean = false

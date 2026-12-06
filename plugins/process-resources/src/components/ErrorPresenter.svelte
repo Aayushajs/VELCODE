@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ExecutionError } from '@hcengineering/process'
-  import { ButtonIcon, IconError } from '@hcengineering/ui'
+  import { ExecutionError } from '@velcode/process'
+  import { ButtonIcon, IconError } from '@velcode/ui'
   import ErrorTooltip from './ErrorTooltip.svelte'
 
   export let value: ExecutionError[] | null | undefined

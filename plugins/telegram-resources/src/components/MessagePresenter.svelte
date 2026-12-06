@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { createQuery, HTMLViewer } from '@hcengineering/presentation'
-  import { TelegramMessage } from '@hcengineering/telegram'
-  import { Ref } from '@hcengineering/core'
+  import { createQuery, HTMLViewer } from '@velcode/presentation'
+  import { TelegramMessage } from '@velcode/telegram'
+  import { Ref } from '@velcode/core'
 
   import telegram from '../plugin'
 

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, Ref } from '@hcengineering/core'
+import type { Class, Doc, Ref } from '@velcode/core'
 
 /**
  * Scheduled notification fired by the time-machine consumer.

@@ -1,7 +1,7 @@
 //
 // Copyright © 2023-2024 Hardcore Engineering Inc.
 //
-import { Person, type Employee } from '@hcengineering/contact'
+import { Person, type Employee } from '@velcode/contact'
 import core, {
   combineAttributes,
   DocumentQuery,
@@ -18,10 +18,10 @@ import core, {
   type Timestamp,
   type TxCUD,
   concatLink
-} from '@hcengineering/core'
-import { NotificationType } from '@hcengineering/notification'
-import { getEmployees, getSocialIds } from '@hcengineering/server-contact'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { NotificationType } from '@velcode/notification'
+import { getEmployees, getSocialIds } from '@velcode/server-contact'
+import serverCore, { TriggerControl } from '@velcode/server-core'
 
 import documents, {
   ControlledDocument,
@@ -33,11 +33,11 @@ import documents, {
   getEffectiveDocUpdates,
   type DocumentRequest,
   type DocumentTraining
-} from '@hcengineering/controlled-documents'
-import { RequestStatus } from '@hcengineering/request'
-import training, { TrainingState, type TrainingRequest } from '@hcengineering/training'
-import { getMetadata } from '@hcengineering/platform'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/controlled-documents'
+import { RequestStatus } from '@velcode/request'
+import training, { TrainingState, type TrainingRequest } from '@velcode/training'
+import { getMetadata } from '@velcode/platform'
+import { workbenchId } from '@velcode/workbench'
 import slugify from 'slugify'
 
 async function getDocs (

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { getMetadata, translate, type Resources } from '@hcengineering/platform'
-import presentation, { setUploadGuard, UploadRestrictedError } from '@hcengineering/presentation'
+import { getMetadata, translate, type Resources } from '@velcode/platform'
+import presentation, { setUploadGuard, UploadRestrictedError } from '@velcode/presentation'
 import billing from './plugin'
 import LimitsFooterIndicator from './components/LimitsFooterIndicator.svelte'
 import Settings from './components/Settings.svelte'

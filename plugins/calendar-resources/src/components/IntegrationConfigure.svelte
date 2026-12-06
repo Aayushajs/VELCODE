@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Calendar } from '@hcengineering/calendar'
-  import { getCurrentAccount } from '@hcengineering/core'
-  import presentation, { Card, createQuery, getClient } from '@hcengineering/presentation'
-  import { Grid, Label, Toggle, tooltip } from '@hcengineering/ui'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Calendar } from '@velcode/calendar'
+  import { getCurrentAccount } from '@velcode/core'
+  import presentation, { Card, createQuery, getClient } from '@velcode/presentation'
+  import { Grid, Label, Toggle, tooltip } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import type { Integration } from '@hcengineering/account-client'
+  import type { Integration } from '@velcode/account-client'
   import calendar from '../plugin'
 
   export let integration: Integration

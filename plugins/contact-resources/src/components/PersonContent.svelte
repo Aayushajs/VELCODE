@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee, getName, Person } from '@hcengineering/contact'
-  import { IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
+  import { Employee, getName, Person } from '@velcode/contact'
+  import { IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
   import {
     getPlatformAvatarColorDef,
     getPlatformAvatarColorForTextDef,
@@ -24,9 +24,9 @@
     LabelAndProps,
     themeStore,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  import { ObjectPresenterType } from '@velcode/view'
   import Avatar from './Avatar.svelte'
   import PersonElement from './PersonElement.svelte'
 

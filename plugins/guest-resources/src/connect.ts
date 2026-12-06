@@ -1,6 +1,6 @@
-import { Analytics } from '@hcengineering/analytics'
-import client from '@hcengineering/client'
-import { setCurrentEmployee, type Employee } from '@hcengineering/contact'
+import { Analytics } from '@velcode/analytics'
+import client from '@velcode/client'
+import { setCurrentEmployee, type Employee } from '@velcode/contact'
 import core, {
   ClientConnectEvent,
   concatLink,
@@ -11,9 +11,9 @@ import core, {
   type PersonId,
   type Ref,
   type Version
-} from '@hcengineering/core'
-import login, { type WorkspaceLoginInfo } from '@hcengineering/login'
-import { getMetadata, getResource, setMetadata } from '@hcengineering/platform'
+} from '@velcode/core'
+import login, { type WorkspaceLoginInfo } from '@velcode/login'
+import { getMetadata, getResource, setMetadata } from '@velcode/platform'
 import presentation, {
   loadServerConfig,
   refreshClient,
@@ -21,9 +21,9 @@ import presentation, {
   setCommunicationClient,
   setPresentationCookie,
   upgradeDownloadProgress
-} from '@hcengineering/presentation'
-import { desktopPlatform, getCurrentLocation } from '@hcengineering/ui'
-import { logOut } from '@hcengineering/workbench'
+} from '@velcode/presentation'
+import { desktopPlatform, getCurrentLocation } from '@velcode/ui'
+import { logOut } from '@velcode/workbench'
 import { get, writable } from 'svelte/store'
 
 export const versionError = writable<string | undefined>(undefined)

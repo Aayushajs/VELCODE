@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { type AccountClient, type Subscription, getClient } from '@hcengineering/account-client'
-import { getTierLimitsBytes } from '@hcengineering/billing'
+import { type AccountClient, type Subscription, getClient } from '@velcode/account-client'
+import { getTierLimitsBytes } from '@velcode/billing'
 import {
   type MeasureContext,
   type UsageStatus,
@@ -23,9 +23,9 @@ import {
   isArchivingMode,
   isDeletingMode,
   systemAccountUuid
-} from '@hcengineering/core'
-import { type StorageConfig } from '@hcengineering/server-core'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import { type StorageConfig } from '@velcode/server-core'
+import { generateToken } from '@velcode/server-token'
 
 import { collectDatalakeStats } from './billing'
 import { type Config } from './config'

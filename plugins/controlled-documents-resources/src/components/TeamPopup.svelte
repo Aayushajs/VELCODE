@@ -4,17 +4,17 @@
 //
 -->
 <script lang="ts">
-  import { Employee } from '@hcengineering/contact'
-  import { UserBoxItems, getPermittedPersons, permissionsStore } from '@hcengineering/contact-resources'
+  import { Employee } from '@velcode/contact'
+  import { UserBoxItems, getPermittedPersons, permissionsStore } from '@velcode/contact-resources'
   import documents, {
     ControlledDocument,
     ControlledDocumentState,
     DocumentRequest
-  } from '@hcengineering/controlled-documents'
-  import { Class, Ref, TxOperations } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { RequestStatus } from '@hcengineering/request'
-  import { Label, ModernDialog, showPopup } from '@hcengineering/ui'
+  } from '@velcode/controlled-documents'
+  import { Class, Ref, TxOperations } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { RequestStatus } from '@velcode/request'
+  import { Label, ModernDialog, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import documentsRes from '../plugin'

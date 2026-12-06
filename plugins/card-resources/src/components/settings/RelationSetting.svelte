@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { RelationSetting } from '@hcengineering/setting-resources'
-  import contact from '@hcengineering/contact'
+  import { getClient } from '@velcode/presentation'
+  import { RelationSetting } from '@velcode/setting-resources'
+  import contact from '@velcode/contact'
   import card from '../../plugin'
-  import { Analytics } from '@hcengineering/analytics'
-  import { CardEvents, MasterTag } from '@hcengineering/card'
+  import { Analytics } from '@velcode/analytics'
+  import { CardEvents, MasterTag } from '@velcode/card'
 
   const client = getClient()
   const hierarchy = client.getHierarchy()

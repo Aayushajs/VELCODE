@@ -15,12 +15,12 @@
 
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import core, { Class, Ref, SpaceTypeDescriptor, generateId, SpaceType, Data } from '@hcengineering/core'
-  import { Card, getClient, hasResource } from '@hcengineering/presentation'
-  import { AnySvelteComponent, EditBox } from '@hcengineering/ui'
-  import { Resource, getResource } from '@hcengineering/platform'
-  import { ObjectBox } from '@hcengineering/view-resources'
-  import setting, { SpaceTypeCreator, createSpaceType } from '@hcengineering/setting'
+  import core, { Class, Ref, SpaceTypeDescriptor, generateId, SpaceType, Data } from '@velcode/core'
+  import { Card, getClient, hasResource } from '@velcode/presentation'
+  import { AnySvelteComponent, EditBox } from '@velcode/ui'
+  import { Resource, getResource } from '@velcode/platform'
+  import { ObjectBox } from '@velcode/view-resources'
+  import setting, { SpaceTypeCreator, createSpaceType } from '@velcode/setting'
 
   import settingRes from '../../plugin'
 

@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, Markup, Ref, Space } from '@hcengineering/core'
-import type { IntlString, Plugin, Resource, Asset } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
+import type { Class, Doc, Markup, Ref, Space } from '@velcode/core'
+import type { IntlString, Plugin, Resource, Asset } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
 
 /**
  * @public

@@ -1,0 +1,30 @@
+# Secret scanning configuration (gitleaks v8).
+# Uses the default rules and allowlists only known, non-secret test fixtures.
+# Do not add real values here; if a real secret is found, rotate it and remove it.
+
+title = "Velcode gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Local sanity-test environments: tokens signed with the dev-only secret 'secret'"
+paths = [
+  '''(^|/)(tests|qms-tests|ws-tests)/sanity/\.env$''',
+]
+
+[[allowlists]]
+description = "Unit and end-to-end test fixtures"
+paths = [
+  '''(^|/)__tests__/''',
+  '''\.test\.ts$''',
+  '''(^|/)tests/sanity/tests/.*\.spec\.ts$''',
+]
+
+[[allowlists]]
+description = "Documentation placeholders and Rust unit-test tokens"
+regexTarget = "line"
+regexes = [
+  '''YOUR_TOKEN''',
+  '''velcode://login/auth\?token=abc\.DEF-123_x''',
+]

@@ -556,7 +556,7 @@ describe('memdb', () => {
   })
 
   it('addTxes coalesces orphan-targeted transactions into a single info line', async () => {
-    const { MeasureMetricsContext } = await import('@hcengineering/measurements')
+    const { MeasureMetricsContext } = await import('@velcode/measurements')
     const { TxFactory } = await import('../tx')
     const { generateId } = await import('../utils')
 
@@ -609,7 +609,7 @@ describe('memdb', () => {
   })
 
   it('addTxes emits no orphan summary when all transactions apply cleanly', async () => {
-    const { MeasureMetricsContext } = await import('@hcengineering/measurements')
+    const { MeasureMetricsContext } = await import('@velcode/measurements')
 
     const infoCalls: Array<{ message: string, args?: Record<string, any> }> = []
     const recordingLogger = {

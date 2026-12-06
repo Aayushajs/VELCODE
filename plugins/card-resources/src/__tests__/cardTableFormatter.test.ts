@@ -13,26 +13,26 @@
 // limitations under the License.
 //
 
-import cardPlugin from '@hcengineering/card'
-import core, { type Class, type Doc, type Hierarchy, type Ref } from '@hcengineering/core'
-import { type AttributeModel } from '@hcengineering/view'
+import cardPlugin from '@velcode/card'
+import core, { type Class, type Doc, type Hierarchy, type Ref } from '@velcode/core'
+import { type AttributeModel } from '@velcode/view'
 import { formatCardValue, formatMarkupForCell } from '../cardTableFormatter'
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     translate: jest.fn(async (str: unknown) => String(str))
   }
 })
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   getClient: jest.fn()
 }))
 
 // converter-resources transitively pulls in svelte; only isIntlString is used by
 // cardTableFormatter and only on code paths the markup tests do not exercise.
-jest.mock('@hcengineering/converter-resources', () => ({
+jest.mock('@velcode/converter-resources', () => ({
   isIntlString: (value: unknown) => typeof value === 'string' && /^[a-z][a-z0-9-]*:[a-zA-Z][a-zA-Z0-9_]*:.+/.test(value)
 }))
 

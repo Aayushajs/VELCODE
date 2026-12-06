@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { AccountRole, type MeasureContext, type PersonUuid, type WorkspaceUuid } from '@hcengineering/core'
-import { decodeTokenVerbose, generateToken } from '@hcengineering/server-token'
+import { AccountRole, type MeasureContext, type PersonUuid, type WorkspaceUuid } from '@velcode/core'
+import { decodeTokenVerbose, generateToken } from '@velcode/server-token'
 
 import { type AccountDB } from '../types'
 import { getMethods } from '../operations'
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     ...actual.default,
@@ -29,7 +29,7 @@ jest.mock('@hcengineering/platform', () => {
   }
 })
 
-jest.mock('@hcengineering/server-token', () => {
+jest.mock('@velcode/server-token', () => {
   class TokenError extends Error {
     constructor (msg: string) {
       super(msg)

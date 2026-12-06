@@ -14,14 +14,14 @@
 -->
 
 <script lang="ts">
-  import type { WithLookup, IdMap, Ref, Space } from '@hcengineering/core'
-  import type { ToDo, WorkSlot } from '@hcengineering/time'
-  import type { IntlString } from '@hcengineering/platform'
-  import type { Project } from '@hcengineering/tracker'
+  import type { WithLookup, IdMap, Ref, Space } from '@velcode/core'
+  import type { ToDo, WorkSlot } from '@velcode/time'
+  import type { IntlString } from '@velcode/platform'
+  import type { Project } from '@velcode/tracker'
   import type { ToDosMode } from '..'
-  import { AccordionItem } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import { makeRank } from '@hcengineering/task'
+  import { AccordionItem } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import { makeRank } from '@velcode/task'
   import ToDoProjectGroup from './ToDoProjectGroup.svelte'
   import ToDoDraggable from './ToDoDraggable.svelte'
   import ToDoElement from './ToDoElement.svelte'

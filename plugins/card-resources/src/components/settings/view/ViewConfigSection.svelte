@@ -14,15 +14,15 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { ButtonIcon, Icon, IconAdd, IconDelete, Label } from '@hcengineering/ui'
-  import setting from '@hcengineering/setting'
-  import { Class, Doc, Ref, generateId } from '@hcengineering/core'
+  import { ButtonIcon, Icon, IconAdd, IconDelete, Label } from '@velcode/ui'
+  import setting from '@velcode/setting'
+  import { Class, Doc, Ref, generateId } from '@velcode/core'
   import DescriptorBox from './DescriptorBox.svelte'
   import card from '../../../plugin'
-  import { MasterTag, Tag } from '@hcengineering/card'
-  import view, { MasterDetailConfig, ViewletDescriptor } from '@hcengineering/view'
+  import { MasterTag, Tag } from '@velcode/card'
+  import view, { MasterDetailConfig, ViewletDescriptor } from '@velcode/view'
   import RelatedTagSelect from './RelatedTagSelect.svelte'
-  import { Asset } from '@hcengineering/platform'
+  import { Asset } from '@velcode/platform'
 
   export let tag: MasterTag | Tag
 
@@ -63,8 +63,8 @@
   }
 </script>
 
-<div class="hulyTableAttr-container">
-  <div class="hulyTableAttr-header font-medium-12">
+<div class="velcodeTableAttr-container">
+  <div class="velcodeTableAttr-header font-medium-12">
     <Icon icon={sectionIcon} size="small" />
     <span><Label label={card.string.MasterDetailViews} /></span>
     <ButtonIcon kind="primary" icon={IconAdd} size="small" dataId={'btnAddViewConfig'} on:click={addViewConfig} />
@@ -72,8 +72,8 @@
 
   {#if viewConfigs.length > 0}
     {#each viewConfigs as config, index}
-      <div class="hulyTableAttr-content task">
-        <div class="hulyTableAttr-content__row justify-between">
+      <div class="velcodeTableAttr-content task">
+        <div class="velcodeTableAttr-content__row justify-between">
           <div class="config-input">
             <RelatedTagSelect
               label={card.string.SelectType}

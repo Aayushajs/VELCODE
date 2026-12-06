@@ -34,11 +34,11 @@ import core, {
   type SessionData,
   type AccountUuid,
   matchQuery
-} from '@hcengineering/core'
-import platform, { PlatformError, Severity, Status } from '@hcengineering/platform'
-import { type Middleware, type TxMiddlewareResult, type PipelineContext } from '@hcengineering/server-core'
-import contact from '@hcengineering/contact'
-import { BaseMiddleware } from '@hcengineering/server-core'
+} from '@velcode/core'
+import platform, { PlatformError, Severity, Status } from '@velcode/platform'
+import { type Middleware, type TxMiddlewareResult, type PipelineContext } from '@velcode/server-core'
+import contact from '@velcode/contact'
+import { BaseMiddleware } from '@velcode/server-core'
 
 /**
  * @public

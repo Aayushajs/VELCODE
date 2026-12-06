@@ -1,6 +1,6 @@
 # Core Concepts
 
-Understanding the fundamental concepts of Huly Virtual Network is essential for building robust distributed systems.
+Understanding the fundamental concepts of Velcode Virtual Network is essential for building robust distributed systems.
 
 ## Table of Contents
 
@@ -16,7 +16,7 @@ Understanding the fundamental concepts of Huly Virtual Network is essential for 
 
 ## Architecture Overview
 
-Huly Network uses a hub-and-spoke architecture with three main components:
+Velcode Network uses a hub-and-spoke architecture with three main components:
 
 ```mermaid
 graph TB
@@ -107,8 +107,8 @@ The network server listens on a TCP port (default: 3737) and:
 **Example: Starting a Network Server**
 
 ```typescript
-import { NetworkImpl, TickManagerImpl } from '@hcengineering/network-core'
-import { NetworkServer } from '@hcengineering/network-server'
+import { NetworkImpl, TickManagerImpl } from '@velcode/network-core'
+import { NetworkServer } from '@velcode/network-server'
 
 const tickManager = new TickManagerImpl(1000) // 1000 ticks/sec
 tickManager.start()
@@ -159,7 +159,7 @@ const agent = new AgentImpl('my-agent' as AgentUuid, {
 Agents register with the network to announce availability:
 
 ```typescript
-import { NetworkAgentServer } from '@hcengineering/network-client'
+import { NetworkAgentServer } from '@velcode/network-client'
 
 const agentServer = new NetworkAgentServer(
   tickManager,
@@ -287,7 +287,7 @@ Multiple agents can register the same stateless container UUID. The network acce
 ### Container Example
 
 ```typescript
-import type { Container, ContainerUuid, ClientUuid } from '@hcengineering/network-core'
+import type { Container, ContainerUuid, ClientUuid } from '@velcode/network-core'
 
 class DataStoreContainer implements Container {
   private data = new Map<string, any>()
@@ -345,7 +345,7 @@ class DataStoreContainer implements Container {
 ### Client Connection
 
 ```typescript
-import { createNetworkClient } from '@hcengineering/network-client'
+import { createNetworkClient } from '@velcode/network-client'
 
 const client = createNetworkClient(
   'localhost:3737', // Network address
@@ -405,7 +405,7 @@ interface NetworkClient {
 
 ## Communication Patterns
 
-Huly Network supports multiple communication patterns:
+Velcode Network supports multiple communication patterns:
 
 ### 1. Request/Response (Synchronous)
 
@@ -574,7 +574,7 @@ type ContainerEndpointRef = string & { _containerEndpointRef: true }
 ### Parsing Endpoints
 
 ```typescript
-import { parseEndpointRef, EndpointKind } from '@hcengineering/network-core'
+import { parseEndpointRef, EndpointKind } from '@velcode/network-core'
 
 const parsed = parseEndpointRef(endpoint)
 console.log(parsed.kind) // EndpointKind.direct | routed | noconnect
@@ -653,7 +653,7 @@ Key concepts to remember:
 7. **Kind** = Container type/category
 8. **Labels** = Fine-grained selection criteria
 
-These concepts form the foundation for building scalable, fault-tolerant distributed systems with Huly Network.
+These concepts form the foundation for building scalable, fault-tolerant distributed systems with Velcode Network.
 
 ## Next Steps
 

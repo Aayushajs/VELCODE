@@ -13,16 +13,11 @@
 // limitations under the License.
 //
 
-import type { MeasureContext, WorkspaceUuid } from '@hcengineering/core'
+import type { MeasureContext, WorkspaceUuid } from '@velcode/core'
 import type { Express, Request, Response } from 'express'
 import type Stripe from 'stripe'
 
-import {
-  AccountClient,
-  SubscriptionType,
-  type Subscription,
-  type SubscriptionData
-} from '@hcengineering/account-client'
+import { AccountClient, SubscriptionType, type Subscription, type SubscriptionData } from '@velcode/account-client'
 import type { PaymentProvider, SubscribeRequest, CheckoutResponse } from '../index'
 import { StripeClient } from './client'
 import { handleStripeWebhook } from './webhook'
@@ -56,7 +51,7 @@ export class StripeProvider implements PaymentProvider {
   private readonly stripe: StripeClient
   private readonly stripeApiKey: string
   private readonly webhookSecret: string
-  // Map: plan@type (Huly) -> priceId (Stripe)
+  // Map: plan@type (Velcode) -> priceId (Stripe)
   private readonly subscriptionPlans: Record<string, string>
   private readonly frontUrl: string
   private readonly accountClient: AccountClient

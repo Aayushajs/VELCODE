@@ -3,8 +3,8 @@
 -->
 
 <script lang="ts">
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
   import { unlimitedAttempts } from './TrainingRequestMaxAttemptsPresenter.svelte'
   import NullableNumberEditor from './NullablePositiveNumberEditor.svelte'
 

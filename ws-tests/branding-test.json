@@ -1,6 +1,6 @@
 {
-  "huly.local:8083": {
-    "key": "huly",
+  "velcode.local:8083": {
+    "key": "velcode",
     "title": "Platform",
     "protocol": "http",
     "languages": "en,ru,pt,es,zh,fr",

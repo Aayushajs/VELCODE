@@ -2,15 +2,15 @@
 // Copyright © 2023 Hardcore Engineering Inc.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import core from '@hcengineering/core'
-import serverCore from '@hcengineering/server-core'
-import serverGithub from '@hcengineering/server-github'
-import time from '@hcengineering/time'
-import tracker from '@hcengineering/tracker'
+import core from '@velcode/core'
+import serverCore from '@velcode/server-core'
+import serverGithub from '@velcode/server-github'
+import time from '@velcode/time'
+import tracker from '@velcode/tracker'
 
-export { serverGithubId } from '@hcengineering/server-github'
+export { serverGithubId } from '@velcode/server-github'
 
 export function createModel (builder: Builder): void {
   builder.createDoc(serverCore.class.Trigger, core.space.Model, {

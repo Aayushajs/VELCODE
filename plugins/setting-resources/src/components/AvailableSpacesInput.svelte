@@ -12,15 +12,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import {
-    AccountRole,
-    setWorkspaceGuestAutoJoinRoles,
-    type ModulePermissionGroup,
-    type Space
-  } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { DropdownLabels, type DropdownTextItem } from '@hcengineering/ui'
+  import { Analytics } from '@velcode/analytics'
+  import { AccountRole, setWorkspaceGuestAutoJoinRoles, type ModulePermissionGroup, type Space } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { DropdownLabels, type DropdownTextItem } from '@velcode/ui'
   import settingsRes from '../plugin'
 
   export let group: ModulePermissionGroup

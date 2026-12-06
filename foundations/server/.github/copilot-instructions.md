@@ -1,8 +1,8 @@
-# Huly Server - Copilot Context
+# Velcode Server - Copilot Context
 
 ## Project Overview
 
-**Monorepo**: Rush-managed backend infrastructure for Huly Platform  
+**Monorepo**: Rush-managed backend infrastructure for Velcode Platform  
 **Stack**: TypeScript, Node.js v20.11.0+, pnpm 10.15.1, Rush 5.158.1, Jest  
 **License**: Eclipse Public License 2.0 (Hardcore Engineering Inc.)
 
@@ -10,10 +10,10 @@
 
 - **Core**: core, server, client, middleware
 - **Database**: mongo, postgres, elastic
-- **Storage**: server-storage, minio, s3, datalake, hulylake
+- **Storage**: server-storage, minio, s3, datalake, velcodelake
 - **Infrastructure**: kafka, collaboration
 
-Standard structure: `src/` → `lib/` (compiled), `tsconfig.json`, `jest.config.js`, `package.json` with `@hcengineering/` scope
+Standard structure: `src/` → `lib/` (compiled), `tsconfig.json`, `jest.config.js`, `package.json` with `@velcode/` scope
 
 ## Essential Commands
 
@@ -48,8 +48,8 @@ npm run test:coverage            # With coverage
 ## Coding Standards
 
 - TypeScript strict mode, Prettier formatting
-- Imports: `@hcengineering/` namespace, named imports, grouped (external/internal/types)
-- Errors: `PlatformError` from `@hcengineering/platform`, `unknownError` wrapper
+- Imports: `@velcode/` namespace, named imports, grouped (external/internal/types)
+- Errors: `PlatformError` from `@velcode/platform`, `unknownError` wrapper
 - Async: `async/await`, `MeasureContext` for cancellation, cleanup in finally blocks
 - Security: No secrets in code, validate inputs, prepared statements, rate limiting
 

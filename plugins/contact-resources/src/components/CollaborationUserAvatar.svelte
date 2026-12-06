@@ -16,12 +16,12 @@
 -->
 
 <script lang="ts">
-  import { CollaborationUser } from '@hcengineering/text-editor'
-  import { IconSize } from '@hcengineering/ui'
+  import { CollaborationUser } from '@velcode/text-editor'
+  import { IconSize } from '@velcode/ui'
 
   import { getPersonByPersonIdCb } from '../utils'
   import Avatar from './Avatar.svelte'
-  import { Person } from '@hcengineering/contact'
+  import { Person } from '@velcode/contact'
 
   export let user: CollaborationUser
   export let lastUpdate: number

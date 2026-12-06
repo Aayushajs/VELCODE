@@ -1,9 +1,9 @@
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { NavLink } from '@hcengineering/presentation'
-  import tracker from '@hcengineering/tracker'
-  import { Icon } from '@hcengineering/ui'
-  import { GithubAuthentication } from '@hcengineering/github'
+  import contact from '@velcode/contact'
+  import { NavLink } from '@velcode/presentation'
+  import tracker from '@velcode/tracker'
+  import { Icon } from '@velcode/ui'
+  import { GithubAuthentication } from '@velcode/github'
   import github from '../plugin'
 
   export let auth: GithubAuthentication

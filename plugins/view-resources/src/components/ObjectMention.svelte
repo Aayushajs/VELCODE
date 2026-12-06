@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { getResource, translateCB } from '@hcengineering/platform'
-  import { createQuery, getClient, IconWithEmoji } from '@hcengineering/presentation'
-  import { AnyComponent, Icon, LabelAndProps, themeStore, tooltip } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import activity, { ActivityMessage } from '@hcengineering/activity'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { getResource, translateCB } from '@velcode/platform'
+  import { createQuery, getClient, IconWithEmoji } from '@velcode/presentation'
+  import { AnyComponent, Icon, LabelAndProps, themeStore, tooltip } from '@velcode/ui'
+  import view from '@velcode/view'
+  import activity, { ActivityMessage } from '@velcode/activity'
 
-  import { getReferenceLabel } from '@hcengineering/text-editor-resources/src/components/extension/reference'
+  import { getReferenceLabel } from '@velcode/text-editor-resources/src/components/extension/reference'
   import { classIcon } from '../utils'
   import DocNavLink from './DocNavLink.svelte'
-  import contact from '@hcengineering/contact'
+  import contact from '@velcode/contact'
 
   export let _id: Ref<Doc> | undefined = undefined
   export let _class: Ref<Class<Doc>> | undefined = undefined

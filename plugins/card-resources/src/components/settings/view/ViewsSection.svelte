@@ -15,13 +15,13 @@
 <script lang="ts">
   import { onDestroy } from 'svelte'
 
-  import { MasterTag } from '@hcengineering/card'
-  import { WithLookup } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
-  import { ButtonIcon, Icon, IconAdd, Label, showPopup } from '@hcengineering/ui'
-  import view, { type Viewlet } from '@hcengineering/view'
+  import { MasterTag } from '@velcode/card'
+  import { WithLookup } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
+  import { ButtonIcon, Icon, IconAdd, Label, showPopup } from '@velcode/ui'
+  import view, { type Viewlet } from '@velcode/view'
 
   import CreateView from './CreateView.svelte'
   import card from '../../../plugin'
@@ -59,26 +59,26 @@
   })
 </script>
 
-<div class="hulyTableAttr-header font-medium-12">
+<div class="velcodeTableAttr-header font-medium-12">
   <Icon icon={setting.icon.Views} size="small" />
   <span><Label label={card.string.Views} /></span>
   <ButtonIcon kind="primary" icon={IconAdd} size="small" dataId={'btnAdd'} on:click={addRelation} />
 </div>
 {#if viewlets.length}
-  <div class="hulyTableAttr-content task">
+  <div class="velcodeTableAttr-content task">
     {#each viewlets as viewlet}
       <button
-        class="hulyTableAttr-content__row justify-start"
+        class="velcodeTableAttr-content__row justify-start"
         on:click|stopPropagation={() => {
           handleSelect(viewlet)
         }}
       >
         {#if viewlet.$lookup?.descriptor?.icon !== undefined}
-          <div class="hulyTableAttr-content__row-icon">
+          <div class="velcodeTableAttr-content__row-icon">
             <Icon icon={viewlet.$lookup?.descriptor?.icon} size="small" />
           </div>
         {/if}
-        <div class="hulyTableAttr-content__row-label font-medium-14 cursor-pointer">
+        <div class="velcodeTableAttr-content__row-label font-medium-14 cursor-pointer">
           {#if viewlet.title !== undefined}
             <span>{viewlet.title}</span>
           {:else if viewlet.$lookup?.descriptor?.label !== undefined}

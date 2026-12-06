@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import activity, { type ActivityMessageControl } from '@hcengineering/activity'
-import { chunterId, type ChunterSpace } from '@hcengineering/chunter'
-import contact from '@hcengineering/contact'
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import presentation from '@hcengineering/model-presentation'
-import view from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import { WidgetType } from '@hcengineering/workbench'
+import activity, { type ActivityMessageControl } from '@velcode/activity'
+import { chunterId, type ChunterSpace } from '@velcode/chunter'
+import contact from '@velcode/contact'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import presentation from '@velcode/model-presentation'
+import view from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import { WidgetType } from '@velcode/workbench'
 
 import { defineActions } from './actions'
 import { defineNotifications } from './notifications'
@@ -37,9 +37,9 @@ import {
   TObjectChatPanel,
   TThreadMessage
 } from './types'
-import { AccountRole } from '@hcengineering/core'
+import { AccountRole } from '@velcode/core'
 
-export { chunterId } from '@hcengineering/chunter'
+export { chunterId } from '@velcode/chunter'
 export { chunterOperation } from './migration'
 export * from './types'
 

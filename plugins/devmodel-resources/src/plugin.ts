@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import devmodel, { devModelId } from '@hcengineering/devmodel'
-import { mergeIds } from '@hcengineering/platform'
-import { type Ref } from '@hcengineering/core'
-import { type Application } from '@hcengineering/workbench'
+import devmodel, { devModelId } from '@velcode/devmodel'
+import { mergeIds } from '@velcode/platform'
+import { type Ref } from '@velcode/core'
+import { type Application } from '@velcode/workbench'
 
 export default mergeIds(devModelId, devmodel, {
   ids: {

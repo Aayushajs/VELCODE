@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { TreeNode } from '@hcengineering/view-resources'
-  import cardPlugin, { MasterTag, CardSpace, Card } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
+  import { TreeNode } from '@velcode/view-resources'
+  import cardPlugin, { MasterTag, CardSpace, Card } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
 
   import NavigatorVariant from './NavigatorVariant.svelte'
   import type { NavigatorConfig } from '../../types'

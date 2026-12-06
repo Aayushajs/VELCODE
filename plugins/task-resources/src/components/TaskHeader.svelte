@@ -14,13 +14,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import core, { Class, Doc, Mixin, Ref, RefTo } from '@hcengineering/core'
-  import { AttributesBar, getClient, KeyedAttribute } from '@hcengineering/presentation'
-  import { UserBox } from '@hcengineering/contact-resources'
-  import { Task } from '@hcengineering/task'
+  import contact from '@velcode/contact'
+  import core, { Class, Doc, Mixin, Ref, RefTo } from '@velcode/core'
+  import { AttributesBar, getClient, KeyedAttribute } from '@velcode/presentation'
+  import { UserBox } from '@velcode/contact-resources'
+  import { Task } from '@velcode/task'
   import task from '../plugin'
-  import { DocAttributeBar } from '@hcengineering/view-resources'
+  import { DocAttributeBar } from '@velcode/view-resources'
 
   export let object: Task
   export let keys: KeyedAttribute[]

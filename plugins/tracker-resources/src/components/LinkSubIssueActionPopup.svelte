@@ -3,10 +3,10 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import core, { type FindOptions, type Rank, type Ref, SortingOrder } from '@hcengineering/core'
-  import { ObjectPopup, createQuery, getClient } from '@hcengineering/presentation'
-  import { makeRank } from '@hcengineering/task'
-  import { type Issue } from '@hcengineering/tracker'
+  import core, { type FindOptions, type Rank, type Ref, SortingOrder } from '@velcode/core'
+  import { ObjectPopup, createQuery, getClient } from '@velcode/presentation'
+  import { makeRank } from '@velcode/task'
+  import { type Issue } from '@velcode/tracker'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../plugin'
   import IssueStatusIcon from './issues/IssueStatusIcon.svelte'

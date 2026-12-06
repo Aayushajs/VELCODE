@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment } from '@hcengineering/attachment'
-  import { Class, Data, Doc, Ref, Space } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, IconAdd } from '@hcengineering/ui'
+  import { Attachment } from '@velcode/attachment'
+  import { Class, Data, Doc, Ref, Space } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, IconAdd } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { createAttachments } from '../utils'
   import attachment from '../plugin'

@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import type { ProjectType } from '@hcengineering/task'
+  import { getClient } from '@velcode/presentation'
+  import type { ProjectType } from '@velcode/task'
 
   export let value: ProjectType
 

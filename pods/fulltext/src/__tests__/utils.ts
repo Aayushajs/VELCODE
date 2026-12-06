@@ -6,7 +6,7 @@ import {
   type MeasureMetricsContext,
   type WorkspaceIds,
   type WorkspaceUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   BroadcastMiddleware,
   DBAdapterInitMiddleware,
@@ -19,7 +19,7 @@ import {
   QueryJoinMiddleware,
   QueueMiddleware,
   TxMiddleware
-} from '@hcengineering/middleware'
+} from '@velcode/middleware'
 import {
   createDummyStorageAdapter,
   createPipeline,
@@ -27,7 +27,7 @@ import {
   type Pipeline,
   type PipelineContext,
   type PlatformQueue
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import {
   createEmptyBroadcastOps,
   getConfig,
@@ -37,24 +37,24 @@ import {
   registerStringLoaders,
   registerTxAdapterFactory,
   setAdapterSecurity
-} from '@hcengineering/server-pipeline'
-import serverToken, { generateToken } from '@hcengineering/server-token'
+} from '@velcode/server-pipeline'
+import serverToken, { generateToken } from '@velcode/server-token'
 import { randomUUID } from 'crypto'
 
 /* eslint-disable @typescript-eslint/unbound-method */
 
-import { setMetadata } from '@hcengineering/platform'
+import { setMetadata } from '@velcode/platform'
 import {
   createPostgreeDestroyAdapter,
   createPostgresAdapter,
   createPostgresTxAdapter,
   setDBExtraOptions
-} from '@hcengineering/postgres'
-import serverClientPlugin from '@hcengineering/server-client'
-import serverCore from '@hcengineering/server-core'
+} from '@velcode/postgres'
+import serverClientPlugin from '@velcode/server-client'
+import serverCore from '@velcode/server-core'
 
-import { createElasticAdapter } from '@hcengineering/elastic'
-import type { FulltextDBConfiguration } from '@hcengineering/server-indexer'
+import { createElasticAdapter } from '@velcode/elastic'
+import type { FulltextDBConfiguration } from '@velcode/server-indexer'
 import { genMinModel } from './minmodel'
 export const model = genMinModel()
 

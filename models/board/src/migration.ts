@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { boardId, type Card } from '@hcengineering/board'
-import { TxOperations } from '@hcengineering/core'
+import { boardId, type Card } from '@velcode/board'
+import { TxOperations } from '@velcode/core'
 import {
   createOrUpdate,
   tryMigrate,
@@ -22,10 +22,10 @@ import {
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import { DOMAIN_TASK, createSequence } from '@hcengineering/model-task'
-import tags from '@hcengineering/tags'
+} from '@velcode/model'
+import core from '@velcode/model-core'
+import { DOMAIN_TASK, createSequence } from '@velcode/model-task'
+import tags from '@velcode/tags'
 import board from './plugin'
 
 async function createSpace (tx: TxOperations): Promise<void> {

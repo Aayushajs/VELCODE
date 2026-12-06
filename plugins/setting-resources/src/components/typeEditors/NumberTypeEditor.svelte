@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { TypeNumber as TypeNumberType } from '@hcengineering/core'
-  import core from '@hcengineering/core'
-  import { TypeNumber } from '@hcengineering/model'
-  import { Label, NumberInput, Toggle } from '@hcengineering/ui'
+  import type { TypeNumber as TypeNumberType } from '@velcode/core'
+  import core from '@velcode/core'
+  import { TypeNumber } from '@velcode/model'
+  import { Label, NumberInput, Toggle } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
   import setting from '../../plugin'
 

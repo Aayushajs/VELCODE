@@ -14,13 +14,13 @@
 -->
 
 <script lang="ts">
-  import cardPlugin, { Card, MasterTag } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { SubscriptionLabelID } from '@hcengineering/communication-types'
-  import chat, { chatId } from '@hcengineering/chat'
-  import { Navigator } from '@hcengineering/card-resources'
-  import communication from '@hcengineering/communication'
-  import { NavGroup } from '@hcengineering/ui'
+  import cardPlugin, { Card, MasterTag } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { SubscriptionLabelID } from '@velcode/communication-types'
+  import chat, { chatId } from '@velcode/chat'
+  import { Navigator } from '@velcode/card-resources'
+  import communication from '@velcode/communication'
+  import { NavGroup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   export let card: Card | undefined = undefined

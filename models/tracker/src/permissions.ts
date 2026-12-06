@@ -1,6 +1,6 @@
-import type { Builder } from '@hcengineering/model'
-import core from '@hcengineering/core'
-import tracker from '@hcengineering/tracker'
+import type { Builder } from '@velcode/model'
+import core from '@velcode/core'
+import tracker from '@velcode/tracker'
 
 export function definePermissions (builder: Builder): void {
   builder.createDoc(

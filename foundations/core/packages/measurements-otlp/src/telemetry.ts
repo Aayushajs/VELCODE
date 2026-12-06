@@ -15,7 +15,7 @@ import {
   type Metrics,
   type ParamsType,
   type WithOptions
-} from '@hcengineering/measurements'
+} from '@velcode/measurements'
 import {
   context,
   metrics as otelMetrics,

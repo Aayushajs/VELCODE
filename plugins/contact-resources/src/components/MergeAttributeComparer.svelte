@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { getAttribute, getAttributeEditor, getClient } from '@hcengineering/presentation'
+  import { Person } from '@velcode/contact'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { getAttribute, getAttributeEditor, getClient } from '@velcode/presentation'
   import MergeComparer from './MergeComparer.svelte'
 
   export let value: Person

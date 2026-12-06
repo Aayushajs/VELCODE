@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { Document } from '@hcengineering/controlled-documents'
-  import { getClient } from '@hcengineering/presentation'
-  import { EditBox } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Document } from '@velcode/controlled-documents'
+  import { getClient } from '@velcode/presentation'
+  import { EditBox } from '@velcode/ui'
+  import view from '@velcode/view'
 
   import plugin from '../../../plugin'
 

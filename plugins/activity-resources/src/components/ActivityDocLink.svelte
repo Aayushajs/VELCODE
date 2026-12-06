@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import { type AnyComponent, Label } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
-  import { IntlString } from '@hcengineering/platform'
+  import { Doc } from '@velcode/core'
+  import { type AnyComponent, Label } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
+  import { IntlString } from '@velcode/platform'
 
   export let object: Doc
   export let title: string = ''

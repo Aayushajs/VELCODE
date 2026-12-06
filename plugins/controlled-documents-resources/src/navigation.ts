@@ -17,12 +17,12 @@ import documents, {
   type Document,
   type Project,
   type ProjectDocument
-} from '@hcengineering/controlled-documents'
-import { type Doc, type Ref } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import { getCurrentResolvedLocation, getPanelURI, type Location, type ResolvedLocation } from '@hcengineering/ui'
-import view, { type ObjectPanel } from '@hcengineering/view'
-import { accessDeniedStore } from '@hcengineering/view-resources'
+} from '@velcode/controlled-documents'
+import { type Doc, type Ref } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import { getCurrentResolvedLocation, getPanelURI, type Location, type ResolvedLocation } from '@velcode/ui'
+import view, { type ObjectPanel } from '@velcode/view'
+import { accessDeniedStore } from '@velcode/view-resources'
 import slugify from 'slugify'
 
 // Navigator specials of the documents application (see the application model).

@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { getResource } from '@hcengineering/platform'
-  import { Button } from '@hcengineering/ui'
-  import imageCropper from '@hcengineering/image-cropper'
-  import presentation from '@hcengineering/presentation'
+  import { getResource } from '@velcode/platform'
+  import { Button } from '@velcode/ui'
+  import imageCropper from '@velcode/image-cropper'
+  import presentation from '@velcode/presentation'
 
   export let file: Blob
   export let lessCrop: boolean = false

@@ -1,4 +1,4 @@
-# Change Log - @hcengineering/communication-server
+# Change Log - @velcode/communication-server
 
 This log was last generated on Mon, 27 Oct 2025 16:28:25 GMT and should not be manually modified.
 
@@ -26,6 +26,6 @@ Tue, 14 Oct 2025 10:12:38 GMT
 
 - fix language store
 - Do not update message.modified date if content is not changed 
-- update hulylake client
+- update velcodelake client
 - update deps
 

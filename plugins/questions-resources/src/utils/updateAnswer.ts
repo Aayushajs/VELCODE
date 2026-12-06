@@ -2,8 +2,8 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import type { Answer, Question } from '@hcengineering/questions'
-import type { DocumentUpdate, TxOperations } from '@hcengineering/core'
+import type { Answer, Question } from '@velcode/questions'
+import type { DocumentUpdate, TxOperations } from '@velcode/core'
 
 export async function updateAnswer<A extends Answer<Question<unknown>, unknown>> (
   client: TxOperations,

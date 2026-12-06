@@ -14,9 +14,9 @@
 // limitations under the License.
 //
 
-import attachment, { type Attachment } from '@hcengineering/attachment'
-import type { Tx, TxRemoveDoc } from '@hcengineering/core'
-import type { TriggerControl } from '@hcengineering/server-core'
+import attachment, { type Attachment } from '@velcode/attachment'
+import type { Tx, TxRemoveDoc } from '@velcode/core'
+import type { TriggerControl } from '@velcode/server-core'
 
 /**
  * @public

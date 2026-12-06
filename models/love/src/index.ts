@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import contact, { type Employee, type Person } from '@hcengineering/contact'
+import contact, { type Employee, type Person } from '@velcode/contact'
 import {
   AccountRole,
   type CollectionSize,
@@ -27,7 +27,7 @@ import {
   IndexKind,
   type ClassCollaborators,
   type AccountUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   type DevicesPreference,
   type Floor,
@@ -43,7 +43,7 @@ import {
   type RoomInfo,
   type RoomLanguage,
   type RoomType
-} from '@hcengineering/love'
+} from '@velcode/love'
 import {
   type Builder,
   Collection,
@@ -61,25 +61,25 @@ import {
   UX,
   TypeBoolean,
   Hidden
-} from '@hcengineering/model'
-import calendar, { TEvent, TSchedule } from '@hcengineering/model-calendar'
-import core, { TAttachedDoc, TDoc } from '@hcengineering/model-core'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import presentation from '@hcengineering/model-presentation'
-import view, { createAction, createAttributePresenter } from '@hcengineering/model-view'
-import media from '@hcengineering/media'
-import notification from '@hcengineering/notification'
-import { getEmbeddedLabel } from '@hcengineering/platform'
-import setting from '@hcengineering/setting'
-import workbench, { WidgetType } from '@hcengineering/workbench'
-import activity from '@hcengineering/activity'
-import chunter from '@hcengineering/chunter'
-import attachment from '@hcengineering/attachment'
-import time, { type ToDo, type Todoable } from '@hcengineering/time'
+} from '@velcode/model'
+import calendar, { TEvent, TSchedule } from '@velcode/model-calendar'
+import core, { TAttachedDoc, TDoc } from '@velcode/model-core'
+import preference, { TPreference } from '@velcode/model-preference'
+import presentation from '@velcode/model-presentation'
+import view, { createAction, createAttributePresenter } from '@velcode/model-view'
+import media from '@velcode/media'
+import notification from '@velcode/notification'
+import { getEmbeddedLabel } from '@velcode/platform'
+import setting from '@velcode/setting'
+import workbench, { WidgetType } from '@velcode/workbench'
+import activity from '@velcode/activity'
+import chunter from '@velcode/chunter'
+import attachment from '@velcode/attachment'
+import time, { type ToDo, type Todoable } from '@velcode/time'
 
 import love from './plugin'
 
-export { loveId } from '@hcengineering/love'
+export { loveId } from '@velcode/love'
 export * from './migration'
 export const DOMAIN_LOVE = 'love' as Domain
 export const DOMAIN_MEETING_MINUTES = 'meeting-minutes' as Domain

@@ -1,4 +1,4 @@
-import type { ActivityMessage, Reaction } from '@hcengineering/activity'
+import type { ActivityMessage, Reaction } from '@velcode/activity'
 import core, {
   getCurrentAccount,
   isOtherHour,
@@ -7,8 +7,8 @@ import core, {
   type Space,
   type Blob,
   type TxOperations
-} from '@hcengineering/core'
-import { getClient, isSpace } from '@hcengineering/presentation'
+} from '@velcode/core'
+import { getClient, isSpace } from '@velcode/presentation'
 import {
   closePopup,
   getCurrentResolvedLocation,
@@ -16,9 +16,9 @@ import {
   showPopup,
   type Location,
   type LabelAndProps
-} from '@hcengineering/ui'
-import { type AttributeModel } from '@hcengineering/view'
-import emojiPlugin from '@hcengineering/emoji'
+} from '@velcode/ui'
+import { type AttributeModel } from '@velcode/view'
+import emojiPlugin from '@velcode/emoji'
 import { get } from 'svelte/store'
 
 import { savedMessagesStore } from './activity'

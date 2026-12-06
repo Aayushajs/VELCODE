@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, ClassifierKind, Doc, Mixin, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { Icon, Label, themeStore, tooltip } from '@hcengineering/ui'
+  import { Class, ClassifierKind, Doc, Mixin, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { Icon, Label, themeStore, tooltip } from '@velcode/ui'
   import { getMixinStyle } from '../utils'
 
   export let value: Doc

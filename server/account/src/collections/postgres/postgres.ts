@@ -22,7 +22,7 @@ import {
   type WorkspaceUuid,
   type AccountUuid,
   type PersonUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 
 import { getMigrations } from './migrations'
 import type {

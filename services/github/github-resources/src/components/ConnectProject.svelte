@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import core, { Ref, WithLookup, generateId } from '@hcengineering/core'
-  import { getMetadata, translate } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import task, { TaskType, updateProjectType, type TaskStatusFactory } from '@hcengineering/task'
-  import tracker, { Project, createStatesData } from '@hcengineering/tracker'
+  import { Analytics } from '@velcode/analytics'
+  import core, { Ref, WithLookup, generateId } from '@velcode/core'
+  import { getMetadata, translate } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import task, { TaskType, updateProjectType, type TaskStatusFactory } from '@velcode/task'
+  import tracker, { Project, createStatesData } from '@velcode/tracker'
   import ui, {
     Button,
     IconChevronDown,
@@ -12,13 +12,13 @@
     getEventPopupPositionElement,
     showPopup,
     DropdownLabelsPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import {
     GithubIntegration,
     GithubIntegrationRepository,
     githubPullRequestStates,
     type GithubProject
-  } from '@hcengineering/github'
+  } from '@velcode/github'
   import github from '../plugin'
 
   export let integration: WithLookup<GithubIntegration>

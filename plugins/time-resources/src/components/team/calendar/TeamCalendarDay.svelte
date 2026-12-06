@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event, getAllEvents } from '@hcengineering/calendar'
-  import { calendarByIdStore } from '@hcengineering/calendar-resources'
-  import { getCurrentEmployee, Person } from '@hcengineering/contact'
-  import { IdMap, Ref } from '@hcengineering/core'
-  import { Project } from '@hcengineering/task'
-  import { ToDo, WorkSlot } from '@hcengineering/time'
+  import { Event, getAllEvents } from '@velcode/calendar'
+  import { calendarByIdStore } from '@velcode/calendar-resources'
+  import { getCurrentEmployee, Person } from '@velcode/contact'
+  import { IdMap, Ref } from '@velcode/core'
+  import { Project } from '@velcode/task'
+  import { ToDo, WorkSlot } from '@velcode/time'
   import WithTeamData from '../WithTeamData.svelte'
   import { groupTeamData, toSlots } from '../utils'
   import EventElement from './EventElement.svelte'
   import PersonCalendar from './PersonCalendar.svelte'
-  import { employeeRefByAccountUuidStore } from '@hcengineering/contact-resources'
+  import { employeeRefByAccountUuidStore } from '@velcode/contact-resources'
 
   export let space: Ref<Project>
   export let currentDate: Date

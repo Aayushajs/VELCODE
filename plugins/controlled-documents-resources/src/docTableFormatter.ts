@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import core, { type Class, type Doc, type Hierarchy, type Ref, type Space, getObjectValue } from '@hcengineering/core'
-import { translate, type IntlString } from '@hcengineering/platform'
-import documentsPlugin from '@hcengineering/controlled-documents'
-import { type AttributeModel } from '@hcengineering/view'
-import { getClient } from '@hcengineering/presentation'
-import { isIntlString } from '@hcengineering/converter-resources'
+import core, { type Class, type Doc, type Hierarchy, type Ref, type Space, getObjectValue } from '@velcode/core'
+import { translate, type IntlString } from '@velcode/platform'
+import documentsPlugin from '@velcode/controlled-documents'
+import { type AttributeModel } from '@velcode/view'
+import { getClient } from '@velcode/presentation'
+import { isIntlString } from '@velcode/converter-resources'
 
 /**
  * Format version number from major and minor

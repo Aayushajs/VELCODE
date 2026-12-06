@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActivityMessagePreviewType, DisplayDocUpdateMessage } from '@hcengineering/activity'
-  import { BaseMessagePreview } from '@hcengineering/activity-resources'
+  import { ActivityMessagePreviewType, DisplayDocUpdateMessage } from '@velcode/activity'
+  import { BaseMessagePreview } from '@velcode/activity-resources'
 
   import chunter from '../../plugin'
 

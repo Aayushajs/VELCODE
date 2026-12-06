@@ -14,13 +14,13 @@
 // limitations under the License.
 //
 
-import { type Board, boardId } from '@hcengineering/board'
-import board from '@hcengineering/board-resources/src/plugin'
-import type { Ref, Sequence } from '@hcengineering/core'
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import { type TaskTypeDescriptor, type ProjectType } from '@hcengineering/task'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action, type ViewAction, type Viewlet, type ViewletDescriptor } from '@hcengineering/view'
+import { type Board, boardId } from '@velcode/board'
+import board from '@velcode/board-resources/src/plugin'
+import type { Ref, Sequence } from '@velcode/core'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import { type TaskTypeDescriptor, type ProjectType } from '@velcode/task'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import { type Action, type ViewAction, type Viewlet, type ViewletDescriptor } from '@velcode/view'
 
 export default mergeIds(boardId, board, {
   component: {

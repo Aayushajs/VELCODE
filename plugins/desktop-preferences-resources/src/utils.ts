@@ -1,11 +1,11 @@
 import { writable } from 'svelte/store'
 
-import { createQuery } from '@hcengineering/presentation'
+import { createQuery } from '@velcode/presentation'
 import desktopPreferences, {
   defaultNotificationPreference,
   type DesktopNotificationPreference,
   type DesktopNotificationPreferenceData
-} from '@hcengineering/desktop-preferences'
+} from '@velcode/desktop-preferences'
 
 // /**
 //  * @public

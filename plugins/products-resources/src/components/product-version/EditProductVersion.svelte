@@ -16,16 +16,16 @@
 -->
 
 <script lang="ts">
-  import { AttachmentStyleBoxEditor } from '@hcengineering/attachment-resources'
-  import core, { Class, Doc, Ref, WithLookup, getCurrentAccount } from '@hcengineering/core'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import notification from '@hcengineering/notification'
-  import { Panel } from '@hcengineering/panel'
-  import { getResource } from '@hcengineering/platform'
-  import { ActionContext, MessageViewer, createQuery, getClient } from '@hcengineering/presentation'
-  import { Button, IconMixin, IconMoreH } from '@hcengineering/ui'
-  import { DocAttributeBar, getDocMixins, showMenu } from '@hcengineering/view-resources'
-  import type { ProductVersion } from '@hcengineering/products'
+  import { AttachmentStyleBoxEditor } from '@velcode/attachment-resources'
+  import core, { Class, Doc, Ref, WithLookup, getCurrentAccount } from '@velcode/core'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import notification from '@velcode/notification'
+  import { Panel } from '@velcode/panel'
+  import { getResource } from '@velcode/platform'
+  import { ActionContext, MessageViewer, createQuery, getClient } from '@velcode/presentation'
+  import { Button, IconMixin, IconMoreH } from '@velcode/ui'
+  import { DocAttributeBar, getDocMixins, showMenu } from '@velcode/view-resources'
+  import type { ProductVersion } from '@velcode/products'
   import { createEventDispatcher, onDestroy, onMount } from 'svelte'
 
   import products from '../../plugin'

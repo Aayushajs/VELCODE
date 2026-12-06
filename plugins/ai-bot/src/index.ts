@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { buildSocialIdString, SocialIdType } from '@hcengineering/core'
-import type { Metadata, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
+import { buildSocialIdString, SocialIdType } from '@velcode/core'
+import type { Metadata, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
 
 export * from './rest'
 
 export const aiBotId = 'ai-bot' as Plugin
 
-export const aiBotAccountEmail = 'huly.ai.bot@hc.engineering'
+export const aiBotAccountEmail = 'velcode.ai.bot@velcode.example'
 export const aiBotEmailSocialKey = buildSocialIdString({
   type: SocialIdType.EMAIL,
   value: aiBotAccountEmail

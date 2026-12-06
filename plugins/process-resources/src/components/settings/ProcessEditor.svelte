@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, SortingOrder } from '@hcengineering/core'
-  import { createQuery, getClient, MessageBox, IconDownload } from '@hcengineering/presentation'
-  import { Process, State, Transition } from '@hcengineering/process'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
+  import { Ref, SortingOrder } from '@velcode/core'
+  import { createQuery, getClient, MessageBox, IconDownload } from '@velcode/presentation'
+  import { Process, State, Transition } from '@velcode/process'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
   import {
     ButtonIcon,
     ButtonMenu,
@@ -32,9 +32,9 @@
     secondNavSeparators,
     showPopup,
     IconLink
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { exportProcess } from '../../exporter'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import process from '../../plugin'
   import ContextEditor from './ContextEditor.svelte'
@@ -187,12 +187,12 @@
   }
 </script>
 
-<div class="hulyComponent-content__container columns">
+<div class="velcodeComponent-content__container columns">
   <Navigator {visibleSecondNav} {states} {transitions} />
-  <div class="hulyComponent-content__column content">
+  <div class="velcodeComponent-content__column content">
     {#if value}
       <Scroller align="center" padding="var(--spacing-3)" bottomPadding="var(--spacing-3)">
-        <div class="hulyComponent-content gap">
+        <div class="velcodeComponent-content gap">
           <div class="header flex-between">
             <EditBox
               bind:value={value.name}
@@ -237,7 +237,7 @@
               />
             </div>
           </div>
-          <div class="hulyComponent-content flex-col-center flex-gap-4">
+          <div class="velcodeComponent-content flex-col-center flex-gap-4">
             <StatesInlineEditor {states} {readonly} process={value} />
             <TransitionsInlineEditor {readonly} process={value} />
           </div>

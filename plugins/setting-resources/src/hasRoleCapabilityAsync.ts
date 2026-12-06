@@ -12,10 +12,10 @@
 // limitations under the License.
 //
 
-import type { InviteSettings, RoleCapabilityId, RoleCapabilitySettings } from '@hcengineering/setting'
-import { getCurrentAccount } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import setting, { RoleCapability } from '@hcengineering/setting'
+import type { InviteSettings, RoleCapabilityId, RoleCapabilitySettings } from '@velcode/setting'
+import { getCurrentAccount } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import setting, { RoleCapability } from '@velcode/setting'
 import { hasRoleCapability } from './roleCapability'
 import { resolveInviteSettings } from './inviteSettingsUtils'
 

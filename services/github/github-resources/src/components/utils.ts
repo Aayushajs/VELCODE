@@ -2,20 +2,20 @@ import {
   getClient as getAccountClientRaw,
   type AccountClient,
   type Integration as AccountIntegration
-} from '@hcengineering/account-client'
-import { Analytics } from '@hcengineering/analytics'
-import { concatLink, getCurrentAccount, toIdMap, type IdMap } from '@hcengineering/core'
+} from '@velcode/account-client'
+import { Analytics } from '@velcode/analytics'
+import { concatLink, getCurrentAccount, toIdMap, type IdMap } from '@velcode/core'
 import {
   githubIntegrationKind,
   makeQuery,
   type GithubAuthentication,
   type GithubIntegrationRepository,
   type GithubProject
-} from '@hcengineering/github'
-import login from '@hcengineering/login'
-import { PlatformError, getMetadata, unknownError } from '@hcengineering/platform'
-import presentation, { createQuery, getClient } from '@hcengineering/presentation'
-import { location } from '@hcengineering/ui'
+} from '@velcode/github'
+import login from '@velcode/login'
+import { PlatformError, getMetadata, unknownError } from '@velcode/platform'
+import presentation, { createQuery, getClient } from '@velcode/presentation'
+import { location } from '@velcode/ui'
 import { get, writable } from 'svelte/store'
 import github from '../plugin'
 

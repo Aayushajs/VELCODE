@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { setMetadata } from '@hcengineering/platform'
-import serverClient from '@hcengineering/server-client'
-import serverToken from '@hcengineering/server-token'
+import { setMetadata } from '@velcode/platform'
+import serverClient from '@velcode/server-client'
+import serverToken from '@velcode/server-token'
 
-import { Analytics } from '@hcengineering/analytics'
-import { SplitLogger, configureAnalytics, createOpenTelemetryMetricsContext } from '@hcengineering/analytics-service'
-import { newMetrics } from '@hcengineering/core'
+import { Analytics } from '@velcode/analytics'
+import { SplitLogger, configureAnalytics, createOpenTelemetryMetricsContext } from '@velcode/analytics-service'
+import { newMetrics } from '@velcode/core'
 import { join } from 'path'
 
-import { initStatisticsContext } from '@hcengineering/server-core'
+import { initStatisticsContext } from '@velcode/server-core'
 import config from './config'
 import { createServer, listen } from './server'
 import { setGeoipLogContext } from './geoip'

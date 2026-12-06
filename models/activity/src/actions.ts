@@ -1,5 +1,5 @@
-import type { Builder } from '@hcengineering/model'
-import view, { createAction } from '@hcengineering/model-view'
+import type { Builder } from '@velcode/model'
+import view, { createAction } from '@velcode/model-view'
 
 import activity from './plugin'
 

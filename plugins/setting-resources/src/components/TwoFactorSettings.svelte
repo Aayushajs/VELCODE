@@ -14,12 +14,12 @@
 -->
 <script lang="ts">
   import QRCode from 'qrcode'
-  import { getCurrentAccount } from '@hcengineering/core'
-  import { OK, unknownError, getEmbeddedLabel } from '@hcengineering/platform'
-  import setting from '@hcengineering/setting'
-  import { Breadcrumb, Button, EditBox, Header, Label, Spinner, Status } from '@hcengineering/ui'
+  import { getCurrentAccount } from '@velcode/core'
+  import { OK, unknownError, getEmbeddedLabel } from '@velcode/platform'
+  import setting from '@velcode/setting'
+  import { Breadcrumb, Button, EditBox, Header, Label, Spinner, Status } from '@velcode/ui'
   import { getAccountClient } from '../utils'
-  import presentation from '@hcengineering/presentation'
+  import presentation from '@velcode/presentation'
 
   let tfaEnabled: boolean | undefined = undefined
   let showSetup = false
@@ -95,7 +95,7 @@
   }
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={setting.icon.Password} label={setting.string.TwoFactorAuth} size="large" isCurrent />
   </Header>

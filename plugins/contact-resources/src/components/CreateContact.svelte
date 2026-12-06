@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Doc, Ref } from '@hcengineering/core'
-  import { Asset, getResource } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Action, closePopup, Menu, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Doc, Ref } from '@velcode/core'
+  import { Asset, getResource } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Action, closePopup, Menu, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
   import contact from '../plugin'
 
   const client = getClient()

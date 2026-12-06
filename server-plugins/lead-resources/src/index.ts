@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { concatLink, Doc } from '@hcengineering/core'
-import { Lead, leadId } from '@hcengineering/lead'
-import { getMetadata } from '@hcengineering/platform'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
-import view from '@hcengineering/view'
-import { workbenchId } from '@hcengineering/workbench'
+import { concatLink, Doc } from '@velcode/core'
+import { Lead, leadId } from '@velcode/lead'
+import { getMetadata } from '@velcode/platform'
+import serverCore, { TriggerControl } from '@velcode/server-core'
+import view from '@velcode/view'
+import { workbenchId } from '@velcode/workbench'
 
 /**
  * @public

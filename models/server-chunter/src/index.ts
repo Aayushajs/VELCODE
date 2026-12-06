@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import core, { type Class, type Doc } from '@hcengineering/core'
-import chunter from '@hcengineering/chunter'
-import serverNotification from '@hcengineering/server-notification'
-import serverCore, { type ObjectDDParticipant } from '@hcengineering/server-core'
-import serverChunter from '@hcengineering/server-chunter'
-import notification from '@hcengineering/notification'
+import core, { type Class, type Doc } from '@velcode/core'
+import chunter from '@velcode/chunter'
+import serverNotification from '@velcode/server-notification'
+import serverCore, { type ObjectDDParticipant } from '@velcode/server-core'
+import serverChunter from '@velcode/server-chunter'
+import notification from '@velcode/notification'
 
-export { serverChunterId } from '@hcengineering/server-chunter'
+export { serverChunterId } from '@velcode/server-chunter'
 
 export function createModel (builder: Builder): void {
   builder.mixin(chunter.class.ChunterSpace, core.class.Class, serverNotification.mixin.HTMLPresenter, {

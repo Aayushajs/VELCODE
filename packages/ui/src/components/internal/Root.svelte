@@ -1,10 +1,10 @@
 <script lang="ts">
-  import platform, { OK, PlatformEvent, Severity, Status, addEventListener, getMetadata } from '@hcengineering/platform'
+  import platform, { OK, PlatformEvent, Severity, Status, addEventListener, getMetadata } from '@velcode/platform'
   import { onDestroy, onMount } from 'svelte'
   import type { AnyComponent, WidthType } from '../../types'
   import { deviceSizes, deviceWidths } from '../../types'
   // import { applicationShortcutKey } from '../../utils'
-  import { Theme, themeStore } from '@hcengineering/theme'
+  import { Theme, themeStore } from '@velcode/theme'
   import {
     IconArrowLeft,
     IconArrowRight,
@@ -315,8 +315,8 @@
     display: flex;
     flex-direction: column;
     // height: 100vh;
-    height: calc(100% - var(--huly-top-indent, 0rem));
-    height: calc(100dvh - var(--huly-top-indent, 0rem));
+    height: calc(100% - var(--velcode-top-indent, 0rem));
+    height: calc(100dvh - var(--velcode-top-indent, 0rem));
     // height: var(--app-height);
 
     .antiStatusBar {
@@ -332,7 +332,7 @@
 
       .history-box {
         -webkit-app-region: no-drag;
-        margin-left: var(--huly-history-box-left-indent, 4.625rem);
+        margin-left: var(--velcode-history-box-left-indent, 4.625rem);
       }
       .maintenanceScheduled {
         padding: 0 0.5rem;

@@ -34,8 +34,8 @@ import {
   type TxUpdateDoc,
   type TxWorkspaceEvent,
   type WorkspaceEvent
-} from '@hcengineering/core'
-import { Hidden, Index, Model, Prop, TypeRef } from '@hcengineering/model'
+} from '@velcode/core'
+import { Hidden, Index, Model, Prop, TypeRef } from '@velcode/model'
 import core from './component'
 import { TDoc } from './core'
 

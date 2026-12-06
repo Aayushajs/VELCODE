@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import type { EmojiWithGroup } from '@hcengineering/emoji'
+import type { EmojiWithGroup } from '@velcode/emoji'
 import { emojiMatchesSearch, searchEmojisForSuggestion } from '../search'
 
 function unicode (emoji: string, label: string, shortcodes: string[], tags: string[] = []): EmojiWithGroup {

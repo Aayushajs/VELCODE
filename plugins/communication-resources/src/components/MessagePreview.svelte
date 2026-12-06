@@ -12,16 +12,16 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { LiteMessageViewer } from '@hcengineering/presentation'
-  import { Card } from '@hcengineering/card'
-  import { type WithLookup } from '@hcengineering/core'
-  import { Message, SocialID } from '@hcengineering/communication-types'
-  import { Person } from '@hcengineering/contact'
-  import { getEmbeddedLabel, IntlString } from '@hcengineering/platform'
-  import { employeeByPersonIdStore, getPersonByPersonId } from '@hcengineering/contact-resources'
-  import { markdownToMarkup } from '@hcengineering/text-markdown'
-  import { jsonToMarkup, markupToText } from '@hcengineering/text'
-  import { tooltip } from '@hcengineering/ui'
+  import { LiteMessageViewer } from '@velcode/presentation'
+  import { Card } from '@velcode/card'
+  import { type WithLookup } from '@velcode/core'
+  import { Message, SocialID } from '@velcode/communication-types'
+  import { Person } from '@velcode/contact'
+  import { getEmbeddedLabel, IntlString } from '@velcode/platform'
+  import { employeeByPersonIdStore, getPersonByPersonId } from '@velcode/contact-resources'
+  import { markdownToMarkup } from '@velcode/text-markdown'
+  import { jsonToMarkup, markupToText } from '@velcode/text'
+  import { tooltip } from '@velcode/ui'
 
   import { isActivityMessage } from '../activity'
   import ActivityMessageViewer from './message/ActivityMessageViewer.svelte'

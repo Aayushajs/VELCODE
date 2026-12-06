@@ -3,9 +3,9 @@
 -->
 
 <script lang="ts">
-  import type { TrainingAttempt } from '@hcengineering/training'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Label, Loading } from '@hcengineering/ui'
+  import type { TrainingAttempt } from '@velcode/training'
+  import { createQuery } from '@velcode/presentation'
+  import { Label, Loading } from '@velcode/ui'
   import training from '../plugin'
   import TrainingRequestMaxAttemptsPresenter from './TrainingRequestMaxAttemptsPresenter.svelte'
 

@@ -14,8 +14,8 @@
 // limitations under the License.
 //
 
-import { getClient, isWorkspaceLoginInfo } from '@hcengineering/account-client'
-import client, { ClientSocket } from '@hcengineering/client'
+import { getClient, isWorkspaceLoginInfo } from '@velcode/account-client'
+import client, { ClientSocket } from '@velcode/client'
 import core, {
   AccountRole,
   AccountUuid,
@@ -36,9 +36,9 @@ import core, {
   TxOperations,
   WorkspaceIds,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import drive, { createFile, Drive } from '@hcengineering/drive'
-import exportPlugin, { type TransformConfig, type RelationDefinition } from '@hcengineering/export'
+} from '@velcode/core'
+import drive, { createFile, Drive } from '@velcode/drive'
+import exportPlugin, { type TransformConfig, type RelationDefinition } from '@velcode/export'
 import {
   ContextNameMiddleware,
   DBAdapterInitMiddleware,
@@ -47,10 +47,10 @@ import {
   DomainTxMiddleware,
   LowLevelMiddleware,
   ModelMiddleware
-} from '@hcengineering/middleware'
-import notification from '@hcengineering/notification'
-import { setMetadata } from '@hcengineering/platform'
-import { createClient, getAccountClient, getTransactorEndpoint } from '@hcengineering/server-client'
+} from '@velcode/middleware'
+import notification from '@velcode/notification'
+import { setMetadata } from '@velcode/platform'
+import { createClient, getAccountClient, getTransactorEndpoint } from '@velcode/server-client'
 import {
   createDummyStorageAdapter,
   createPipeline,
@@ -59,10 +59,10 @@ import {
   type PipelineContext,
   StorageAdapter,
   StorageConfiguration
-} from '@hcengineering/server-core'
-import { getConfig } from '@hcengineering/server-pipeline'
-import { buildStorageFromConfig } from '@hcengineering/server-storage'
-import { Token, decodeToken, generateToken } from '@hcengineering/server-token'
+} from '@velcode/server-core'
+import { getConfig } from '@velcode/server-pipeline'
+import { buildStorageFromConfig } from '@velcode/server-storage'
+import { Token, decodeToken, generateToken } from '@velcode/server-token'
 import archiver from 'archiver'
 import { sendExportCompletionNotification } from './notifications'
 import cors from 'cors'

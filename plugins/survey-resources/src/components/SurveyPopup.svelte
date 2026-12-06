@@ -15,7 +15,7 @@
 //
 -->
 <script lang="ts">
-  import { ObjectPopup } from '@hcengineering/presentation'
+  import { ObjectPopup } from '@velcode/presentation'
   import survey from '../plugin'
 </script>
 

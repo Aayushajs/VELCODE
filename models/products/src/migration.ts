@@ -18,9 +18,9 @@ import {
   type MigrationClient,
   type MigrationUpgradeClient,
   tryMigrate
-} from '@hcengineering/model'
-import { DOMAIN_DOCUMENTS } from '@hcengineering/model-controlled-documents'
-import products, { productsId } from '@hcengineering/products'
+} from '@velcode/model'
+import { DOMAIN_DOCUMENTS } from '@velcode/model-controlled-documents'
+import products, { productsId } from '@velcode/products'
 
 async function migratePatchVersion (client: MigrationClient): Promise<void> {
   await client.update(

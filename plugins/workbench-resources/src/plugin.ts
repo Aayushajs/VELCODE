@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import type { IntlString } from '@hcengineering/platform'
+import { mergeIds } from '@velcode/platform'
+import type { IntlString } from '@velcode/platform'
 
-import workbench, { workbenchId } from '@hcengineering/workbench'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
+import workbench, { workbenchId } from '@velcode/workbench'
+import { type AnyComponent } from '@velcode/ui/src/types'
 
 export default mergeIds(workbenchId, workbench, {
   string: {

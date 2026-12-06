@@ -11,7 +11,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import card, { type Card, type MasterTag } from '@hcengineering/card'
+import card, { type Card, type MasterTag } from '@velcode/card'
 import core, {
   type AnyAttribute,
   type ArrOf,
@@ -32,9 +32,9 @@ import core, {
   type TxFactory,
   TxProcessor,
   type Type
-} from '@hcengineering/core'
-import { getResource, type IntlString, PlatformError, Severity, Status } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
+} from '@velcode/core'
+import { getResource, type IntlString, PlatformError, Severity, Status } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
 import {
   type Context,
   type ContextId,
@@ -58,10 +58,10 @@ import {
   type Transition,
   type UpdateCriteriaComponent,
   type UserResult
-} from '@hcengineering/process'
-import { isEmptyMarkup } from '@hcengineering/text-core'
-import { showPopup } from '@hcengineering/ui'
-import { type AttributeCategory } from '@hcengineering/view'
+} from '@velcode/process'
+import { isEmptyMarkup } from '@velcode/text-core'
+import { showPopup } from '@velcode/ui'
+import { type AttributeCategory } from '@velcode/view'
 import process from './plugin'
 
 export function isTypeEqual (toCheck: any | undefined, attr: Type<any>, bindings?: Record<string, string>): boolean {

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 /* eslint-disable @typescript-eslint/no-unused-vars */
-import contact, { Channel, formatName, Person, SocialIdentity } from '@hcengineering/contact'
+import contact, { Channel, formatName, Person, SocialIdentity } from '@velcode/contact'
 import core, {
   PersonId,
   Class,
@@ -31,16 +31,16 @@ import core, {
   groupByArray,
   SocialIdType,
   Domain
-} from '@hcengineering/core'
-import gmail, { Message } from '@hcengineering/gmail'
-import { TriggerControl } from '@hcengineering/server-core'
+} from '@velcode/core'
+import gmail, { Message } from '@velcode/gmail'
+import { TriggerControl } from '@velcode/server-core'
 import notification, {
   NotificationType,
   InboxNotification,
   ActivityInboxNotification,
   MentionInboxNotification
-} from '@hcengineering/notification'
-import serverNotification from '@hcengineering/server-notification'
+} from '@velcode/notification'
+import serverNotification from '@velcode/server-notification'
 import {
   AvailableProvidersCache,
   AvailableProvidersCacheKey,
@@ -48,10 +48,10 @@ import {
   getNotificationProviderControl,
   getReceiversInfo,
   getAllowedProviders
-} from '@hcengineering/server-notification-resources'
-import { getMetadata } from '@hcengineering/platform'
-import activity, { ActivityMessage } from '@hcengineering/activity'
-import { getEmployeeByAcc, getPerson } from '@hcengineering/server-contact'
+} from '@velcode/server-notification-resources'
+import { getMetadata } from '@velcode/platform'
+import activity, { ActivityMessage } from '@velcode/activity'
+import { getEmployeeByAcc, getPerson } from '@velcode/server-contact'
 
 /**
  * @public

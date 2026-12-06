@@ -14,11 +14,11 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, Mixin, Ref, Space } from '@hcengineering/core'
-import type { Asset, IntlString, Metadata, Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { AnyComponent, ComponentExtensionId, Location } from '@hcengineering/ui'
-import { Action, ViewAction } from '@hcengineering/view'
+import type { Class, Doc, Mixin, Ref, Space } from '@velcode/core'
+import type { Asset, IntlString, Metadata, Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { AnyComponent, ComponentExtensionId, Location } from '@velcode/ui'
+import { Action, ViewAction } from '@velcode/view'
 
 import type {
   Application,

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { createFocusManager, EditBox, FocusHandler } from '@hcengineering/ui'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { createFocusManager, EditBox, FocusHandler } from '@velcode/ui'
 
-  import { ChannelsEditor, EditableAvatar } from '@hcengineering/contact-resources'
-  import core, { getCurrentAccount, Ref } from '@hcengineering/core'
-  import { Department } from '@hcengineering/hr'
-  import setting, { IntegrationType } from '@hcengineering/setting'
+  import { ChannelsEditor, EditableAvatar } from '@velcode/contact-resources'
+  import core, { getCurrentAccount, Ref } from '@velcode/core'
+  import { Department } from '@velcode/hr'
+  import setting, { IntegrationType } from '@velcode/setting'
   import { createEventDispatcher, onMount } from 'svelte'
   import hr from '../plugin'
   import Members from './Members.svelte'

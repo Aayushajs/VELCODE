@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Document } from '@hcengineering/controlled-documents'
-  import { Class, DocumentQuery, Ref, Space, WithLookup } from '@hcengineering/core'
-  import type { IntlString, Asset } from '@hcengineering/platform'
-  import { IModeSelector } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference, ViewOptions } from '@hcengineering/view'
-  import { ViewletPanelHeader } from '@hcengineering/view-resources'
+  import { Document } from '@velcode/controlled-documents'
+  import { Class, DocumentQuery, Ref, Space, WithLookup } from '@velcode/core'
+  import type { IntlString, Asset } from '@velcode/platform'
+  import { IModeSelector } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference, ViewOptions } from '@velcode/view'
+  import { ViewletPanelHeader } from '@velcode/view-resources'
 
   import document from '../plugin'
   import DocumentsContent from './document/DocumentsContent.svelte'

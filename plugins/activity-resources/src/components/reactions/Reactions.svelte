@@ -14,15 +14,15 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Reaction } from '@hcengineering/activity'
-  import { Doc, getCurrentAccount, PersonId, Ref, Blob } from '@hcengineering/core'
-  import { IconAdd, showPopup, tooltip } from '@hcengineering/ui'
-  import { includesAny } from '@hcengineering/contact'
-  import emojiPlugin from '@hcengineering/emoji'
+  import { Reaction } from '@velcode/activity'
+  import { Doc, getCurrentAccount, PersonId, Ref, Blob } from '@velcode/core'
+  import { IconAdd, showPopup, tooltip } from '@velcode/ui'
+  import { includesAny } from '@velcode/contact'
+  import emojiPlugin from '@velcode/emoji'
 
   import ReactionsTooltip from './ReactionsTooltip.svelte'
   import { updateDocReactions } from '../../utils'
-  import { getBlobRef } from '@hcengineering/presentation'
+  import { getBlobRef } from '@velcode/presentation'
 
   export let reactions: Reaction[] = []
   export let object: Doc | undefined = undefined
@@ -66,12 +66,12 @@
   }
 </script>
 
-<div class="hulyReactions-container">
+<div class="velcodeReactions-container">
   {#each [...reactionsPersons] as [emoji, emojiInfo]}
     <!-- svelte-ignore a11y-no-static-element-interactions -->
     <!-- svelte-ignore a11y-click-events-have-key-events -->
     <div
-      class="hulyReactions-button"
+      class="velcodeReactions-button"
       class:highlight={includesAny(emojiInfo.persons, me.socialIds)}
       class:cursor-pointer={!readonly}
       use:tooltip={{ component: ReactionsTooltip, props: { socialIds: emojiInfo.persons } }}
@@ -92,14 +92,14 @@
   {#if object && reactionsPersons.size > 0 && !readonly}
     <!-- svelte-ignore a11y-click-events-have-key-events -->
     <!-- svelte-ignore a11y-no-static-element-interactions -->
-    <div class="hulyReactions-button withoutBackground" class:opened on:click={openEmojiPalette}>
+    <div class="velcodeReactions-button withoutBackground" class:opened on:click={openEmojiPalette}>
       <IconAdd size="small" />
     </div>
   {/if}
 </div>
 
 <style lang="scss">
-  .hulyReactions-container {
+  .velcodeReactions-container {
     display: flex;
     flex-wrap: wrap;
     column-gap: 0.125rem;
@@ -115,7 +115,7 @@
       margin-left: 0.25rem;
     }
 
-    .hulyReactions-button {
+    .velcodeReactions-button {
       display: flex;
       justify-content: center;
       align-items: center;

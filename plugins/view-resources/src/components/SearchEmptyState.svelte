@@ -20,8 +20,8 @@
   decides what "broader scope" means (e.g. jumping to a project-wide view).
 -->
 <script lang="ts">
-  import { type IntlString } from '@hcengineering/platform'
-  import { Button, Label } from '@hcengineering/ui'
+  import { type IntlString } from '@velcode/platform'
+  import { Button, Label } from '@velcode/ui'
   import { setFilters } from '../filter'
 
   export let searchText: string

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import type { TaskType } from '@hcengineering/task'
-  import view from '@hcengineering/view'
+  import { Ref } from '@velcode/core'
+  import type { TaskType } from '@velcode/task'
+  import view from '@velcode/view'
   import { taskTypeStore } from '../../'
   import TaskTypeIcon from './TaskTypeIcon.svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import task from '@hcengineering/task'
+  import { getClient } from '@velcode/presentation'
+  import task from '@velcode/task'
 
   export let value: TaskType | Ref<TaskType> | undefined
 

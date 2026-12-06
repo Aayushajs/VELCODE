@@ -1,9 +1,4 @@
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type TxMiddlewareResult
-} from '@hcengineering/server-core'
+import { BaseMiddleware, type Middleware, type PipelineContext, type TxMiddlewareResult } from '@velcode/server-core'
 import core, {
   type Account,
   AccountRole,
@@ -24,9 +19,9 @@ import core, {
   type TxMixin,
   TxProcessor,
   type TxUpdateDoc
-} from '@hcengineering/core'
-import platform, { PlatformError, Severity, Status } from '@hcengineering/platform'
-import contact, { type Channel, type Person } from '@hcengineering/contact'
+} from '@velcode/core'
+import platform, { PlatformError, Severity, Status } from '@velcode/platform'
+import contact, { type Channel, type Person } from '@velcode/contact'
 
 /** Cached state loaded from GuestPermissionsSettings configuration document. */
 interface GuestPermissionsCache {

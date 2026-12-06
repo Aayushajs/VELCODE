@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment } from '@hcengineering/attachment'
-  import { Ref, type WithLookup } from '@hcengineering/core'
-  import { ListSelectionProvider } from '@hcengineering/view-resources'
-  import { updatePopup } from '@hcengineering/ui'
+  import { Attachment } from '@velcode/attachment'
+  import { Ref, type WithLookup } from '@velcode/core'
+  import { ListSelectionProvider } from '@velcode/view-resources'
+  import { updatePopup } from '@velcode/ui'
   import { AttachmentImageSize } from '../types'
   import AttachmentPreview from './AttachmentPreview.svelte'
 

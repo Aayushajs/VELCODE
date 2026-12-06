@@ -14,7 +14,7 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import core, {
   AccountRole,
   ClassifierKind,
@@ -57,10 +57,10 @@ import core, {
   type TypeAny,
   type TypedSpace,
   type WithLookup
-} from '@hcengineering/core'
-import { type Restrictions } from '@hcengineering/guest'
-import type { Asset, IntlString } from '@hcengineering/platform'
-import { getEmbeddedLabel, getMetadata, getResource, translate } from '@hcengineering/platform'
+} from '@velcode/core'
+import { type Restrictions } from '@velcode/guest'
+import type { Asset, IntlString } from '@velcode/platform'
+import { getEmbeddedLabel, getMetadata, getResource, translate } from '@velcode/platform'
 import presentation, {
   createQuery,
   getAttributePresenterClass,
@@ -70,8 +70,8 @@ import presentation, {
   hasResource,
   isAdminUser,
   type KeyedAttribute
-} from '@hcengineering/presentation'
-import { type CollaborationUser } from '@hcengineering/text-editor'
+} from '@velcode/presentation'
+import { type CollaborationUser } from '@velcode/text-editor'
 import {
   ErrorPresenter,
   getColorNumberByText,
@@ -85,7 +85,7 @@ import {
   type AnyComponent,
   type AnySvelteComponent,
   type Location
-} from '@hcengineering/ui'
+} from '@velcode/ui'
 import view, {
   AttributeCategoryOrder,
   type AttributeCategory,
@@ -98,19 +98,14 @@ import view, {
   type LinkIdProvider,
   type Viewlet,
   type ViewletDescriptor
-} from '@hcengineering/view'
+} from '@velcode/view'
 
-import contact, {
-  getAllSocialStringsByPersonRef,
-  getCurrentEmployee,
-  getName,
-  type Contact
-} from '@hcengineering/contact'
+import contact, { getAllSocialStringsByPersonRef, getCurrentEmployee, getName, type Contact } from '@velcode/contact'
 import { get, writable } from 'svelte/store'
 import plugin from './plugin'
 import { noCategory } from './viewOptions'
 
-export { getFiltredKeys, isCollectionAttr } from '@hcengineering/presentation'
+export { getFiltredKeys, isCollectionAttr } from '@velcode/presentation'
 
 /**
  * Define some properties to be used to show component until data is properly loaded.

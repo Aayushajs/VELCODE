@@ -11,8 +11,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/core'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/core'
 
 import communication from './plugin'
 
@@ -21,7 +21,7 @@ export function buildApplets (builder: Builder): void {
     communication.class.Applet,
     core.space.Model,
     {
-      type: 'application/vnd.huly.applet.poll',
+      type: 'application/vnd.velcode.applet.poll',
       label: communication.string.Poll,
       icon: communication.icon.Poll,
       component: communication.poll.PollPresenter,

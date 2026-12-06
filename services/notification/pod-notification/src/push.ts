@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { MeasureContext, Ref } from '@hcengineering/core'
-import { type PushData, type PushSubscription } from '@hcengineering/notification'
+import type { MeasureContext, Ref } from '@velcode/core'
+import { type PushData, type PushSubscription } from '@velcode/notification'
 import webpush, { type RequestOptions, WebPushError } from 'web-push'
 
 /** Push endpoints return these when the subscription should be removed — not actionable server errors. */

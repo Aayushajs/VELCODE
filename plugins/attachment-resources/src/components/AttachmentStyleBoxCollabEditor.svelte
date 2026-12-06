@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import attachment, { Attachment, AttachmentsEvents } from '@hcengineering/attachment'
-  import contact from '@hcengineering/contact'
-  import core, { BlobMetadata, Doc, PersonId, Ref, generateId, type Blob, type Space } from '@hcengineering/core'
-  import { IntlString, getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
-  import { FileOrBlob, KeyedAttribute, createQuery, getClient, uploadFile } from '@hcengineering/presentation'
-  import textEditor, { type RefAction, type TextEditorHandler } from '@hcengineering/text-editor'
+  import { Analytics } from '@velcode/analytics'
+  import attachment, { Attachment, AttachmentsEvents } from '@velcode/attachment'
+  import contact from '@velcode/contact'
+  import core, { BlobMetadata, Doc, PersonId, Ref, generateId, type Blob, type Space } from '@velcode/core'
+  import { IntlString, getResource, setPlatformStatus, unknownError } from '@velcode/platform'
+  import { FileOrBlob, KeyedAttribute, createQuery, getClient, uploadFile } from '@velcode/presentation'
+  import textEditor, { type RefAction, type TextEditorHandler } from '@velcode/text-editor'
   import {
     AttachIcon,
     CollaborativeAttributeBox,
@@ -27,15 +27,15 @@
     addTableHandler,
     defaultRefActions,
     getModelRefActions
-  } from '@hcengineering/text-editor-resources'
-  import { AnySvelteComponent, getEventPositionElement, getPopupPositionElement } from '@hcengineering/ui'
+  } from '@velcode/text-editor-resources'
+  import { AnySvelteComponent, getEventPositionElement, getPopupPositionElement } from '@velcode/ui'
   import {
     getUploadHandlers,
     uploadFiles,
     UploadHandlerDefinition,
     type FileUploadCallbackParams
-  } from '@hcengineering/uploader'
-  import { getCollaborationUser, getObjectId } from '@hcengineering/view-resources'
+  } from '@velcode/uploader'
+  import { getCollaborationUser, getObjectId } from '@velcode/view-resources'
 
   import AttachmentsGrid from './AttachmentsGrid.svelte'
 

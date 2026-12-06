@@ -1,5 +1,5 @@
-import attachment, { Attachment } from '@hcengineering/attachment'
-import contact, { Channel, Contact as PContact, getFirstName, getLastName } from '@hcengineering/contact'
+import attachment, { Attachment } from '@velcode/attachment'
+import contact, { Channel, Contact as PContact, getFirstName, getLastName } from '@velcode/contact'
 import core, {
   PersonId,
   Blob,
@@ -18,11 +18,11 @@ import core, {
   TxUpdateDoc,
   systemAccountUuid,
   WorkspaceDataId
-} from '@hcengineering/core'
-import type { StorageAdapter } from '@hcengineering/server-core'
-import { generateToken } from '@hcengineering/server-token'
-import settingP from '@hcengineering/setting'
-import telegramP, { NewTelegramMessage } from '@hcengineering/telegram'
+} from '@velcode/core'
+import type { StorageAdapter } from '@velcode/server-core'
+import { generateToken } from '@velcode/server-token'
+import settingP from '@velcode/setting'
+import telegramP, { NewTelegramMessage } from '@velcode/telegram'
 import type { Collection } from 'mongodb'
 import { Api } from 'telegram'
 import { v4 as uuid } from 'uuid'

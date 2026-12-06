@@ -14,12 +14,12 @@
 -->
 
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import core, { AnyAttribute, Class, Ref } from '@hcengineering/core'
-  import { getAttributePresenterClass, getClient } from '@hcengineering/presentation'
-  import { Process } from '@hcengineering/process'
-  import { Button, eventToHTMLElement, SelectPopup, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { MasterTag } from '@velcode/card'
+  import core, { AnyAttribute, Class, Ref } from '@velcode/core'
+  import { getAttributePresenterClass, getClient } from '@velcode/presentation'
+  import { Process } from '@velcode/process'
+  import { Button, eventToHTMLElement, SelectPopup, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { getCriteriaEditor } from '../../utils'
   import CriteriasEditor from '../criterias/CriteriasEditor.svelte'

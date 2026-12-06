@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedData } from '@hcengineering/core'
+  import { AttachedData } from '@velcode/core'
 
-  import { Issue } from '@hcengineering/tracker'
-  import { floorFractionDigits } from '@hcengineering/ui'
+  import { Issue } from '@velcode/tracker'
+  import { floorFractionDigits } from '@velcode/ui'
   import EstimationProgressCircle from './EstimationProgressCircle.svelte'
   import TimePresenter from './TimePresenter.svelte'
 

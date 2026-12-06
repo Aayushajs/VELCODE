@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { withContext, type MeasureContext } from '@hcengineering/core'
-import type { Middleware, PipelineContext } from '@hcengineering/server-core'
-import { BaseMiddleware, DomainIndexHelperImpl } from '@hcengineering/server-core'
+import { withContext, type MeasureContext } from '@velcode/core'
+import type { Middleware, PipelineContext } from '@velcode/server-core'
+import { BaseMiddleware, DomainIndexHelperImpl } from '@velcode/server-core'
 
 /**
  * @public

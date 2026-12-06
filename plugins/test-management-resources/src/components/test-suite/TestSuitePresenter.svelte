@@ -16,10 +16,10 @@
 -->
 
 <script lang="ts">
-  import { TestSuite } from '@hcengineering/test-management'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { tooltip } from '@hcengineering/ui'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { TestSuite } from '@velcode/test-management'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { tooltip } from '@velcode/ui'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
 
   export let value: TestSuite | undefined
   export let inline: boolean = false

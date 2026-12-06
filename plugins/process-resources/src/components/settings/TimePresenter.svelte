@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { parseContext, Process } from '@hcengineering/process'
-  import { Component } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import core from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { parseContext, Process } from '@velcode/process'
+  import { Component } from '@velcode/ui'
+  import view from '@velcode/view'
   import { getContext } from '../../utils'
   import ContextValuePresenter from '../attributeEditors/ContextValuePresenter.svelte'
 

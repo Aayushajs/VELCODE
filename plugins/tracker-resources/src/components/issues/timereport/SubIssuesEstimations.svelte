@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { SortingOrder } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Issue } from '@hcengineering/tracker'
-  import { Expandable, Spinner } from '@hcengineering/ui'
+  import { SortingOrder } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Issue } from '@velcode/tracker'
+  import { Expandable, Spinner } from '@velcode/ui'
   import tracker from '../../../plugin'
   import EstimationSubIssueList from './EstimationSubIssueList.svelte'
 

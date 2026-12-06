@@ -1,4 +1,4 @@
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import core, {
   AccountRole,
   type AnyAttribute,
@@ -19,15 +19,15 @@ import core, {
   type TxCUD,
   TxProcessor,
   type TxResult
-} from '@hcengineering/core'
-import platform, { getResource, PlatformError, translate } from '@hcengineering/platform'
-import { BasePresentationMiddleware, type PresentationMiddleware } from '@hcengineering/presentation'
-import view, { type IAggregationManager } from '@hcengineering/view'
-import notification from '@hcengineering/notification'
-import { addNotification, NotificationSeverity } from '@hcengineering/ui'
+} from '@velcode/core'
+import platform, { getResource, PlatformError, translate } from '@velcode/platform'
+import { BasePresentationMiddleware, type PresentationMiddleware } from '@velcode/presentation'
+import view, { type IAggregationManager } from '@velcode/view'
+import notification from '@velcode/notification'
+import { addNotification, NotificationSeverity } from '@velcode/ui'
 import ReadOnlyNotification from './components/ReadOnlyNotification.svelte'
 import ForbiddenNotification from './components/ForbiddenNotification.svelte'
-import { getCurrentLanguage } from '@hcengineering/theme'
+import { getCurrentLanguage } from '@velcode/theme'
 
 /**
  * @public

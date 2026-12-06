@@ -23,9 +23,9 @@ import {
   DocumentQuery,
   FindOptions,
   FindResult
-} from '@hcengineering/core'
-import drive, { type FileVersion, type Folder } from '@hcengineering/drive'
-import type { TriggerControl } from '@hcengineering/server-core'
+} from '@velcode/core'
+import drive, { type FileVersion, type Folder } from '@velcode/drive'
+import type { TriggerControl } from '@velcode/server-core'
 
 /** @public */
 export async function OnFileVersionDelete (

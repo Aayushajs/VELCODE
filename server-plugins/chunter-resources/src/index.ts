@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import activity, { ActivityMessage, ActivityReference } from '@hcengineering/activity'
-import chunter, { Channel, ChatMessage, chunterId, ChunterSpace, ThreadMessage } from '@hcengineering/chunter'
-import contact, { Employee, Person } from '@hcengineering/contact'
+import activity, { ActivityMessage, ActivityReference } from '@velcode/activity'
+import chunter, { Channel, ChatMessage, chunterId, ChunterSpace, ThreadMessage } from '@velcode/chunter'
+import contact, { Employee, Person } from '@velcode/contact'
 import core, {
   AccountUuid,
   Class,
@@ -38,22 +38,22 @@ import core, {
   UserStatus,
   getClassCollaborators,
   type MeasureContext
-} from '@hcengineering/core'
-import notification, { DocNotifyContext, NotificationContent } from '@hcengineering/notification'
-import { getMetadata, IntlString, translate } from '@hcengineering/platform'
-import { getAccountBySocialId, getPerson } from '@hcengineering/server-contact'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
+} from '@velcode/core'
+import notification, { DocNotifyContext, NotificationContent } from '@velcode/notification'
+import { getMetadata, IntlString, translate } from '@velcode/platform'
+import { getAccountBySocialId, getPerson } from '@velcode/server-contact'
+import serverCore, { TriggerControl } from '@velcode/server-core'
 import {
   createCollaboratorNotifications,
   getAddCollaboratTxes,
   getDocCollaborators
-} from '@hcengineering/server-notification-resources'
-import { jsonToHTML, markupToJSON } from '@hcengineering/text'
-import { extractReferences, markupToText, stripTags } from '@hcengineering/text-core'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/server-notification-resources'
+import { jsonToHTML, markupToJSON } from '@velcode/text'
+import { extractReferences, markupToText, stripTags } from '@velcode/text-core'
+import { workbenchId } from '@velcode/workbench'
 
-import { NOTIFICATION_BODY_SIZE } from '@hcengineering/server-notification'
-import { encodeObjectURI } from '@hcengineering/view'
+import { NOTIFICATION_BODY_SIZE } from '@velcode/server-notification'
+import { encodeObjectURI } from '@velcode/view'
 
 const updateChatInfoDelay = 12 * 60 * 60 * 1000 // 12 hours
 const hideChannelDelay = 7 * 24 * 60 * 60 * 1000 // 7 days

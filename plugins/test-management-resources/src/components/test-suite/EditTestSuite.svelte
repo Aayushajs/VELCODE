@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActionContext, createQuery, getClient } from '@hcengineering/presentation'
-  import { type Class, type Ref } from '@hcengineering/core'
-  import { TestSuite } from '@hcengineering/test-management'
-  import { StyledTextArea } from '@hcengineering/text-editor-resources'
-  import { Panel } from '@hcengineering/panel'
-  import { EditBox, Breadcrumb } from '@hcengineering/ui'
+  import { ActionContext, createQuery, getClient } from '@velcode/presentation'
+  import { type Class, type Ref } from '@velcode/core'
+  import { TestSuite } from '@velcode/test-management'
+  import { StyledTextArea } from '@velcode/text-editor-resources'
+  import { Panel } from '@velcode/panel'
+  import { EditBox, Breadcrumb } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
 
   import testManagement from '../../plugin'

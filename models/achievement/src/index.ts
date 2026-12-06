@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import core from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import contact from '@hcengineering/contact'
-import presentation from '@hcengineering/model-presentation'
+import core from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import contact from '@velcode/contact'
+import presentation from '@velcode/model-presentation'
 
 import achievement from './plugin'
 
 export { default } from './plugin'
-export { achievementId } from '@hcengineering/achievement'
+export { achievementId } from '@velcode/achievement'
 
 export function createModel (builder: Builder): void {
   builder.createDoc(

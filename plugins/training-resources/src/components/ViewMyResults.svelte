@@ -3,10 +3,10 @@
 -->
 
 <script lang="ts">
-  import { type TrainingAttempt, TrainingAttemptState } from '@hcengineering/training'
-  import { DocumentQuery } from '@hcengineering/core'
-  import { type IModeSelector, navigate, rawLocation } from '@hcengineering/ui'
-  import { SpecialView } from '@hcengineering/workbench-resources'
+  import { type TrainingAttempt, TrainingAttemptState } from '@velcode/training'
+  import { DocumentQuery } from '@velcode/core'
+  import { type IModeSelector, navigate, rawLocation } from '@velcode/ui'
+  import { SpecialView } from '@velcode/workbench-resources'
   import type { ComponentProps } from 'svelte'
   import { myResultsRoute, MyResultsRouteTab } from '../routing/routes/myResultsRoute'
   import { getCurrentEmployeeRef } from '../utils'

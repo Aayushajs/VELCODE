@@ -1,6 +1,6 @@
-import type { MeasureContext, Metrics } from '@hcengineering/core'
-import { concatLink, MeasureMetricsContext, newMetrics, systemAccountUuid } from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
+import type { MeasureContext, Metrics } from '@velcode/core'
+import { concatLink, MeasureMetricsContext, newMetrics, systemAccountUuid } from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
 import os from 'os'
 
 export interface MemoryStatistics {

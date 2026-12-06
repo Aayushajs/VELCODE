@@ -11,8 +11,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { concatLink } from '@hcengineering/core'
-import platform, { PlatformError, Status, Severity } from '@hcengineering/platform'
+import { concatLink } from '@velcode/core'
+import platform, { PlatformError, Status, Severity } from '@velcode/platform'
 
 /**
  * Options for making HTTP requests to integration service APIs.

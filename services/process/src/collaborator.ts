@@ -3,9 +3,9 @@
 //
 //
 
-import { CollaboratorClient, getClient as getCollaboratorClient } from '@hcengineering/collaborator-client'
-import { systemAccountUuid, WorkspaceUuid } from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
+import { CollaboratorClient, getClient as getCollaboratorClient } from '@velcode/collaborator-client'
+import { systemAccountUuid, WorkspaceUuid } from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
 import config from './config'
 
 /**

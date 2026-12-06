@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Contact, getFirstName, getLastName, getName, Person } from '@hcengineering/contact'
-  import type { Class, Doc, DocumentQuery, FindOptions, Ref } from '@hcengineering/core'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import presentation, { getClient, ObjectCreate, ObjectPopup } from '@hcengineering/presentation'
-  import { AnySvelteComponent, Label } from '@hcengineering/ui'
+  import contact, { Contact, getFirstName, getLastName, getName, Person } from '@velcode/contact'
+  import type { Class, Doc, DocumentQuery, FindOptions, Ref } from '@velcode/core'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import presentation, { getClient, ObjectCreate, ObjectPopup } from '@velcode/presentation'
+  import { AnySvelteComponent, Label } from '@velcode/ui'
   import UserInfo from './UserInfo.svelte'
   import { createEventDispatcher } from 'svelte'
 

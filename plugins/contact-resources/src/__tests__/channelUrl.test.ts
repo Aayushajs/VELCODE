@@ -15,7 +15,7 @@
 
 import { getChannelProviderUrl } from '../channelUrl'
 
-jest.mock('@hcengineering/contact', () => ({
+jest.mock('@velcode/contact', () => ({
   __esModule: true,
   default: {
     channelProvider: {

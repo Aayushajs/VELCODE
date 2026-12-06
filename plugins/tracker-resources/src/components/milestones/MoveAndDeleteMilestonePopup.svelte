@@ -16,11 +16,11 @@
 -->
 <script lang="ts">
   import tracker from '../../plugin'
-  import { Card } from '@hcengineering/presentation'
-  import { translate } from '@hcengineering/platform'
+  import { Card } from '@velcode/presentation'
+  import { translate } from '@velcode/platform'
   import MilestonePopup from './MilestonePopup.svelte'
-  import { Milestone } from '@hcengineering/tracker'
-  import { themeStore } from '@hcengineering/ui'
+  import { Milestone } from '@velcode/tracker'
+  import { themeStore } from '@velcode/ui'
 
   export let milestones: Milestone[]
   export let moveAndDeleteMilestone: (selectedMilestone?: Milestone) => Promise<void>

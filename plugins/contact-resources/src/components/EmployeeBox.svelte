@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee, Person } from '@hcengineering/contact'
-  import type { Class, DocumentQuery, FindOptions, Ref } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import presentation from '@hcengineering/presentation'
-  import { ButtonKind, ButtonSize, IconSize, LabelAndProps } from '@hcengineering/ui'
+  import contact, { Employee, Person } from '@velcode/contact'
+  import type { Class, DocumentQuery, FindOptions, Ref } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import presentation from '@velcode/presentation'
+  import { ButtonKind, ButtonSize, IconSize, LabelAndProps } from '@velcode/ui'
   import UserBox from './UserBox.svelte'
   import IconPerson from './icons/Person.svelte'
 

@@ -7,10 +7,10 @@ import {
   type Ref,
   SortingOrder,
   type Space
-} from '@hcengineering/core'
-import { type Asset, getResource, type IntlString } from '@hcengineering/platform'
-import { type LiveQuery, createQuery, getAttributePresenterClass, getClient } from '@hcengineering/presentation'
-import { locationToUrl, getCurrentResolvedLocation } from '@hcengineering/ui'
+} from '@velcode/core'
+import { type Asset, getResource, type IntlString } from '@velcode/platform'
+import { type LiveQuery, createQuery, getAttributePresenterClass, getClient } from '@velcode/presentation'
+import { locationToUrl, getCurrentResolvedLocation } from '@velcode/ui'
 import {
   type ViewOptionsOption,
   type ViewQueryOption,
@@ -22,7 +22,7 @@ import {
   type Viewlet,
   type ViewletDescriptor,
   type BuildModelKey
-} from '@hcengineering/view'
+} from '@velcode/view'
 import { get, writable } from 'svelte/store'
 import view from './plugin'
 import { groupByCategory } from './utils'

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc, DocumentQuery, FindOptions, Ref, WithLookup } from '@hcengineering/core'
-  import { type Resource } from '@hcengineering/drive'
-  import { ActionContext, createQuery, getClient } from '@hcengineering/presentation'
-  import { BuildModelKey, ViewOptions } from '@hcengineering/view'
-  import { ListSelectionProvider, SelectDirection, buildConfigLookup, focusStore } from '@hcengineering/view-resources'
+  import type { Class, Doc, DocumentQuery, FindOptions, Ref, WithLookup } from '@velcode/core'
+  import { type Resource } from '@velcode/drive'
+  import { ActionContext, createQuery, getClient } from '@velcode/presentation'
+  import { BuildModelKey, ViewOptions } from '@velcode/view'
+  import { ListSelectionProvider, SelectDirection, buildConfigLookup, focusStore } from '@velcode/view-resources'
   import GridItem from './GridItem.svelte'
 
   export let _class: Ref<Class<Resource>>

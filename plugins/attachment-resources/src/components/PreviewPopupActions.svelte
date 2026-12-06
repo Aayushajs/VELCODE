@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { BlobMetadata, Blob, Ref } from '@hcengineering/core'
-  import { Button, closePopup, closeTooltip, IconToDetails } from '@hcengineering/ui'
-  import workbench from '@hcengineering/workbench'
+  import type { BlobMetadata, Blob, Ref } from '@velcode/core'
+  import { Button, closePopup, closeTooltip, IconToDetails } from '@velcode/ui'
+  import workbench from '@velcode/workbench'
 
   import { openFilePreviewInSidebar } from '../utils'
 

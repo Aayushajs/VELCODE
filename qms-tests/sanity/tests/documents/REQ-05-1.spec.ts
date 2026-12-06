@@ -34,7 +34,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents', () => {
 
   test('TESTS-382. Create new a new Effective Template with category External', async ({ page }) => {
     await allure.description('Requirement\nUsers need to create a new template')
-    await allure.tms('TESTS-382', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-382')
+    await allure.tms('TESTS-382', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-382')
 
     const category = faker.word.words(2)
     const description = faker.lorem.sentence(1)
@@ -95,7 +95,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents', () => {
     await allure.description(
       'Requirement\nUser is a space member and cannot be assigned as an approver to any document of this space'
     )
-    await allure.tms('TESTS-338', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-338')
+    await allure.tms('TESTS-338', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-338')
     const completeDocument: NewDocument = {
       template: 'HR (HR)',
       title: `Complete document-${generateId()}`,
@@ -119,7 +119,7 @@ test.describe('ISO 13485, 4.2.4 Control of documents', () => {
 
   test('TESTS-383. Authorized User can search a doc per category ', async ({ browser, page }) => {
     await allure.description('Requirement\nUsers need to create a new category')
-    await allure.tms('TESTS-383', 'https://tracex.hc.engineering/workbench/platform/tracker/TESTS-383')
+    await allure.tms('TESTS-383', 'https://velcodeqms.velcode.example/workbench/platform/tracker/TESTS-383')
     const userSecondPage = await getSecondPage(browser)
 
     const title = faker.word.words(2)

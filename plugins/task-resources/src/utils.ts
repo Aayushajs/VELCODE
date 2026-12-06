@@ -7,17 +7,17 @@ import {
   type Ref,
   type Space,
   type TxOperations
-} from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import { type Task } from '@hcengineering/task'
+} from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import { type Task } from '@velcode/task'
 import {
   type CategoryOption,
   type ViewOptionModel,
   type ViewOptions,
   type ViewQueryOption,
   type Viewlet
-} from '@hcengineering/view'
-import { getCategories, getCategorySpaces, concatCategories } from '@hcengineering/view-resources'
+} from '@velcode/view'
+import { getCategories, getCategorySpaces, concatCategories } from '@velcode/view-resources'
 
 /**
  * @public

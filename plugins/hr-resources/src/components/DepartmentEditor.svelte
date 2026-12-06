@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Department } from '@hcengineering/hr'
-  import { IntlString } from '@hcengineering/platform'
-  import { ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  import { Ref } from '@velcode/core'
+  import { Department } from '@velcode/hr'
+  import { IntlString } from '@velcode/platform'
+  import { ButtonKind, ButtonSize } from '@velcode/ui'
+  import { ObjectBox } from '@velcode/view-resources'
   import hr from '../plugin'
-  import { createQuery } from '@hcengineering/presentation'
+  import { createQuery } from '@velcode/presentation'
 
   export let value: Ref<Department> | undefined
   export let label: IntlString = hr.string.ParentDepartmentLabel

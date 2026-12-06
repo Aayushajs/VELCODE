@@ -20,7 +20,7 @@
  * across lanes, so grouping always wins over sorting.
  */
 
-import type { Issue } from '@hcengineering/tracker'
+import type { Issue } from '@velcode/tracker'
 import { type GroupByKey, getGroupLabel, resolveGroupKey, sortGroupKeys } from './group-by'
 import type { LayoutRow } from './types'
 

@@ -23,14 +23,14 @@
     ModernButton,
     Scroller,
     showPopup
-  } from '@hcengineering/ui'
-  import setting from '@hcengineering/setting'
+  } from '@velcode/ui'
+  import setting from '@velcode/setting'
   import MailboxEditorModal from './MailboxEditorModal.svelte'
   import { getAccountClient } from '../utils'
   import { onMount } from 'svelte'
-  import { MailboxInfo, MailboxOptions } from '@hcengineering/account-client'
+  import { MailboxInfo, MailboxOptions } from '@velcode/account-client'
   import MailboxItem from './MailboxItem.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   let boxesLoading = true
   let optionsLoading = true
@@ -84,7 +84,7 @@
   })
 </script>
 
-<div class="hulyComponent">
+<div class="velcodeComponent">
   <Header adaptive={'disabled'}>
     <Breadcrumb icon={setting.icon.Mailbox} label={setting.string.Mailboxes} size="large" isCurrent />
     <svelte:fragment slot="actions">
@@ -110,12 +110,12 @@
       {/if}
     </svelte:fragment>
   </Header>
-  <div class="hulyComponent-content__container columns">
-    <div class="hulyComponent-content__column p-6">
+  <div class="velcodeComponent-content__container columns">
+    <div class="velcodeComponent-content__column p-6">
       {#if boxesLoading || optionsLoading}
         <Loading />
       {:else if mailboxOptions !== undefined && mailboxOptions.availableDomains.length === 0}
-        <div class="hulyComponent-content__empty">
+        <div class="velcodeComponent-content__empty">
           <Label label={setting.string.MailboxNoDomains} />
         </div>
       {:else}

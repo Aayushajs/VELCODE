@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee } from '@hcengineering/contact'
-  import { UsersPopup } from '@hcengineering/contact-resources'
-  import type { Ref } from '@hcengineering/core'
-  import { type Department } from '@hcengineering/hr'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, IconAdd, Label, Section, showPopup, Scroller } from '@hcengineering/ui'
-  import { Viewlet, ViewletPreference, type ViewOptions } from '@hcengineering/view'
-  import { Table, ViewletSelector, ViewletSettingButton } from '@hcengineering/view-resources'
+  import contact, { Employee } from '@velcode/contact'
+  import { UsersPopup } from '@velcode/contact-resources'
+  import type { Ref } from '@velcode/core'
+  import { type Department } from '@velcode/hr'
+  import { getClient } from '@velcode/presentation'
+  import { Button, IconAdd, Label, Section, showPopup, Scroller } from '@velcode/ui'
+  import { Viewlet, ViewletPreference, type ViewOptions } from '@velcode/view'
+  import { Table, ViewletSelector, ViewletSettingButton } from '@velcode/view-resources'
   import hr from '../plugin'
 
   export let department: Department

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { concatLink, Doc, Hierarchy } from '@hcengineering/core'
-  import presentation, { NavLink, getClient, createQuery, MessageBox } from '@hcengineering/presentation'
-  import { AnyComponent, getPanelURI, locationToUrl, showPopup } from '@hcengineering/ui'
+  import { concatLink, Doc, Hierarchy } from '@velcode/core'
+  import presentation, { NavLink, getClient, createQuery, MessageBox } from '@velcode/presentation'
+  import { AnyComponent, getPanelURI, locationToUrl, showPopup } from '@velcode/ui'
   import view from '../plugin'
   import { getObjectLinkFragment, restrictionStore } from '../utils'
-  import { getMetadata } from '@hcengineering/platform'
+  import { getMetadata } from '@velcode/platform'
 
   export let object: Doc | undefined
   export let disabled: boolean = false

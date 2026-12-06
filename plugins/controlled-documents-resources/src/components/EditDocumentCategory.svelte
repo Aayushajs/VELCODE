@@ -14,11 +14,11 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, onMount } from 'svelte'
-  import { AttachmentStyleBoxEditor } from '@hcengineering/attachment-resources'
-  import { MessageViewer, getClient } from '@hcengineering/presentation'
-  import { EditBox, Grid } from '@hcengineering/ui'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import documents, { DocumentCategory } from '@hcengineering/controlled-documents'
+  import { AttachmentStyleBoxEditor } from '@velcode/attachment-resources'
+  import { MessageViewer, getClient } from '@velcode/presentation'
+  import { EditBox, Grid } from '@velcode/ui'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import documents, { DocumentCategory } from '@velcode/controlled-documents'
 
   import document from '../plugin'
 
