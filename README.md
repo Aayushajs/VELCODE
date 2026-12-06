@@ -642,7 +642,7 @@ in a public issue.
 | **Desktop (Tauri)** | changes in `desktop-tauri/` | bridge typecheck and tests, `cargo fmt`, `clippy -D warnings`, `cargo test`, MSI/NSIS build |
 | **Secret scan** | push and pull request | gitleaks over the full history |
 | **Release** | CI success on `main`, or manual | version, notes, installers, service images, GitHub Release |
-| **Pages** | changes in `site/` on `main` | deploys the website to GitHub Pages |
+| **Pages** | push to `main` | GitHub Pages serves the website from `docs/index.html` |
 
 Fast checks to run locally before a pull request:
 
