@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velcode: Everything App for your teams</title>
+  <meta name="description" content="Velcode is a self-hosted, open-source workspace for projects, documents, chat, meetings, CRM and HR, with real-time collaboration and native desktop apps." />
+  <meta property="og:title" content="Velcode: Everything App for your teams" />
+  <meta property="og:description" content="Projects, documents, chat, meetings, CRM and HR in one real-time workspace. Self-hosted and open source." />
+  <meta property="og:image" content="velcode-hero.png" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Velcode home">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22B8CF"/></linearGradient></defs><rect width="24" height="24" rx="6" fill="url(#g)"/><path d="M4.8 5.8h3.7L12 14.4l3.5-8.6h3.7L13.8 18.7h-3.6z" fill="#fff"/></svg>
+        <span>Velcode</span>
+      </a>
+      <nav class="links">
+        <a href="#features">Features</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#start">Get started</a>
+        <a href="#desktop">Desktop</a>
+        <a href="https://github.com/Aayushajs/VELCODE/releases">Releases</a>
+        <a class="btn btn-ghost" href="https://github.com/Aayushajs/VELCODE">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Open source · Self-hosted · Real-time</p>
+        <h1>Everything App<br /><span class="grad">for your teams</span></h1>
+        <p class="lead">Projects, documents, chat, meetings, CRM and HR in one workspace with one data
+          model. Every change reaches every open client in real time. Your data stays on your
+          infrastructure.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#start">Get started</a>
+          <a class="btn btn-ghost" href="https://github.com/Aayushajs/VELCODE/releases/latest">Download for Windows</a>
+        </div>
+        <img class="hero-img" src="velcode-hero.png" alt="Velcode workspace with tracker, kanban board and inbox" width="1729" height="910" />
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="wrap grid-4">
+        <div><strong>60+</strong><span>feature plugins</span></div>
+        <div><strong>14</strong><span>interface languages</span></div>
+        <div><strong>481</strong><span>monorepo projects</span></div>
+        <div><strong>1</strong><span>command to run locally</span></div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="wrap">
+        <h2>One workspace instead of six tools</h2>
+        <p class="sub">Issues, documents, conversations, meetings and customers are linked records in the
+          same database, so search, permissions and notifications work across all of them.</p>
+        <div class="grid-3 cards">
+          <article class="card">
+            <h3>Work management</h3>
+            <p>Tracker with issues, sub-issues, projects, components and milestones. Kanban boards,
+              processes, time tracking and test management.</p>
+          </article>
+          <article class="card">
+            <h3>Knowledge</h3>
+            <p>Collaborative documents with live cursors, controlled documents with review and
+              approval, drive and templates.</p>
+          </article>
+          <article class="card">
+            <h3>Communication</h3>
+            <p>Channels, direct messages and threads on any record, a unified inbox, video meetings,
+              and mail, Gmail and Telegram connectors.</p>
+          </article>
+          <article class="card">
+            <h3>Business</h3>
+            <p>CRM with leads and funnels, recruiting pipelines, HR with departments and time off,
+              products and inventory.</p>
+          </article>
+          <article class="card">
+            <h3>Real-time core</h3>
+            <p>A WebSocket transactor broadcasts every change. Rich text is co-edited with Y.js;
+              presence and typing come from a Rust service.</p>
+          </article>
+          <article class="card">
+            <h3>Secure by design</h3>
+            <p>No secrets in the repository, secret scanning in CI, a deny-by-default desktop permission
+              model and a signed-update design.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="section alt">
+      <div class="wrap">
+        <h2>Architecture</h2>
+        <p class="sub">A TypeScript platform with a few performance-sensitive services in Rust and Go.</p>
+        <div class="arch">
+          <div class="col">
+            <h4>Clients</h4>
+            <div class="box">Web app<small>Svelte + TypeScript</small></div>
+            <div class="box">Desktop<small>Tauri v2 (Windows)</small></div>
+            <div class="box">Desktop<small>Electron (legacy)</small></div>
+          </div>
+          <div class="arrow" aria-hidden="true"></div>
+          <div class="col">
+            <h4>Core services</h4>
+            <div class="box">account<small>login, workspaces</small></div>
+            <div class="box">transactor<small>real-time model</small></div>
+            <div class="box">collaborator<small>co-editing</small></div>
+            <div class="box">fulltext<small>search index</small></div>
+          </div>
+          <div class="arrow" aria-hidden="true"></div>
+          <div class="col">
+            <h4>Data</h4>
+            <div class="box">CockroachDB<small>or PostgreSQL</small></div>
+            <div class="box">MinIO / S3<small>files</small></div>
+            <div class="box">Redpanda<small>Kafka API events</small></div>
+            <div class="box">Elasticsearch<small>search</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="start" class="section">
+      <div class="wrap">
+        <h2>Get started</h2>
+        <p class="sub">Needs Node.js 22, Rush and Docker. The minimal stack runs on 8 GB of RAM.</p>
+        <div class="grid-2">
+          <div>
+            <h3>1. Build</h3>
+            <pre><code>npm install -g @microsoft/rush
+git clone https://github.com/Aayushajs/VELCODE.git
+cd VELCODE
+rush install
+rush build</code></pre>
+          </div>
+          <div>
+            <h3>2. Run</h3>
+            <pre><code>sh ./dev/base-image/build.sh
+rush docker:min
+rush docker:up:min
+# hosts: 127.0.0.1 velcode.local
+# open http://velcode.local:8087</code></pre>
+          </div>
+        </div>
+        <p class="note">Full guide: <a href="https://github.com/Aayushajs/VELCODE#getting-started">README</a> ·
+          Deployment: <a href="https://github.com/Aayushajs/VELCODE/blob/main/deploy/README.md">deploy guide</a> ·
+          Free-tier setup: <a href="https://github.com/Aayushajs/VELCODE/blob/main/docs/free-tier-architecture.md">architecture</a></p>
+      </div>
+    </section>
+
+    <section id="desktop" class="section alt">
+      <div class="wrap grid-2 center">
+        <div>
+          <h2>Native desktop</h2>
+          <p class="sub left">The new Tauri v2 client loads the same desktop UI with a much smaller and
+            stricter native layer: no Node.js in the page, 15 typed commands, capabilities scoped to the
+            main window, and MSI and NSIS installers that need no admin rights.</p>
+          <ul class="ticks">
+            <li>Tray, minimize to tray and unread badge</li>
+            <li>Native notifications and taskbar attention</li>
+            <li>Deep links (velcode://) and login callback</li>
+            <li>Downloads, file picker and clipboard</li>
+          </ul>
+          <a class="btn btn-primary" href="https://github.com/Aayushajs/VELCODE/releases/latest">Latest release</a>
+        </div>
+        <div class="panel">
+          <div class="row"><span>Node.js in page</span><b class="no">Electron: yes</b><b class="yes">Tauri: no</b></div>
+          <div class="row"><span>IPC surface</span><b class="no">about 40 channels</b><b class="yes">15 typed commands</b></div>
+          <div class="row"><span>Update signatures</span><b class="no">not verified</b><b class="yes">mandatory</b></div>
+          <div class="row"><span>Installers</span><b class="no">NSIS</b><b class="yes">MSI + NSIS</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Releases and packages</h2>
+        <p class="sub">Every merge to main that passes CI produces a semantic version with release notes,
+          Windows installers and container images on GitHub Packages.</p>
+        <div class="grid-3 cards">
+          <a class="card link" href="https://github.com/Aayushajs/VELCODE/releases">
+            <h3>Releases</h3><p>Versioned builds, release notes and installers.</p></a>
+          <a class="card link" href="https://github.com/Aayushajs?tab=packages&amp;repo_name=VELCODE">
+            <h3>Packages</h3><p>Container images for every Velcode service on ghcr.io.</p></a>
+          <a class="card link" href="https://github.com/Aayushajs/VELCODE/tree/main/docs">
+            <h3>Documentation</h3><p>Architecture, security model, database and deployment decisions.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Velcode is distributed under the Eclipse Public License 2.0.</span>
+      <span><a href="https://github.com/Aayushajs/VELCODE">GitHub</a> ·
+        <a href="https://github.com/Aayushajs/VELCODE/blob/main/SOURCES_AND_LICENSES.md">Licenses</a> ·
+        <a href="https://github.com/Aayushajs/VELCODE/blob/main/SECURITY.md">Security</a></span>
+    </div>
+  </footer>
+</body>
+</html>
