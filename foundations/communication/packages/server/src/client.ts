@@ -11,7 +11,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { DbAdapter } from '@hcengineering/communication-sdk-types'
+import { DbAdapter } from '@velcode/communication-sdk-types'
 import type {
   CardID, FindMessagesOptions,
   Message,
@@ -20,15 +20,15 @@ import type {
   PersonUuid,
   SocialID,
   WorkspaceUuid
-} from '@hcengineering/communication-types'
-import { generateToken } from '@hcengineering/server-token'
-import { Account, MeasureContext, systemAccountUuid } from '@hcengineering/core'
-import { getClient as getAccountClient } from '@hcengineering/account-client'
-import { loadMessages } from '@hcengineering/communication-shared'
+} from '@velcode/communication-types'
+import { generateToken } from '@velcode/server-token'
+import { Account, MeasureContext, systemAccountUuid } from '@velcode/core'
+import { getClient as getAccountClient } from '@velcode/account-client'
+import { loadMessages } from '@velcode/communication-shared'
 
 import { Blob } from './blob'
 import type { Metadata } from './types'
-import { getWorkspaceClient, HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+import { getWorkspaceClient, HulylakeWorkspaceClient } from '@velcode/hulylake-client'
 
 export class LowLevelClient {
   private readonly messageMetaCache = new Map<string, MessageMeta>()

@@ -24,14 +24,14 @@ import {
   type ControlledDocumentSnapshot,
   type Project,
   type ProjectDocument
-} from '@hcengineering/controlled-documents'
-import chunter from '@hcengineering/chunter'
-import { type Ref } from '@hcengineering/core'
-import { getCurrentEmployee } from '@hcengineering/contact'
-import { type Training } from '@hcengineering/training'
-import { type IntlString } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
-import { type ButtonItem } from '@hcengineering/ui'
+} from '@velcode/controlled-documents'
+import chunter from '@velcode/chunter'
+import { type Ref } from '@velcode/core'
+import { getCurrentEmployee } from '@velcode/contact'
+import { type Training } from '@velcode/training'
+import { type IntlString } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
+import { type ButtonItem } from '@velcode/ui'
 import { getDocumentTraining } from '../../../docutils'
 import plugin from '../../../plugin'
 import {

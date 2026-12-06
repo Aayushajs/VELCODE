@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { FindOptions } from '@hcengineering/core'
-  import presentation, { Card } from '@hcengineering/presentation'
-  import { Issue, Project, TimeSpendReport } from '@hcengineering/tracker'
-  import { Button, eventToHTMLElement, IconAdd, Scroller, showPopup, tableSP } from '@hcengineering/ui'
-  import { TableBrowser } from '@hcengineering/view-resources'
+  import contact from '@velcode/contact'
+  import { FindOptions } from '@velcode/core'
+  import presentation, { Card } from '@velcode/presentation'
+  import { Issue, Project, TimeSpendReport } from '@velcode/tracker'
+  import { Button, eventToHTMLElement, IconAdd, Scroller, showPopup, tableSP } from '@velcode/ui'
+  import { TableBrowser } from '@velcode/view-resources'
   import tracker from '../../../plugin'
   import IssuePresenter from '../IssuePresenter.svelte'
   import ParentNamesPresenter from '../ParentNamesPresenter.svelte'

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { copyTextToClipboard, getFileUrl } from '@hcengineering/presentation'
-  import { Breadcrumb, Button, Expandable, Header, Label, Loading, Scroller } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { copyTextToClipboard, getFileUrl } from '@velcode/presentation'
+  import { Breadcrumb, Button, Expandable, Header, Label, Loading, Scroller } from '@velcode/ui'
+  import view from '@velcode/view'
   import { onMount } from 'svelte'
   import setting from '../plugin'
   import { BackupInfo, BackupSnapshot } from '../types'

@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import activity, { activityId } from '@hcengineering/activity'
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
+import activity, { activityId } from '@velcode/activity'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
 
 export default mergeIds(activityId, activity, {
   string: {

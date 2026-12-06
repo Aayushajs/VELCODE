@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { type Builder, Model, Prop, ReadOnly, TypeString, UX, TypeBoolean, TypeAccountUuid } from '@hcengineering/model'
-import { type OnboardingChannel } from '@hcengineering/analytics-collector'
-import chunter from '@hcengineering/chunter'
-import { TChannel } from '@hcengineering/model-chunter'
-import activity, { type ActivityMessageControl } from '@hcengineering/activity'
-import core, { type AccountUuid, type WorkspaceUuid } from '@hcengineering/core'
+import { type Builder, Model, Prop, ReadOnly, TypeString, UX, TypeBoolean, TypeAccountUuid } from '@velcode/model'
+import { type OnboardingChannel } from '@velcode/analytics-collector'
+import chunter from '@velcode/chunter'
+import { TChannel } from '@velcode/model-chunter'
+import activity, { type ActivityMessageControl } from '@velcode/activity'
+import core, { type AccountUuid, type WorkspaceUuid } from '@velcode/core'
 
 import analyticsCollector from './plugin'
 
-export { analyticsCollectorId } from '@hcengineering/analytics-collector'
+export { analyticsCollectorId } from '@velcode/analytics-collector'
 export { analyticsCollectorOperation } from './migration'
 export default analyticsCollector
 

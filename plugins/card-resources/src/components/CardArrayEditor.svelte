@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card, MasterTag } from '@hcengineering/card'
-  import { AnyAttribute, ArrOf, Class, Ref, RefTo, Type } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import { Button, ButtonKind, ButtonSize, eventToHTMLElement, Label, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Card, MasterTag } from '@velcode/card'
+  import { AnyAttribute, ArrOf, Class, Ref, RefTo, Type } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import { Button, ButtonKind, ButtonSize, eventToHTMLElement, Label, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import card from '../plugin'
   import CardsPopup from './CardsPopup.svelte'

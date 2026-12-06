@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 
 /**
- * Run npm pkg fix on all @hcengineering packages in the monorepo.
+ * Run npm pkg fix on all @velcode packages in the monorepo.
  * Usage: node common/scripts/fix-packages.js
  */
 
 const path = require('path')
 const execSync = require('child_process').execSync
 
-const repo = '@hcengineering'
+const repo = '@velcode'
 const repoRoot = execSync('git rev-parse --show-toplevel', { encoding: 'utf-8' }).trim()
 
 function main () {
@@ -42,7 +42,7 @@ function main () {
     })
   }
 
-  console.log('Fixing package.json in all @hcengineering packages...')
+  console.log('Fixing package.json in all @velcode packages...')
   for (const pkg of packages) {
     try {
       console.log('fixing', pkg.name)

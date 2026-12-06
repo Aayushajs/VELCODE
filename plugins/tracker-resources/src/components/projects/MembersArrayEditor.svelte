@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { AccountArrayEditor } from '@hcengineering/contact-resources'
-  import contact from '@hcengineering/contact-resources/src/plugin'
-  import { getClient } from '@hcengineering/presentation'
-  import { Project } from '@hcengineering/tracker'
+  import { AccountArrayEditor } from '@velcode/contact-resources'
+  import contact from '@velcode/contact-resources/src/plugin'
+  import { getClient } from '@velcode/presentation'
+  import { Project } from '@velcode/tracker'
   export let value: Project
 </script>
 

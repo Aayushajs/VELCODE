@@ -14,15 +14,15 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { ButtonIcon, Icon, IconAdd, IconDelete, Label } from '@hcengineering/ui'
-  import setting from '@hcengineering/setting'
-  import { Class, Doc, Ref, generateId } from '@hcengineering/core'
+  import { ButtonIcon, Icon, IconAdd, IconDelete, Label } from '@velcode/ui'
+  import setting from '@velcode/setting'
+  import { Class, Doc, Ref, generateId } from '@velcode/core'
   import DescriptorBox from './DescriptorBox.svelte'
   import card from '../../../plugin'
-  import { MasterTag, Tag } from '@hcengineering/card'
-  import view, { MasterDetailConfig, ViewletDescriptor } from '@hcengineering/view'
+  import { MasterTag, Tag } from '@velcode/card'
+  import view, { MasterDetailConfig, ViewletDescriptor } from '@velcode/view'
   import RelatedTagSelect from './RelatedTagSelect.svelte'
-  import { Asset } from '@hcengineering/platform'
+  import { Asset } from '@velcode/platform'
 
   export let tag: MasterTag | Tag
 

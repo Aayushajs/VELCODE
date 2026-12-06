@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Class, Doc, Ref } from '@hcengineering/core'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { Button, eventToHTMLElement, Label, SelectPopup, showPopup } from '@hcengineering/ui'
+  import core, { Class, Doc, Ref } from '@velcode/core'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { Button, eventToHTMLElement, Label, SelectPopup, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import type { SlotModel } from '@hcengineering/process'
+  import type { SlotModel } from '@velcode/process'
   import processPlugin from '../../plugin'
   import { isTypeEqual } from '../../utils'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import card from '@hcengineering/card'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import card from '@velcode/card'
 
   export let requiredSlots: Record<string, SlotModel>
   export let masterTag: Ref<Class<any>>

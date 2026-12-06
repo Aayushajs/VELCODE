@@ -1,5 +1,5 @@
-import type { Tx } from '@hcengineering/core'
-import type { QueueTopic } from '@hcengineering/server-core'
+import type { Tx } from '@velcode/core'
+import type { QueueTopic } from '@velcode/server-core'
 
 export enum QueueRatingEvent {
   Reindex = 'reindex',

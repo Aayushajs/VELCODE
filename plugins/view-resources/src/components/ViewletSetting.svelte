@@ -23,11 +23,11 @@
     Ref,
     TxOperations,
     Type
-  } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel, IntlString, translate } from '@hcengineering/platform'
-  import { createQuery, getAttributePresenterClass, getClient, hasResource } from '@hcengineering/presentation'
-  import { DropdownLabelsIntl, Loading, resizeObserver } from '@hcengineering/ui'
-  import { BuildModelKey, Viewlet, ViewletPreference } from '@hcengineering/view'
+  } from '@velcode/core'
+  import { Asset, getEmbeddedLabel, IntlString, translate } from '@velcode/platform'
+  import { createQuery, getAttributePresenterClass, getClient, hasResource } from '@velcode/presentation'
+  import { DropdownLabelsIntl, Loading, resizeObserver } from '@velcode/ui'
+  import { BuildModelKey, Viewlet, ViewletPreference } from '@velcode/view'
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher } from 'svelte'
   import view from '../plugin'

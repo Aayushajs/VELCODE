@@ -12,9 +12,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import activity, { ActivityMessage, DocUpdateMessage } from '@hcengineering/activity'
-import { Analytics } from '@hcengineering/analytics'
-import chunter, { ChatMessage } from '@hcengineering/chunter'
+import activity, { ActivityMessage, DocUpdateMessage } from '@velcode/activity'
+import { Analytics } from '@velcode/analytics'
+import chunter, { ChatMessage } from '@velcode/chunter'
 import contact, {
   Employee,
   formatName,
@@ -22,7 +22,7 @@ import contact, {
   Person,
   SocialIdentity,
   SocialIdentityRef
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import core, {
   AccountUuid,
   Class,
@@ -45,7 +45,7 @@ import core, {
   TxMixin,
   TxProcessor,
   TxUpdateDoc
-} from '@hcengineering/core'
+} from '@velcode/core'
 import notification, {
   NotificationContent,
   notificationId,
@@ -53,21 +53,21 @@ import notification, {
   type NotificationProviderSetting,
   NotificationType,
   type NotificationTypeSetting
-} from '@hcengineering/notification'
-import { getMetadata, getResource, IntlString, translate } from '@hcengineering/platform'
-import { getPersonSpaces } from '@hcengineering/server-contact'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
+} from '@velcode/notification'
+import { getMetadata, getResource, IntlString, translate } from '@velcode/platform'
+import { getPersonSpaces } from '@velcode/server-contact'
+import serverCore, { TriggerControl } from '@velcode/server-core'
 import serverNotification, {
   HTMLPresenter,
   NotificationPresenter,
   ReceiverInfo,
   SenderInfo,
   TextPresenter
-} from '@hcengineering/server-notification'
-import serverView from '@hcengineering/server-view'
-import { extractReferences, markupToJSON, Reference } from '@hcengineering/text-core'
-import { encodeObjectURI } from '@hcengineering/view'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/server-notification'
+import serverView from '@velcode/server-view'
+import { extractReferences, markupToJSON, Reference } from '@velcode/text-core'
+import { encodeObjectURI } from '@velcode/view'
+import { workbenchId } from '@velcode/workbench'
 
 import { NotifyResult } from './types'
 

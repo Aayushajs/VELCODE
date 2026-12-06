@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { AttachedDoc, Class, Collection, Doc, Ref } from '@hcengineering/core'
-  import { IntlString, translateCB } from '@hcengineering/platform'
-  import { KeyedAttribute } from '@hcengineering/presentation'
-  import { TagElement, TagReference } from '@hcengineering/tags'
-  import type { ButtonKind, ButtonSize, TooltipAlignment } from '@hcengineering/ui'
-  import { Button, showPopup, themeStore } from '@hcengineering/ui'
+  import type { AttachedDoc, Class, Collection, Doc, Ref } from '@velcode/core'
+  import { IntlString, translateCB } from '@velcode/platform'
+  import { KeyedAttribute } from '@velcode/presentation'
+  import { TagElement, TagReference } from '@velcode/tags'
+  import type { ButtonKind, ButtonSize, TooltipAlignment } from '@velcode/ui'
+  import { Button, showPopup, themeStore } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tags from '../plugin'
   import TagsPopup from './TagsPopup.svelte'

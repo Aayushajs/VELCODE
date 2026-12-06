@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Avatar, getPersonByPersonRefStore } from '@hcengineering/contact-resources'
-  import { Button } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Avatar, getPersonByPersonRefStore } from '@velcode/contact-resources'
+  import { Button } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import love from '../plugin'
   import { currentRoom, infos, myInfo, myOffice } from '../stores'

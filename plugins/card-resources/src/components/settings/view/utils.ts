@@ -1,6 +1,6 @@
-import { type Data } from '@hcengineering/core'
-import { type Viewlet } from '@hcengineering/view'
-import { type AttributeConfig, type Config, isAttribute } from '@hcengineering/view-resources'
+import { type Data } from '@velcode/core'
+import { type Viewlet } from '@velcode/view'
+import { type AttributeConfig, type Config, isAttribute } from '@velcode/view-resources'
 
 export function updateViewletConfig (viewlet: Data<Viewlet> | Viewlet, items: Array<Config | AttributeConfig>): void {
   const getKey = (item: any): string | undefined => {

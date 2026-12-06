@@ -16,18 +16,18 @@
 -->
 
 <script lang="ts">
-  import { Class, Ref } from '@hcengineering/core'
-  import { Panel } from '@hcengineering/panel'
-  import { ActionContext, createQuery } from '@hcengineering/presentation'
-  import { Button, IconMoreH, type IModeSelector, navigate, rawLocation } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { showMenu } from '@hcengineering/view-resources'
+  import { Class, Ref } from '@velcode/core'
+  import { Panel } from '@velcode/panel'
+  import { ActionContext, createQuery } from '@velcode/presentation'
+  import { Button, IconMoreH, type IModeSelector, navigate, rawLocation } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { showMenu } from '@velcode/view-resources'
   import {
     type Training,
     type TrainingAttempt,
     TrainingAttemptState,
     type TrainingRequest
-  } from '@hcengineering/training'
+  } from '@velcode/training'
   import training from '../plugin'
   import { sentRequestRoute } from '../routing/routes/sentRequestsRoute'
   import { trainingAttemptRoute, TrainingAttemptRouteTab } from '../routing/routes/trainingAttemptRoute'

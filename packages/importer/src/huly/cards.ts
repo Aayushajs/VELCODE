@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { type Attachment } from '@hcengineering/attachment'
-import card, { type Card, type CardSpace, type MasterTag, type Tag } from '@hcengineering/card'
+import { type Attachment } from '@velcode/attachment'
+import card, { type Card, type CardSpace, type MasterTag, type Tag } from '@velcode/card'
 import core, {
   type Association,
   type Attribute,
@@ -26,12 +26,12 @@ import core, {
   type Ref,
   type Relation,
   type Space
-} from '@hcengineering/core'
+} from '@velcode/core'
 import * as fs from 'fs'
 import * as yaml from 'js-yaml'
 import { contentType } from 'mime-types'
 import * as path from 'path'
-import { type IntlString } from '@hcengineering/platform'
+import { type IntlString } from '@velcode/platform'
 import { type Logger } from '../importer/logger'
 import { type Props, type UnifiedDoc, type UnifiedFile, type UnifiedMixin, type UnifiedUpdate } from '../types'
 import { type UnifiedFormatParser } from './parser'

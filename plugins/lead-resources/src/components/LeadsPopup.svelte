@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Customer } from '@hcengineering/lead'
-  import { Table } from '@hcengineering/view-resources'
+  import type { Customer } from '@velcode/lead'
+  import { Table } from '@velcode/view-resources'
   import leads from '../plugin'
 
   export let value: Customer

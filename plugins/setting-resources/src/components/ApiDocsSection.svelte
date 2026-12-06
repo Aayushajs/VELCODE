@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { fetchMetadataLocalStorage, Label } from '@hcengineering/ui'
-  import { copyTextToClipboard } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import login from '@hcengineering/login'
-  import view from '@hcengineering/view'
-  import { translate } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/theme'
+  import { fetchMetadataLocalStorage, Label } from '@velcode/ui'
+  import { copyTextToClipboard } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import login from '@velcode/login'
+  import view from '@velcode/view'
+  import { translate } from '@velcode/platform'
+  import { themeStore } from '@velcode/theme'
 
   let showApiDocs = false
   let copyHint = ''

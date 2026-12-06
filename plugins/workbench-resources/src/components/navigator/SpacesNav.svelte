@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Doc, Ref, Space, AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { IntlString, getResource } from '@hcengineering/platform'
-  import preference from '@hcengineering/preference'
-  import { getClient } from '@hcengineering/presentation'
+  import core, { Doc, Ref, Space, AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { IntlString, getResource } from '@velcode/platform'
+  import preference from '@velcode/preference'
+  import { getClient } from '@velcode/presentation'
   import {
     Action,
     AnyComponent,
@@ -26,12 +26,12 @@
     getCurrentResolvedLocation,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
-  import { TreeNode } from '@hcengineering/view-resources'
-  import { SpacesNavModel } from '@hcengineering/workbench'
+  } from '@velcode/ui'
+  import { TreeNode } from '@velcode/view-resources'
+  import { SpacesNavModel } from '@velcode/workbench'
   import { createEventDispatcher } from 'svelte'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { DocNotifyContext, InboxNotification } from '@hcengineering/notification'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { DocNotifyContext, InboxNotification } from '@velcode/notification'
 
   import plugin from '../../plugin'
   import TreeSeparator from './TreeSeparator.svelte'

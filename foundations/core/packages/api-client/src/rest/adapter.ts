@@ -33,7 +33,7 @@ import {
   type Tx,
   type TxResult,
   type WithLookup
-} from '@hcengineering/core'
+} from '@velcode/core'
 
 import type { RestClient } from './types'
 

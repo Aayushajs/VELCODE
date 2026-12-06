@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment from '@hcengineering/attachment'
-  import { Card } from '@hcengineering/card'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
-  import { FileUploadCallbackParams, uploadFiles } from '@hcengineering/uploader'
+  import attachment from '@velcode/attachment'
+  import { Card } from '@velcode/card'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
+  import { FileUploadCallbackParams, uploadFiles } from '@velcode/uploader'
   import UploadDuo from './icons/UploadDuo.svelte'
 
   export let doc: Card

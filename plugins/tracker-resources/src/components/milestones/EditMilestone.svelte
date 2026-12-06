@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachmentStyleBoxEditor } from '@hcengineering/attachment-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { Milestone } from '@hcengineering/tracker'
+  import { AttachmentStyleBoxEditor } from '@velcode/attachment-resources'
+  import { getClient } from '@velcode/presentation'
+  import { Milestone } from '@velcode/tracker'
   import {
     DatePresenter,
     EditBox,
@@ -24,9 +24,9 @@
     Label,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
-  import { ColorsPopup } from '@hcengineering/view-resources'
+  import { ColorsPopup } from '@velcode/view-resources'
   import tracker from '../../plugin'
   import MilestoneStatusEditor from './MilestoneStatusEditor.svelte'
   import QueryIssuesList from '../issues/edit/QueryIssuesList.svelte'

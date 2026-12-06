@@ -15,7 +15,7 @@
 //
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
+  import type { IntlString } from '@velcode/platform'
 
   import Label from './Label.svelte'
   import { StateType } from '../types'

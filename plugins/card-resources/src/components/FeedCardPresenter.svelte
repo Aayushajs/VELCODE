@@ -12,16 +12,16 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import cardPlugin, { Card } from '@hcengineering/card'
-  import { CardID, Label as CardLabel, Message, MessageType } from '@hcengineering/communication-types'
-  import { SortingOrder, WithLookup } from '@hcengineering/core'
-  import { createMessagesQuery } from '@hcengineering/presentation'
+  import cardPlugin, { Card } from '@velcode/card'
+  import { CardID, Label as CardLabel, Message, MessageType } from '@velcode/communication-types'
+  import { SortingOrder, WithLookup } from '@velcode/core'
+  import { createMessagesQuery } from '@velcode/presentation'
 
-  import chat from '@hcengineering/chat'
-  import { ExtendedMessagePreview, labelsStore } from '@hcengineering/communication-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Button, IconDetailsFilled, IconMoreH, tooltip } from '@hcengineering/ui'
-  import { DocNavLink, showMenu } from '@hcengineering/view-resources'
+  import chat from '@velcode/chat'
+  import { ExtendedMessagePreview, labelsStore } from '@velcode/communication-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Button, IconDetailsFilled, IconMoreH, tooltip } from '@velcode/ui'
+  import { DocNavLink, showMenu } from '@velcode/view-resources'
 
   import CardPathPresenter from './CardPathPresenter.svelte'
   import CardTagsColored from './CardTagsColored.svelte'

@@ -4,11 +4,11 @@
   // Licensed under the Eclipse Public License v2.0 (SPDX: EPL-2.0).
   //
   import { createEventDispatcher } from 'svelte'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { tooltip, capitalizeFirstLetter, type LabelAndProps } from '@hcengineering/ui'
-  import { isCustomEmoji, type ExtendedEmoji } from '@hcengineering/emoji'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { tooltip, capitalizeFirstLetter, type LabelAndProps } from '@velcode/ui'
+  import { isCustomEmoji, type ExtendedEmoji } from '@velcode/emoji'
   import { getEmojiSkins } from '../utils'
-  import { getBlobRef } from '@hcengineering/presentation'
+  import { getBlobRef } from '@velcode/presentation'
 
   export let emoji: ExtendedEmoji
   export let selected: boolean = false

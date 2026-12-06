@@ -18,11 +18,11 @@ import {
   type MigrationClient,
   type MigrationUpgradeClient,
   tryMigrate
-} from '@hcengineering/model'
-import { analyticsCollectorId } from '@hcengineering/analytics-collector'
-import { DOMAIN_SPACE } from '@hcengineering/model-core'
-import { DOMAIN_DOC_NOTIFY, DOMAIN_NOTIFICATION } from '@hcengineering/model-notification'
-import { DOMAIN_ACTIVITY } from '@hcengineering/model-activity'
+} from '@velcode/model'
+import { analyticsCollectorId } from '@velcode/analytics-collector'
+import { DOMAIN_SPACE } from '@velcode/model-core'
+import { DOMAIN_DOC_NOTIFY, DOMAIN_NOTIFICATION } from '@velcode/model-notification'
+import { DOMAIN_ACTIVITY } from '@velcode/model-activity'
 
 async function removeOnboardingChannels (client: MigrationClient): Promise<void> {
   const channels = await client.find(DOMAIN_SPACE, { 'analytics:mixin:AnalyticsChannel': { $exists: true } })

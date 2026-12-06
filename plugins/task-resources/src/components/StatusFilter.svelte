@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Doc, FindResult, IdMap, Ref, RefTo, Space, Status, toIdMap } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { ProjectStatus, ProjectType, TaskType } from '@hcengineering/task'
+  import core, { Doc, FindResult, IdMap, Ref, RefTo, Space, Status, toIdMap } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { ProjectStatus, ProjectType, TaskType } from '@velcode/task'
   import ui, {
     EditWithIcon,
     Icon,
@@ -28,16 +28,16 @@
     deviceOptionsStore,
     resizeObserver,
     themeStore
-  } from '@hcengineering/ui'
-  import { Filter } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { Filter } from '@velcode/view'
   import {
     FILTER_DEBOUNCE_MS,
     FilterRemovedNotification,
     sortFilterValues,
     statusStore
-  } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view-resources/src/plugin'
-  import { buildConfigLookup, getPresenter } from '@hcengineering/view-resources/src/utils'
+  } from '@velcode/view-resources'
+  import view from '@velcode/view-resources/src/plugin'
+  import { buildConfigLookup, getPresenter } from '@velcode/view-resources/src/utils'
   import { createEventDispatcher } from 'svelte'
   import { typesOfJoinedProjectsStore, selectedTaskTypeStore, selectedTypeStore, taskTypeStore, typeStore } from '..'
   import { getStatusProjectType } from '../statusProjectType'

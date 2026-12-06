@@ -10,15 +10,15 @@ import core, {
   Ref,
   TxOperations,
   withContext
-} from '@hcengineering/core'
+} from '@velcode/core'
 import github, {
   DocSyncInfo,
   GithubIntegrationRepository,
   GithubProject,
   GithubPullRequestReviewState,
   GithubReview
-} from '@hcengineering/github'
-import { LiveQuery } from '@hcengineering/query'
+} from '@velcode/github'
+import { LiveQuery } from '@velcode/query'
 import {
   ContainerFocus,
   DocSyncManager,
@@ -31,7 +31,7 @@ import {
 import { PullRequestExternalData, Review as ReviewExternalData, reviewDetails, toReviewState } from './githubTypes'
 import { collectUpdate, deleteObjects, ensureGraphQLOctokit, errorToObj, isGHWriteAllowed, syncChilds } from './utils'
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import { PullRequestReviewEvent, PullRequestReviewSubmittedEvent } from '@octokit/webhooks-types'
 import config from '../config'
 

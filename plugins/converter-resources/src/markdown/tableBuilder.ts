@@ -13,17 +13,17 @@
 // limitations under the License.
 //
 
-import core, { type Class, type Client, type Doc, type Hierarchy, type Ref, type PersonId } from '@hcengineering/core'
-import { getCurrentLanguage } from '@hcengineering/theme'
+import core, { type Class, type Client, type Doc, type Hierarchy, type Ref, type PersonId } from '@velcode/core'
+import { getCurrentLanguage } from '@velcode/theme'
 import type {
   AttributeModel,
   BuildMarkdownTableMetadata,
   TableMetadata,
   Viewlet,
   BuildModelKey
-} from '@hcengineering/view'
-import viewPlugin from '@hcengineering/view'
-import { buildConfigLookup, buildModel, getAttributeValue, buildConfigAssociation } from '@hcengineering/view-resources'
+} from '@velcode/view'
+import viewPlugin from '@velcode/view'
+import { buildConfigLookup, buildModel, getAttributeValue, buildConfigAssociation } from '@velcode/view-resources'
 import type { CopyAsMarkdownTableProps, CopyRelationshipTableAsMarkdownProps } from '../types'
 import { formatValue } from '../formatter'
 import { generateHeaders, loadViewletConfig, buildTableModel } from '../model'

@@ -1,5 +1,5 @@
-import type { MeasureContext } from '@hcengineering/core'
-import { AccountClient, SubscriptionType } from '@hcengineering/account-client'
+import type { MeasureContext } from '@velcode/core'
+import { AccountClient, SubscriptionType } from '@velcode/account-client'
 import { PolarProvider } from '../provider'
 import { getPlanKey } from '../../../utils'
 

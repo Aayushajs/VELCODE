@@ -25,16 +25,16 @@ import core, {
   type Tx,
   type TxCUD,
   type TxResult
-} from '@hcengineering/core'
-import { PlatformError, unknownError } from '@hcengineering/platform'
+} from '@velcode/core'
+import { PlatformError, unknownError } from '@velcode/platform'
 import type {
   DbAdapter,
   DBAdapterManager,
   Middleware,
   PipelineContext,
   TxMiddlewareResult
-} from '@hcengineering/server-core'
-import { BaseMiddleware } from '@hcengineering/server-core'
+} from '@velcode/server-core'
+import { BaseMiddleware } from '@velcode/server-core'
 
 /**
  * Will route transactions to domain adapters.

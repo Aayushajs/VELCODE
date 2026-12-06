@@ -14,18 +14,18 @@
 //
 import { get } from 'svelte/store'
 
-import login from '@hcengineering/login'
-import { getMetadata } from '@hcengineering/platform'
-import presentation, { getClient } from '@hcengineering/presentation'
-import billing from '@hcengineering/billing'
+import login from '@velcode/login'
+import { getMetadata } from '@velcode/platform'
+import presentation, { getClient } from '@velcode/presentation'
+import billing from '@velcode/billing'
 import {
   getClient as getAccountClientRaw,
   type AccountClient,
   type SubscriptionData
-} from '@hcengineering/account-client'
-import { getClient as getBillingClientRaw, type BillingClient } from '@hcengineering/billing-client'
-import { getClient as getPaymentClientRaw, type PaymentClient } from '@hcengineering/payment-client'
-import drive, { type File as DriveFile } from '@hcengineering/drive'
+} from '@velcode/account-client'
+import { getClient as getBillingClientRaw, type BillingClient } from '@velcode/billing-client'
+import { getClient as getPaymentClientRaw, type PaymentClient } from '@velcode/payment-client'
+import drive, { type File as DriveFile } from '@velcode/drive'
 import {
   type Account,
   type AttachedDoc,
@@ -37,9 +37,9 @@ import {
   AccountRole,
   getCurrentAccount,
   hasAccountRole
-} from '@hcengineering/core'
-import { showPopup } from '@hcengineering/ui'
-import { getTierLimitsBytes, type RestrictedFeature, type Tier } from '@hcengineering/billing'
+} from '@velcode/core'
+import { showPopup } from '@velcode/ui'
+import { getTierLimitsBytes, type RestrictedFeature, type Tier } from '@velcode/billing'
 
 import type { LargestFileRow } from './stores/largestFilesLogic'
 

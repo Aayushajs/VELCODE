@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import { ActivityMessagePresenter } from '@hcengineering/activity-resources'
-  import attachment from '@hcengineering/attachment'
-  import core, { Collaborator, getCurrentAccount, Ref, SortingOrder } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Lazy, Loading, Scroller } from '@hcengineering/ui'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import { ActivityMessagePresenter } from '@velcode/activity-resources'
+  import attachment from '@velcode/attachment'
+  import core, { Collaborator, getCurrentAccount, Ref, SortingOrder } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Lazy, Loading, Scroller } from '@velcode/ui'
 
   import { openMessageFromSpecial } from '../../navigation'
   import chunter from '../../plugin'

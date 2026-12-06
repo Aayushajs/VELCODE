@@ -23,7 +23,7 @@ import {
   buildSocialIdString,
   type SocialKey,
   type PersonUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import type {
   Collection,
   CreateIndexesOptions,

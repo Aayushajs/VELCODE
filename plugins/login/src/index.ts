@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { AccountRole, Person, type WorkspaceUuid, WorkspaceInfoWithStatus } from '@hcengineering/core'
-import type { Asset, IntlString, Metadata, Plugin, Resource, Status } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { AnyComponent } from '@hcengineering/ui'
-import type { LoginInfo, WorkspaceLoginInfo } from '@hcengineering/account-client'
+import { AccountRole, Person, type WorkspaceUuid, WorkspaceInfoWithStatus } from '@velcode/core'
+import type { Asset, IntlString, Metadata, Plugin, Resource, Status } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { AnyComponent } from '@velcode/ui'
+import type { LoginInfo, WorkspaceLoginInfo } from '@velcode/account-client'
 
-export type { LoginInfo, WorkspaceLoginInfo, OtpInfo, RegionInfo } from '@hcengineering/account-client'
+export type { LoginInfo, WorkspaceLoginInfo, OtpInfo, RegionInfo } from '@velcode/account-client'
 
 /**
  * @public

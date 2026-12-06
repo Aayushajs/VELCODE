@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { mediaId } from '@hcengineering/media'
-import media from '@hcengineering/media-resources/src/plugin'
+import { mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { mediaId } from '@velcode/media'
+import media from '@velcode/media-resources/src/plugin'
 
 export default mergeIds(mediaId, media, {
   component: {

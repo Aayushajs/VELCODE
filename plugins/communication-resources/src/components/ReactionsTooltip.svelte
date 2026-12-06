@@ -12,12 +12,12 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { AccountUuid, notEmpty, PersonUuid } from '@hcengineering/core'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
-  import { Employee } from '@hcengineering/contact'
-  import { employeeByAccountStore } from '@hcengineering/contact-resources'
-  import { EmojiPresenter, getEmojiByUnicode } from '@hcengineering/emoji-resources'
-  import { isCustomEmoji } from '@hcengineering/emoji'
+  import { AccountUuid, notEmpty, PersonUuid } from '@velcode/core'
+  import { ObjectPresenter } from '@velcode/view-resources'
+  import { Employee } from '@velcode/contact'
+  import { employeeByAccountStore } from '@velcode/contact-resources'
+  import { EmojiPresenter, getEmojiByUnicode } from '@velcode/emoji-resources'
+  import { isCustomEmoji } from '@velcode/emoji'
 
   export let persons: PersonUuid[] = []
   export let emoji: string

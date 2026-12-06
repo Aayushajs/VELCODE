@@ -12,7 +12,7 @@
 // limitations under the License.
 
 import { get, writable, derived } from 'svelte/store'
-import { createLabelsQuery, createQuery, onClient, onCommunicationClient } from '@hcengineering/presentation'
+import { createLabelsQuery, createQuery, onClient, onCommunicationClient } from '@velcode/presentation'
 import {
   MessageType,
   type CardID,
@@ -20,12 +20,12 @@ import {
   type LabelID,
   type Message,
   type MessageID
-} from '@hcengineering/communication-types'
-import core, { getCurrentAccount, type Markup, type Ref } from '@hcengineering/core'
-import { languageStore } from '@hcengineering/ui'
-import cardPlugin, { type Card } from '@hcengineering/card'
-import communication from '@hcengineering/communication'
-import { translationStore } from '@hcengineering/contact-resources'
+} from '@velcode/communication-types'
+import core, { getCurrentAccount, type Markup, type Ref } from '@velcode/core'
+import { languageStore } from '@velcode/ui'
+import cardPlugin, { type Card } from '@velcode/card'
+import communication from '@velcode/communication'
+import { translationStore } from '@velcode/contact-resources'
 
 import { toMarkup } from './utils'
 

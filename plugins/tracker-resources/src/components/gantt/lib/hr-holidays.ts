@@ -3,16 +3,16 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import { type Ref } from '@hcengineering/core'
-import { type Department, type PublicHoliday, type TzDate } from '@hcengineering/hr'
+import { type Ref } from '@velcode/core'
+import { type Department, type PublicHoliday, type TzDate } from '@velcode/hr'
 
 /**
  * Convert an HR `TzDate` (a plain calendar day) to the UTC-midnight
  * timestamp the Gantt engine expects (see `working-days.ts` in
- * `@hcengineering/gantt`: every holiday entry is compared via
+ * `@velcode/gantt`: every holiday entry is compared via
  * `utcMidnight()`).
  *
- * Deliberately NOT `fromTzDate` from `@hcengineering/hr`: that helper keeps
+ * Deliberately NOT `fromTzDate` from `@velcode/hr`: that helper keeps
  * the current local wall-clock time and zone, which can round to the wrong
  * UTC day. The `offset` field is ignored — calendar-day semantics, same as
  * hr-resources itself.

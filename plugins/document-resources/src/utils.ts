@@ -20,14 +20,14 @@ import {
   type Ref,
   SortingOrder,
   type TxOperations
-} from '@hcengineering/core'
-import { type Document, type Teamspace, documentId, getFirstRank } from '@hcengineering/document'
-import { getMetadata, translate } from '@hcengineering/platform'
-import presentation, { getClient } from '@hcengineering/presentation'
-import { makeRank } from '@hcengineering/rank'
-import { type Location, type ResolvedLocation, getCurrentResolvedLocation, getPanelURI } from '@hcengineering/ui'
-import { accessDeniedStore } from '@hcengineering/view-resources'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/core'
+import { type Document, type Teamspace, documentId, getFirstRank } from '@velcode/document'
+import { getMetadata, translate } from '@velcode/platform'
+import presentation, { getClient } from '@velcode/presentation'
+import { makeRank } from '@velcode/rank'
+import { type Location, type ResolvedLocation, getCurrentResolvedLocation, getPanelURI } from '@velcode/ui'
+import { accessDeniedStore } from '@velcode/view-resources'
+import { workbenchId } from '@velcode/workbench'
 import slugify from 'slugify'
 
 import document from './plugin'

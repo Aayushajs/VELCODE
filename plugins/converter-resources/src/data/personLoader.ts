@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { getName, getPersonByPersonId, getPersonByPersonRef } from '@hcengineering/contact'
-import { type Doc, type Hierarchy, type PersonId, type Ref } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
+import { getName, getPersonByPersonId, getPersonByPersonRef } from '@velcode/contact'
+import { type Doc, type Hierarchy, type PersonId, type Ref } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
 
 /**
  * Load person display name by PersonId with optional caching

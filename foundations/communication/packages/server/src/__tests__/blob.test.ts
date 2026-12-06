@@ -11,8 +11,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { MeasureContext, SortingOrder, WorkspaceUuid, PersonUuid } from '@hcengineering/core'
-import { HulylakeWorkspaceClient, getWorkspaceClient } from '@hcengineering/hulylake-client'
+import { MeasureContext, SortingOrder, WorkspaceUuid, PersonUuid } from '@velcode/core'
+import { HulylakeWorkspaceClient, getWorkspaceClient } from '@velcode/hulylake-client'
 import {
   CardID,
   BlobID,
@@ -28,13 +28,13 @@ import {
   AttachmentUpdateData,
   MessageType,
   SocialID
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 import { Blob } from '../blob'
 import { Metadata } from '../types'
 
 // Mock dependencies
-jest.mock('@hcengineering/hulylake-client')
-jest.mock('@hcengineering/server-token', () => ({
+jest.mock('@velcode/hulylake-client')
+jest.mock('@velcode/server-token', () => ({
   generateToken: jest.fn(() => 'mock-token')
 }))
 jest.mock('uuid', () => ({

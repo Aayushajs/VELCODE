@@ -13,19 +13,19 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import contact from '@hcengineering/contact'
-import core, { type Class, type Doc } from '@hcengineering/core'
-import serverCore, { type ObjectDDParticipant } from '@hcengineering/server-core'
-import serverTelegram from '@hcengineering/server-telegram'
-import telegram from '@hcengineering/telegram'
-import notification from '@hcengineering/notification'
-import serverNotification from '@hcengineering/server-notification'
-import serverTemplates from '@hcengineering/server-templates'
-import templates from '@hcengineering/templates'
+import contact from '@velcode/contact'
+import core, { type Class, type Doc } from '@velcode/core'
+import serverCore, { type ObjectDDParticipant } from '@velcode/server-core'
+import serverTelegram from '@velcode/server-telegram'
+import telegram from '@velcode/telegram'
+import notification from '@velcode/notification'
+import serverNotification from '@velcode/server-notification'
+import serverTemplates from '@velcode/server-templates'
+import templates from '@velcode/templates'
 
-export { serverTelegramId } from '@hcengineering/server-telegram'
+export { serverTelegramId } from '@velcode/server-telegram'
 
 export function createModel (builder: Builder): void {
   builder.mixin<Class<Doc>, ObjectDDParticipant>(

@@ -15,12 +15,12 @@
 
 import { Context, Markup, NarrowedContext, session, Telegraf } from 'telegraf'
 import { message } from 'telegraf/filters'
-import telegram from '@hcengineering/telegram'
-import { htmlToMarkup, isEmptyMarkup, jsonToMarkup, MarkupNodeType } from '@hcengineering/text'
+import telegram from '@velcode/telegram'
+import { htmlToMarkup, isEmptyMarkup, jsonToMarkup, MarkupNodeType } from '@velcode/text'
 import { toHTML } from '@telegraf/entity'
 import { CallbackQuery, Message, Update } from 'telegraf/typings/core/types/typegram'
-import { translate } from '@hcengineering/platform'
-import { AccountUuid, WorkspaceUuid } from '@hcengineering/core'
+import { translate } from '@velcode/platform'
+import { AccountUuid, WorkspaceUuid } from '@velcode/core'
 
 import config from '../config'
 import { PlatformWorker } from '../worker'

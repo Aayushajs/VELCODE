@@ -14,17 +14,17 @@
 // limitations under the License.
 //
 
-import { contactId } from '@hcengineering/contact'
-import contact from '@hcengineering/contact-resources/src/plugin'
-import type { Client, Doc, DocManager, DocumentQuery, Ref } from '@hcengineering/core'
-import { type ObjectSearchCategory, type ObjectSearchFactory } from '@hcengineering/model-presentation'
-import { type NotificationGroup } from '@hcengineering/notification'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { type TemplateFieldFunc } from '@hcengineering/templates'
-import { type AnyComponent, type Location } from '@hcengineering/ui/src/types'
-import { type Action, type ActionCategory, type ViewAction } from '@hcengineering/view'
-import { type ChatMessageViewlet } from '@hcengineering/chunter'
-import { type LocationData } from '@hcengineering/workbench'
+import { contactId } from '@velcode/contact'
+import contact from '@velcode/contact-resources/src/plugin'
+import type { Client, Doc, DocManager, DocumentQuery, Ref } from '@velcode/core'
+import { type ObjectSearchCategory, type ObjectSearchFactory } from '@velcode/model-presentation'
+import { type NotificationGroup } from '@velcode/notification'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { type TemplateFieldFunc } from '@velcode/templates'
+import { type AnyComponent, type Location } from '@velcode/ui/src/types'
+import { type Action, type ActionCategory, type ViewAction } from '@velcode/view'
+import { type ChatMessageViewlet } from '@velcode/chunter'
+import { type LocationData } from '@velcode/workbench'
 
 export default mergeIds(contactId, contact, {
   activity: {

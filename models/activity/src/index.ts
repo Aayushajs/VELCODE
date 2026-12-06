@@ -33,8 +33,8 @@ import {
   type Reaction,
   type ReplyProvider,
   type SavedMessage
-} from '@hcengineering/activity'
-import contact, { type Person } from '@hcengineering/contact'
+} from '@velcode/activity'
+import contact, { type Person } from '@velcode/contact'
 import core, {
   DOMAIN_MODEL,
   IndexKind,
@@ -50,7 +50,7 @@ import core, {
   type Tx,
   type TxCUD,
   AccountRole
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   ArrOf,
   Collection,
@@ -67,19 +67,19 @@ import {
   TypePersonId,
   UX,
   type Builder
-} from '@hcengineering/model'
-import { TAttachedDoc, TClass, TDoc } from '@hcengineering/model-core'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import presentation from '@hcengineering/model-presentation'
-import view from '@hcengineering/model-view'
-import type { Asset, IntlString, Resource } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
+} from '@velcode/model'
+import { TAttachedDoc, TClass, TDoc } from '@velcode/model-core'
+import preference, { TPreference } from '@velcode/model-preference'
+import presentation from '@velcode/model-presentation'
+import view from '@velcode/model-view'
+import type { Asset, IntlString, Resource } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
 
 import { buildActions } from './actions'
 import { buildNotifications } from './notification'
 import activity from './plugin'
 
-export { activityId } from '@hcengineering/activity'
+export { activityId } from '@velcode/activity'
 export { activityOperation, migrateMessagesSpace } from './migration'
 
 export const DOMAIN_ACTIVITY = 'activity' as Domain

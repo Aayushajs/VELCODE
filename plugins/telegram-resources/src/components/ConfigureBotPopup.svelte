@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { CodeForm, Icon, IconCheckmark, Label, Loading, Modal, ModernButton } from '@hcengineering/ui'
-  import presentation from '@hcengineering/presentation'
-  import { getEmbeddedLabel, getMetadata, IntlString } from '@hcengineering/platform'
-  import { concatLink, getCurrentAccount } from '@hcengineering/core'
+  import { CodeForm, Icon, IconCheckmark, Label, Loading, Modal, ModernButton } from '@velcode/ui'
+  import presentation from '@velcode/presentation'
+  import { getEmbeddedLabel, getMetadata, IntlString } from '@velcode/platform'
+  import { concatLink, getCurrentAccount } from '@velcode/core'
   import { createEventDispatcher, onMount } from 'svelte'
 
   import telegram from '../plugin'

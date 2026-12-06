@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { SortingOrder, WithLookup } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import tags from '@hcengineering/tags'
-  import { Component, IconMoreV2, Spinner, showPanel, Icon } from '@hcengineering/ui'
-  import { showMenu } from '@hcengineering/view-resources'
-  import time, { ToDo, ToDoPriority, WorkSlot } from '@hcengineering/time'
+  import { SortingOrder, WithLookup } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import tags from '@velcode/tags'
+  import { Component, IconMoreV2, Spinner, showPanel, Icon } from '@velcode/ui'
+  import { showMenu } from '@velcode/view-resources'
+  import time, { ToDo, ToDoPriority, WorkSlot } from '@velcode/time'
   import plugin from '../plugin'
   import ToDoDuration from './ToDoDuration.svelte'
   import WorkItemPresenter from './WorkItemPresenter.svelte'

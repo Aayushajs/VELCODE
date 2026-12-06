@@ -13,23 +13,23 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import notification, { type NotificationType } from '@hcengineering/notification'
-import { type Asset, type IntlString } from '@hcengineering/platform'
-import type { BuildModelKey, KeyFilterPreset, Viewlet, ViewletDescriptor } from '@hcengineering/view'
-import questions from '@hcengineering/model-questions'
-import contact from '@hcengineering/contact'
-import tracker from '@hcengineering/model-tracker'
-import attachment from '@hcengineering/model-attachment'
-import print from '@hcengineering/model-print'
-import setting, { getRoleAttributeProps } from '@hcengineering/setting'
+import activity from '@velcode/activity'
+import notification, { type NotificationType } from '@velcode/notification'
+import { type Asset, type IntlString } from '@velcode/platform'
+import type { BuildModelKey, KeyFilterPreset, Viewlet, ViewletDescriptor } from '@velcode/view'
+import questions from '@velcode/model-questions'
+import contact from '@velcode/contact'
+import tracker from '@velcode/model-tracker'
+import attachment from '@velcode/model-attachment'
+import print from '@velcode/model-print'
+import setting, { getRoleAttributeProps } from '@velcode/setting'
 import {
   type Training,
   type TrainingAttempt,
   trainingId,
   type TrainingRequest,
   TrainingSpecialIds
-} from '@hcengineering/training'
+} from '@velcode/training'
 
 import {
   AccountRole,
@@ -38,13 +38,13 @@ import {
   type FindOptions,
   type Permission,
   type Ref
-} from '@hcengineering/core'
-import { Prop, type Builder } from '@hcengineering/model'
+} from '@velcode/core'
+import { Prop, type Builder } from '@velcode/model'
 
-import contacts from '@hcengineering/model-contact'
-import core from '@hcengineering/model-core'
-import view, { classPresenter, createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
+import contacts from '@velcode/model-contact'
+import core from '@velcode/model-core'
+import view, { classPresenter, createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
 import training from './plugin'
 import {
   TTraining,
@@ -56,7 +56,7 @@ import {
 } from './types'
 import { roles } from './roles'
 export { trainingOperation } from './migration'
-export { trainingId } from '@hcengineering/training/src/index'
+export { trainingId } from '@velcode/training/src/index'
 export { default } from './plugin'
 
 export function createModel (builder: Builder): void {

@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import board, { boardId } from '@hcengineering/board'
-import { type Ref, type StatusCategory } from '@hcengineering/core'
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
+import board, { boardId } from '@velcode/board'
+import { type Ref, type StatusCategory } from '@velcode/core'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import type { AnyComponent } from '@velcode/ui/src/types'
 
 export default mergeIds(boardId, board, {
   string: {

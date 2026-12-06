@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { IntlString, Metadata, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { Class, Ref } from '@hcengineering/core'
-import { Channel } from '@hcengineering/chunter'
+import type { IntlString, Metadata, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { Class, Ref } from '@velcode/core'
+import { Channel } from '@velcode/chunter'
 
 import { OnboardingChannel } from './types'
 

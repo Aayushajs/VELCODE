@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import type { Review } from '@hcengineering/recruit'
-  import recruit from '@hcengineering/recruit'
-  import { Icon } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import type { Review } from '@velcode/recruit'
+  import recruit from '@velcode/recruit'
+  import { Icon } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
 
   export let value: Review
   export let inline: boolean = false

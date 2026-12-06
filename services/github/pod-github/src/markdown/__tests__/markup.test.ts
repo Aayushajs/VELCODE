@@ -14,9 +14,9 @@
 //
 
 /* eslint-env jest */
-import { setMetadata } from '@hcengineering/platform'
-import serverCore from '@hcengineering/server-core'
-import { jsonToHTML, htmlToJSON } from '@hcengineering/text'
+import { setMetadata } from '@velcode/platform'
+import serverCore from '@velcode/server-core'
+import { jsonToHTML, htmlToJSON } from '@velcode/text'
 import { markupToMarkdown, markdownToMarkup, parseMessageMarkdown, serializeMessage } from '..'
 import { appendGuestLinkToModel, stripGuestLink } from '../../sync/guest'
 import { GithubKit } from '../extensions'

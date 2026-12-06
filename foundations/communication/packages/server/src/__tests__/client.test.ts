@@ -11,10 +11,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { MeasureContext, WorkspaceUuid, PersonUuid, Account } from '@hcengineering/core'
-import { HulylakeWorkspaceClient, getWorkspaceClient } from '@hcengineering/hulylake-client'
-import { getClient as getAccountClient } from '@hcengineering/account-client'
-import { loadMessages } from '@hcengineering/communication-shared'
+import { MeasureContext, WorkspaceUuid, PersonUuid, Account } from '@velcode/core'
+import { HulylakeWorkspaceClient, getWorkspaceClient } from '@velcode/hulylake-client'
+import { getClient as getAccountClient } from '@velcode/account-client'
+import { loadMessages } from '@velcode/communication-shared'
 import {
   CardID,
   MessageID,
@@ -23,17 +23,17 @@ import {
   SocialID,
   FindMessagesOptions,
   BlobID
-} from '@hcengineering/communication-types'
-import { DbAdapter } from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-types'
+import { DbAdapter } from '@velcode/communication-sdk-types'
 import { LowLevelClient } from '../client'
 import { Blob } from '../blob'
 import { Metadata } from '../types'
 
 // Mock dependencies
-jest.mock('@hcengineering/hulylake-client')
-jest.mock('@hcengineering/account-client')
-jest.mock('@hcengineering/communication-shared')
-jest.mock('@hcengineering/server-token', () => ({
+jest.mock('@velcode/hulylake-client')
+jest.mock('@velcode/account-client')
+jest.mock('@velcode/communication-shared')
+jest.mock('@velcode/server-token', () => ({
   generateToken: jest.fn(() => 'mock-token')
 }))
 

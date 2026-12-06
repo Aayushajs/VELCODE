@@ -11,10 +11,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type QuerySelector } from '@hcengineering/core'
-import { getEmbeddedLabel, type IntlString } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui'
-import view from '@hcengineering/view-resources/src/plugin'
+import { type QuerySelector } from '@velcode/core'
+import { getEmbeddedLabel, type IntlString } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui'
+import view from '@velcode/view-resources/src/plugin'
 import plugin from './plugin'
 
 export interface Mode {

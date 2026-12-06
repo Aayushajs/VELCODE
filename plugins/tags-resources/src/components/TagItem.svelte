@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Asset } from '@hcengineering/platform'
-  import { TagElement, TagReference } from '@hcengineering/tags'
+  import { Asset } from '@velcode/platform'
+  import { TagElement, TagReference } from '@velcode/tags'
   import {
     ActionIcon,
     AnySvelteComponent,
@@ -23,7 +23,7 @@
     getPlatformColorDef,
     themeStore,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tags from '../plugin'
   import { getTagStyle, tagLevel } from '../utils'

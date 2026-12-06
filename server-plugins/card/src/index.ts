@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { Metadata, Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { TriggerFunc } from '@hcengineering/server-core'
-import { type Presenter } from '@hcengineering/server-notification'
+import type { Metadata, Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { TriggerFunc } from '@velcode/server-core'
+import { type Presenter } from '@velcode/server-notification'
 
 /**
  * @public

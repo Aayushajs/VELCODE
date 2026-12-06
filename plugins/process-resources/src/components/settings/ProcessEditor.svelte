@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, SortingOrder } from '@hcengineering/core'
-  import { createQuery, getClient, MessageBox, IconDownload } from '@hcengineering/presentation'
-  import { Process, State, Transition } from '@hcengineering/process'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
+  import { Ref, SortingOrder } from '@velcode/core'
+  import { createQuery, getClient, MessageBox, IconDownload } from '@velcode/presentation'
+  import { Process, State, Transition } from '@velcode/process'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
   import {
     ButtonIcon,
     ButtonMenu,
@@ -32,9 +32,9 @@
     secondNavSeparators,
     showPopup,
     IconLink
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { exportProcess } from '../../exporter'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import process from '../../plugin'
   import ContextEditor from './ContextEditor.svelte'

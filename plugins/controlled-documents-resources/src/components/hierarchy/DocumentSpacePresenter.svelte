@@ -22,10 +22,10 @@
     type ProjectDocument,
     ProjectDocumentTree,
     getDocumentName
-  } from '@hcengineering/controlled-documents'
-  import { type Doc, type Ref, type Space, WithLookup } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  } from '@velcode/controlled-documents'
+  import { type Doc, type Ref, type Space, WithLookup } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
   import {
     type Action,
     IconEdit,
@@ -34,9 +34,9 @@
     getPlatformColorForTextDef,
     navigate,
     themeStore
-  } from '@hcengineering/ui'
-  import { ActionGroup } from '@hcengineering/view'
-  import { TreeItem, TreeNode, getActions as getContributedActions } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { ActionGroup } from '@velcode/view'
+  import { TreeItem, TreeNode, getActions as getContributedActions } from '@velcode/view-resources'
 
   import { getDocumentIdFromFragment, getProjectDocumentLink } from '../../navigation'
   import {

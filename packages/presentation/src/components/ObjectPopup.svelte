@@ -20,9 +20,9 @@
     type DocumentQuery,
     type FindOptions,
     type Ref
-  } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { Label } from '@hcengineering/ui'
+  } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import presentation, { searchFor, type SearchItem } from '..'
   import { ObjectCreate, type ObjectSearchCategory } from '../types'

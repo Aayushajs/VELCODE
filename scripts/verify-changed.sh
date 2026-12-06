@@ -48,7 +48,7 @@ run_validate_with_transient_retry() {
 
   # When workspace package declarations are stale, TS can fail with missing module declarations.
   # Do one targeted rebuild and retry validate once.
-  if rg -n "Cannot find module '@hcengineering/|or its corresponding type declarations" "$out_file" >/dev/null 2>&1; then
+  if rg -n "Cannot find module '@velcode/|or its corresponding type declarations" "$out_file" >/dev/null 2>&1; then
     echo "Detected likely transient workspace declaration error. Rebuilding $pkg and retrying validate once..."
     run_rush rebuild -t "$pkg"
     run_rush validate -t "$pkg"

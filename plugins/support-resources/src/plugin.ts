@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import support, { supportId } from '@hcengineering/support'
+import { mergeIds } from '@velcode/platform'
+import support, { supportId } from '@velcode/support'
 
 export default mergeIds(supportId, support, {})

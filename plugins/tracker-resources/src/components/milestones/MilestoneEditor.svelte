@@ -13,18 +13,18 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Issue, IssueTemplate, Milestone, Project, TrackerEvents } from '@hcengineering/tracker'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Issue, IssueTemplate, Milestone, Project, TrackerEvents } from '@velcode/tracker'
+  import { Analytics } from '@velcode/analytics'
   import {
     ButtonKind,
     ButtonShape,
     ButtonSize,
     DatePresenter,
     deviceOptionsStore as deviceInfo
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher, afterUpdate } from 'svelte'
   import { activeMilestone } from '../../issues'
   import tracker from '../../plugin'

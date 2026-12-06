@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Breadcrumb, Header, IconAdd, Label, Loading, ModernButton, Scroller, showPopup } from '@hcengineering/ui'
-  import { MessageBox } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { Analytics } from '@hcengineering/analytics'
-  import { type ApiTokenInfo } from '@hcengineering/account-client'
+  import { Breadcrumb, Header, IconAdd, Label, Loading, ModernButton, Scroller, showPopup } from '@velcode/ui'
+  import { MessageBox } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { Analytics } from '@velcode/analytics'
+  import { type ApiTokenInfo } from '@velcode/account-client'
   import { getAccountClient } from '../utils'
   import { onMount } from 'svelte'
-  import { themeStore } from '@hcengineering/theme'
+  import { themeStore } from '@velcode/theme'
   import ApiTokenCreatePopup from './ApiTokenCreatePopup.svelte'
   import ApiDocsSection from './ApiDocsSection.svelte'
 

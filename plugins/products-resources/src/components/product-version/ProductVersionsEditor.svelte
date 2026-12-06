@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Product } from '@hcengineering/products'
-  import { type Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Button, IconAdd, Label, Scroller, Section, showPopup } from '@hcengineering/ui'
-  import { Table, openDocFromRef } from '@hcengineering/view-resources'
+  import { Product } from '@velcode/products'
+  import { type Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Button, IconAdd, Label, Scroller, Section, showPopup } from '@velcode/ui'
+  import { Table, openDocFromRef } from '@velcode/view-resources'
 
   import products from '../../plugin'
   import CreateProductVersion from './CreateProductVersion.svelte'

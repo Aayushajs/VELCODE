@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type Room, RoomAccess } from '@hcengineering/love'
+import { type Room, RoomAccess } from '@velcode/love'
 
 export function getDefaultRoomAccess (isOffice: boolean): RoomAccess {
   return isOffice ? RoomAccess.Knock : RoomAccess.Open

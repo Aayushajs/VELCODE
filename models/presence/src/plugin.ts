@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { presenceId } from '@hcengineering/presence'
-import presence from '@hcengineering/presence-resources/src/plugin'
+import { mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { presenceId } from '@velcode/presence'
+import presence from '@velcode/presence-resources/src/plugin'
 
 export default mergeIds(presenceId, presence, {
   component: {

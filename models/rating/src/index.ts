@@ -11,10 +11,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import core, { type AccountUuid, type PersonId } from '@hcengineering/core'
-import { type Builder, Model } from '@hcengineering/model'
-import { TAttachedDoc, TDoc } from '@hcengineering/model-core'
-import presentation from '@hcengineering/model-presentation'
+import core, { type AccountUuid, type PersonId } from '@velcode/core'
+import { type Builder, Model } from '@velcode/model'
+import { TAttachedDoc, TDoc } from '@velcode/model-core'
+import presentation from '@velcode/model-presentation'
 import {
   DOMAIN_PERSON_RATING,
   DOMAIN_RATING_REACTION,
@@ -22,13 +22,13 @@ import {
   type DocReaction,
   type PersonRating,
   type ReactionKind
-} from '@hcengineering/rating'
-import view from '@hcengineering/view'
-import workbench, { WidgetType } from '@hcengineering/workbench'
+} from '@velcode/rating'
+import view from '@velcode/view'
+import workbench, { WidgetType } from '@velcode/workbench'
 import { createActions } from './actions'
 import rating from './plugin'
 
-export { ratingId } from '@hcengineering/rating'
+export { ratingId } from '@velcode/rating'
 export { ratingOperation } from './migration'
 
 @Model(rating.class.DocReaction, core.class.Doc, DOMAIN_RATING_REACTION)

@@ -14,14 +14,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment, { Attachment } from '@hcengineering/attachment'
-  import { AttachmentPresenter } from '@hcengineering/attachment-resources'
-  import { SharedMessage } from '@hcengineering/gmail'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
+  import attachment, { Attachment } from '@velcode/attachment'
+  import { AttachmentPresenter } from '@velcode/attachment-resources'
+  import { SharedMessage } from '@velcode/gmail'
+  import { createQuery } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
   import gmail from '../plugin'
   import FullMessageContent from './FullMessageContent.svelte'
-  import core from '@hcengineering/core'
+  import core from '@velcode/core'
 
   export let message: SharedMessage
 

@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import testManagement, { testManagementId } from '@hcengineering/test-management'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import testManagement, { testManagementId } from '@velcode/test-management'
 
 export default mergeIds(testManagementId, testManagement, {
   string: {

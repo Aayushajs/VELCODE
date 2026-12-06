@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Doc } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Process, State } from '@hcengineering/process'
-  import { makeRank } from '@hcengineering/rank'
-  import { Button, IconAdd, Label } from '@hcengineering/ui'
-  import { SortableDocList } from '@hcengineering/view-resources'
+  import core, { Doc } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Process, State } from '@velcode/process'
+  import { makeRank } from '@velcode/rank'
+  import { Button, IconAdd, Label } from '@velcode/ui'
+  import { SortableDocList } from '@velcode/view-resources'
   import plugin from '../../plugin'
   import StateInlineEditor from './StateInlineEditor.svelte'
 

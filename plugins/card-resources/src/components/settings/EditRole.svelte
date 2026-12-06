@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
+  import contact from '@velcode/contact'
   import core, {
     AnyAttribute,
     AttributePermission,
@@ -23,8 +23,8 @@
     notEmpty,
     Permission,
     Ref
-  } from '@hcengineering/core'
-  import { AttributeEditor, MessageBox, createQuery, getClient } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import { AttributeEditor, MessageBox, createQuery, getClient } from '@velcode/presentation'
   import {
     ButtonIcon,
     Icon,
@@ -37,15 +37,15 @@
     getCurrentResolvedLocation,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
-  import { ObjectBoxPopup } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { ObjectBoxPopup } from '@velcode/view-resources'
 
-  import { MasterTag, Role } from '@hcengineering/card'
-  import { clearSettingsStore } from '@hcengineering/setting-resources'
-  import settingRes from '@hcengineering/setting-resources/src/plugin'
+  import { MasterTag, Role } from '@velcode/card'
+  import { clearSettingsStore } from '@velcode/setting-resources'
+  import settingRes from '@velcode/setting-resources/src/plugin'
   import { createEventDispatcher } from 'svelte'
   import cardPlugin from '../../plugin'
-  import { IntlString } from '@hcengineering/platform'
+  import { IntlString } from '@velcode/platform'
 
   export let _id: Ref<Role>
   export let readonly: boolean = false

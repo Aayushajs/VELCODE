@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { createQuery } from '@hcengineering/presentation'
+  import { Card } from '@velcode/card'
+  import { createQuery } from '@velcode/presentation'
   import process from '../plugin'
 
   import RequestsExtension from './RequestsExtension.svelte'

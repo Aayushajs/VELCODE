@@ -21,10 +21,10 @@
     type Doc,
     type IdMap,
     type Ref
-  } from '@hcengineering/core'
-  import { translateCB } from '@hcengineering/platform'
-  import { createQuery, KeyedAttribute } from '@hcengineering/presentation'
-  import { TagElement, TagReference } from '@hcengineering/tags'
+  } from '@velcode/core'
+  import { translateCB } from '@velcode/platform'
+  import { createQuery, KeyedAttribute } from '@velcode/presentation'
+  import { TagElement, TagReference } from '@velcode/tags'
   import {
     Button,
     getEventPopupPositionElement,
@@ -34,7 +34,7 @@
     ShowMore,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tags from '../plugin'
   import TagItem from './TagItem.svelte'

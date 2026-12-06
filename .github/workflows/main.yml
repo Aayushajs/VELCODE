@@ -572,7 +572,7 @@ jobs:
         run: node common/scripts/install-run-rush.js install
 
       - name: Build sanity-tests suite
-        run: node common/scripts/install-run-rush.js build -t @hcengineering/tests-sanity
+        run: node common/scripts/install-run-rush.js build -t @velcode/tests-sanity
 
       - name: Login to Docker Hub
         if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
@@ -599,7 +599,7 @@ jobs:
       - name: Run API tests
         run: |
           cd ./ws-tests/api-tests
-          node ../../common/scripts/install-run-rush.js validate --to @hcengineering/api-tests
+          node ../../common/scripts/install-run-rush.js validate --to @velcode/api-tests
           node ../../common/scripts/install-run-rushx.js api-test --verbose
       - name: Install Playwright
         run: |

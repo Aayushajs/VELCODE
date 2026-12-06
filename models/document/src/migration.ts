@@ -23,8 +23,8 @@ import {
   type CollaborativeDoc,
   type Doc,
   type AccountUuid
-} from '@hcengineering/core'
-import { type Document, type DocumentSnapshot, type Teamspace } from '@hcengineering/document'
+} from '@velcode/core'
+import { type Document, type DocumentSnapshot, type Teamspace } from '@velcode/document'
 import {
   migrateSpaceRanks,
   tryMigrate,
@@ -33,15 +33,15 @@ import {
   type MigrationClient,
   type MigrationDocumentQuery,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
-import { DOMAIN_ACTIVITY } from '@hcengineering/model-activity'
-import core, { DOMAIN_SPACE, getAccountUuidBySocialKey, getSocialKeyByOldAccount } from '@hcengineering/model-core'
-import { DOMAIN_NOTIFICATION } from '@hcengineering/notification'
-import { type Asset } from '@hcengineering/platform'
-import { makeRank } from '@hcengineering/rank'
+} from '@velcode/model'
+import { DOMAIN_ACTIVITY } from '@velcode/model-activity'
+import core, { DOMAIN_SPACE, getAccountUuidBySocialKey, getSocialKeyByOldAccount } from '@velcode/model-core'
+import { DOMAIN_NOTIFICATION } from '@velcode/notification'
+import { type Asset } from '@velcode/platform'
+import { makeRank } from '@velcode/rank'
 
-import { loadCollabYdoc, saveCollabYdoc, yDocCopyXmlField } from '@hcengineering/collaboration'
-import attachment, { DOMAIN_ATTACHMENT } from '@hcengineering/model-attachment'
+import { loadCollabYdoc, saveCollabYdoc, yDocCopyXmlField } from '@velcode/collaboration'
+import attachment, { DOMAIN_ATTACHMENT } from '@velcode/model-attachment'
 import document, { documentId, DOMAIN_DOCUMENT } from './index'
 
 async function migrateDocumentIcons (client: MigrationClient): Promise<void> {

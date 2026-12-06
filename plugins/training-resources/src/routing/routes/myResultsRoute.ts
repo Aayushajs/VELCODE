@@ -2,9 +2,9 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import { isEnum } from '@hcengineering/core'
-import { trainingId, TrainingSpecialIds } from '@hcengineering/training'
-import { getCurrentLocation, type Location } from '@hcengineering/ui'
+import { isEnum } from '@velcode/core'
+import { trainingId, TrainingSpecialIds } from '@velcode/training'
+import { getCurrentLocation, type Location } from '@velcode/ui'
 import type { Route, RouteParams } from '../utils/Route'
 
 export enum MyResultsRouteTab {

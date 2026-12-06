@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AccountRole, Ref, Space, getCurrentAccount } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { HeaderButton, showPopup } from '@hcengineering/ui'
-  import { openDoc } from '@hcengineering/view-resources'
-  import { Analytics } from '@hcengineering/analytics'
-  import { DocumentEvents } from '@hcengineering/document'
+  import core, { AccountRole, Ref, Space, getCurrentAccount } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { HeaderButton, showPopup } from '@velcode/ui'
+  import { openDoc } from '@velcode/view-resources'
+  import { Analytics } from '@velcode/analytics'
+  import { DocumentEvents } from '@velcode/document'
 
   import document from '../plugin'
   import { getDocumentIdFromFragment } from '../utils'

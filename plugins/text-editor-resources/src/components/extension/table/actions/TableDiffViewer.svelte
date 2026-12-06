@@ -14,11 +14,11 @@
 //
 -->
 <script lang="ts">
-  import { markdownToMarkup } from '@hcengineering/text-markdown'
-  import presentation, { Card } from '@hcengineering/presentation'
-  import textEditor from '@hcengineering/text-editor'
+  import { markdownToMarkup } from '@velcode/text-markdown'
+  import presentation, { Card } from '@velcode/presentation'
+  import textEditor from '@velcode/text-editor'
   import { createEventDispatcher } from 'svelte'
-  import type { TableMetadata } from '@hcengineering/view'
+  import type { TableMetadata } from '@velcode/view'
 
   import MarkupDiffViewer from '../../../MarkupDiffViewer.svelte'
   import TableSourceInfo from './TableSourceInfo.svelte'

@@ -59,19 +59,19 @@ rush test
 
 ## Packages
 
-### `@hcengineering/platform-rig`
+### `@velcode/platform-rig`
 
 A set of utilities for managing platform configurations and profiles.
 
-### `@hcengineering/measurements`
+### `@velcode/measurements`
 
 Utilities for handling various measurement-related tasks.
 
-### `@hcengineering/measurements-otlp`
+### `@velcode/measurements-otlp`
 
 OpenTelemetry-based utilities for measurements and telemetry.
 
-### `@hcengineering/postgres-base`
+### `@velcode/postgres-base`
 
 Base utilities for working with PostgreSQL databases.
 

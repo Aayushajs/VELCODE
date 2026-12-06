@@ -14,12 +14,12 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Document } from '@hcengineering/document'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import type { Action, AnySvelteComponent } from '@hcengineering/ui'
-  import { IconMoreH, Menu, navigate, showPopup, NavItem, ButtonIcon } from '@hcengineering/ui'
+  import { Document } from '@velcode/document'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import type { Action, AnySvelteComponent } from '@velcode/ui'
+  import { IconMoreH, Menu, navigate, showPopup, NavItem, ButtonIcon } from '@velcode/ui'
   import { getDocumentLink } from '../../utils'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
 
   export let doc: Document
   export let icon: Asset | AnySvelteComponent | undefined = undefined

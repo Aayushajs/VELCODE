@@ -22,11 +22,11 @@
     Ref,
     Space,
     mergeQueries
-  } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient, reduceCalls } from '@hcengineering/presentation'
-  import { AnyComponent, AnySvelteComponent } from '@hcengineering/ui'
-  import { BuildModelKey, ViewOptionModel, ViewOptions, Viewlet } from '@hcengineering/view'
+  } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient, reduceCalls } from '@velcode/presentation'
+  import { AnyComponent, AnySvelteComponent } from '@velcode/ui'
+  import { BuildModelKey, ViewOptionModel, ViewOptions, Viewlet } from '@velcode/view'
   import { createEventDispatcher, onDestroy } from 'svelte'
   import { SelectionFocusProvider } from '../../selection'
   import { claimResultCountOwner, releaseResultCountOwner, setResultCount } from '../../stores'

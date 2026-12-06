@@ -13,12 +13,12 @@ import core, {
   type TxCUD,
   type WorkspaceUuid,
   type IntegrationKind
-} from '@hcengineering/core'
-import { getAccountsFromTxes, getSocialKeyByOldEmail } from '@hcengineering/model-core'
-import { getAccountClient } from '@hcengineering/server-client'
-import { createDummyStorageAdapter, wrapPipeline, type PipelineFactory } from '@hcengineering/server-core'
-import { createBackupPipeline, createEmptyBroadcastOps } from '@hcengineering/server-pipeline'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/core'
+import { getAccountsFromTxes, getSocialKeyByOldEmail } from '@velcode/model-core'
+import { getAccountClient } from '@velcode/server-client'
+import { createDummyStorageAdapter, wrapPipeline, type PipelineFactory } from '@velcode/server-core'
+import { createBackupPipeline, createEmptyBroadcastOps } from '@velcode/server-pipeline'
+import { generateToken } from '@velcode/server-token'
 import type { Db } from 'mongodb'
 
 /**

@@ -21,8 +21,8 @@
     ButtonIcon,
     showPopup,
     PopupResult
-  } from '@hcengineering/ui'
-  import { MeetingMinutes, Room } from '@hcengineering/love'
+  } from '@velcode/ui'
+  import { MeetingMinutes, Room } from '@velcode/love'
   import { onDestroy } from 'svelte'
 
   import RoomModal from '../../RoomModal.svelte'

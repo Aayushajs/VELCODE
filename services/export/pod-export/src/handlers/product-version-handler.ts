@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { generateId, type Data, type Ref } from '@hcengineering/core'
-import productsPlugin, { ProductVersionState, type Product, type ProductVersion } from '@hcengineering/products'
+import { generateId, type Data, type Ref } from '@velcode/core'
+import productsPlugin, { ProductVersionState, type Product, type ProductVersion } from '@velcode/products'
 
 import { type CustomExportHandler } from '../workspace/types'
 

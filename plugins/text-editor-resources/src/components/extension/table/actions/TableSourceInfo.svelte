@@ -14,11 +14,11 @@
 //
 -->
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import { IconWithEmoji, getClient } from '@hcengineering/presentation'
-  import ui, { Icon, Label } from '@hcengineering/ui'
-  import view, { type TableMetadata } from '@hcengineering/view'
-  import textEditor from '@hcengineering/text-editor'
+  import core from '@velcode/core'
+  import { IconWithEmoji, getClient } from '@velcode/presentation'
+  import ui, { Icon, Label } from '@velcode/ui'
+  import view, { type TableMetadata } from '@velcode/view'
+  import textEditor from '@velcode/text-editor'
 
   export let metadata: TableMetadata
 

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocUpdateMessage } from '@hcengineering/activity'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Attachment } from '@hcengineering/attachment'
-  import { getOrBuildObject } from '@hcengineering/view-resources'
+  import { DocUpdateMessage } from '@velcode/activity'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Attachment } from '@velcode/attachment'
+  import { getOrBuildObject } from '@velcode/view-resources'
 
   import attachment from '../../plugin'
   import AttachmentPresenter from '../AttachmentPresenter.svelte'

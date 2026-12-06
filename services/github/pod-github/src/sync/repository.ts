@@ -11,8 +11,8 @@ import core, {
   TxOperations,
   generateId,
   withContext
-} from '@hcengineering/core'
-import github, { DocSyncInfo, GithubIntegrationRepository, GithubProject } from '@hcengineering/github'
+} from '@velcode/core'
+import github, { DocSyncInfo, GithubIntegrationRepository, GithubProject } from '@velcode/github'
 import { Endpoints } from '@octokit/types'
 import {
   Repository,

@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Asset, IntlString } from '@hcengineering/platform'
+  import type { Asset, IntlString } from '@velcode/platform'
   import type { AnySvelteComponent } from '../types'
 
   import Icon from './Icon.svelte'

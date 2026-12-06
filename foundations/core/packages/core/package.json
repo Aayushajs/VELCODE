@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/core",
+  "name": "@velcode/core",
   "version": "0.7.26",
   "main": "lib/index.js",
   "svelte": "src/index.ts",
@@ -28,7 +28,7 @@
     "_phase:validate": "compile validate"
   },
   "devDependencies": {
-    "@hcengineering/platform-rig": "workspace:^0.7.21",
+    "@velcode/platform-rig": "workspace:^0.7.21",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "eslint-plugin-import": "^2.26.0",
     "eslint-plugin-promise": "^6.1.1",
@@ -45,9 +45,9 @@
     "eslint-plugin-svelte": "^2.35.1"
   },
   "dependencies": {
-    "@hcengineering/platform": "workspace:^0.7.20",
-    "@hcengineering/analytics": "workspace:^0.7.19",
-    "@hcengineering/measurements": "workspace:^0.7.19",
+    "@velcode/platform": "workspace:^0.7.20",
+    "@velcode/analytics": "workspace:^0.7.19",
+    "@velcode/measurements": "workspace:^0.7.19",
     "fast-equals": "^5.2.2"
   },
   "repository": {

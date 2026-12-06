@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { type Blob, type CollaborativeDoc, type Ref, generateId } from '@hcengineering/core'
-import { encodeDocumentId } from '@hcengineering/collaborator-client'
-import { OK, Severity, Status, getMetadata, setPlatformStatus } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
+import { type Blob, type CollaborativeDoc, type Ref, generateId } from '@velcode/core'
+import { encodeDocumentId } from '@velcode/collaborator-client'
+import { OK, Severity, Status, getMetadata, setPlatformStatus } from '@velcode/platform'
+import presentation from '@velcode/presentation'
 import { Doc as Ydoc } from 'yjs'
 
 import plugin from '../plugin'

@@ -14,8 +14,8 @@
 -->
 
 <script lang="ts">
-  import contactPlugin, { getFirstName, getLastName } from '@hcengineering/contact'
-  import { getMetadata } from '@hcengineering/platform'
+  import contactPlugin, { getFirstName, getLastName } from '@velcode/contact'
+  import { getMetadata } from '@velcode/platform'
 
   export let name: string | null | undefined = undefined
 

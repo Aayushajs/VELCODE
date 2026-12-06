@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee, Person, getName } from '@hcengineering/contact'
-  import { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import { Task } from '@hcengineering/task'
-  import { getClient } from '@hcengineering/presentation'
-  import { UsersPopup, employeeByIdStore } from '@hcengineering/contact-resources'
-  import { AttributeModel } from '@hcengineering/view'
-  import { eventToHTMLElement, showPopup } from '@hcengineering/ui'
-  import { getObjectPresenter } from '@hcengineering/view-resources'
-  import { IntlString, getEmbeddedLabel } from '@hcengineering/platform'
+  import contact, { Employee, Person, getName } from '@velcode/contact'
+  import { Class, Doc, Ref, Space } from '@velcode/core'
+  import { Task } from '@velcode/task'
+  import { getClient } from '@velcode/presentation'
+  import { UsersPopup, employeeByIdStore } from '@velcode/contact-resources'
+  import { AttributeModel } from '@velcode/view'
+  import { eventToHTMLElement, showPopup } from '@velcode/ui'
+  import { getObjectPresenter } from '@velcode/view-resources'
+  import { IntlString, getEmbeddedLabel } from '@velcode/platform'
   import task from '../plugin'
 
   export let value: Ref<Person> | Person | null | undefined

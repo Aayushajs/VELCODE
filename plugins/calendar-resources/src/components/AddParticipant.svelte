@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Person } from '@hcengineering/contact'
-  import { CreateGuest, getPersonRefByPersonId } from '@hcengineering/contact-resources'
-  import { Ref, type PersonId } from '@hcengineering/core'
-  import { IntlString, translateCB } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { Integration } from '@hcengineering/setting'
-  import { themeStore } from '@hcengineering/theme'
-  import { Button, IconAdd, closePopup, registerFocus, resizeObserver, showPopup } from '@hcengineering/ui'
+  import contact, { Person } from '@velcode/contact'
+  import { CreateGuest, getPersonRefByPersonId } from '@velcode/contact-resources'
+  import { Ref, type PersonId } from '@velcode/core'
+  import { IntlString, translateCB } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import setting, { Integration } from '@velcode/setting'
+  import { themeStore } from '@velcode/theme'
+  import { Button, IconAdd, closePopup, registerFocus, resizeObserver, showPopup } from '@velcode/ui'
   import { afterUpdate, createEventDispatcher, onMount } from 'svelte'
   import calendar from '../plugin'
   import ParticipantsPopup from './ParticipantsPopup.svelte'

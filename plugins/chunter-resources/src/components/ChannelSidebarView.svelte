@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { createQuery } from '@hcengineering/presentation'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { Widget } from '@hcengineering/workbench'
-  import { ActivityMessage } from '@hcengineering/activity'
-  import { ChatWidgetTab } from '@hcengineering/chunter'
-  import { Presence } from '@hcengineering/presence-resources'
-  import { updateTabData } from '@hcengineering/workbench-resources'
+  import { createQuery } from '@velcode/presentation'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { DocNotifyContext } from '@velcode/notification'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { Widget } from '@velcode/workbench'
+  import { ActivityMessage } from '@velcode/activity'
+  import { ChatWidgetTab } from '@velcode/chunter'
+  import { Presence } from '@velcode/presence-resources'
+  import { updateTabData } from '@velcode/workbench-resources'
 
   import Channel from './Channel.svelte'
   import { closeThreadInSidebarChannel } from '../navigation'

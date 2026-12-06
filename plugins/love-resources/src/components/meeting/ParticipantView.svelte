@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { formatName, Person } from '@hcengineering/contact'
-  import { Avatar, getPersonByPersonRefStore } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
-  import { Loading } from '@hcengineering/ui'
+  import { formatName, Person } from '@velcode/contact'
+  import { Avatar, getPersonByPersonRefStore } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
+  import { Loading } from '@velcode/ui'
   import MicDisabled from '../icons/MicDisabled.svelte'
   import { onDestroy, onMount } from 'svelte'
   import {

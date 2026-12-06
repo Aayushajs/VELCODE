@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Markup } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import presentation, { MessageViewer, getFileUrl, getImageSize, imageSizeToRatio } from '@hcengineering/presentation'
-  import { EmptyMarkup } from '@hcengineering/text'
-  import textEditor, { RefAction } from '@hcengineering/text-editor'
+  import { Markup } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import presentation, { MessageViewer, getFileUrl, getImageSize, imageSizeToRatio } from '@velcode/presentation'
+  import { EmptyMarkup } from '@velcode/text'
+  import textEditor, { RefAction } from '@velcode/text-editor'
   import {
     ActionIcon,
     ButtonSize,
@@ -17,14 +17,14 @@
     getPopupPositionElement,
     registerFocus,
     resizeObserver
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import StyledTextEditor from './StyledTextEditor.svelte'
 
   import { EditorKitOptions } from '../kits/editor-kit'
   import { addTableHandler } from '../utils'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import { type FileAttachFunction } from './extension/types'
   import { inlineCommandsConfig } from './extensions'
 

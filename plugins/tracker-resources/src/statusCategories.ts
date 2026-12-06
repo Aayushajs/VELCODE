@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Ref, Status, StatusCategory } from '@hcengineering/core'
+import type { Ref, Status, StatusCategory } from '@velcode/core'
 
 /**
  * Status selectors group statuses by category only when there are at least this many statuses.

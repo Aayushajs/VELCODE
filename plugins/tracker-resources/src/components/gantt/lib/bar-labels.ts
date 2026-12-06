@@ -2,7 +2,7 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { Issue } from '@hcengineering/tracker'
+import type { Issue } from '@velcode/tracker'
 
 /**
  * The set of values a configurable bar-label slot can resolve to.

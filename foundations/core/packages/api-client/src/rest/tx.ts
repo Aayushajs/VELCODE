@@ -36,7 +36,7 @@ import {
   TxOperations,
   type TxResult,
   type WithLookup
-} from '@hcengineering/core'
+} from '@velcode/core'
 import { RestClientImpl } from './rest'
 
 export async function createRestTxOperations (

@@ -22,8 +22,8 @@ import {
   type Ref,
   type Space,
   type TxOperations
-} from '@hcengineering/core'
-import core from '@hcengineering/model-core'
+} from '@velcode/core'
+import core from '@velcode/model-core'
 import { type ExportState } from './types'
 
 /**

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type WorkspaceConfiguration } from '@hcengineering/core'
+import { type WorkspaceConfiguration } from '@velcode/core'
 
 /**
  * Returns whether the workspace init script should be executed for a freshly

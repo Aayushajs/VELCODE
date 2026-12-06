@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 /* eslint-disable @typescript-eslint/no-unused-vars */
-import { type Attachment } from '@hcengineering/attachment'
-import card from '@hcengineering/card'
-import contact, { type Employee, type Person } from '@hcengineering/contact'
+import { type Attachment } from '@velcode/attachment'
+import card from '@velcode/card'
+import contact, { type Employee, type Person } from '@velcode/contact'
 import documents, {
   type ControlledDocument,
   type DocumentCategory,
   type DocumentMeta,
   DocumentState
-} from '@hcengineering/controlled-documents'
+} from '@velcode/controlled-documents'
 import {
   type AccountUuid,
   generateId,
@@ -29,10 +29,10 @@ import {
   type Ref,
   SocialIdType,
   type TxOperations
-} from '@hcengineering/core'
-import document, { type Document } from '@hcengineering/document'
-import core from '@hcengineering/model-core'
-import tracker, { type Issue, type Project } from '@hcengineering/tracker'
+} from '@velcode/core'
+import document, { type Document } from '@velcode/document'
+import core from '@velcode/model-core'
+import tracker, { type Issue, type Project } from '@velcode/tracker'
 import * as fs from 'fs'
 import sizeOf from 'image-size'
 import * as yaml from 'js-yaml'

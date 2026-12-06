@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AggregateValue, Ref } from '@hcengineering/core'
+  import { AggregateValue, Ref } from '@velcode/core'
   import ComponentPresenter from './ComponentPresenter.svelte'
-  import { Component } from '@hcengineering/tracker'
+  import { Component } from '@velcode/tracker'
 
   import { componentStore } from '../../component'
 

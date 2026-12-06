@@ -12,11 +12,11 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import calendar, { Event } from '@hcengineering/calendar'
-import contact from '@hcengineering/contact'
-import { AccountUuid, Doc, MeasureContext, PersonId, Ref, Space, WorkspaceUuid } from '@hcengineering/core'
-import notification from '@hcengineering/notification'
-import { IntlString } from '@hcengineering/platform'
+import calendar, { Event } from '@velcode/calendar'
+import contact from '@velcode/contact'
+import { AccountUuid, Doc, MeasureContext, PersonId, Ref, Space, WorkspaceUuid } from '@velcode/core'
+import notification from '@velcode/notification'
+import { IntlString } from '@velcode/platform'
 import { getClient } from './utils'
 
 export enum MeetingNotificationType {

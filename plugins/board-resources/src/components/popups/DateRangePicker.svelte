@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Card } from '@hcengineering/board'
-  import calendar from '@hcengineering/calendar'
-  import { DocumentUpdate } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import task from '@hcengineering/task'
-  import { Label, Button, DateRangePresenter, Component } from '@hcengineering/ui'
+  import { Card } from '@velcode/board'
+  import calendar from '@velcode/calendar'
+  import { DocumentUpdate } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import task from '@velcode/task'
+  import { Label, Button, DateRangePresenter, Component } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import board from '../../plugin'

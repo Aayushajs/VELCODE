@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DirectMessage } from '@hcengineering/chunter'
-  import contact, { getCurrentEmployee } from '@hcengineering/contact'
-  import { CombineAvatars, employeeRefByAccountUuidStore } from '@hcengineering/contact-resources'
-  import { type Ref, notEmpty } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { SearchEdit } from '@hcengineering/ui'
-  import { openDoc } from '@hcengineering/view-resources'
+  import { DirectMessage } from '@velcode/chunter'
+  import contact, { getCurrentEmployee } from '@velcode/contact'
+  import { CombineAvatars, employeeRefByAccountUuidStore } from '@velcode/contact-resources'
+  import { type Ref, notEmpty } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { SearchEdit } from '@velcode/ui'
+  import { openDoc } from '@velcode/view-resources'
 
   import { userSearch } from '../index'
   import chunter from '../plugin'

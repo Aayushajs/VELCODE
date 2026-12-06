@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { type ServiceStatistics } from '@hcengineering/presentation'
-  import { ticker } from '@hcengineering/ui'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { type ServiceStatistics } from '@velcode/presentation'
+  import { ticker } from '@velcode/ui'
   import MetricsInfo from './statistics/MetricsInfo.svelte'
 
   export let serviceName: string

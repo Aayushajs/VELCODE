@@ -6,14 +6,14 @@
     Fields,
     MappingOperation,
     getAllAttributes
-  } from '@hcengineering/bitrix'
-  import { AnyAttribute, Status } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { getClient, InlineAttributeBarEditor } from '@hcengineering/presentation'
-  import recruit from '@hcengineering/recruit'
-  import task from '@hcengineering/task'
-  import { Button, DropdownLabels, DropdownLabelsIntl, DropdownTextItem, IconAdd } from '@hcengineering/ui'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  } from '@velcode/bitrix'
+  import { AnyAttribute, Status } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { getClient, InlineAttributeBarEditor } from '@velcode/presentation'
+  import recruit from '@velcode/recruit'
+  import task from '@velcode/task'
+  import { Button, DropdownLabels, DropdownLabelsIntl, DropdownTextItem, IconAdd } from '@velcode/ui'
+  import { ObjectBox } from '@velcode/view-resources'
   import bitrix from '../../plugin'
 
   export let mapping: BitrixEntityMapping

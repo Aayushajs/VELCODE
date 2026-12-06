@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import type { Doc } from '@hcengineering/core'
-import { translate } from '@hcengineering/platform'
-import { addNotification, NotificationSeverity } from '@hcengineering/ui'
-import { getCurrentLanguage } from '@hcengineering/theme'
-import view from '@hcengineering/view'
-import { getClient } from '@hcengineering/presentation'
-import { copyMarkdown, SimpleNotification } from '@hcengineering/view-resources'
+import type { Doc } from '@velcode/core'
+import { translate } from '@velcode/platform'
+import { addNotification, NotificationSeverity } from '@velcode/ui'
+import { getCurrentLanguage } from '@velcode/theme'
+import view from '@velcode/view'
+import { getClient } from '@velcode/presentation'
+import { copyMarkdown, SimpleNotification } from '@velcode/view-resources'
 
 import type { CopyAsMarkdownTableProps, CopyRelationshipTableAsMarkdownProps } from '../types'
 import { buildTableMetadata, buildRelationshipTableMetadata } from '../data'

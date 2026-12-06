@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { OK, Severity, Status } from '@hcengineering/platform'
-  import { logIn } from '@hcengineering/workbench'
-  import { signupStore } from '@hcengineering/analytics-providers'
-  import { deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
+  import { OK, Severity, Status } from '@velcode/platform'
+  import { logIn } from '@velcode/workbench'
+  import { signupStore } from '@velcode/analytics-providers'
+  import { deviceOptionsStore as deviceInfo } from '@velcode/ui'
 
   import { loginFormPaddingInline } from '../loginFormLayout'
   import BottomActionComponent from './BottomAction.svelte'

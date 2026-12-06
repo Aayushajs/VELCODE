@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { translateCB } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/theme'
+  import { translateCB } from '@velcode/platform'
+  import { themeStore } from '@velcode/theme'
   import { ticker } from '..'
   import ui from '../plugin'
   import { tooltip } from '../tooltips'

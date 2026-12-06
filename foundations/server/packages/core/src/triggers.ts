@@ -30,10 +30,10 @@ import core, {
   type Tx,
   type TxCreateDoc,
   type WithLookup
-} from '@hcengineering/core'
+} from '@velcode/core'
 
-import { Analytics } from '@hcengineering/analytics'
-import { getResource, type Resource } from '@hcengineering/platform'
+import { Analytics } from '@velcode/analytics'
+import { getResource, type Resource } from '@velcode/platform'
 import type { Trigger, TriggerControl, TriggerFunc } from './types'
 
 import serverCore from './plugin'

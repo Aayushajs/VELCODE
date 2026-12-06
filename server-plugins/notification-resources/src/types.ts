@@ -17,8 +17,8 @@ import {
   DocNotifyContext,
   InboxNotification,
   NotificationProvider
-} from '@hcengineering/notification'
-import { Ref } from '@hcengineering/core'
+} from '@velcode/notification'
+import { Ref } from '@velcode/core'
 
 /**
  * @public

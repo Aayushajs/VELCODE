@@ -13,16 +13,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import core, { DocumentQuery, getCurrentAccount, QuerySelector, Ref } from '@hcengineering/core'
-  import { type Asset, type IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { IModeSelector, resolvedLocationStore } from '@hcengineering/ui'
-  import { SpecialView } from '@hcengineering/workbench-resources'
+  import { Card } from '@velcode/card'
+  import core, { DocumentQuery, getCurrentAccount, QuerySelector, Ref } from '@velcode/core'
+  import { type Asset, type IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { IModeSelector, resolvedLocationStore } from '@velcode/ui'
+  import { SpecialView } from '@velcode/workbench-resources'
   import { createEventDispatcher } from 'svelte'
 
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import time, { ToDo } from '@hcengineering/time'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import time, { ToDo } from '@velcode/time'
   import card from '../../plugin'
 
   export let config: [string, IntlString, object][] = []

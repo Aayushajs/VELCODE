@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { ProcessFunction } from '@hcengineering/process'
-  import { resizeObserver, Scroller, Label } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { ProcessFunction } from '@velcode/process'
+  import { resizeObserver, Scroller, Label } from '@velcode/ui'
   import process from '../../plugin'
   import { createEventDispatcher } from 'svelte'
 

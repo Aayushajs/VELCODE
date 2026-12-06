@@ -23,7 +23,7 @@ import {
   type Version,
   type Data,
   type AccountUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   MongoDbCollection,
   AccountMongoDbCollection,

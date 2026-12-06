@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { CardSelector } from '@hcengineering/card-resources'
-  import { Ref } from '@hcengineering/core'
-  import { Card as CardPopup, getClient } from '@hcengineering/presentation'
-  import { Process } from '@hcengineering/process'
-  import { Dropdown, ListItem } from '@hcengineering/ui'
+  import { Card } from '@velcode/card'
+  import { CardSelector } from '@velcode/card-resources'
+  import { Ref } from '@velcode/core'
+  import { Card as CardPopup, getClient } from '@velcode/presentation'
+  import { Process } from '@velcode/process'
+  import { Dropdown, ListItem } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../plugin'
   import { createExecution } from '../utils'

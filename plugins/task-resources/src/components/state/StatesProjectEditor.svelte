@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { IdMap, Ref, Status, StatusCategory, toIdMap } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { settingsStore } from '@hcengineering/setting-resources'
-  import { ProjectStatus, ProjectType, TaskType } from '@hcengineering/task'
-  import { IconMoreV2, IconOpenedArrow, Label } from '@hcengineering/ui'
-  import { ObjectPresenter, statusStore } from '@hcengineering/view-resources'
+  import core, { IdMap, Ref, Status, StatusCategory, toIdMap } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { settingsStore } from '@velcode/setting-resources'
+  import { ProjectStatus, ProjectType, TaskType } from '@velcode/task'
+  import { IconMoreV2, IconOpenedArrow, Label } from '@velcode/ui'
+  import { ObjectPresenter, statusStore } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import task from '../../plugin'
 

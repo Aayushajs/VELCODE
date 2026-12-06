@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, SortingOrder, Status } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel, getResource } from '@hcengineering/platform'
-  import { AttributeEditor, MessageBox, createQuery, getClient } from '@hcengineering/presentation'
-  import { ClassAttributes, settingsStore } from '@hcengineering/setting-resources'
-  import task, { ProjectType, TaskType, calculateStatuses, findStatusAttr } from '@hcengineering/task'
+  import { Ref, SortingOrder, Status } from '@velcode/core'
+  import { Asset, getEmbeddedLabel, getResource } from '@velcode/platform'
+  import { AttributeEditor, MessageBox, createQuery, getClient } from '@velcode/presentation'
+  import { ClassAttributes, settingsStore } from '@velcode/setting-resources'
+  import task, { ProjectType, TaskType, calculateStatuses, findStatusAttr } from '@velcode/task'
   import {
     ButtonIcon,
     Icon,
@@ -31,8 +31,8 @@
     getCurrentLocation,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
-  import { IconPicker, deleteObjects, statusStore } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { IconPicker, deleteObjects, statusStore } from '@velcode/view-resources'
   import { taskTypeStore } from '../..'
   import plugin from '../../plugin'
   import StatesProjectEditor from '../state/StatesProjectEditor.svelte'

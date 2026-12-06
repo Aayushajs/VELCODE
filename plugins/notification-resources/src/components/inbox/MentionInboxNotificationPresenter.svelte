@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActivityMessagePreview } from '@hcengineering/activity-resources'
-  import { MentionInboxNotification } from '@hcengineering/notification'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import { Doc, Ref, Space } from '@hcengineering/core'
+  import { ActivityMessagePreview } from '@velcode/activity-resources'
+  import { MentionInboxNotification } from '@velcode/notification'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import { Doc, Ref, Space } from '@velcode/core'
 
   import CommonInboxNotificationPresenter from './CommonInboxNotificationPresenter.svelte'
 

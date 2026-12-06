@@ -18,12 +18,12 @@ import activity, {
   type DisplayActivityMessage,
   type DisplayDocUpdateMessage,
   type DocUpdateMessage
-} from '@hcengineering/activity'
-import aiBot from '@hcengineering/ai-bot'
-import { summarizeMessages as aiSummarizeMessages, translate as aiTranslate } from '@hcengineering/ai-bot-resources'
-import { type Channel, type ChatMessage, type DirectMessage, type ThreadMessage } from '@hcengineering/chunter'
-import contact, { type Employee, getCurrentEmployee, getName, type Person } from '@hcengineering/contact'
-import { employeeByAccountStore, employeeByIdStore, PersonIcon } from '@hcengineering/contact-resources'
+} from '@velcode/activity'
+import aiBot from '@velcode/ai-bot'
+import { summarizeMessages as aiSummarizeMessages, translate as aiTranslate } from '@velcode/ai-bot-resources'
+import { type Channel, type ChatMessage, type DirectMessage, type ThreadMessage } from '@velcode/chunter'
+import contact, { type Employee, getCurrentEmployee, getName, type Person } from '@velcode/contact'
+import { employeeByAccountStore, employeeByIdStore, PersonIcon } from '@velcode/contact-resources'
 import core, {
   AccountRole,
   type AccountUuid,
@@ -36,18 +36,18 @@ import core, {
   type Ref,
   type Space,
   type Timestamp
-} from '@hcengineering/core'
-import notification, { type DocNotifyContext, type InboxNotification } from '@hcengineering/notification'
+} from '@velcode/core'
+import notification, { type DocNotifyContext, type InboxNotification } from '@velcode/notification'
 import {
   InboxNotificationsClientImpl,
   isActivityNotification,
   isMentionNotification,
   isReactionNotification
-} from '@hcengineering/notification-resources'
-import { type Asset, getMetadata, translate } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
-import { type AnySvelteComponent, languageStore } from '@hcengineering/ui'
-import { classIcon, getDocLinkTitle, getDocTitle } from '@hcengineering/view-resources'
+} from '@velcode/notification-resources'
+import { type Asset, getMetadata, translate } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
+import { type AnySvelteComponent, languageStore } from '@velcode/ui'
+import { classIcon, getDocLinkTitle, getDocTitle } from '@velcode/view-resources'
 import { get, type Unsubscriber, writable } from 'svelte/store'
 
 import ChannelIcon from './components/ChannelIcon.svelte'
@@ -55,7 +55,7 @@ import DirectIcon from './components/DirectIcon.svelte'
 import { openChannelInSidebar, resetChunterLocIfEqual } from './navigation'
 import chunter from './plugin'
 import { shownTranslatedMessagesStore, translatedMessagesStore, translatingMessagesStore } from './stores'
-import love, { type MeetingMinutes } from '@hcengineering/love'
+import love, { type MeetingMinutes } from '@velcode/love'
 
 export async function getDmName (client: Client, space?: Space): Promise<string> {
   if (space === undefined) {

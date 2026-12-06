@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { AccountClient, IntegrationSecret } from '@hcengineering/account-client'
-import { WorkspaceUuid } from '@hcengineering/core'
-import { calendarIntegrationKind } from '@hcengineering/calendar'
+import { AccountClient, IntegrationSecret } from '@velcode/account-client'
+import { WorkspaceUuid } from '@velcode/core'
+import { calendarIntegrationKind } from '@velcode/calendar'
 
 export async function getWorkspaceTokens (
   accountClient: AccountClient,

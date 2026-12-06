@@ -12,18 +12,18 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { activityId, type ActivityMessage, type DocUpdateMessageViewlet } from '@hcengineering/activity'
-import activity from '@hcengineering/activity-resources/src/plugin'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { type Doc, type Ref } from '@hcengineering/core'
-import type { Location } from '@hcengineering/ui/src/types'
+import { activityId, type ActivityMessage, type DocUpdateMessageViewlet } from '@velcode/activity'
+import activity from '@velcode/activity-resources/src/plugin'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { type Doc, type Ref } from '@velcode/core'
+import type { Location } from '@velcode/ui/src/types'
 import {
   type Action,
   type ActionCategory,
   type ViewAction,
   type ViewActionAvailabilityFunction
-} from '@hcengineering/view'
-import { type NotificationGroup } from '@hcengineering/notification'
+} from '@velcode/view'
+import { type NotificationGroup } from '@velcode/notification'
 
 export default mergeIds(activityId, activity, {
   string: {

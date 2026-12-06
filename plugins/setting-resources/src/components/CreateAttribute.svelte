@@ -23,9 +23,9 @@
     PropertyType,
     Ref,
     Type
-  } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation, { getClient } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import { Asset, getEmbeddedLabel } from '@velcode/platform'
+  import presentation, { getClient } from '@velcode/presentation'
   import {
     AnyComponent,
     ButtonIcon,
@@ -38,10 +38,10 @@
     ModernEditbox,
     showPopup,
     Toggle
-  } from '@hcengineering/ui'
-  import { DropdownIntlItem } from '@hcengineering/ui/src/types'
-  import view from '@hcengineering/view'
-  import { IconPicker } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { DropdownIntlItem } from '@velcode/ui/src/types'
+  import view from '@velcode/view'
+  import { IconPicker } from '@velcode/view-resources'
   import setting from '../plugin'
   import { clearSettingsStore } from '../store'
   import { debug } from 'console'

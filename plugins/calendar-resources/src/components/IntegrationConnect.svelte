@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getMetadata, translate } from '@hcengineering/platform'
-  import { Button, Html, IconClose, Label, themeStore } from '@hcengineering/ui'
+  import { getMetadata, translate } from '@velcode/platform'
+  import { Button, Html, IconClose, Label, themeStore } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import calendar from '../plugin'
-  import { concatLink } from '@hcengineering/core'
-  import presentation from '@hcengineering/presentation'
-  import { calendarId } from '@hcengineering/calendar'
+  import { concatLink } from '@velcode/core'
+  import presentation from '@velcode/presentation'
+  import { calendarId } from '@velcode/calendar'
 
   const dispatch = createEventDispatcher()
 

@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Space } from '@hcengineering/core'
-  import { Card } from '@hcengineering/presentation'
-  import ui from '@hcengineering/ui'
+  import { Space } from '@velcode/core'
+  import { Card } from '@velcode/presentation'
+  import ui from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../plugin'
   import EditRelatedTargets from './EditRelatedTargets.svelte'

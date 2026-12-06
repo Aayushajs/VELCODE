@@ -3,9 +3,9 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import { type Class, type Doc, type DocumentQuery, type FindOptions, type Ref } from '@hcengineering/core'
-import { type Department, type PublicHoliday } from '@hcengineering/hr'
-import { type Project, type WorkingDaysConfig } from '@hcengineering/tracker'
+import { type Class, type Doc, type DocumentQuery, type FindOptions, type Ref } from '@velcode/core'
+import { type Department, type PublicHoliday } from '@velcode/hr'
+import { type Project, type WorkingDaysConfig } from '@velcode/tracker'
 
 import { isCalendarReady } from './calendar-ready'
 import { resolveHolidayScope, resolveHrHolidays } from './hr-holidays'
@@ -13,7 +13,7 @@ import { resolveHolidayScope, resolveHrHolidays } from './hr-holidays'
 /**
  * Structural subset of presentation's LiveQuery wrapper (`createQuery()`).
  * The state machine depends on this interface only, so unit tests can
- * inject plain fakes without importing `@hcengineering/presentation`.
+ * inject plain fakes without importing `@velcode/presentation`.
  */
 export interface LiveQueryLike {
   query: <T extends Doc>(

@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { notEmpty, SearchResultDoc } from '@hcengineering/core'
-  import { getResourceC } from '@hcengineering/platform'
-  import { Icon, type AnySvelteComponent } from '@hcengineering/ui'
+  import { notEmpty, SearchResultDoc } from '@velcode/core'
+  import { getResourceC } from '@velcode/platform'
+  import { Icon, type AnySvelteComponent } from '@velcode/ui'
   import IconWithEmoji from './IconWithEmoji.svelte'
 
   export let value: SearchResultDoc

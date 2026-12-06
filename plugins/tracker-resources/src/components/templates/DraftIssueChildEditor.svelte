@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachmentStyledBox } from '@hcengineering/attachment-resources'
-  import core, { Doc, generateId, type PersonId, Ref } from '@hcengineering/core'
-  import presentation, { DraftController, getClient, KeyedAttribute } from '@hcengineering/presentation'
-  import tags, { TagElement, TagReference } from '@hcengineering/tags'
-  import { TaskType } from '@hcengineering/task'
-  import { TaskKindSelector } from '@hcengineering/task-resources'
+  import { AttachmentStyledBox } from '@velcode/attachment-resources'
+  import core, { Doc, generateId, type PersonId, Ref } from '@velcode/core'
+  import presentation, { DraftController, getClient, KeyedAttribute } from '@velcode/presentation'
+  import tags, { TagElement, TagReference } from '@velcode/tags'
+  import { TaskType } from '@velcode/task'
+  import { TaskKindSelector } from '@velcode/task-resources'
   import {
     Component as ComponentType,
     Issue,
@@ -26,8 +26,8 @@
     IssuePriority,
     Milestone,
     Project
-  } from '@hcengineering/tracker'
-  import { Button, Component, EditBox } from '@hcengineering/ui'
+  } from '@velcode/tracker'
+  import { Button, Component, EditBox } from '@velcode/ui'
   import { createEventDispatcher, onDestroy } from 'svelte'
   import tracker from '../../plugin'
   import AssigneeEditor from '../issues/AssigneeEditor.svelte'

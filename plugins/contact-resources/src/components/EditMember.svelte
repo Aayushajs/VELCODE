@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Contact, Member, Organization } from '@hcengineering/contact'
-  import { Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Scroller } from '@hcengineering/ui'
+  import contact, { Contact, Member, Organization } from '@velcode/contact'
+  import { Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Scroller } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
   import ExpandRightDouble from './icons/ExpandRightDouble.svelte'
   import OrganizationCard from './OrganizationCard.svelte'

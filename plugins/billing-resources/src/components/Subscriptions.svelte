@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type SubscriptionData, SubscriptionType } from '@hcengineering/account-client'
-  import { type SubscribeRequest, type CheckoutStatus } from '@hcengineering/payment-client'
-  import { Tier } from '@hcengineering/billing'
-  import { getMetadata, translate } from '@hcengineering/platform'
-  import presentation, { getClient, MessageBox } from '@hcengineering/presentation'
-  import { type Ref, SortingOrder, UsageStatus } from '@hcengineering/core'
+  import { type SubscriptionData, SubscriptionType } from '@velcode/account-client'
+  import { type SubscribeRequest, type CheckoutStatus } from '@velcode/payment-client'
+  import { Tier } from '@velcode/billing'
+  import { getMetadata, translate } from '@velcode/platform'
+  import presentation, { getClient, MessageBox } from '@velcode/presentation'
+  import { type Ref, SortingOrder, UsageStatus } from '@velcode/core'
   import {
     IconCheckmark,
     Label,
@@ -32,7 +32,7 @@
     showPopup,
     addNotification,
     NotificationSeverity
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onMount, onDestroy } from 'svelte'
 
   import plugin from '../plugin'

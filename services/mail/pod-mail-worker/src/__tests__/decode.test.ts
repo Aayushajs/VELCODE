@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 import { decodeContent, decodeEncodedWords } from '../decode'
-import { MeasureContext } from '@hcengineering/core'
+import { MeasureContext } from '@velcode/core'
 
 jest.mock(
   '../config',

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import card, { MasterTag } from '@hcengineering/card'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { IconWithEmoji, getClient } from '@hcengineering/presentation'
-  import { Icon, Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import card, { MasterTag } from '@velcode/card'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { IconWithEmoji, getClient } from '@velcode/presentation'
+  import { Icon, Label } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let _class: Ref<Class<Doc>>
 

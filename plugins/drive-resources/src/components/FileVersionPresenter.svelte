@@ -15,12 +15,12 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { type FileVersion } from '@hcengineering/drive'
-  import { FilePreviewPopup } from '@hcengineering/presentation'
-  import { showPopup } from '@hcengineering/ui'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { WithLookup } from '@velcode/core'
+  import { type FileVersion } from '@velcode/drive'
+  import { FilePreviewPopup } from '@velcode/presentation'
+  import { showPopup } from '@velcode/ui'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
 
   import { formatFileVersion } from '../utils'
 

@@ -14,8 +14,8 @@
 -->
 
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import { NavLink } from '@hcengineering/presentation'
+  import { Label } from '@velcode/ui'
+  import { NavLink } from '@velcode/presentation'
 
   import { BottomAction } from '../index'
   import { getHref } from '../utils'

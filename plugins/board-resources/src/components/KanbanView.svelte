@@ -14,7 +14,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/board'
+  import { Card } from '@velcode/board'
   import {
     CategoryType,
     Class,
@@ -25,12 +25,12 @@
     Ref,
     Status,
     WithLookup
-  } from '@hcengineering/core'
-  import { Kanban as KanbanUI } from '@hcengineering/kanban'
-  import { ActionContext, createQuery } from '@hcengineering/presentation'
-  import type { DocWithRank, Project } from '@hcengineering/task'
-  import task, { getStates } from '@hcengineering/task'
-  import { typeStore } from '@hcengineering/task-resources'
+  } from '@velcode/core'
+  import { Kanban as KanbanUI } from '@velcode/kanban'
+  import { ActionContext, createQuery } from '@velcode/presentation'
+  import type { DocWithRank, Project } from '@velcode/task'
+  import task, { getStates } from '@velcode/task'
+  import { typeStore } from '@velcode/task-resources'
   import {
     ListSelectionProvider,
     SelectDirection,
@@ -41,7 +41,7 @@
     setGroupByValues,
     showMenu,
     statusStore
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import { onMount } from 'svelte'
   import KanbanCard from './KanbanCard.svelte'
   import ListHeader from './ListHeader.svelte'

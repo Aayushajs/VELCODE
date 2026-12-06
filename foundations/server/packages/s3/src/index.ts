@@ -27,8 +27,8 @@ import core, {
   type Ref,
   type WorkspaceDataId,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
+} from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
 import serverCore, {
   NoSuchKeyError,
   getDataId,
@@ -38,10 +38,10 @@ import serverCore, {
   type StorageConfig,
   type StorageConfiguration,
   type UploadedObjectInfo
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import { Readable } from 'stream'
 
-import { removeAllObjects, type BucketInfo } from '@hcengineering/storage'
+import { removeAllObjects, type BucketInfo } from '@velcode/storage'
 import type { ReadableStream } from 'stream/web'
 
 export interface S3Config extends StorageConfig {

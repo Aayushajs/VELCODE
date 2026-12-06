@@ -17,11 +17,11 @@ import {
   type MigrationClient,
   type MigrationUpgradeClient,
   tryMigrate
-} from '@hcengineering/model'
-import { DOMAIN_PREFERENCE } from '@hcengineering/preference'
-import workbench, { type WorkbenchTab } from '@hcengineering/workbench'
-import core, { type AccountUuid, DOMAIN_TX } from '@hcengineering/core'
-import { getAccountUuidBySocialKey, getSocialKeyByOldAccount } from '@hcengineering/model-core'
+} from '@velcode/model'
+import { DOMAIN_PREFERENCE } from '@velcode/preference'
+import workbench, { type WorkbenchTab } from '@velcode/workbench'
+import core, { type AccountUuid, DOMAIN_TX } from '@velcode/core'
+import { getAccountUuidBySocialKey, getSocialKeyByOldAccount } from '@velcode/model-core'
 
 import { workbenchId } from '.'
 

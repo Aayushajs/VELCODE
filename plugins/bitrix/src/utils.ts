@@ -1,5 +1,5 @@
-import attachment, { Attachment } from '@hcengineering/attachment'
-import contact, { Channel, Organization } from '@hcengineering/contact'
+import attachment, { Attachment } from '@velcode/attachment'
+import contact, { Channel, Organization } from '@velcode/contact'
 import core, {
   AnyAttribute,
   AttachedDoc,
@@ -17,11 +17,11 @@ import core, {
   WithLookup,
   generateId,
   type Blob as PlatformBlob
-} from '@hcengineering/core'
-import { Message } from '@hcengineering/gmail'
-import recruit, { Applicant, Candidate, Vacancy } from '@hcengineering/recruit'
-import tags, { TagCategory, TagElement, TagReference } from '@hcengineering/tags'
-import task from '@hcengineering/task'
+} from '@velcode/core'
+import { Message } from '@velcode/gmail'
+import recruit, { Applicant, Candidate, Vacancy } from '@velcode/recruit'
+import tags, { TagCategory, TagElement, TagReference } from '@velcode/tags'
+import task from '@velcode/task'
 import bitrix, {
   BitrixEntityMapping,
   BitrixEntityType,

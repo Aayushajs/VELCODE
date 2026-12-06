@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocumentQuery, Ref, Space } from '@hcengineering/core'
-  import { Button } from '@hcengineering/ui'
-  import type { TestProject, TestResult } from '@hcengineering/test-management'
-  import { selectionStore } from '@hcengineering/view-resources'
+  import { DocumentQuery, Ref, Space } from '@velcode/core'
+  import { Button } from '@velcode/ui'
+  import type { TestProject, TestResult } from '@velcode/test-management'
+  import { selectionStore } from '@velcode/view-resources'
 
   import testManagement from '../../plugin'
   import { showTestRunnerPanel } from '../../utils'

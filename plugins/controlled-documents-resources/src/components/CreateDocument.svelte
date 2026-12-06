@@ -16,11 +16,11 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { AttachedData, Class, generateId, Mixin, Ref, SortingOrder } from '@hcengineering/core'
-  import { Card, createQuery, getClient } from '@hcengineering/presentation'
-  import { createFocusManager, EditBox, FocusHandler } from '@hcengineering/ui'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { AttachedData, Class, generateId, Mixin, Ref, SortingOrder } from '@velcode/core'
+  import { Card, createQuery, getClient } from '@velcode/presentation'
+  import { createFocusManager, EditBox, FocusHandler } from '@velcode/ui'
+  import { ObjectBox } from '@velcode/view-resources'
   import {
     type ControlledDocument,
     type DocumentTemplate,
@@ -28,7 +28,7 @@
     type ChangeControl,
     type DocumentSpace,
     DocumentState
-  } from '@hcengineering/controlled-documents'
+  } from '@velcode/controlled-documents'
 
   import { createControlledDocFromTemplate } from '../docutils'
   import documents from '../plugin'

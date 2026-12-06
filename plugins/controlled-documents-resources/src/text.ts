@@ -18,13 +18,13 @@ import documents, {
   type EditorMode,
   type ControlledDocument,
   type DocumentReviewRequest
-} from '@hcengineering/controlled-documents'
-import { generateId, type Ref } from '@hcengineering/core'
-import { getCurrentEmployee } from '@hcengineering/contact'
-import { RequestStatus } from '@hcengineering/request'
-import { getClient } from '@hcengineering/presentation'
-import { type ActionContext } from '@hcengineering/text-editor'
-import { getNodeElement, selectNode } from '@hcengineering/text-editor-resources'
+} from '@velcode/controlled-documents'
+import { generateId, type Ref } from '@velcode/core'
+import { getCurrentEmployee } from '@velcode/contact'
+import { RequestStatus } from '@velcode/request'
+import { getClient } from '@velcode/presentation'
+import { type ActionContext } from '@velcode/text-editor'
+import { getNodeElement, selectNode } from '@velcode/text-editor-resources'
 
 import { showAddCommentPopupFx } from './stores/editors/document'
 import { $editorMode } from './stores/editors/document/editor'

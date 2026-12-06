@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-import { translate, type Resources } from '@hcengineering/platform'
-import { getCurrentLanguage } from '@hcengineering/theme'
-import { type FileUploadOptions } from '@hcengineering/uploader'
-import { addNotification, NotificationSeverity } from '@hcengineering/ui'
-import view from '@hcengineering/view'
+import { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
+import { translate, type Resources } from '@velcode/platform'
+import { getCurrentLanguage } from '@velcode/theme'
+import { type FileUploadOptions } from '@velcode/uploader'
+import { addNotification, NotificationSeverity } from '@velcode/ui'
+import view from '@velcode/view'
 
 import { record } from './recording'
 import RecorderExt from './components/RecorderExt.svelte'

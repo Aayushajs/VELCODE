@@ -15,18 +15,18 @@
 -->
 <script lang="ts">
   /* eslint-disable @typescript-eslint/no-unused-vars */
-  import attachment from '@hcengineering/attachment'
-  import { AttachmentRefInput } from '@hcengineering/attachment-resources'
-  import contact, { Channel, Contact, Person, getName as getContactName } from '@hcengineering/contact'
-  import { Avatar } from '@hcengineering/contact-resources'
-  import core, { Ref, SortingOrder, generateId, getCurrentAccount } from '@hcengineering/core'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { getEmbeddedLabel, getResource } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { Integration } from '@hcengineering/setting'
-  import type { NewTelegramMessage, SharedTelegramMessage, TelegramMessage } from '@hcengineering/telegram'
-  import templates, { TemplateDataProvider } from '@hcengineering/templates'
-  import { jsonToHTML, markupToJSON } from '@hcengineering/text'
+  import attachment from '@velcode/attachment'
+  import { AttachmentRefInput } from '@velcode/attachment-resources'
+  import contact, { Channel, Contact, Person, getName as getContactName } from '@velcode/contact'
+  import { Avatar } from '@velcode/contact-resources'
+  import core, { Ref, SortingOrder, generateId, getCurrentAccount } from '@velcode/core'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { getEmbeddedLabel, getResource } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import setting, { Integration } from '@velcode/setting'
+  import type { NewTelegramMessage, SharedTelegramMessage, TelegramMessage } from '@velcode/telegram'
+  import templates, { TemplateDataProvider } from '@velcode/templates'
+  import { jsonToHTML, markupToJSON } from '@velcode/text'
   import {
     Button,
     Icon,
@@ -37,7 +37,7 @@
     eventToHTMLElement,
     showPopup,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher, onDestroy } from 'svelte'
   import telegram from '../plugin'
   import Connect from './Connect.svelte'

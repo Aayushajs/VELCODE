@@ -13,12 +13,12 @@
 
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { createNotificationsQuery, createQuery } from '@hcengineering/presentation'
-  import { CheckBox, Loading, Spinner } from '@hcengineering/ui'
-  import { AccountRole, Doc, getCurrentAccount } from '@hcengineering/core'
-  import notification, { ActivityNotificationViewlet, InboxNotification } from '@hcengineering/notification'
-  import { Card } from '@hcengineering/card'
-  import { Notification, NotificationType } from '@hcengineering/communication-types'
+  import { createNotificationsQuery, createQuery } from '@velcode/presentation'
+  import { CheckBox, Loading, Spinner } from '@velcode/ui'
+  import { AccountRole, Doc, getCurrentAccount } from '@velcode/core'
+  import notification, { ActivityNotificationViewlet, InboxNotification } from '@velcode/notification'
+  import { Card } from '@velcode/card'
+  import { Notification, NotificationType } from '@velcode/communication-types'
 
   import InboxCardIcon from './InboxCardIcon.svelte'
   import InboxCardTitle from './InboxCardTitle.svelte'
@@ -26,7 +26,7 @@
   import LegacyNotifications from './legacy/LegacyNotifications.svelte'
   import { NavigationItem } from '../type'
   import { NavigationClient } from '../client'
-  import { isReactionNotification } from '@hcengineering/notification-resources'
+  import { isReactionNotification } from '@velcode/notification-resources'
 
   export let navClient: NavigationClient
   export let navItem: NavigationItem

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { releaseStream } from '@hcengineering/media'
+import { releaseStream } from '@velcode/media'
 import type { CameraPosition, CameraSize } from './types'
 
 export interface StreamComposerConfig {

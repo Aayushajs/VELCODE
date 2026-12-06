@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { AccountRole } from '@hcengineering/core'
-import { getMetadata } from '@hcengineering/platform'
-import type { InviteSettings } from '@hcengineering/setting'
+import { AccountRole } from '@velcode/core'
+import { getMetadata } from '@velcode/platform'
+import type { InviteSettings } from '@velcode/setting'
 import {
   DEFAULT_INVITE_LINK_GENERATOR_ROLES,
   getDefaultInviterRoles,
@@ -27,8 +27,8 @@ import {
   resolveInviteSettings
 } from '../inviteSettingsUtils'
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     getMetadata: jest.fn()

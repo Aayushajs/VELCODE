@@ -12,27 +12,27 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import card, { Card, CardSpace, type CreateCardExtension, MasterTag } from '@hcengineering/card'
+  import card, { Card, CardSpace, type CreateCardExtension, MasterTag } from '@velcode/card'
   import presentation, {
     createQuery,
     getClient,
     getCommunicationClient,
     SpaceSelector
-  } from '@hcengineering/presentation'
+  } from '@velcode/presentation'
   import { createEventDispatcher } from 'svelte'
-  import core, { Data, generateId, Ref, Markup, notEmpty, getCurrentAccount } from '@hcengineering/core'
-  import { getResource, translate, getEmbeddedLabel } from '@hcengineering/platform'
-  import { Label, Modal, ModernEditbox, languageStore, showPopup, Component } from '@hcengineering/ui'
-  import { AttachmentStyledBox } from '@hcengineering/attachment-resources'
-  import { EmptyMarkup } from '@hcengineering/text'
-  import { Employee, getCurrentEmployee } from '@hcengineering/contact'
-  import { SelectUsersPopup, employeeByIdStore, permissionsStore } from '@hcengineering/contact-resources'
-  import view from '@hcengineering/view'
+  import core, { Data, generateId, Ref, Markup, notEmpty, getCurrentAccount } from '@velcode/core'
+  import { getResource, translate, getEmbeddedLabel } from '@velcode/platform'
+  import { Label, Modal, ModernEditbox, languageStore, showPopup, Component } from '@velcode/ui'
+  import { AttachmentStyledBox } from '@velcode/attachment-resources'
+  import { EmptyMarkup } from '@velcode/text'
+  import { Employee, getCurrentEmployee } from '@velcode/contact'
+  import { SelectUsersPopup, employeeByIdStore, permissionsStore } from '@velcode/contact-resources'
+  import view from '@velcode/view'
 
   import { createCard, getRootType, isBaseTypeWithSubtypes } from '../utils'
   import CardCollaborators from './CardCollaborators.svelte'
   import { TypeSelector } from '../index'
-  import { canCreateObject } from '@hcengineering/view-resources'
+  import { canCreateObject } from '@velcode/view-resources'
 
   export let title: string = ''
   export let type: Ref<MasterTag> | null = card.types.Document

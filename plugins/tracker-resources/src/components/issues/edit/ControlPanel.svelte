@@ -13,20 +13,20 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { EmployeeBox, getPersonRefByPersonIdCb } from '@hcengineering/contact-resources'
-  import core, { Class, ClassifierKind, Doc, Mixin, Ref } from '@hcengineering/core'
-  import { AttributeBarEditor, createQuery, getClient, KeyedAttribute } from '@hcengineering/presentation'
-  import { Person } from '@hcengineering/contact'
-  import tags from '@hcengineering/tags'
-  import type { Issue } from '@hcengineering/tracker'
-  import { Component, Label } from '@hcengineering/ui'
+  import { EmployeeBox, getPersonRefByPersonIdCb } from '@velcode/contact-resources'
+  import core, { Class, ClassifierKind, Doc, Mixin, Ref } from '@velcode/core'
+  import { AttributeBarEditor, createQuery, getClient, KeyedAttribute } from '@velcode/presentation'
+  import { Person } from '@velcode/contact'
+  import tags from '@velcode/tags'
+  import type { Issue } from '@velcode/tracker'
+  import { Component, Label } from '@velcode/ui'
   import {
     getDocMixins,
     getFiltredKeys,
     isCollectionAttr,
     ObjectBox,
     restrictionStore
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
 
   import tracker from '../../../plugin'
   import ComponentEditor from '../../components/ComponentEditor.svelte'
@@ -40,7 +40,7 @@
   import StartDateEditor from '../StartDateEditor.svelte'
   import StatusEditor from '../StatusEditor.svelte'
   import SchedulingModeEditor from '../SchedulingModeEditor.svelte'
-  import notification from '@hcengineering/notification'
+  import notification from '@velcode/notification'
 
   export let issue: Issue
   export let showAllMixins: boolean = false

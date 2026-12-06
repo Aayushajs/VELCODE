@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type Tag } from '@hcengineering/card'
+import { type Tag } from '@velcode/card'
 import {
   type Association,
   type Attribute,
@@ -21,7 +21,7 @@ import {
   type Doc,
   generateId,
   type Ref
-} from '@hcengineering/core'
+} from '@velcode/core'
 import { type UnifiedDoc } from '../types'
 import { v4 as uuid } from 'uuid'
 

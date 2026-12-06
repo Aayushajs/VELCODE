@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { SortingOrder } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import documents, { Document, DocumentMeta, getDocumentName } from '@hcengineering/controlled-documents'
+  import { SortingOrder } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Icon, tooltip } from '@velcode/ui'
+  import documents, { Document, DocumentMeta, getDocumentName } from '@velcode/controlled-documents'
 
   import document from '../plugin'
 

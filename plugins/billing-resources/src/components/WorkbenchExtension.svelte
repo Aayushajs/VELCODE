@@ -15,10 +15,10 @@
 <script lang="ts">
   import { onMount } from 'svelte'
 
-  import { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { getMetadata } from '@hcengineering/platform'
-  import { pushNavFooterComponent, pushRootBarComponent } from '@hcengineering/ui'
-  import presentation from '@hcengineering/presentation'
+  import { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { getMetadata } from '@velcode/platform'
+  import { pushNavFooterComponent, pushRootBarComponent } from '@velcode/ui'
+  import presentation from '@velcode/presentation'
 
   import billing from '../plugin'
   import { getWorkspaceInfo } from '../utils'

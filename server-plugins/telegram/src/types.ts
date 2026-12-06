@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { ActivityMessage } from '@hcengineering/activity'
-import { AccountUuid, Ref } from '@hcengineering/core'
-import { InboxNotification } from '@hcengineering/notification'
+import { ActivityMessage } from '@velcode/activity'
+import { AccountUuid, Ref } from '@velcode/core'
+import { InboxNotification } from '@velcode/notification'
 
 export type TelegramQueueMessage = TelegramNotificationQueueMessage | TelegramWorkspaceSubscriptionQueueMessage
 

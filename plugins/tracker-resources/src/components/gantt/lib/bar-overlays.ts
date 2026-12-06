@@ -11,8 +11,8 @@
 // different name; the user-facing UI label remains "Overdue" because
 // that is the term users actually use.
 //
-import type { Ref } from '@hcengineering/core'
-import type { Issue, IssueStatus } from '@hcengineering/tracker'
+import type { Ref } from '@velcode/core'
+import type { Issue, IssueStatus } from '@velcode/tracker'
 import type { GanttBarIssueLike } from './bar-colors'
 
 /**

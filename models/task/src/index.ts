@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { Person } from '@hcengineering/contact'
-import contact from '@hcengineering/contact'
+import type { Person } from '@velcode/contact'
+import contact from '@velcode/contact'
 import {
   DOMAIN_MODEL,
   IndexKind,
@@ -24,7 +24,7 @@ import {
   type Status,
   type StatusCategory,
   type Timestamp
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   ArrOf,
   Collection,
@@ -42,9 +42,9 @@ import {
   TypeString,
   UX,
   type Builder
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import chunter from '@hcengineering/model-chunter'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import chunter from '@velcode/model-chunter'
 import core, {
   TAttachedDoc,
   TClass,
@@ -52,17 +52,17 @@ import core, {
   TSpaceType,
   TSpaceTypeDescriptor,
   TTypedSpace
-} from '@hcengineering/model-core'
-import { createPublicLinkAction } from '@hcengineering/model-guest'
+} from '@velcode/model-core'
+import { createPublicLinkAction } from '@velcode/model-guest'
 import view, {
   classPresenter,
   createAction,
   template,
   actionTemplates as viewTemplates
-} from '@hcengineering/model-view'
-import { getEmbeddedLabel, type Asset, type IntlString, type Resource } from '@hcengineering/platform'
-import setting from '@hcengineering/setting'
-import tags from '@hcengineering/tags'
+} from '@velcode/model-view'
+import { getEmbeddedLabel, type Asset, type IntlString, type Resource } from '@velcode/platform'
+import setting from '@velcode/setting'
+import tags from '@velcode/tags'
 import {
   type KanbanCard,
   type Project,
@@ -76,13 +76,13 @@ import {
   type TaskTypeClass,
   type TaskTypeDescriptor,
   type TaskTypeKind
-} from '@hcengineering/task'
-import { PaletteColorIndexes } from '@hcengineering/ui/src/colors'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
+} from '@velcode/task'
+import { PaletteColorIndexes } from '@velcode/ui/src/colors'
+import type { AnyComponent } from '@velcode/ui/src/types'
 
 import task from './plugin'
 
-export { createProjectType, taskId } from '@hcengineering/task'
+export { createProjectType, taskId } from '@velcode/task'
 export { createSequence, migrateDefaultStatusesBase, taskOperation } from './migration'
 export { default } from './plugin'
 

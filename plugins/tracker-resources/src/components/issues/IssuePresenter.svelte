@@ -13,19 +13,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel } from '@hcengineering/platform'
-  import { taskTypeStore } from '@hcengineering/task-resources'
-  import TaskTypeIcon from '@hcengineering/task-resources/src/components/taskTypes/TaskTypeIcon.svelte'
-  import type { Issue } from '@hcengineering/tracker'
-  import { AnySvelteComponent, HighlightedText, Icon, tooltip } from '@hcengineering/ui'
+  import { WithLookup } from '@velcode/core'
+  import { Asset, getEmbeddedLabel } from '@velcode/platform'
+  import { taskTypeStore } from '@velcode/task-resources'
+  import TaskTypeIcon from '@velcode/task-resources/src/components/taskTypes/TaskTypeIcon.svelte'
+  import type { Issue } from '@velcode/tracker'
+  import { AnySvelteComponent, HighlightedText, Icon, tooltip } from '@velcode/ui'
   import {
     DocNavLink,
     ObjectMention,
     rawSearchTextStore,
     searchHighlightEnabledStore
-  } from '@hcengineering/view-resources'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  } from '@velcode/view-resources'
+  import { ObjectPresenterType } from '@velcode/view'
 
   import tracker from '../../plugin'
 

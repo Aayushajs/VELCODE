@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Card } from '@hcengineering/board'
-  import { getClient } from '@hcengineering/presentation'
-  import { CheckBox, Label } from '@hcengineering/ui'
-  import { statusStore } from '@hcengineering/view-resources'
-  import core, { Status, TxProcessor } from '@hcengineering/core'
+  import type { Card } from '@velcode/board'
+  import { getClient } from '@velcode/presentation'
+  import { CheckBox, Label } from '@velcode/ui'
+  import { statusStore } from '@velcode/view-resources'
+  import core, { Status, TxProcessor } from '@velcode/core'
   import board from '../../plugin'
 
   export let value: Card

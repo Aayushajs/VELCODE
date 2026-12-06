@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type WithLookup } from '@hcengineering/core'
-  import drive, { type Resource } from '@hcengineering/drive'
-  import { Image, getClient, remToPx } from '@hcengineering/presentation'
-  import { Icon } from '@hcengineering/ui'
+  import { type WithLookup } from '@velcode/core'
+  import drive, { type Resource } from '@velcode/drive'
+  import { Image, getClient, remToPx } from '@velcode/presentation'
+  import { Icon } from '@velcode/ui'
 
   import IconFolderThumbnail from './icons/FolderThumbnail.svelte'
 

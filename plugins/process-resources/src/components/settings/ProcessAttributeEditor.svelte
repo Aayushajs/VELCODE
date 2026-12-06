@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AnyAttribute, Class, Doc, generateId, Ref, RefTo } from '@hcengineering/core'
-  import { getAttributeEditor, getAttributePresenterClass, getClient } from '@hcengineering/presentation'
-  import { Process, SlotModel } from '@hcengineering/process'
-  import { AnySvelteComponent } from '@hcengineering/ui'
+  import core, { AnyAttribute, Class, Doc, generateId, Ref, RefTo } from '@velcode/core'
+  import { getAttributeEditor, getAttributePresenterClass, getClient } from '@velcode/presentation'
+  import { Process, SlotModel } from '@velcode/process'
+  import { AnySvelteComponent } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { getContext } from '../../utils'
   import ProcessAttribute from '../ProcessAttribute.svelte'

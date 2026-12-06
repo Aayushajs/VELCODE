@@ -6,29 +6,29 @@
 // obtain a copy of the License at https://www.eclipse.org/legal/epl-2.0
 //
 
-import { markdownToMarkup } from '@hcengineering/text-markdown'
+import { markdownToMarkup } from '@velcode/text-markdown'
 import { formatMarkupForCell } from '../cardTableFormatter'
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     translate: jest.fn(async (str: unknown) => String(str))
   }
 })
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   getClient: jest.fn()
 }))
 
 // converter-resources transitively pulls in svelte; only isIntlString is used
 // by cardTableFormatter and is not exercised by these round-trip tests.
-jest.mock('@hcengineering/converter-resources', () => ({
+jest.mock('@velcode/converter-resources', () => ({
   isIntlString: (value: unknown) => typeof value === 'string' && /^[a-z][a-z0-9-]*:[a-zA-Z][a-zA-Z0-9_]*:.+/.test(value)
 }))
 
 // Mirror of escapeMarkdownTableCellContent / escapeMarkdownLinkText from
-// @hcengineering/converter-resources so we don't pull svelte into Jest.
+// @velcode/converter-resources so we don't pull svelte into Jest.
 function escapeMarkdownTableCellContent (value: string): string {
   return value
     .replace(/\\/g, '\\\\')

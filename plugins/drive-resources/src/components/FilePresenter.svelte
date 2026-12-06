@@ -15,12 +15,12 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { File } from '@hcengineering/drive'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { WithLookup } from '@velcode/core'
+  import { File } from '@velcode/drive'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
 
   import { formatFileVersion, getFileTypeIcon } from '../utils'
 

@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { ContextId, parseContext, Process, SelectedExecutionContext, UserResult } from '@hcengineering/process'
-  import { Button, eventToHTMLElement, SelectPopup, showPopup } from '@hcengineering/ui'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { ContextId, parseContext, Process, SelectedExecutionContext, UserResult } from '@velcode/process'
+  import { Button, eventToHTMLElement, SelectPopup, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import ContextCriteria from '../criterias/ContextCriteria.svelte'
 

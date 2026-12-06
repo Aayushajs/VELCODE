@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import hr, { hrId } from '@hcengineering/hr'
-import { type IntlString, mergeIds } from '@hcengineering/platform'
+import hr, { hrId } from '@velcode/hr'
+import { type IntlString, mergeIds } from '@velcode/platform'
 
 export default mergeIds(hrId, hr, {
   string: {

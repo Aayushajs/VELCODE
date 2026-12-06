@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import { hulyMailId } from '@hcengineering/huly-mail'
-import hulyMail from '@hcengineering/huly-mail-resources/src/plugin'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import { hulyMailId } from '@velcode/huly-mail'
+import hulyMail from '@velcode/huly-mail-resources/src/plugin'
 
 export default mergeIds(hulyMailId, hulyMail, {
   string: {

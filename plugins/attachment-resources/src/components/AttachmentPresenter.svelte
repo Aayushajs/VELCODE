@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { PermissionsStore } from '@hcengineering/contact'
-  import type { Attachment } from '@hcengineering/attachment'
-  import core, { BlobType, type WithLookup } from '@hcengineering/core'
+  import contact, { PermissionsStore } from '@velcode/contact'
+  import type { Attachment } from '@velcode/attachment'
+  import core, { BlobType, type WithLookup } from '@velcode/core'
   import presentation, {
     canPreviewFile,
     getBlobRef,
@@ -24,12 +24,12 @@
     previewTypes,
     getJsonOrEmpty,
     sizeToWidth
-  } from '@hcengineering/presentation'
-  import { Label, Spinner } from '@hcengineering/ui'
+  } from '@velcode/presentation'
+  import { Label, Spinner } from '@velcode/ui'
   import WebIcon from './icons/Web.svelte'
   import filesize from 'filesize'
   import { createEventDispatcher, onMount } from 'svelte'
-  import { getResource } from '@hcengineering/platform'
+  import { getResource } from '@velcode/platform'
   import { Readable } from 'svelte/store'
   import { getType, isAttachment, openAttachmentInSidebar, showAttachmentPreviewPopup } from '../utils'
   import AttachmentName from './AttachmentName.svelte'

@@ -14,8 +14,8 @@
 // limitations under the License.
 //
 
-import inventory, { inventoryId } from '@hcengineering/inventory'
-import { type IntlString, mergeIds, type StatusCode } from '@hcengineering/platform'
+import inventory, { inventoryId } from '@velcode/inventory'
+import { type IntlString, mergeIds, type StatusCode } from '@velcode/platform'
 
 export default mergeIds(inventoryId, inventory, {
   status: {

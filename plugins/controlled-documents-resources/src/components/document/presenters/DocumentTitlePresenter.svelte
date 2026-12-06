@@ -1,10 +1,10 @@
 <script lang="ts">
-  import documents, { Document } from '@hcengineering/controlled-documents'
-  import { Ref } from '@hcengineering/core'
+  import documents, { Document } from '@velcode/controlled-documents'
+  import { Ref } from '@velcode/core'
 
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let value: Ref<Document> | undefined
 

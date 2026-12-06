@@ -15,23 +15,23 @@
 //
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import attachment, { Attachment } from '@hcengineering/attachment'
-  import core, { Doc, Ref, WithLookup, generateId, type Blob } from '@hcengineering/core'
-  import { Document, DocumentEvents, Teamspace } from '@hcengineering/document'
-  import notification from '@hcengineering/notification'
-  import { Panel } from '@hcengineering/panel'
-  import { getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
+  import { Analytics } from '@velcode/analytics'
+  import attachment, { Attachment } from '@velcode/attachment'
+  import core, { Doc, Ref, WithLookup, generateId, type Blob } from '@velcode/core'
+  import { Document, DocumentEvents, Teamspace } from '@velcode/document'
+  import notification from '@velcode/notification'
+  import { Panel } from '@velcode/panel'
+  import { getResource, setPlatformStatus, unknownError } from '@velcode/platform'
   import {
     ComponentExtensions,
     IconWithEmoji,
     copyTextToClipboard,
     createQuery,
     getClient
-  } from '@hcengineering/presentation'
-  import tags from '@hcengineering/tags'
-  import { Heading } from '@hcengineering/text-editor'
-  import { TableOfContents } from '@hcengineering/text-editor-resources'
+  } from '@velcode/presentation'
+  import tags from '@velcode/tags'
+  import { Heading } from '@velcode/text-editor'
+  import { TableOfContents } from '@velcode/text-editor-resources'
   import TeamspacePresenter from './teamspace/TeamspacePresenter.svelte'
 
   import {
@@ -46,8 +46,8 @@
     getPlatformColorDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
   import {
     ClassAttributeBar,
     IconPicker,
@@ -55,7 +55,7 @@
     RelationsEditor,
     restrictionStore,
     showMenu
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import { createEventDispatcher, onDestroy, onMount } from 'svelte'
 
   import { unlockContent } from '..'

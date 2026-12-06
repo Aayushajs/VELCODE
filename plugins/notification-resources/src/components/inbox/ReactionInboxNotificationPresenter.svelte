@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActivityMessagePreview, BasePreview } from '@hcengineering/activity-resources'
-  import { ReactionInboxNotification } from '@hcengineering/notification'
-  import { createQuery } from '@hcengineering/presentation'
-  import { ActivityMessage } from '@hcengineering/activity'
-  import { Doc } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { EmojiPresenter } from '@hcengineering/emoji-resources'
+  import { ActivityMessagePreview, BasePreview } from '@velcode/activity-resources'
+  import { ReactionInboxNotification } from '@velcode/notification'
+  import { createQuery } from '@velcode/presentation'
+  import { ActivityMessage } from '@velcode/activity'
+  import { Doc } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { EmojiPresenter } from '@velcode/emoji-resources'
 
   export let object: Doc | undefined
   export let value: ReactionInboxNotification

@@ -13,18 +13,18 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import workbench from '@hcengineering/model-workbench'
-import { chatId } from '@hcengineering/chat'
-import { createSystemType } from '@hcengineering/model-card'
-import communication from '@hcengineering/communication'
-import { PaletteColorIndexes } from '@hcengineering/ui/src/colors'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import workbench from '@velcode/model-workbench'
+import { chatId } from '@velcode/chat'
+import { createSystemType } from '@velcode/model-card'
+import communication from '@velcode/communication'
+import { PaletteColorIndexes } from '@velcode/ui/src/colors'
 
 import chat from './plugin'
-import { AccountRole } from '@hcengineering/core'
+import { AccountRole } from '@velcode/core'
 
-export { chatId } from '@hcengineering/chat'
+export { chatId } from '@velcode/chat'
 export { chatOperation } from './migration'
 export default chat
 

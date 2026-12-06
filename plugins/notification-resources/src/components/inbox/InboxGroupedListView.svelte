@@ -17,11 +17,11 @@
     ActivityNotificationViewlet,
     DisplayInboxNotification,
     DocNotifyContext
-  } from '@hcengineering/notification'
-  import { Ref, Timestamp } from '@hcengineering/core'
+  } from '@velcode/notification'
+  import { Ref, Timestamp } from '@velcode/core'
   import { createEventDispatcher } from 'svelte'
-  import { ListView } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
+  import { ListView } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
 
   import { InboxNotificationsClientImpl } from '../../inboxNotificationsClient'
   import DocNotifyContextCard from '../DocNotifyContextCard.svelte'

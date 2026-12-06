@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AnyAttribute, Markup } from '@hcengineering/core'
-  import { EmptyMarkup, MarkupNode, MarkupNodeType, markupToJSON } from '@hcengineering/text'
-  import { MarkupDiffViewer } from '@hcengineering/text-editor-resources'
-  import { ShowMore } from '@hcengineering/ui'
+  import { AnyAttribute, Markup } from '@velcode/core'
+  import { EmptyMarkup, MarkupNode, MarkupNodeType, markupToJSON } from '@velcode/text'
+  import { MarkupDiffViewer } from '@velcode/text-editor-resources'
+  import { ShowMore } from '@velcode/ui'
   import { deepEqual } from 'fast-equals'
 
   export let value: Markup | undefined

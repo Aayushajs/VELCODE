@@ -26,21 +26,21 @@ import accountPlugin, {
   updateWorkspaceInfo,
   type AccountDB,
   type Workspace
-} from '@hcengineering/account'
+} from '@velcode/account'
 import {
   getMongoAccountDB,
   type Account as OldAccount,
   type Workspace as OldWorkspace
-} from '@hcengineering/account-service'
-import { getWorkspaceClient as getHulylakeClient } from '@hcengineering/hulylake-client'
-import { setMetadata } from '@hcengineering/platform'
+} from '@velcode/account-service'
+import { getWorkspaceClient as getHulylakeClient } from '@velcode/hulylake-client'
+import { setMetadata } from '@velcode/platform'
 import {
   createPostgreeDestroyAdapter,
   createPostgresAdapter,
   createPostgresTxAdapter,
   getDBClient,
   shutdownPostgres
-} from '@hcengineering/postgres'
+} from '@velcode/postgres'
 import {
   backup,
   backupDownload,
@@ -51,8 +51,8 @@ import {
   createFileBackupStorage,
   createStorageBackupStorage,
   restore
-} from '@hcengineering/server-backup'
-import serverClientPlugin, { BlobClient, getAccountClient, getTransactorEndpoint } from '@hcengineering/server-client'
+} from '@velcode/server-backup'
+import serverClientPlugin, { BlobClient, getAccountClient, getTransactorEndpoint } from '@velcode/server-client'
 import {
   createBackupPipeline,
   createEmptyBroadcastOps,
@@ -62,17 +62,17 @@ import {
   registerStringLoaders,
   registerTxAdapterFactory,
   setAdapterSecurity
-} from '@hcengineering/server-pipeline'
-import serverToken, { decodeToken, generateToken } from '@hcengineering/server-token'
-import { createWorkspace, upgradeWorkspace } from '@hcengineering/workspace-service'
+} from '@velcode/server-pipeline'
+import serverToken, { decodeToken, generateToken } from '@velcode/server-token'
+import { createWorkspace, upgradeWorkspace } from '@velcode/workspace-service'
 
 import { faker } from '@faker-js/faker'
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { buildStorageFromConfig, createStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
+import { getPlatformQueue } from '@velcode/kafka'
+import { buildStorageFromConfig, createStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
 import { program, type Command } from 'commander'
 import { updateField } from './workspace'
 
-import { RatingCalculator, ratingEvents, type QueueRatingMessage } from '@hcengineering/pod-rating'
+import { RatingCalculator, ratingEvents, type QueueRatingMessage } from '@velcode/pod-rating'
 
 import core, {
   AccountRole,
@@ -96,24 +96,24 @@ import core, {
   type Version,
   type WorkspaceDataId,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { consoleModelLogger, type MigrateOperation } from '@hcengineering/model'
+} from '@velcode/core'
+import { consoleModelLogger, type MigrateOperation } from '@velcode/model'
 import {
   createMongoAdapter,
   createMongoDestroyAdapter,
   createMongoTxAdapter,
   getMongoClient,
   shutdownMongo
-} from '@hcengineering/mongo'
+} from '@velcode/mongo'
 
-import { getModelVersion } from '@hcengineering/model-all'
+import { getModelVersion } from '@velcode/model-all'
 import {
   QueueTopic,
   workspaceEvents,
   type Pipeline,
   type QueueWorkspaceMessage,
   type StorageAdapter
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import { getAccountDBUrl, getKvsUrl, getMongoDBUrl } from './__start'
 import { changeConfiguration } from './configuration'
 
@@ -133,9 +133,9 @@ import { performGithubAccountMigrations } from './github'
 import { performGmailAccountMigrations } from './gmail'
 import { getToolToken, getWorkspace, getWorkspaceTransactorEndpoint } from './utils'
 
-import { createRestClient } from '@hcengineering/api-client'
-import { type CardID } from '@hcengineering/communication-types'
-import { connect, sendTransactorEvent } from '@hcengineering/server-tool'
+import { createRestClient } from '@velcode/api-client'
+import { type CardID } from '@velcode/communication-types'
+import { connect, sendTransactorEvent } from '@velcode/server-tool'
 import { existsSync } from 'fs'
 import { mkdir, writeFile } from 'fs/promises'
 import { dirname } from 'path'

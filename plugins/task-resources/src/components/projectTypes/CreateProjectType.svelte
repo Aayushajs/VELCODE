@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { SpaceTypeDescriptor, generateId } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { ProjectTypeDescriptor, createProjectType } from '@hcengineering/task'
-  import { ToggleWithLabel } from '@hcengineering/ui'
+  import { SpaceTypeDescriptor, generateId } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { ProjectTypeDescriptor, createProjectType } from '@velcode/task'
+  import { ToggleWithLabel } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import task from '../../plugin'
 

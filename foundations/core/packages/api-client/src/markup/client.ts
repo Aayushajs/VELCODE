@@ -21,10 +21,10 @@ import {
   WorkspaceUuid,
   concatLink,
   makeCollabId
-} from '@hcengineering/core'
-import { type CollaboratorClient, getClient } from '@hcengineering/collaborator-client'
-import { htmlToJSON, jsonToHTML, jsonToMarkup, markupToJSON } from '@hcengineering/text'
-import { markdownToMarkup, markupToMarkdown } from '@hcengineering/text-markdown'
+} from '@velcode/core'
+import { type CollaboratorClient, getClient } from '@velcode/collaborator-client'
+import { htmlToJSON, jsonToHTML, jsonToMarkup, markupToJSON } from '@velcode/text'
+import { markdownToMarkup, markupToMarkdown } from '@velcode/text-markdown'
 
 import { type ServerConfig } from '../config'
 import { type MarkupOperations, type MarkupFormat, type MarkupRef } from './types'

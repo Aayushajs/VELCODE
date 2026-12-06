@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { type MeasureContext } from '@hcengineering/core'
-import type { Middleware, PipelineContext } from '@hcengineering/server-core'
-import { BaseMiddleware } from '@hcengineering/server-core'
+import { type MeasureContext } from '@velcode/core'
+import type { Middleware, PipelineContext } from '@velcode/server-core'
+import { BaseMiddleware } from '@velcode/server-core'
 
 /**
  * Will support apply tx

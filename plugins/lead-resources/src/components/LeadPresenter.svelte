@@ -14,12 +14,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Lead } from '@hcengineering/lead'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
-  import lead from '@hcengineering/lead'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  import type { Lead } from '@velcode/lead'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
+  import lead from '@velcode/lead'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { ObjectPresenterType } from '@velcode/view'
 
   export let value: Lead
   export let inline: boolean = false

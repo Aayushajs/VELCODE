@@ -14,7 +14,7 @@
 // limitations under the License.
 //
 
-import { createApp } from '@hcengineering/ui'
+import { createApp } from '@velcode/ui'
 import { configurePlatform } from './platform'
 import { configurePlatformDevServer } from './platform-dev'
 

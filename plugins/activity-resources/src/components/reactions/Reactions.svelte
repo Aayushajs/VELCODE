@@ -14,15 +14,15 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Reaction } from '@hcengineering/activity'
-  import { Doc, getCurrentAccount, PersonId, Ref, Blob } from '@hcengineering/core'
-  import { IconAdd, showPopup, tooltip } from '@hcengineering/ui'
-  import { includesAny } from '@hcengineering/contact'
-  import emojiPlugin from '@hcengineering/emoji'
+  import { Reaction } from '@velcode/activity'
+  import { Doc, getCurrentAccount, PersonId, Ref, Blob } from '@velcode/core'
+  import { IconAdd, showPopup, tooltip } from '@velcode/ui'
+  import { includesAny } from '@velcode/contact'
+  import emojiPlugin from '@velcode/emoji'
 
   import ReactionsTooltip from './ReactionsTooltip.svelte'
   import { updateDocReactions } from '../../utils'
-  import { getBlobRef } from '@hcengineering/presentation'
+  import { getBlobRef } from '@velcode/presentation'
 
   export let reactions: Reaction[] = []
   export let object: Doc | undefined = undefined

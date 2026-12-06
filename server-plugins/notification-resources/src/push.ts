@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
-import serverNotification, { PUSH_NOTIFICATION_TITLE_SIZE } from '@hcengineering/server-notification'
-import type { ReceiverInfo } from '@hcengineering/server-notification'
+import serverCore, { TriggerControl } from '@velcode/server-core'
+import serverNotification, { PUSH_NOTIFICATION_TITLE_SIZE } from '@velcode/server-notification'
+import type { ReceiverInfo } from '@velcode/server-notification'
 import {
   AccountUuid,
   Class,
@@ -27,7 +27,7 @@ import {
   Tx,
   TxCreateDoc,
   TxProcessor
-} from '@hcengineering/core'
+} from '@velcode/core'
 import notification, {
   ActivityInboxNotification,
   InboxNotification,
@@ -35,21 +35,21 @@ import notification, {
   notificationId,
   PushData,
   PushSubscription
-} from '@hcengineering/notification'
-import activity, { ActivityMessage } from '@hcengineering/activity'
-import serverView from '@hcengineering/server-view'
-import { getMetadata, getResource } from '@hcengineering/platform'
-import { workbenchId } from '@hcengineering/workbench'
-import { encodeObjectURI } from '@hcengineering/view'
+} from '@velcode/notification'
+import activity, { ActivityMessage } from '@velcode/activity'
+import serverView from '@velcode/server-view'
+import { getMetadata, getResource } from '@velcode/platform'
+import { workbenchId } from '@velcode/workbench'
+import { encodeObjectURI } from '@velcode/view'
 import contact, {
   type AvatarInfo,
   getAvatarProviderId,
   getGravatarUrl,
   Person,
   PersonSpace
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import { AvailableProvidersCache, AvailableProvidersCacheKey, getTranslatedNotificationContent } from './index'
-import { getPerson } from '@hcengineering/server-contact'
+import { getPerson } from '@velcode/server-contact'
 import { getAllowedProviders, getNotificationProviderControl, getReceiversInfo } from './utils'
 
 async function createPushFromInbox (

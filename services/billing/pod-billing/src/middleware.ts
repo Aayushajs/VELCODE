@@ -14,9 +14,9 @@
 //
 
 import type { NextFunction, Request, Response } from 'express'
-import { extractToken, getAccountClient } from '@hcengineering/server-client'
-import { AccountRole, systemAccountUuid } from '@hcengineering/core'
-import { Token } from '@hcengineering/server-token'
+import { extractToken, getAccountClient } from '@velcode/server-client'
+import { AccountRole, systemAccountUuid } from '@velcode/core'
+import { Token } from '@velcode/server-token'
 
 interface RequestWithAuth extends Request {
   token?: Token

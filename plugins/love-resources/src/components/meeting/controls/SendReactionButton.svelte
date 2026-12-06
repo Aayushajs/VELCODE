@@ -1,6 +1,6 @@
 <script lang="ts">
-  import emojiPlugin from '@hcengineering/emoji'
-  import { ModernButton, showPopup } from '@hcengineering/ui'
+  import emojiPlugin from '@velcode/emoji'
+  import { ModernButton, showPopup } from '@velcode/ui'
   import { lk } from '../../../utils'
 
   export let size: 'large' | 'medium' | 'small' | 'extra-small' | 'min' = 'large'

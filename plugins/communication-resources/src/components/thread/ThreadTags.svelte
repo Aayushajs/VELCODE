@@ -12,10 +12,10 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import cardPlugin, { Card, MasterTag } from '@hcengineering/card'
-  import { Component } from '@hcengineering/ui'
-  import { CardType } from '@hcengineering/communication-types'
-  import { getClient } from '@hcengineering/presentation'
+  import cardPlugin, { Card, MasterTag } from '@velcode/card'
+  import { Component } from '@velcode/ui'
+  import { CardType } from '@velcode/communication-types'
+  import { getClient } from '@velcode/presentation'
 
   export let card: Card | undefined = undefined
   export let type: CardType

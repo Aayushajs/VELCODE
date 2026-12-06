@@ -331,13 +331,13 @@
     // },
     //
     {
-      "packageName": "@hcengineering/platform-rig",
+      "packageName": "@velcode/platform-rig",
       "projectFolder": "foundations/utils/packages/platform-rig",
       "reviewCategory": "tools",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/ui-test",
+      "packageName": "@velcode/ui-test",
       "projectFolder": "foundations/utils/packages/ui-test",
       "shouldPublish": false
     },
@@ -345,1774 +345,1774 @@
     /// CORE Modules
 
     {
-      "packageName": "@hcengineering/account-client",
+      "packageName": "@velcode/account-client",
       "projectFolder": "foundations/core/packages/account-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/analytics",
+      "packageName": "@velcode/analytics",
       "projectFolder": "foundations/core/packages/analytics",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/analytics-service",
+      "packageName": "@velcode/analytics-service",
       "projectFolder": "foundations/core/packages/analytics-service",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/api-client",
+      "packageName": "@velcode/api-client",
       "projectFolder": "foundations/core/packages/api-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/collaborator-client",
+      "packageName": "@velcode/collaborator-client",
       "projectFolder": "foundations/core/packages/collaborator-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/core",
+      "packageName": "@velcode/core",
       "projectFolder": "foundations/core/packages/core",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/model",
+      "packageName": "@velcode/model",
       "projectFolder": "foundations/core/packages/model",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/platform",
+      "packageName": "@velcode/platform",
       "projectFolder": "foundations/core/packages/platform",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/query",
+      "packageName": "@velcode/query",
       "projectFolder": "foundations/core/packages/query",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/rank",
+      "packageName": "@velcode/rank",
       "projectFolder": "foundations/core/packages/rank",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/retry",
+      "packageName": "@velcode/retry",
       "projectFolder": "foundations/core/packages/retry",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/storage",
+      "packageName": "@velcode/storage",
       "projectFolder": "foundations/core/packages/storage",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/text",
+      "packageName": "@velcode/text",
       "projectFolder": "foundations/core/packages/text",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/text-core",
+      "packageName": "@velcode/text-core",
       "projectFolder": "foundations/core/packages/text-core",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/text-html",
+      "packageName": "@velcode/text-html",
       "projectFolder": "foundations/core/packages/text-html",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/text-markdown",
+      "packageName": "@velcode/text-markdown",
       "projectFolder": "foundations/core/packages/text-markdown",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/text-ydoc",
+      "packageName": "@velcode/text-ydoc",
       "projectFolder": "foundations/core/packages/text-ydoc",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/client",
+      "packageName": "@velcode/client",
       "projectFolder": "foundations/core/packages/client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/client-resources",
+      "packageName": "@velcode/client-resources",
       "projectFolder": "foundations/core/packages/client-resources",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/rpc",
+      "packageName": "@velcode/rpc",
       "projectFolder": "foundations/core/packages/rpc",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/server-token",
+      "packageName": "@velcode/server-token",
       "projectFolder": "foundations/core/packages/token",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/hulylake-client",
+      "packageName": "@velcode/hulylake-client",
       "projectFolder": "foundations/core/packages/hulylake-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/storage-client",
+      "packageName": "@velcode/storage-client",
       "projectFolder": "foundations/core/packages/storage-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/measurements",
+      "packageName": "@velcode/measurements",
       "projectFolder": "foundations/core/packages/measurements",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/measurements-otlp",
+      "packageName": "@velcode/measurements-otlp",
       "projectFolder": "foundations/core/packages/measurements-otlp",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/postgres-base",
+      "packageName": "@velcode/postgres-base",
       "projectFolder": "foundations/core/packages/postgres-base",
       "shouldPublish": true
     },
     // Communication
     {
-      "packageName": "@hcengineering/communication-types",
+      "packageName": "@velcode/communication-types",
       "projectFolder": "foundations/communication/packages/types",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-sdk-types",
+      "packageName": "@velcode/communication-sdk-types",
       "projectFolder": "foundations/communication/packages/sdk-types",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-shared",
+      "packageName": "@velcode/communication-shared",
       "projectFolder": "foundations/communication/packages/shared",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-rest-client",
+      "packageName": "@velcode/communication-rest-client",
       "projectFolder": "foundations/communication/packages/rest-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-cockroach",
+      "packageName": "@velcode/communication-cockroach",
       "projectFolder": "foundations/communication/packages/cockroach",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-server",
+      "packageName": "@velcode/communication-server",
       "projectFolder": "foundations/communication/packages/server",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-query",
+      "packageName": "@velcode/communication-query",
       "projectFolder": "foundations/communication/packages/query",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication-client-query",
+      "packageName": "@velcode/communication-client-query",
       "projectFolder": "foundations/communication/packages/client-query",
       "shouldPublish": true
     },
     /// Server
 
     {
-      "packageName": "@hcengineering/server-client",
+      "packageName": "@velcode/server-client",
       "projectFolder": "foundations/server/packages/client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/collaboration",
+      "packageName": "@velcode/collaboration",
       "projectFolder": "foundations/server/packages/collaboration",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/server-core",
+      "packageName": "@velcode/server-core",
       "projectFolder": "foundations/server/packages/core",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/datalake",
+      "packageName": "@velcode/datalake",
       "projectFolder": "foundations/server/packages/datalake",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/hulylake",
+      "packageName": "@velcode/hulylake",
       "projectFolder": "foundations/server/packages/hulylake",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/elastic",
+      "packageName": "@velcode/elastic",
       "projectFolder": "foundations/server/packages/elastic",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/kafka",
+      "packageName": "@velcode/kafka",
       "projectFolder": "foundations/server/packages/kafka",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/middleware",
+      "packageName": "@velcode/middleware",
       "projectFolder": "foundations/server/packages/middleware",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/minio",
+      "packageName": "@velcode/minio",
       "projectFolder": "foundations/server/packages/minio",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/mongo",
+      "packageName": "@velcode/mongo",
       "projectFolder": "foundations/server/packages/mongo",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/postgres",
+      "packageName": "@velcode/postgres",
       "projectFolder": "foundations/server/packages/postgres",
       "shouldPublish": true
     },
-    { "packageName": "@hcengineering/s3", "projectFolder": "foundations/server/packages/s3", "shouldPublish": true },
+    { "packageName": "@velcode/s3", "projectFolder": "foundations/server/packages/s3", "shouldPublish": true },
     {
-      "packageName": "@hcengineering/server",
+      "packageName": "@velcode/server",
       "projectFolder": "foundations/server/packages/server",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/server-storage",
+      "packageName": "@velcode/server-storage",
       "projectFolder": "foundations/server/packages/server-storage",
       "shouldPublish": true
     },
 
     /// Platform modules
     {
-      "packageName": "@hcengineering/analytics-providers",
+      "packageName": "@velcode/analytics-providers",
       "projectFolder": "packages/analytics-providers",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/gantt",
+      "packageName": "@velcode/gantt",
       "projectFolder": "packages/gantt",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/highlight",
+      "packageName": "@velcode/highlight",
       "projectFolder": "packages/highlight",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/api-tests",
+      "packageName": "@velcode/api-tests",
       "projectFolder": "ws-tests/api-tests",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/importer",
+      "packageName": "@velcode/importer",
       "projectFolder": "packages/importer",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/hls",
+      "packageName": "@velcode/hls",
       "projectFolder": "packages/hls",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/theme",
+      "packageName": "@velcode/theme",
       "projectFolder": "packages/theme",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/ui",
+      "packageName": "@velcode/ui",
       "projectFolder": "packages/ui",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/uploader",
+      "packageName": "@velcode/uploader",
       "projectFolder": "plugins/uploader",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/uploader-assets",
+      "packageName": "@velcode/uploader-assets",
       "projectFolder": "plugins/uploader-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/uploader-resources",
+      "packageName": "@velcode/uploader-resources",
       "projectFolder": "plugins/uploader-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-uploader",
+      "packageName": "@velcode/model-uploader",
       "projectFolder": "models/uploader",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/media",
+      "packageName": "@velcode/media",
       "projectFolder": "plugins/media",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/media-resources",
+      "packageName": "@velcode/media-resources",
       "projectFolder": "plugins/media-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/media-assets",
+      "packageName": "@velcode/media-assets",
       "projectFolder": "plugins/media-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-media",
+      "packageName": "@velcode/model-media",
       "projectFolder": "models/media",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/recorder",
+      "packageName": "@velcode/recorder",
       "projectFolder": "plugins/recorder",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/recorder-resources",
+      "packageName": "@velcode/recorder-resources",
       "projectFolder": "plugins/recorder-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/recorder-assets",
+      "packageName": "@velcode/recorder-assets",
       "projectFolder": "plugins/recorder-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-recorder",
+      "packageName": "@velcode/model-recorder",
       "projectFolder": "models/recorder",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/presence",
+      "packageName": "@velcode/presence",
       "projectFolder": "plugins/presence",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/presence-resources",
+      "packageName": "@velcode/presence-resources",
       "projectFolder": "plugins/presence-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-presence",
+      "packageName": "@velcode/model-presence",
       "projectFolder": "models/presence",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/billing-client",
+      "packageName": "@velcode/billing-client",
       "projectFolder": "packages/billing-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/payment-client",
+      "packageName": "@velcode/payment-client",
       "projectFolder": "packages/payment-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/prod",
+      "packageName": "@velcode/prod",
       "projectFolder": "dev/prod",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-indexer",
+      "packageName": "@velcode/server-indexer",
       "projectFolder": "server/indexer",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-pipeline",
+      "packageName": "@velcode/server-pipeline",
       "projectFolder": "server/server-pipeline",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/login",
+      "packageName": "@velcode/login",
       "projectFolder": "plugins/login",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/login-assets",
+      "packageName": "@velcode/login-assets",
       "projectFolder": "plugins/login-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/login-resources",
+      "packageName": "@velcode/login-resources",
       "projectFolder": "plugins/login-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/onboard",
+      "packageName": "@velcode/onboard",
       "projectFolder": "plugins/onboard",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/onboard-assets",
+      "packageName": "@velcode/onboard-assets",
       "projectFolder": "plugins/onboard-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/onboard-resources",
+      "packageName": "@velcode/onboard-resources",
       "projectFolder": "plugins/onboard-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/workbench",
+      "packageName": "@velcode/workbench",
       "projectFolder": "plugins/workbench",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/workbench-assets",
+      "packageName": "@velcode/workbench-assets",
       "projectFolder": "plugins/workbench-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/workbench-resources",
+      "packageName": "@velcode/workbench-resources",
       "projectFolder": "plugins/workbench-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/presentation",
+      "packageName": "@velcode/presentation",
       "projectFolder": "packages/presentation",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/model-presentation",
+      "packageName": "@velcode/model-presentation",
       "projectFolder": "models/presentation",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/view",
+      "packageName": "@velcode/view",
       "projectFolder": "plugins/view",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/view-assets",
+      "packageName": "@velcode/view-assets",
       "projectFolder": "plugins/view-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/view-resources",
+      "packageName": "@velcode/view-resources",
       "projectFolder": "plugins/view-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-core",
+      "packageName": "@velcode/model-core",
       "projectFolder": "models/core",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-all",
+      "packageName": "@velcode/model-all",
       "projectFolder": "models/all",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-view",
+      "packageName": "@velcode/model-view",
       "projectFolder": "models/view",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/contact",
+      "packageName": "@velcode/contact",
       "projectFolder": "plugins/contact",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/contact-assets",
+      "packageName": "@velcode/contact-assets",
       "projectFolder": "plugins/contact-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/contact-resources",
+      "packageName": "@velcode/contact-resources",
       "projectFolder": "plugins/contact-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/task",
+      "packageName": "@velcode/task",
       "projectFolder": "plugins/task",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/task-assets",
+      "packageName": "@velcode/task-assets",
       "projectFolder": "plugins/task-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/task-resources",
+      "packageName": "@velcode/task-resources",
       "projectFolder": "plugins/task-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-workbench",
+      "packageName": "@velcode/model-workbench",
       "projectFolder": "models/workbench",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-task",
+      "packageName": "@velcode/model-task",
       "projectFolder": "models/task",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-contact",
+      "packageName": "@velcode/model-contact",
       "projectFolder": "models/contact",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/text-editor",
+      "packageName": "@velcode/text-editor",
       "projectFolder": "plugins/text-editor",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/text-editor-assets",
+      "packageName": "@velcode/text-editor-assets",
       "projectFolder": "plugins/text-editor-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/text-editor-resources",
+      "packageName": "@velcode/text-editor-resources",
       "projectFolder": "plugins/text-editor-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/chunter",
+      "packageName": "@velcode/chunter",
       "projectFolder": "plugins/chunter",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/chunter-assets",
+      "packageName": "@velcode/chunter-assets",
       "projectFolder": "plugins/chunter-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/chunter-resources",
+      "packageName": "@velcode/chunter-resources",
       "projectFolder": "plugins/chunter-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-chunter",
+      "packageName": "@velcode/model-chunter",
       "projectFolder": "models/chunter",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/recruit",
+      "packageName": "@velcode/recruit",
       "projectFolder": "plugins/recruit",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/recruit-assets",
+      "packageName": "@velcode/recruit-assets",
       "projectFolder": "plugins/recruit-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/recruit-resources",
+      "packageName": "@velcode/recruit-resources",
       "projectFolder": "plugins/recruit-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-recruit",
+      "packageName": "@velcode/model-recruit",
       "projectFolder": "models/recruit",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/image-cropper",
+      "packageName": "@velcode/image-cropper",
       "projectFolder": "plugins/image-cropper",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/image-cropper-resources",
+      "packageName": "@velcode/image-cropper-resources",
       "projectFolder": "plugins/image-cropper-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-core",
+      "packageName": "@velcode/model-server-core",
       "projectFolder": "models/server-core",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-attachment",
+      "packageName": "@velcode/server-attachment",
       "projectFolder": "server-plugins/attachment",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-attachment",
+      "packageName": "@velcode/model-server-attachment",
       "projectFolder": "models/server-attachment",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-attachment-resources",
+      "packageName": "@velcode/server-attachment-resources",
       "projectFolder": "server-plugins/attachment-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-collaboration",
+      "packageName": "@velcode/server-collaboration",
       "projectFolder": "server-plugins/collaboration",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-collaboration",
+      "packageName": "@velcode/model-server-collaboration",
       "projectFolder": "models/server-collaboration",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-collaboration-resources",
+      "packageName": "@velcode/server-collaboration-resources",
       "projectFolder": "server-plugins/collaboration-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-contact",
+      "packageName": "@velcode/server-contact",
       "projectFolder": "server-plugins/contact",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-contact",
+      "packageName": "@velcode/model-server-contact",
       "projectFolder": "models/server-contact",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-contact-resources",
+      "packageName": "@velcode/server-contact-resources",
       "projectFolder": "server-plugins/contact-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-front",
+      "packageName": "@velcode/pod-front",
       "projectFolder": "pods/front",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-stats",
+      "packageName": "@velcode/pod-stats",
       "projectFolder": "pods/stats",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-server",
+      "packageName": "@velcode/pod-server",
       "projectFolder": "pods/server",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-external",
+      "packageName": "@velcode/pod-external",
       "projectFolder": "pods/external",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/front",
+      "packageName": "@velcode/front",
       "projectFolder": "server/front",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/account",
+      "packageName": "@velcode/account",
       "projectFolder": "server/account",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/account-service",
+      "packageName": "@velcode/account-service",
       "projectFolder": "server/account-service",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/workspace-service",
+      "packageName": "@velcode/workspace-service",
       "projectFolder": "server/workspace-service",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/collaborator",
+      "packageName": "@velcode/collaborator",
       "projectFolder": "server/collaborator",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/tool",
+      "packageName": "@velcode/tool",
       "projectFolder": "dev/tool",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/import-tool",
+      "packageName": "@velcode/import-tool",
       "projectFolder": "dev/import-tool",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-account",
+      "packageName": "@velcode/pod-account",
       "projectFolder": "pods/account",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-workspace",
+      "packageName": "@velcode/pod-workspace",
       "projectFolder": "pods/workspace",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-collaborator",
+      "packageName": "@velcode/pod-collaborator",
       "projectFolder": "pods/collaborator",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/panel",
+      "packageName": "@velcode/panel",
       "projectFolder": "packages/panel",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/activity",
+      "packageName": "@velcode/activity",
       "projectFolder": "plugins/activity",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/activity-assets",
+      "packageName": "@velcode/activity-assets",
       "projectFolder": "plugins/activity-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/activity-resources",
+      "packageName": "@velcode/activity-resources",
       "projectFolder": "plugins/activity-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-activity",
+      "packageName": "@velcode/model-activity",
       "projectFolder": "models/activity",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/setting",
+      "packageName": "@velcode/setting",
       "projectFolder": "plugins/setting",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/setting-assets",
+      "packageName": "@velcode/setting-assets",
       "projectFolder": "plugins/setting-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/setting-resources",
+      "packageName": "@velcode/setting-resources",
       "projectFolder": "plugins/setting-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-setting",
+      "packageName": "@velcode/model-setting",
       "projectFolder": "models/setting",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/telegram",
+      "packageName": "@velcode/telegram",
       "projectFolder": "plugins/telegram",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/telegram-assets",
+      "packageName": "@velcode/telegram-assets",
       "projectFolder": "plugins/telegram-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/telegram-resources",
+      "packageName": "@velcode/telegram-resources",
       "projectFolder": "plugins/telegram-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-telegram",
+      "packageName": "@velcode/model-telegram",
       "projectFolder": "models/telegram",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/devmodel-resources",
+      "packageName": "@velcode/devmodel-resources",
       "projectFolder": "plugins/devmodel-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/devmodel",
+      "packageName": "@velcode/devmodel",
       "projectFolder": "plugins/devmodel",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/attachment",
+      "packageName": "@velcode/attachment",
       "projectFolder": "plugins/attachment",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/attachment-assets",
+      "packageName": "@velcode/attachment-assets",
       "projectFolder": "plugins/attachment-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/attachment-resources",
+      "packageName": "@velcode/attachment-resources",
       "projectFolder": "plugins/attachment-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-attachment",
+      "packageName": "@velcode/model-attachment",
       "projectFolder": "models/attachment",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/lead",
+      "packageName": "@velcode/lead",
       "projectFolder": "plugins/lead",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/lead-assets",
+      "packageName": "@velcode/lead-assets",
       "projectFolder": "plugins/lead-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/lead-resources",
+      "packageName": "@velcode/lead-resources",
       "projectFolder": "plugins/lead-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-lead",
+      "packageName": "@velcode/model-lead",
       "projectFolder": "models/lead",
       "shouldPublish": false
     },
     // {
-    //   "packageName": "@hcengineering/storybook",
+    //   "packageName": "@velcode/storybook",
     //   "projectFolder": "dev/storybook",
     //   "shouldPublish": false
     // },
     {
-      "packageName": "@hcengineering/model-gmail",
+      "packageName": "@velcode/model-gmail",
       "projectFolder": "models/gmail",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/gmail",
+      "packageName": "@velcode/gmail",
       "projectFolder": "plugins/gmail",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/gmail-assets",
+      "packageName": "@velcode/gmail-assets",
       "projectFolder": "plugins/gmail-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/gmail-resources",
+      "packageName": "@velcode/gmail-resources",
       "projectFolder": "plugins/gmail-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/global-profile",
+      "packageName": "@velcode/global-profile",
       "projectFolder": "plugins/global-profile",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/global-profile-assets",
+      "packageName": "@velcode/global-profile-assets",
       "projectFolder": "plugins/global-profile-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/global-profile-resources",
+      "packageName": "@velcode/global-profile-resources",
       "projectFolder": "plugins/global-profile-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-inventory",
+      "packageName": "@velcode/model-inventory",
       "projectFolder": "models/inventory",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/inventory",
+      "packageName": "@velcode/inventory",
       "projectFolder": "plugins/inventory",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/inventory-assets",
+      "packageName": "@velcode/inventory-assets",
       "projectFolder": "plugins/inventory-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/inventory-resources",
+      "packageName": "@velcode/inventory-resources",
       "projectFolder": "plugins/inventory-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/templates",
+      "packageName": "@velcode/templates",
       "projectFolder": "plugins/templates",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/templates-assets",
+      "packageName": "@velcode/templates-assets",
       "projectFolder": "plugins/templates-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/templates-resources",
+      "packageName": "@velcode/templates-resources",
       "projectFolder": "plugins/templates-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-templates",
+      "packageName": "@velcode/model-templates",
       "projectFolder": "models/templates",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-templates",
+      "packageName": "@velcode/server-templates",
       "projectFolder": "server-plugins/templates",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-templates",
+      "packageName": "@velcode/model-server-templates",
       "projectFolder": "models/server-templates",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-text-editor",
+      "packageName": "@velcode/model-text-editor",
       "projectFolder": "models/text-editor",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-tool",
+      "packageName": "@velcode/server-tool",
       "projectFolder": "server/tool",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/tests-sanity",
+      "packageName": "@velcode/tests-sanity",
       "projectFolder": "tests/sanity",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/tests-ws-sanity",
+      "packageName": "@velcode/tests-ws-sanity",
       "projectFolder": "ws-tests/sanity",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/qms-tests-sanity",
+      "packageName": "@velcode/qms-tests-sanity",
       "projectFolder": "qms-tests/sanity",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/rekoni",
+      "packageName": "@velcode/rekoni",
       "projectFolder": "packages/rekoni",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-notification",
+      "packageName": "@velcode/model-notification",
       "projectFolder": "models/notification",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/notification",
+      "packageName": "@velcode/notification",
       "projectFolder": "plugins/notification",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/notification-assets",
+      "packageName": "@velcode/notification-assets",
       "projectFolder": "plugins/notification-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/notification-resources",
+      "packageName": "@velcode/notification-resources",
       "projectFolder": "plugins/notification-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-notification",
+      "packageName": "@velcode/server-notification",
       "projectFolder": "server-plugins/notification",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-notification",
+      "packageName": "@velcode/model-server-notification",
       "projectFolder": "models/server-notification",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-notification-resources",
+      "packageName": "@velcode/server-notification-resources",
       "projectFolder": "server-plugins/notification-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/tags",
+      "packageName": "@velcode/tags",
       "projectFolder": "plugins/tags",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/tags-assets",
+      "packageName": "@velcode/tags-assets",
       "projectFolder": "plugins/tags-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/tags-resources",
+      "packageName": "@velcode/tags-resources",
       "projectFolder": "plugins/tags-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-tags",
+      "packageName": "@velcode/model-tags",
       "projectFolder": "models/tags",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-chunter",
+      "packageName": "@velcode/server-chunter",
       "projectFolder": "server-plugins/chunter",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-chunter",
+      "packageName": "@velcode/model-server-chunter",
       "projectFolder": "models/server-chunter",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-chunter-resources",
+      "packageName": "@velcode/server-chunter-resources",
       "projectFolder": "server-plugins/chunter-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-inventory",
+      "packageName": "@velcode/server-inventory",
       "projectFolder": "server-plugins/inventory",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-inventory",
+      "packageName": "@velcode/model-server-inventory",
       "projectFolder": "models/server-inventory",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-inventory-resources",
+      "packageName": "@velcode/server-inventory-resources",
       "projectFolder": "server-plugins/inventory-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-lead",
+      "packageName": "@velcode/server-lead",
       "projectFolder": "server-plugins/lead",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-lead",
+      "packageName": "@velcode/model-server-lead",
       "projectFolder": "models/server-lead",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-lead-resources",
+      "packageName": "@velcode/server-lead-resources",
       "projectFolder": "server-plugins/lead-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-recruit",
+      "packageName": "@velcode/server-recruit",
       "projectFolder": "server-plugins/recruit",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-recruit",
+      "packageName": "@velcode/model-server-recruit",
       "projectFolder": "models/server-recruit",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-recruit-resources",
+      "packageName": "@velcode/server-recruit-resources",
       "projectFolder": "server-plugins/recruit-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-task",
+      "packageName": "@velcode/server-task",
       "projectFolder": "server-plugins/task",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-task",
+      "packageName": "@velcode/model-server-task",
       "projectFolder": "models/server-task",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-tracker",
+      "packageName": "@velcode/server-tracker",
       "projectFolder": "server-plugins/tracker",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-tracker",
+      "packageName": "@velcode/model-server-tracker",
       "projectFolder": "models/server-tracker",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-tracker-resources",
+      "packageName": "@velcode/server-tracker-resources",
       "projectFolder": "server-plugins/tracker-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-task-resources",
+      "packageName": "@velcode/server-task-resources",
       "projectFolder": "server-plugins/task-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-setting",
+      "packageName": "@velcode/server-setting",
       "projectFolder": "server-plugins/setting",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-setting",
+      "packageName": "@velcode/model-server-setting",
       "projectFolder": "models/server-setting",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-setting-resources",
+      "packageName": "@velcode/server-setting-resources",
       "projectFolder": "server-plugins/setting-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/calendar",
+      "packageName": "@velcode/calendar",
       "projectFolder": "plugins/calendar",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/calendar-assets",
+      "packageName": "@velcode/calendar-assets",
       "projectFolder": "plugins/calendar-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/calendar-resources",
+      "packageName": "@velcode/calendar-resources",
       "projectFolder": "plugins/calendar-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-calendar",
+      "packageName": "@velcode/model-calendar",
       "projectFolder": "models/calendar",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-tags",
+      "packageName": "@velcode/server-tags",
       "projectFolder": "server-plugins/tags",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-tags",
+      "packageName": "@velcode/model-server-tags",
       "projectFolder": "models/server-tags",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-tags-resources",
+      "packageName": "@velcode/server-tags-resources",
       "projectFolder": "server-plugins/tags-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-calendar",
+      "packageName": "@velcode/server-calendar",
       "projectFolder": "server-plugins/calendar",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-calendar",
+      "packageName": "@velcode/model-server-calendar",
       "projectFolder": "models/server-calendar",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-calendar-resources",
+      "packageName": "@velcode/server-calendar-resources",
       "projectFolder": "server-plugins/calendar-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-gmail",
+      "packageName": "@velcode/server-gmail",
       "projectFolder": "server-plugins/gmail",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-gmail",
+      "packageName": "@velcode/model-server-gmail",
       "projectFolder": "models/server-gmail",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-gmail-resources",
+      "packageName": "@velcode/server-gmail-resources",
       "projectFolder": "server-plugins/gmail-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-telegram",
+      "packageName": "@velcode/server-telegram",
       "projectFolder": "server-plugins/telegram",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-telegram",
+      "packageName": "@velcode/model-server-telegram",
       "projectFolder": "models/server-telegram",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-telegram-resources",
+      "packageName": "@velcode/server-telegram-resources",
       "projectFolder": "server-plugins/telegram-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/tracker",
+      "packageName": "@velcode/tracker",
       "projectFolder": "plugins/tracker",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/tracker-assets",
+      "packageName": "@velcode/tracker-assets",
       "projectFolder": "plugins/tracker-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/tracker-resources",
+      "packageName": "@velcode/tracker-resources",
       "projectFolder": "plugins/tracker-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-tracker",
+      "packageName": "@velcode/model-tracker",
       "projectFolder": "models/tracker",
       "shouldPublish": false
     },
 
     {
-      "packageName": "@hcengineering/board",
+      "packageName": "@velcode/board",
       "projectFolder": "plugins/board",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/board-assets",
+      "packageName": "@velcode/board-assets",
       "projectFolder": "plugins/board-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/board-resources",
+      "packageName": "@velcode/board-resources",
       "projectFolder": "plugins/board-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-board",
+      "packageName": "@velcode/model-board",
       "projectFolder": "models/board",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/kanban",
+      "packageName": "@velcode/kanban",
       "projectFolder": "packages/kanban",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/preference",
+      "packageName": "@velcode/preference",
       "projectFolder": "plugins/preference",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/preference-assets",
+      "packageName": "@velcode/preference-assets",
       "projectFolder": "plugins/preference-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-preference",
+      "packageName": "@velcode/model-preference",
       "projectFolder": "models/preference",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-preference",
+      "packageName": "@velcode/server-preference",
       "projectFolder": "server-plugins/preference",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-backup",
+      "packageName": "@velcode/server-backup",
       "projectFolder": "server/backup",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/backup-service",
+      "packageName": "@velcode/backup-service",
       "projectFolder": "server/backup-service",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-backup",
+      "packageName": "@velcode/pod-backup",
       "projectFolder": "pods/backup",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-fulltext",
+      "packageName": "@velcode/pod-fulltext",
       "projectFolder": "pods/fulltext",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-media",
+      "packageName": "@velcode/pod-media",
       "projectFolder": "pods/media",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-preview",
+      "packageName": "@velcode/pod-preview",
       "projectFolder": "pods/preview",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-link-preview",
+      "packageName": "@velcode/pod-link-preview",
       "projectFolder": "pods/link-preview",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/hr",
+      "packageName": "@velcode/hr",
       "projectFolder": "plugins/hr",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/hr-assets",
+      "packageName": "@velcode/hr-assets",
       "projectFolder": "plugins/hr-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/hr-resources",
+      "packageName": "@velcode/hr-resources",
       "projectFolder": "plugins/hr-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-hr",
+      "packageName": "@velcode/model-hr",
       "projectFolder": "models/hr",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-hr",
+      "packageName": "@velcode/server-hr",
       "projectFolder": "server-plugins/hr",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-hr",
+      "packageName": "@velcode/model-server-hr",
       "projectFolder": "models/server-hr",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-hr-resources",
+      "packageName": "@velcode/server-hr-resources",
       "projectFolder": "server-plugins/hr-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/bitrix",
+      "packageName": "@velcode/bitrix",
       "projectFolder": "plugins/bitrix",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/bitrix-assets",
+      "packageName": "@velcode/bitrix-assets",
       "projectFolder": "plugins/bitrix-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/bitrix-resources",
+      "packageName": "@velcode/bitrix-resources",
       "projectFolder": "plugins/bitrix-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-bitrix",
+      "packageName": "@velcode/model-bitrix",
       "projectFolder": "models/bitrix",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/request",
+      "packageName": "@velcode/request",
       "projectFolder": "plugins/request",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/request-assets",
+      "packageName": "@velcode/request-assets",
       "projectFolder": "plugins/request-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/request-resources",
+      "packageName": "@velcode/request-resources",
       "projectFolder": "plugins/request-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-request",
+      "packageName": "@velcode/model-request",
       "projectFolder": "models/request",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-request",
+      "packageName": "@velcode/server-request",
       "projectFolder": "server-plugins/request",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-request",
+      "packageName": "@velcode/model-server-request",
       "projectFolder": "models/server-request",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-request-resources",
+      "packageName": "@velcode/server-request-resources",
       "projectFolder": "server-plugins/request-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-view",
+      "packageName": "@velcode/server-view",
       "projectFolder": "server-plugins/view",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-view",
+      "packageName": "@velcode/model-server-view",
       "projectFolder": "models/server-view",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-view-resources",
+      "packageName": "@velcode/server-view-resources",
       "projectFolder": "server-plugins/view-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-activity",
+      "packageName": "@velcode/server-activity",
       "projectFolder": "server-plugins/activity",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-activity",
+      "packageName": "@velcode/model-server-activity",
       "projectFolder": "models/server-activity",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-activity-resources",
+      "packageName": "@velcode/server-activity-resources",
       "projectFolder": "server-plugins/activity-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-support",
+      "packageName": "@velcode/model-support",
       "projectFolder": "models/support",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/support",
+      "packageName": "@velcode/support",
       "projectFolder": "plugins/support",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/support-assets",
+      "packageName": "@velcode/support-assets",
       "projectFolder": "plugins/support-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/support-resources",
+      "packageName": "@velcode/support-resources",
       "projectFolder": "plugins/support-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/guest",
+      "packageName": "@velcode/guest",
       "projectFolder": "plugins/guest",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/guest-assets",
+      "packageName": "@velcode/guest-assets",
       "projectFolder": "plugins/guest-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/guest-resources",
+      "packageName": "@velcode/guest-resources",
       "projectFolder": "plugins/guest-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-guest",
+      "packageName": "@velcode/model-guest",
       "projectFolder": "models/guest",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-guest",
+      "packageName": "@velcode/server-guest",
       "projectFolder": "server-plugins/guest",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-guest",
+      "packageName": "@velcode/model-server-guest",
       "projectFolder": "models/server-guest",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-guest-resources",
+      "packageName": "@velcode/server-guest-resources",
       "projectFolder": "server-plugins/guest-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/auth-providers",
+      "packageName": "@velcode/auth-providers",
       "projectFolder": "pods/authProviders",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/time",
+      "packageName": "@velcode/time",
       "projectFolder": "plugins/time",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/time-assets",
+      "packageName": "@velcode/time-assets",
       "projectFolder": "plugins/time-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/time-resources",
+      "packageName": "@velcode/time-resources",
       "projectFolder": "plugins/time-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-time",
+      "packageName": "@velcode/model-time",
       "projectFolder": "models/time",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-time",
+      "packageName": "@velcode/server-time",
       "projectFolder": "server-plugins/time",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-time-resources",
+      "packageName": "@velcode/server-time-resources",
       "projectFolder": "server-plugins/time-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-time",
+      "packageName": "@velcode/model-server-time",
       "projectFolder": "models/server-time",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/document",
+      "packageName": "@velcode/document",
       "projectFolder": "plugins/document",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/document-assets",
+      "packageName": "@velcode/document-assets",
       "projectFolder": "plugins/document-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/document-resources",
+      "packageName": "@velcode/document-resources",
       "projectFolder": "plugins/document-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-document",
+      "packageName": "@velcode/model-document",
       "projectFolder": "models/document",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-document",
+      "packageName": "@velcode/server-document",
       "projectFolder": "server-plugins/document",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-document-resources",
+      "packageName": "@velcode/server-document-resources",
       "projectFolder": "server-plugins/document-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-document",
+      "packageName": "@velcode/model-server-document",
       "projectFolder": "models/server-document",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/love",
+      "packageName": "@velcode/love",
       "projectFolder": "plugins/love",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/love-assets",
+      "packageName": "@velcode/love-assets",
       "projectFolder": "plugins/love-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/love-resources",
+      "packageName": "@velcode/love-resources",
       "projectFolder": "plugins/love-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-love",
+      "packageName": "@velcode/model-love",
       "projectFolder": "models/love",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-love",
+      "packageName": "@velcode/server-love",
       "projectFolder": "server-plugins/love",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-love-resources",
+      "packageName": "@velcode/server-love-resources",
       "projectFolder": "server-plugins/love-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-love",
+      "packageName": "@velcode/model-server-love",
       "projectFolder": "models/server-love",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/drive",
+      "packageName": "@velcode/drive",
       "projectFolder": "plugins/drive",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/drive-assets",
+      "packageName": "@velcode/drive-assets",
       "projectFolder": "plugins/drive-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/drive-resources",
+      "packageName": "@velcode/drive-resources",
       "projectFolder": "plugins/drive-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-drive",
+      "packageName": "@velcode/model-drive",
       "projectFolder": "models/drive",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-drive",
+      "packageName": "@velcode/server-drive",
       "projectFolder": "server-plugins/drive",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-drive",
+      "packageName": "@velcode/model-server-drive",
       "projectFolder": "models/server-drive",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-drive-resources",
+      "packageName": "@velcode/server-drive-resources",
       "projectFolder": "server-plugins/drive-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/controlled-documents",
+      "packageName": "@velcode/controlled-documents",
       "projectFolder": "plugins/controlled-documents",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/controlled-documents-assets",
+      "packageName": "@velcode/controlled-documents-assets",
       "projectFolder": "plugins/controlled-documents-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/controlled-documents-resources",
+      "packageName": "@velcode/controlled-documents-resources",
       "projectFolder": "plugins/controlled-documents-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/converter",
+      "packageName": "@velcode/converter",
       "projectFolder": "plugins/converter",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/converter-resources",
+      "packageName": "@velcode/converter-resources",
       "projectFolder": "plugins/converter-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-converter",
+      "packageName": "@velcode/model-converter",
       "projectFolder": "models/converter",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-controlled-documents",
+      "packageName": "@velcode/model-controlled-documents",
       "projectFolder": "models/controlled-documents",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-controlled-documents",
+      "packageName": "@velcode/server-controlled-documents",
       "projectFolder": "server-plugins/controlled-documents",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-controlled-documents-resources",
+      "packageName": "@velcode/server-controlled-documents-resources",
       "projectFolder": "server-plugins/controlled-documents-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-controlled-documents",
+      "packageName": "@velcode/model-server-controlled-documents",
       "projectFolder": "models/server-controlled-documents",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/print",
+      "packageName": "@velcode/print",
       "projectFolder": "plugins/print",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/print-assets",
+      "packageName": "@velcode/print-assets",
       "projectFolder": "plugins/print-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/print-resources",
+      "packageName": "@velcode/print-resources",
       "projectFolder": "plugins/print-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-print",
+      "packageName": "@velcode/model-print",
       "projectFolder": "models/print",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-export",
+      "packageName": "@velcode/model-export",
       "projectFolder": "models/export",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/export",
+      "packageName": "@velcode/export",
       "projectFolder": "plugins/export",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/export-assets",
+      "packageName": "@velcode/export-assets",
       "projectFolder": "plugins/export-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/export-resources",
+      "packageName": "@velcode/export-resources",
       "projectFolder": "plugins/export-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/sign",
+      "packageName": "@velcode/sign",
       "projectFolder": "plugins/sign",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/products",
+      "packageName": "@velcode/products",
       "projectFolder": "plugins/products",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/products-assets",
+      "packageName": "@velcode/products-assets",
       "projectFolder": "plugins/products-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/products-resources",
+      "packageName": "@velcode/products-resources",
       "projectFolder": "plugins/products-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-products",
+      "packageName": "@velcode/model-products",
       "projectFolder": "models/products",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-products",
+      "packageName": "@velcode/model-server-products",
       "projectFolder": "models/server-products",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/questions",
+      "packageName": "@velcode/questions",
       "projectFolder": "plugins/questions",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/questions-assets",
+      "packageName": "@velcode/questions-assets",
       "projectFolder": "plugins/questions-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/questions-resources",
+      "packageName": "@velcode/questions-resources",
       "projectFolder": "plugins/questions-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-questions",
+      "packageName": "@velcode/model-questions",
       "projectFolder": "models/questions",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/training",
+      "packageName": "@velcode/training",
       "projectFolder": "plugins/training",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/training-assets",
+      "packageName": "@velcode/training-assets",
       "projectFolder": "plugins/training-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/training-resources",
+      "packageName": "@velcode/training-resources",
       "projectFolder": "plugins/training-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-training",
+      "packageName": "@velcode/server-training",
       "projectFolder": "server-plugins/training",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-training-resources",
+      "packageName": "@velcode/server-training-resources",
       "projectFolder": "server-plugins/training-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-training",
+      "packageName": "@velcode/model-training",
       "projectFolder": "models/training",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-training",
+      "packageName": "@velcode/model-server-training",
       "projectFolder": "models/server-training",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/desktop",
+      "packageName": "@velcode/desktop",
       "projectFolder": "desktop",
       "shouldPublish": false
     },
@@ -2127,622 +2127,622 @@
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/diffview",
+      "packageName": "@velcode/diffview",
       "projectFolder": "plugins/diffview",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/diffview-assets",
+      "packageName": "@velcode/diffview-assets",
       "projectFolder": "plugins/diffview-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/diffview-resources",
+      "packageName": "@velcode/diffview-resources",
       "projectFolder": "plugins/diffview-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/github",
+      "packageName": "@velcode/github",
       "projectFolder": "services/github/github",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/github-assets",
+      "packageName": "@velcode/github-assets",
       "projectFolder": "services/github/github-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/github-resources",
+      "packageName": "@velcode/github-resources",
       "projectFolder": "services/github/github-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-github",
+      "packageName": "@velcode/model-github",
       "projectFolder": "services/github/model-github",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-github",
+      "packageName": "@velcode/pod-github",
       "projectFolder": "services/github/pod-github",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-github",
+      "packageName": "@velcode/server-github",
       "projectFolder": "services/github/server-github",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-github-resources",
+      "packageName": "@velcode/server-github-resources",
       "projectFolder": "services/github/server-github-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-github-model",
+      "packageName": "@velcode/server-github-model",
       "projectFolder": "services/github/server-github-model",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/desktop-preferences",
+      "packageName": "@velcode/desktop-preferences",
       "projectFolder": "plugins/desktop-preferences",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/desktop-preferences-assets",
+      "packageName": "@velcode/desktop-preferences-assets",
       "projectFolder": "plugins/desktop-preferences-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/desktop-preferences-resources",
+      "packageName": "@velcode/desktop-preferences-resources",
       "projectFolder": "plugins/desktop-preferences-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-desktop-preferences",
+      "packageName": "@velcode/model-desktop-preferences",
       "projectFolder": "models/desktop-preferences",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/desktop-downloads",
+      "packageName": "@velcode/desktop-downloads",
       "projectFolder": "plugins/desktop-downloads",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/desktop-downloads-assets",
+      "packageName": "@velcode/desktop-downloads-assets",
       "projectFolder": "plugins/desktop-downloads-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/desktop-downloads-resources",
+      "packageName": "@velcode/desktop-downloads-resources",
       "projectFolder": "plugins/desktop-downloads-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-desktop-downloads",
+      "packageName": "@velcode/model-desktop-downloads",
       "projectFolder": "models/desktop-downloads",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-notification",
+      "packageName": "@velcode/pod-notification",
       "projectFolder": "services/notification/pod-notification",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-events-processor",
+      "packageName": "@velcode/pod-events-processor",
       "projectFolder": "services/notification/pod-events-processor",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-telegram",
+      "packageName": "@velcode/pod-telegram",
       "projectFolder": "services/telegram/pod-telegram",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-gmail",
+      "packageName": "@velcode/pod-gmail",
       "projectFolder": "services/gmail/pod-gmail",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-calendar",
+      "packageName": "@velcode/pod-calendar",
       "projectFolder": "services/calendar/pod-calendar",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-calendar-mailer",
+      "packageName": "@velcode/pod-calendar-mailer",
       "projectFolder": "services/calendar/pod-calendar-mailer",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/qms-doc-import-tool",
+      "packageName": "@velcode/qms-doc-import-tool",
       "projectFolder": "dev/doc-import-tool",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-datalake",
+      "packageName": "@velcode/pod-datalake",
       "projectFolder": "services/datalake/pod-datalake",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-billing",
+      "packageName": "@velcode/pod-billing",
       "projectFolder": "services/billing/pod-billing",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-payment",
+      "packageName": "@velcode/pod-payment",
       "projectFolder": "services/payment/pod-payment",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-love",
+      "packageName": "@velcode/pod-love",
       "projectFolder": "services/love",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-print",
+      "packageName": "@velcode/pod-print",
       "projectFolder": "services/print/pod-print",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-export",
+      "packageName": "@velcode/pod-export",
       "projectFolder": "services/export/pod-export",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-sign",
+      "packageName": "@velcode/pod-sign",
       "projectFolder": "services/sign/pod-sign",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/rekoni-service",
+      "packageName": "@velcode/rekoni-service",
       "projectFolder": "services/rekoni",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-analytics-collector",
+      "packageName": "@velcode/pod-analytics-collector",
       "projectFolder": "services/analytics-collector/pod-analytics-collector",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/analytics-collector",
+      "packageName": "@velcode/analytics-collector",
       "projectFolder": "plugins/analytics-collector",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/analytics-collector-assets",
+      "packageName": "@velcode/analytics-collector-assets",
       "projectFolder": "plugins/analytics-collector-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/analytics-collector-resources",
+      "packageName": "@velcode/analytics-collector-resources",
       "projectFolder": "plugins/analytics-collector-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-analytics-collector",
+      "packageName": "@velcode/model-analytics-collector",
       "projectFolder": "models/analytics-collector",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-analytics-collector",
+      "packageName": "@velcode/server-analytics-collector",
       "projectFolder": "server-plugins/analytics-collector",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-analytics-collector-resources",
+      "packageName": "@velcode/server-analytics-collector-resources",
       "projectFolder": "server-plugins/analytics-collector-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-ai-bot",
+      "packageName": "@velcode/pod-ai-bot",
       "projectFolder": "services/ai-bot/pod-ai-bot",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/ai-bot",
+      "packageName": "@velcode/ai-bot",
       "projectFolder": "plugins/ai-bot",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/ai-bot-resources",
+      "packageName": "@velcode/ai-bot-resources",
       "projectFolder": "plugins/ai-bot-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-ai-bot",
+      "packageName": "@velcode/model-ai-bot",
       "projectFolder": "models/ai-bot",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-ai-bot",
+      "packageName": "@velcode/model-server-ai-bot",
       "projectFolder": "models/server-ai-bot",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-ai-bot",
+      "packageName": "@velcode/server-ai-bot",
       "projectFolder": "server-plugins/ai-bot",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-ai-bot-resources",
+      "packageName": "@velcode/server-ai-bot-resources",
       "projectFolder": "server-plugins/ai-bot-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-telegram-bot",
+      "packageName": "@velcode/pod-telegram-bot",
       "projectFolder": "services/telegram-bot/pod-telegram-bot",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/openai",
+      "packageName": "@velcode/openai",
       "projectFolder": "plugins/openai",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/scripts",
+      "packageName": "@velcode/scripts",
       "projectFolder": "common/scripts",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-test-management",
+      "packageName": "@velcode/model-test-management",
       "projectFolder": "models/test-management",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/test-management",
+      "packageName": "@velcode/test-management",
       "projectFolder": "plugins/test-management",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/test-management-resources",
+      "packageName": "@velcode/test-management-resources",
       "projectFolder": "plugins/test-management-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/test-management-assets",
+      "packageName": "@velcode/test-management-assets",
       "projectFolder": "plugins/test-management-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/survey",
+      "packageName": "@velcode/survey",
       "projectFolder": "plugins/survey",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/model-survey",
+      "packageName": "@velcode/model-survey",
       "projectFolder": "models/survey",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/survey-assets",
+      "packageName": "@velcode/survey-assets",
       "projectFolder": "plugins/survey-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/survey-resources",
+      "packageName": "@velcode/survey-resources",
       "projectFolder": "plugins/survey-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/card",
+      "packageName": "@velcode/card",
       "projectFolder": "plugins/card",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/model-card",
+      "packageName": "@velcode/model-card",
       "projectFolder": "models/card",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/card-assets",
+      "packageName": "@velcode/card-assets",
       "projectFolder": "plugins/card-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/card-resources",
+      "packageName": "@velcode/card-resources",
       "projectFolder": "plugins/card-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-card",
+      "packageName": "@velcode/server-card",
       "projectFolder": "server-plugins/card",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-card-resources",
+      "packageName": "@velcode/server-card-resources",
       "projectFolder": "server-plugins/card-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-card",
+      "packageName": "@velcode/model-server-card",
       "projectFolder": "models/server-card",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/mail",
+      "packageName": "@velcode/mail",
       "projectFolder": "plugins/mail",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/model-mail",
+      "packageName": "@velcode/model-mail",
       "projectFolder": "models/mail",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/mail-assets",
+      "packageName": "@velcode/mail-assets",
       "projectFolder": "plugins/mail-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-mail",
+      "packageName": "@velcode/pod-mail",
       "projectFolder": "services/mail/pod-mail",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/chat",
+      "packageName": "@velcode/chat",
       "projectFolder": "plugins/chat",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/chat-assets",
+      "packageName": "@velcode/chat-assets",
       "projectFolder": "plugins/chat-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/chat-resources",
+      "packageName": "@velcode/chat-resources",
       "projectFolder": "plugins/chat-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-chat",
+      "packageName": "@velcode/model-chat",
       "projectFolder": "models/chat",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/process",
+      "packageName": "@velcode/process",
       "projectFolder": "plugins/process",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/process-assets",
+      "packageName": "@velcode/process-assets",
       "projectFolder": "plugins/process-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/process-resources",
+      "packageName": "@velcode/process-resources",
       "projectFolder": "plugins/process-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-process",
+      "packageName": "@velcode/model-process",
       "projectFolder": "models/process",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-process",
+      "packageName": "@velcode/server-process",
       "projectFolder": "server-plugins/process",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-server-process",
+      "packageName": "@velcode/model-server-process",
       "projectFolder": "models/server-process",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-process-resources",
+      "packageName": "@velcode/server-process-resources",
       "projectFolder": "server-plugins/process-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/inbox",
+      "packageName": "@velcode/inbox",
       "projectFolder": "plugins/inbox",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/inbox-assets",
+      "packageName": "@velcode/inbox-assets",
       "projectFolder": "plugins/inbox-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/inbox-resources",
+      "packageName": "@velcode/inbox-resources",
       "projectFolder": "plugins/inbox-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-inbox",
+      "packageName": "@velcode/model-inbox",
       "projectFolder": "models/inbox",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-mail-worker",
+      "packageName": "@velcode/pod-mail-worker",
       "projectFolder": "services/mail/pod-mail-worker",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/achievement",
+      "packageName": "@velcode/achievement",
       "projectFolder": "plugins/achievement",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/achievement-assets",
+      "packageName": "@velcode/achievement-assets",
       "projectFolder": "plugins/achievement-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/achievement-resources",
+      "packageName": "@velcode/achievement-resources",
       "projectFolder": "plugins/achievement-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-achievement",
+      "packageName": "@velcode/model-achievement",
       "projectFolder": "models/achievement",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/kvs-client",
+      "packageName": "@velcode/kvs-client",
       "projectFolder": "packages/kvs-client",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/hulypulse-client",
+      "packageName": "@velcode/hulypulse-client",
       "projectFolder": "packages/hulypulse-client",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/communication",
+      "packageName": "@velcode/communication",
       "projectFolder": "plugins/communication",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/communication-assets",
+      "packageName": "@velcode/communication-assets",
       "projectFolder": "plugins/communication-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/communication-resources",
+      "packageName": "@velcode/communication-resources",
       "projectFolder": "plugins/communication-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-communication",
+      "packageName": "@velcode/model-communication",
       "projectFolder": "models/communication",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/mail-common",
+      "packageName": "@velcode/mail-common",
       "projectFolder": "services/mail/mail-common",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/emoji",
+      "packageName": "@velcode/emoji",
       "projectFolder": "plugins/emoji",
       "shouldPublish": true
     },
     {
-      "packageName": "@hcengineering/emoji-assets",
+      "packageName": "@velcode/emoji-assets",
       "projectFolder": "plugins/emoji-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/emoji-resources",
+      "packageName": "@velcode/emoji-resources",
       "projectFolder": "plugins/emoji-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-emoji",
+      "packageName": "@velcode/model-emoji",
       "projectFolder": "models/emoji",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/backup-api-pod",
+      "packageName": "@velcode/backup-api-pod",
       "projectFolder": "services/backup/backup-api-pod",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/billing",
+      "packageName": "@velcode/billing",
       "projectFolder": "plugins/billing",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/billing-assets",
+      "packageName": "@velcode/billing-assets",
       "projectFolder": "plugins/billing-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/billing-resources",
+      "packageName": "@velcode/billing-resources",
       "projectFolder": "plugins/billing-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-billing",
+      "packageName": "@velcode/model-billing",
       "projectFolder": "models/billing",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-process",
+      "packageName": "@velcode/pod-process",
       "projectFolder": "services/process",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/integration-client",
+      "packageName": "@velcode/integration-client",
       "projectFolder": "packages/integration-client",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-huly-mail",
+      "packageName": "@velcode/model-huly-mail",
       "projectFolder": "models/huly-mail",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/huly-mail",
+      "packageName": "@velcode/huly-mail",
       "projectFolder": "plugins/huly-mail",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/huly-mail-assets",
+      "packageName": "@velcode/huly-mail-assets",
       "projectFolder": "plugins/huly-mail-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/huly-mail-resources",
+      "packageName": "@velcode/huly-mail-resources",
       "projectFolder": "plugins/huly-mail-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-ai-assistant",
+      "packageName": "@velcode/model-ai-assistant",
       "projectFolder": "models/ai-assistant",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/ai-assistant",
+      "packageName": "@velcode/ai-assistant",
       "projectFolder": "plugins/ai-assistant",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/ai-assistant-assets",
+      "packageName": "@velcode/ai-assistant-assets",
       "projectFolder": "plugins/ai-assistant-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/ai-assistant-resources",
+      "packageName": "@velcode/ai-assistant-resources",
       "projectFolder": "plugins/ai-assistant-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-worker",
+      "packageName": "@velcode/pod-worker",
       "projectFolder": "services/worker",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-translate",
+      "packageName": "@velcode/pod-translate",
       "projectFolder": "services/translate",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/rating",
+      "packageName": "@velcode/rating",
       "projectFolder": "plugins/rating",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/rating-assets",
+      "packageName": "@velcode/rating-assets",
       "projectFolder": "plugins/rating-assets",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/rating-resources",
+      "packageName": "@velcode/rating-resources",
       "projectFolder": "plugins/rating-resources",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/server-rating",
+      "packageName": "@velcode/server-rating",
       "projectFolder": "server-plugins/rating",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/model-rating",
+      "packageName": "@velcode/model-rating",
       "projectFolder": "models/rating",
       "shouldPublish": false
     },
     {
-      "packageName": "@hcengineering/pod-rating",
+      "packageName": "@velcode/pod-rating",
       "projectFolder": "services/rating",
       "shouldPublish": false
     }

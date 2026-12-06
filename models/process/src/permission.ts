@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import core from '@hcengineering/core'
+import core from '@velcode/core'
 import process from '.'
-import { type Builder } from '@hcengineering/model'
-import { ExecutionStatus } from '@hcengineering/process'
+import { type Builder } from '@velcode/model'
+import { ExecutionStatus } from '@velcode/process'
 
 export function definePermissions (builder: Builder): void {
   builder.createDoc(

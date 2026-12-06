@@ -28,7 +28,7 @@
  * a prefix is only aliased (transformation 1), never wrapped (transformation
  * 2). This matches user intent — they specified a field explicitly.
  */
-import * as core from '@hcengineering/core'
+import * as core from '@velcode/core'
 
 // Keep standalone package checks independent of generated dependency declarations.
 // Both exports are part of the current core source and runtime bundle, while an
@@ -51,7 +51,7 @@ const PREFIX_ALIAS: Record<string, string> = {
  * Allowed native full-text fields users may type directly.
  *
  * Derived from the shared {@link fullTextSearchFields} constant in
- * `@hcengineering/core` — the single source of truth also consumed by the
+ * `@velcode/core` — the single source of truth also consumed by the
  * server-side full-text adapter (elastic/src/adapter.ts KNOWN_FIELD_RE). The
  * client only routes a `field:value` clause to a field-targeted query when the
  * adapter recognises the same field, so deriving both from one list means the

@@ -11,11 +11,11 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type Builder } from '@hcengineering/model'
-import presentation from '@hcengineering/model-presentation'
-import setting from '@hcengineering/model-setting'
-import view, { actionTemplates, createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
+import { type Builder } from '@velcode/model'
+import presentation from '@velcode/model-presentation'
+import setting from '@velcode/model-setting'
+import view, { actionTemplates, createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
 import card from './plugin'
 
 export function createActions (builder: Builder): void {

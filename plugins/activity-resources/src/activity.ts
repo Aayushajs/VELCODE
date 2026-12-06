@@ -12,11 +12,11 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import activity, { type ActivityMessage, type SavedMessage } from '@hcengineering/activity'
-import core, { type Ref, SortingOrder, type WithLookup } from '@hcengineering/core'
-import { createQuery, onClient } from '@hcengineering/presentation'
+import activity, { type ActivityMessage, type SavedMessage } from '@velcode/activity'
+import core, { type Ref, SortingOrder, type WithLookup } from '@velcode/core'
+import { createQuery, onClient } from '@velcode/presentation'
 import { writable } from 'svelte/store'
-import { getCurrentLocation, navigate } from '@hcengineering/ui'
+import { getCurrentLocation, navigate } from '@velcode/ui'
 
 export const savedMessagesStore = writable<Array<WithLookup<SavedMessage>>>([])
 export const messageInFocus = writable<Ref<ActivityMessage> | undefined>(undefined)

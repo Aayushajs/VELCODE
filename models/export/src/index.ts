@@ -13,19 +13,19 @@
 // limitations under the License.
 //
 
-import type { Class, Doc, Domain, Ref } from '@hcengineering/core'
-import type { ExportResultRecord } from '@hcengineering/export'
-import { type Builder, Model, Prop, ArrOf, TypeRef, TypeString, TypeNumber, UX } from '@hcengineering/model'
-import core, { TDoc } from '@hcengineering/model-core'
-import presentation from '@hcengineering/model-presentation'
-import workbench from '@hcengineering/workbench'
-import view from '@hcengineering/model-view'
-import notification from '@hcengineering/notification'
-import exportPlugin from '@hcengineering/export'
+import type { Class, Doc, Domain, Ref } from '@velcode/core'
+import type { ExportResultRecord } from '@velcode/export'
+import { type Builder, Model, Prop, ArrOf, TypeRef, TypeString, TypeNumber, UX } from '@velcode/model'
+import core, { TDoc } from '@velcode/model-core'
+import presentation from '@velcode/model-presentation'
+import workbench from '@velcode/workbench'
+import view from '@velcode/model-view'
+import notification from '@velcode/notification'
+import exportPlugin from '@velcode/export'
 
 import exportModelPlugin from './plugin'
 
-export { exportId } from '@hcengineering/export'
+export { exportId } from '@velcode/export'
 export * from './migration'
 export default exportModelPlugin
 

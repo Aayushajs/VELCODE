@@ -30,9 +30,9 @@ import core, {
   type Space,
   TxOperations,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { type DbAdapter, wrapAdapterToClient } from '@hcengineering/server-core'
-import { runSharedIntegrationTests } from '@hcengineering/server-core/src/__tests__/shared-integration'
+} from '@velcode/core'
+import { type DbAdapter, wrapAdapterToClient } from '@velcode/server-core'
+import { runSharedIntegrationTests } from '@velcode/server-core/src/__tests__/shared-integration'
 import {
   createPostgresAdapter,
   createPostgresTxAdapter,

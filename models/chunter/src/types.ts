@@ -24,8 +24,8 @@ import {
   TypeString,
   UX,
   Hidden
-} from '@hcengineering/model'
-import core, { TClass, TDoc, TSpace } from '@hcengineering/model-core'
+} from '@velcode/model'
+import core, { TClass, TDoc, TSpace } from '@velcode/model-core'
 import type {
   Channel,
   ChatMessage,
@@ -35,7 +35,7 @@ import type {
   DirectMessage,
   ObjectChatPanel,
   ThreadMessage
-} from '@hcengineering/chunter'
+} from '@velcode/chunter'
 import {
   type Class,
   type Doc,
@@ -45,13 +45,13 @@ import {
   type Ref,
   type Space,
   type Timestamp
-} from '@hcengineering/core'
-import contact, { type ChannelProvider as SocialChannelProvider, type Person } from '@hcengineering/contact'
-import activity, { type ActivityMessage } from '@hcengineering/activity'
-import { TActivityMessage } from '@hcengineering/model-activity'
-import attachment from '@hcengineering/model-attachment'
-import type { IntlString } from '@hcengineering/platform'
-import type { DocNotifyContext } from '@hcengineering/notification'
+} from '@velcode/core'
+import contact, { type ChannelProvider as SocialChannelProvider, type Person } from '@velcode/contact'
+import activity, { type ActivityMessage } from '@velcode/activity'
+import { TActivityMessage } from '@velcode/model-activity'
+import attachment from '@velcode/model-attachment'
+import type { IntlString } from '@velcode/platform'
+import type { DocNotifyContext } from '@velcode/notification'
 
 import chunter from './plugin'
 

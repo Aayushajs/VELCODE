@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import cardPlugin from '@hcengineering/card'
-  import core, { Class, Doc, Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { DropdownIntlItem, DropdownLabelsIntl, EditBox, Label, NestedDropdown, Toggle } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import cardPlugin from '@velcode/card'
+  import core, { Class, Doc, Ref } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { DropdownIntlItem, DropdownLabelsIntl, EditBox, Label, NestedDropdown, Toggle } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import setting from '../plugin'
 

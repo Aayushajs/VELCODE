@@ -14,13 +14,13 @@
 // limitations under the License.
 //
 
-import { type IntlString, type Resource, mergeIds } from '@hcengineering/platform'
-import { type PresentationMiddlewareCreator } from '@hcengineering/presentation/src/pipeline'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import view, { viewId } from '@hcengineering/view'
+import { type IntlString, type Resource, mergeIds } from '@velcode/platform'
+import { type PresentationMiddlewareCreator } from '@velcode/presentation/src/pipeline'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import view, { viewId } from '@velcode/view'
 
 // Keep standalone package checks independent of generated dependency declarations.
-// ConfigureColumns is already registered by the current @hcengineering/view
+// ConfigureColumns is already registered by the current @velcode/view
 // runtime; an older ignored `view/types` directory may not describe it yet.
 const typedView = view as typeof view & {
   string: typeof view.string & { ConfigureColumns: IntlString }

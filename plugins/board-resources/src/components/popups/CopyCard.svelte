@@ -1,16 +1,16 @@
 <script lang="ts">
   import { createEventDispatcher, onMount } from 'svelte'
-  import { Label, Status as StatusControl, TextArea } from '@hcengineering/ui'
-  import { Class, Client, Doc, Ref, generateId, AttachedData } from '@hcengineering/core'
-  import { getResource, OK, Resource, Status } from '@hcengineering/platform'
-  import { Card as Popup, getClient } from '@hcengineering/presentation'
-  import { Card } from '@hcengineering/board'
-  import view from '@hcengineering/view'
+  import { Label, Status as StatusControl, TextArea } from '@velcode/ui'
+  import { Class, Client, Doc, Ref, generateId, AttachedData } from '@velcode/core'
+  import { getResource, OK, Resource, Status } from '@velcode/platform'
+  import { Card as Popup, getClient } from '@velcode/presentation'
+  import { Card } from '@velcode/board'
+  import view from '@velcode/view'
   import board from '../../plugin'
   import SpaceSelect from '../selectors/SpaceSelect.svelte'
   import StateSelect from '../selectors/StateSelect.svelte'
   import RankSelect from '../selectors/RankSelect.svelte'
-  import task from '@hcengineering/task'
+  import task from '@velcode/task'
 
   export let value: Card
   const client = getClient()

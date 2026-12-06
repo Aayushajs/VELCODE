@@ -3,11 +3,11 @@
 -->
 
 <script lang="ts">
-  import type { Question } from '@hcengineering/questions'
-  import type { Training } from '@hcengineering/training'
-  import { createQuery } from '@hcengineering/presentation'
-  import { calculateAnswersToPass, queryQuestions } from '@hcengineering/questions-resources'
-  import { Loading } from '@hcengineering/ui'
+  import type { Question } from '@velcode/questions'
+  import type { Training } from '@velcode/training'
+  import { createQuery } from '@velcode/presentation'
+  import { calculateAnswersToPass, queryQuestions } from '@velcode/questions-resources'
+  import { Loading } from '@velcode/ui'
   import Score from './Score.svelte'
 
   export let value: Training

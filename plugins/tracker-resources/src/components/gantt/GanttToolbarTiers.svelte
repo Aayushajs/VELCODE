@@ -40,12 +40,12 @@
     showPopup,
     themeStore,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import tracker from '../../plugin'
   import { GROUP_BY_KEYS } from './lib/group-by'
-  import type { DropdownIntlItem } from '@hcengineering/ui'
-  import type { IntlString } from '@hcengineering/platform'
-  import type { ToolbarTier } from '@hcengineering/gantt'
+  import type { DropdownIntlItem } from '@velcode/ui'
+  import type { IntlString } from '@velcode/platform'
+  import type { ToolbarTier } from '@velcode/gantt'
   import type { GanttToolbarSnapshot } from './ganttToolbarStore'
 
   const COLOR_BY_KEYS = ['status', 'priority', 'assignee', 'component', 'milestone', 'none'] as const

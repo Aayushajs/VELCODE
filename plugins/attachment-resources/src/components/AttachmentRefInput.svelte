@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment, AttachmentMetadata } from '@hcengineering/attachment'
+  import { Attachment, AttachmentMetadata } from '@velcode/attachment'
   import {
     Blob as PlatformBlob,
     BlobMetadata,
@@ -27,8 +27,8 @@
     Space,
     generateId,
     toIdMap
-  } from '@hcengineering/core'
-  import { Asset, IntlString, getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
+  } from '@velcode/core'
+  import { Asset, IntlString, getResource, setPlatformStatus, unknownError } from '@velcode/platform'
   import {
     DraftController,
     canDisplayLinkPreview,
@@ -41,16 +41,16 @@
     uploadFile,
     LinkPreviewAttachmentMetadata,
     generateFileId
-  } from '@hcengineering/presentation'
-  import { EmptyMarkup, isEmptyMarkup } from '@hcengineering/text'
-  import textEditor, { type RefAction } from '@hcengineering/text-editor'
-  import { AttachIcon, ReferenceInput } from '@hcengineering/text-editor-resources'
-  import { Loading, type AnySvelteComponent } from '@hcengineering/ui'
+  } from '@velcode/presentation'
+  import { EmptyMarkup, isEmptyMarkup } from '@velcode/text'
+  import textEditor, { type RefAction } from '@velcode/text-editor'
+  import { AttachIcon, ReferenceInput } from '@velcode/text-editor-resources'
+  import { Loading, type AnySvelteComponent } from '@velcode/ui'
   import {
     type FileUploadCallbackParams,
     type UploadHandlerDefinition,
     getUploadHandlers
-  } from '@hcengineering/uploader'
+  } from '@velcode/uploader'
   import { createEventDispatcher, onDestroy, tick } from 'svelte'
   import attachment from '../plugin'
   import AttachmentPresenter from './AttachmentPresenter.svelte'

@@ -15,8 +15,8 @@
 
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte'
-  import { HulypulseClient } from '@hcengineering/hulypulse-client'
-  import { createPulseClient } from '@hcengineering/presentation'
+  import { HulypulseClient } from '@velcode/hulypulse-client'
+  import { createPulseClient } from '@velcode/presentation'
 
   let parentElement: HTMLDivElement
 

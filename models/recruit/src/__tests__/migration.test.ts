@@ -10,11 +10,11 @@ import core, {
   type Tx,
   type TxCUD,
   type TxResult
-} from '@hcengineering/core'
-import { Builder } from '@hcengineering/model'
-import { createModel as createCoreModel } from '@hcengineering/model-core'
-import tags, { TTagCategory, type TagCategory } from '@hcengineering/model-tags'
-import { recruitId } from '@hcengineering/recruit'
+} from '@velcode/core'
+import { Builder } from '@velcode/model'
+import { createModel as createCoreModel } from '@velcode/model-core'
+import tags, { TTagCategory, type TagCategory } from '@velcode/model-tags'
+import { recruitId } from '@velcode/recruit'
 
 import { recruitOperation } from '../migration'
 import recruit from '../plugin'

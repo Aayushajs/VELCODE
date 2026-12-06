@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag, Tag } from '@hcengineering/card'
-  import { AnyAttribute, Ref } from '@hcengineering/core'
-  import presentation, { Card, getAttributePresenterClass, getClient } from '@hcengineering/presentation'
-  import { Process, ProcessFunction } from '@hcengineering/process'
+  import { MasterTag, Tag } from '@velcode/card'
+  import { AnyAttribute, Ref } from '@velcode/core'
+  import presentation, { Card, getAttributePresenterClass, getClient } from '@velcode/presentation'
+  import { Process, ProcessFunction } from '@velcode/process'
   import { createEventDispatcher } from 'svelte'
   import { getContext } from '../../utils'
   import ProcessAttribute from '../ProcessAttribute.svelte'

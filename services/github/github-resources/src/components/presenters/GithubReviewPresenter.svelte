@@ -3,17 +3,17 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { GithubPullRequestReviewState, GithubReview } from '@hcengineering/github'
+  import { WithLookup } from '@velcode/core'
+  import { GithubPullRequestReviewState, GithubReview } from '@velcode/github'
 
-  import { ActivityMessageHeader, ActivityMessageTemplate } from '@hcengineering/activity-resources'
-  import { getPersonByPersonIdCb } from '@hcengineering/contact-resources'
-  import { IntlString } from '@hcengineering/platform'
-  import { MessageViewer } from '@hcengineering/presentation'
-  import { isEmptyMarkup } from '@hcengineering/text'
-  import { PaletteColorIndexes, getPlatformColor, themeStore } from '@hcengineering/ui'
+  import { ActivityMessageHeader, ActivityMessageTemplate } from '@velcode/activity-resources'
+  import { getPersonByPersonIdCb } from '@velcode/contact-resources'
+  import { IntlString } from '@velcode/platform'
+  import { MessageViewer } from '@velcode/presentation'
+  import { isEmptyMarkup } from '@velcode/text'
+  import { PaletteColorIndexes, getPlatformColor, themeStore } from '@velcode/ui'
   import github from '../../plugin'
-  import { Person } from '@hcengineering/contact'
+  import { Person } from '@velcode/contact'
 
   export let value: WithLookup<GithubReview>
   export let showNotify: boolean = false

@@ -21,10 +21,10 @@ import core, {
   type Space,
   type TxOperations,
   type WorkspaceIds
-} from '@hcengineering/core'
-import contact, { type Employee } from '@hcengineering/contact'
-import { type StorageAdapter } from '@hcengineering/server-core'
-import { isEffectiveDocument, shouldSkipDocument } from '@hcengineering/export'
+} from '@velcode/core'
+import contact, { type Employee } from '@velcode/contact'
+import { type StorageAdapter } from '@velcode/server-core'
+import { isEffectiveDocument, shouldSkipDocument } from '@velcode/export'
 import { AttachmentExporter } from './attachment-exporter'
 import { DataMapper } from './data-mapper'
 import { DocumentExporter } from './document-exporter'

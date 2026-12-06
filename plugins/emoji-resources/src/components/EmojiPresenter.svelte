@@ -12,7 +12,7 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { getBlobRef } from '@hcengineering/presentation'
+  import { getBlobRef } from '@velcode/presentation'
 
   import { getCustomEmoji } from '../utils'
 

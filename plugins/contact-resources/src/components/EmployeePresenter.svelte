@@ -5,11 +5,11 @@
     extractLeadingStatusEmoji,
     getWorkspaceMemberStatusSubtitle,
     isWorkspaceMemberStatusVisible
-  } from '@hcengineering/contact'
-  import { Ref, WithLookup } from '@hcengineering/core'
-  import { getEmbeddedLabel, IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import ui, { IconSize, tooltip } from '@hcengineering/ui'
+  } from '@velcode/contact'
+  import { Ref, WithLookup } from '@velcode/core'
+  import { getEmbeddedLabel, IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import ui, { IconSize, tooltip } from '@velcode/ui'
   import { employeeByIdStore, PersonLabelTooltip } from '..'
   import { workspaceMemberStatusByAccountStore } from '../workspaceMemberStatus'
   import PersonPresenter from '../components/PersonPresenter.svelte'

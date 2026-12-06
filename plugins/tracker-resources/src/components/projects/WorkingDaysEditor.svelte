@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import hr, { type Department } from '@hcengineering/hr'
-  import { translate } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { type WorkingDaysConfig } from '@hcengineering/tracker'
-  import { Button, DropdownLabels, Label, Toggle, getWeekDayName } from '@hcengineering/ui'
+  import hr, { type Department } from '@velcode/hr'
+  import { translate } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { type WorkingDaysConfig } from '@velcode/tracker'
+  import { Button, DropdownLabels, Label, Toggle, getWeekDayName } from '@velcode/ui'
 
   import tracker from '../../plugin'
   import {

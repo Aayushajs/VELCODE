@@ -14,9 +14,9 @@
 
 import { type Node } from '@tiptap/pm/model'
 import { TableMap } from '@tiptap/pm/tables'
-import type { Client } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
-import type { TableMetadata } from '@hcengineering/view'
+import type { Client } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
+import type { TableMetadata } from '@velcode/view'
 import { buildMarkdownTableFromDocs } from '../refreshTable'
 
 /**

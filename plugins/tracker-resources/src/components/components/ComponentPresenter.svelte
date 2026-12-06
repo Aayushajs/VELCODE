@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { translateCB } from '@hcengineering/platform'
-  import { Component } from '@hcengineering/tracker'
-  import { Icon, themeStore } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { WithLookup } from '@velcode/core'
+  import { translateCB } from '@velcode/platform'
+  import { Component } from '@velcode/tracker'
+  import { Icon, themeStore } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
   import tracker from '../../plugin'
 
   export let value: WithLookup<Component> | undefined

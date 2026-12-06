@@ -1,10 +1,10 @@
 //
 // Copyright © 2024 Hardcore Engineering Inc.
 //
-import { type Doc } from '@hcengineering/core'
-import { type Resources } from '@hcengineering/platform'
-import { showPopup } from '@hcengineering/ui'
-import { getPrintBaseURL } from '@hcengineering/print'
+import { type Doc } from '@velcode/core'
+import { type Resources } from '@velcode/platform'
+import { showPopup } from '@velcode/ui'
+import { getPrintBaseURL } from '@velcode/print'
 
 import PrintToPDF from './components/PrintToPDF.svelte'
 import PrintBulkToPDF from './components/PrintBulkToPDF.svelte'

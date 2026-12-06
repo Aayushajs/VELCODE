@@ -20,7 +20,7 @@ import {
   type MigrationUpgradeClient,
   tryMigrate,
   tryUpgrade
-} from '@hcengineering/model'
+} from '@velcode/model'
 
 import survey, { surveyId } from './index'
 

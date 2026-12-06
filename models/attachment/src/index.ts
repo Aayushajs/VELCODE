@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
+import activity from '@velcode/activity'
 import type {
   Attachment,
   AttachmentMetadata,
@@ -21,8 +21,8 @@ import type {
   Embedding,
   Photo,
   SavedAttachments
-} from '@hcengineering/attachment'
-import { AccountRole, IndexKind, type Blob, type Class, type Doc, type Domain, type Ref } from '@hcengineering/core'
+} from '@velcode/attachment'
+import { AccountRole, IndexKind, type Blob, type Class, type Doc, type Domain, type Ref } from '@velcode/core'
 import {
   Hidden,
   Index,
@@ -35,17 +35,17 @@ import {
   TypeTimestamp,
   UX,
   type Builder
-} from '@hcengineering/model'
-import core, { TAttachedDoc, TDoc } from '@hcengineering/model-core'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import view, { createAction } from '@hcengineering/model-view'
-import workbench, { WidgetType } from '@hcengineering/workbench'
-import { getEmbeddedLabel } from '@hcengineering/platform'
-import presentation from '@hcengineering/model-presentation'
+} from '@velcode/model'
+import core, { TAttachedDoc, TDoc } from '@velcode/model-core'
+import preference, { TPreference } from '@velcode/model-preference'
+import view, { createAction } from '@velcode/model-view'
+import workbench, { WidgetType } from '@velcode/workbench'
+import { getEmbeddedLabel } from '@velcode/platform'
+import presentation from '@velcode/model-presentation'
 
 import attachment from './plugin'
 
-export { attachmentId } from '@hcengineering/attachment'
+export { attachmentId } from '@velcode/attachment'
 export { attachmentOperation } from './migration'
 
 export const DOMAIN_ATTACHMENT = 'attachment' as Domain

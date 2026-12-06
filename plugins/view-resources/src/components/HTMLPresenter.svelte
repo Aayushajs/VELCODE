@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { HTMLViewer } from '@hcengineering/presentation'
-  import { ShowMore } from '@hcengineering/ui'
+  import { HTMLViewer } from '@velcode/presentation'
+  import { ShowMore } from '@velcode/ui'
 
   export let value: string
 </script>

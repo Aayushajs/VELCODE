@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { startBackup } from '@hcengineering/backup-service'
-import { newMetrics, type Tx } from '@hcengineering/core'
-import { initStatisticsContext, type PipelineFactory } from '@hcengineering/server-core'
+import { Analytics } from '@velcode/analytics'
+import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { startBackup } from '@velcode/backup-service'
+import { newMetrics, type Tx } from '@velcode/core'
+import { initStatisticsContext, type PipelineFactory } from '@velcode/server-core'
 import {
   createBackupPipeline,
   getConfig,
@@ -25,7 +25,7 @@ import {
   registerDestroyFactory,
   registerTxAdapterFactory,
   setAdapterSecurity
-} from '@hcengineering/server-pipeline'
+} from '@velcode/server-pipeline'
 import { join } from 'path'
 
 import {
@@ -33,14 +33,14 @@ import {
   createMongoDestroyAdapter,
   createMongoTxAdapter,
   shutdownMongo
-} from '@hcengineering/mongo'
+} from '@velcode/mongo'
 import {
   createPostgreeDestroyAdapter,
   createPostgresAdapter,
   createPostgresTxAdapter,
   setDBExtraOptions,
   shutdownPostgres
-} from '@hcengineering/postgres'
+} from '@velcode/postgres'
 import { readFileSync } from 'node:fs'
 const model = JSON.parse(readFileSync(process.env.MODEL_JSON ?? 'model.json').toString()) as Tx[]
 

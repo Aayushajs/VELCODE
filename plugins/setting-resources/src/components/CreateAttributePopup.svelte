@@ -23,9 +23,9 @@
     PropertyType,
     Ref,
     Type
-  } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation, { getClient, Card } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import { Asset, getEmbeddedLabel } from '@velcode/platform'
+  import presentation, { getClient, Card } from '@velcode/presentation'
   import {
     AnyComponent,
     Component,
@@ -35,12 +35,12 @@
     showPopup,
     ButtonIcon,
     Toggle
-  } from '@hcengineering/ui'
-  import { DropdownIntlItem } from '@hcengineering/ui/src/types'
+  } from '@velcode/ui'
+  import { DropdownIntlItem } from '@velcode/ui/src/types'
   import setting from '../plugin'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
-  import { IconPicker } from '@hcengineering/view-resources'
+  import { IconPicker } from '@velcode/view-resources'
 
   export let _class: Ref<Class<Doc>>
   export let isCard: boolean = false

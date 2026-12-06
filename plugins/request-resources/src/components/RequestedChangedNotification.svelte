@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity, { ActivityMessagePreviewType, DisplayDocUpdateMessage } from '@hcengineering/activity'
-  import { BaseMessagePreview } from '@hcengineering/activity-resources'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { getClient } from '@hcengineering/presentation'
-  import { Icon, Label } from '@hcengineering/ui'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
+  import activity, { ActivityMessagePreviewType, DisplayDocUpdateMessage } from '@velcode/activity'
+  import { BaseMessagePreview } from '@velcode/activity-resources'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { getClient } from '@velcode/presentation'
+  import { Icon, Label } from '@velcode/ui'
+  import { ObjectPresenter } from '@velcode/view-resources'
 
   import request from '../plugin'
 

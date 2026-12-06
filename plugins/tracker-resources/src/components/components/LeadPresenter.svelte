@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee } from '@hcengineering/contact'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { Component } from '@hcengineering/tracker'
-  import { getClient } from '@hcengineering/presentation'
-  import { UsersPopup } from '@hcengineering/contact-resources'
-  import { AttributeModel } from '@hcengineering/view'
-  import { eventToHTMLElement, IconSize, showPopup } from '@hcengineering/ui'
-  import { getObjectPresenter } from '@hcengineering/view-resources'
-  import { IntlString } from '@hcengineering/platform'
+  import contact, { Employee } from '@velcode/contact'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { Component } from '@velcode/tracker'
+  import { getClient } from '@velcode/presentation'
+  import { UsersPopup } from '@velcode/contact-resources'
+  import { AttributeModel } from '@velcode/view'
+  import { eventToHTMLElement, IconSize, showPopup } from '@velcode/ui'
+  import { getObjectPresenter } from '@velcode/view-resources'
+  import { IntlString } from '@velcode/platform'
   import tracker from '../../plugin'
   import LeadPopup from './LeadPopup.svelte'
 

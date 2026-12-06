@@ -1,7 +1,7 @@
-import { aiBotSocialIdentityStore } from '@hcengineering/ai-bot-resources'
-import { getCurrentEmployee } from '@hcengineering/contact'
-import { getPersonRefByPersonId } from '@hcengineering/contact-resources'
-import { type Ref } from '@hcengineering/core'
+import { aiBotSocialIdentityStore } from '@velcode/ai-bot-resources'
+import { getCurrentEmployee } from '@velcode/contact'
+import { getPersonRefByPersonId } from '@velcode/contact-resources'
+import { type Ref } from '@velcode/core'
 import {
   type DevicesPreference,
   type Floor,
@@ -9,8 +9,8 @@ import {
   type Office,
   type ParticipantInfo,
   type Room
-} from '@hcengineering/love'
-import { createQuery, onClient } from '@hcengineering/presentation'
+} from '@velcode/love'
+import { createQuery, onClient } from '@velcode/presentation'
 import { derived, get, writable } from 'svelte/store'
 
 import love from './plugin'

@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import calendar, { Calendar, Event } from '@hcengineering/calendar'
-  import { visibleCalendarStore, hidePrivateEvents, calendarByIdStore } from '@hcengineering/calendar-resources'
-  import { Person } from '@hcengineering/contact'
-  import { IdMap, Ref, toIdMap } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import task, { Project } from '@hcengineering/task'
-  import time, { ToDo, WorkSlot } from '@hcengineering/time'
+  import calendar, { Calendar, Event } from '@velcode/calendar'
+  import { visibleCalendarStore, hidePrivateEvents, calendarByIdStore } from '@velcode/calendar-resources'
+  import { Person } from '@velcode/contact'
+  import { IdMap, Ref, toIdMap } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import task, { Project } from '@velcode/task'
+  import time, { ToDo, WorkSlot } from '@velcode/time'
 
   export let space: Ref<Project>
   export let fromDate: number

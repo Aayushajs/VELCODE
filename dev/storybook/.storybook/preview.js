@@ -1,13 +1,13 @@
 /** @type { import('@storybook/svelte').Preview } */
 
-import '@hcengineering/theme/styles/global.scss';
+import '@velcode/theme/styles/global.scss';
 import './styles/styles.scss';
 
-import { addStringsLoader } from '@hcengineering/platform';
+import { addStringsLoader } from '@velcode/platform';
 import ThemeDecorator from './decorators/ThemeDecorator';
 
 addStringsLoader('ui', async (lang) => {
-  return await import(`@hcengineering/ui/lang/${lang}.json`);
+  return await import(`@velcode/ui/lang/${lang}.json`);
 });
 
 const preview = {

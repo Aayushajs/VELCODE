@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import { Action, IconMoreV, showPopup } from '@hcengineering/ui'
-  import { getActions, Menu } from '@hcengineering/view-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { getResource } from '@hcengineering/platform'
-  import view, { Action as ViewAction } from '@hcengineering/view'
-  import { Ref } from '@hcengineering/core'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import { Action, IconMoreV, showPopup } from '@velcode/ui'
+  import { getActions, Menu } from '@velcode/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { getResource } from '@velcode/platform'
+  import view, { Action as ViewAction } from '@velcode/view'
+  import { Ref } from '@velcode/core'
 
   import ActivityMessageAction from './ActivityMessageAction.svelte'
   import { savedMessagesStore } from '../activity'

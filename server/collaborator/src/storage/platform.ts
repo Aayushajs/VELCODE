@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import activity, { DocUpdateMessage } from '@hcengineering/activity'
-import { Analytics } from '@hcengineering/analytics'
-import { loadCollabJson, loadCollabYdoc, saveCollabJson, saveCollabYdoc } from '@hcengineering/collaboration'
-import { decodeDocumentId } from '@hcengineering/collaborator-client'
-import { CreateMessageEvent, MessageEventType } from '@hcengineering/communication-sdk-types'
-import { ActivityCollaborativeChange, ActivityUpdateType, MessageType } from '@hcengineering/communication-types'
-import core, { AttachedData, Doc, MeasureContext, OperationDomain, Ref, Space, TxOperations } from '@hcengineering/core'
-import { StorageAdapter } from '@hcengineering/server-core'
-import { areEqualMarkups } from '@hcengineering/text'
-import { markupToYDoc } from '@hcengineering/text-ydoc'
+import activity, { DocUpdateMessage } from '@velcode/activity'
+import { Analytics } from '@velcode/analytics'
+import { loadCollabJson, loadCollabYdoc, saveCollabJson, saveCollabYdoc } from '@velcode/collaboration'
+import { decodeDocumentId } from '@velcode/collaborator-client'
+import { CreateMessageEvent, MessageEventType } from '@velcode/communication-sdk-types'
+import { ActivityCollaborativeChange, ActivityUpdateType, MessageType } from '@velcode/communication-types'
+import core, { AttachedData, Doc, MeasureContext, OperationDomain, Ref, Space, TxOperations } from '@velcode/core'
+import { StorageAdapter } from '@velcode/server-core'
+import { areEqualMarkups } from '@velcode/text'
+import { markupToYDoc } from '@velcode/text-ydoc'
 import { Doc as YDoc } from 'yjs'
 
 import { Context } from '../context'

@@ -14,11 +14,11 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import presentation from '@hcengineering/presentation'
-  import { deviceOptionsStore, EditWithIcon, IconSearch, Modal, Scroller } from '@hcengineering/ui'
-  import { IntlString } from '@hcengineering/platform'
-  import { Class, Ref } from '@hcengineering/core'
-  import { Employee } from '@hcengineering/contact'
+  import presentation from '@velcode/presentation'
+  import { deviceOptionsStore, EditWithIcon, IconSearch, Modal, Scroller } from '@velcode/ui'
+  import { IntlString } from '@velcode/platform'
+  import { Class, Ref } from '@velcode/core'
+  import { Employee } from '@velcode/contact'
 
   import contact from '../plugin'
   import UsersList from './UsersList.svelte'

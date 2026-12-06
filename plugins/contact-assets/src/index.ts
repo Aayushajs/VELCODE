@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { addStringsLoader, loadMetadata } from '@hcengineering/platform'
-import contact, { contactId } from '@hcengineering/contact'
+import { addStringsLoader, loadMetadata } from '@velcode/platform'
+import contact, { contactId } from '@velcode/contact'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(contact.icon, {

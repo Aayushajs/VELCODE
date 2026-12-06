@@ -7,10 +7,10 @@
     FindReferenceOperation,
     MappingOperation,
     mappingTypes
-  } from '@hcengineering/bitrix'
-  import core, { AnyAttribute } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { DropdownLabels, DropdownTextItem } from '@hcengineering/ui'
+  } from '@velcode/bitrix'
+  import core, { AnyAttribute } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { DropdownLabels, DropdownTextItem } from '@velcode/ui'
   import bitrix from '../../plugin'
 
   export let mapping: BitrixEntityMapping

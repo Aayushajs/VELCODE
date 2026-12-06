@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import card, { Card, cardId, MasterTag, Tag } from '@hcengineering/card'
-import communication, { Direct } from '@hcengineering/communication'
+import activity from '@velcode/activity'
+import card, { Card, cardId, MasterTag, Tag } from '@velcode/card'
+import communication, { Direct } from '@velcode/communication'
 import {
   AddCollaboratorsEvent,
   CardEventType,
@@ -26,9 +26,9 @@ import {
   RemoveCardEvent,
   ThreadPatchEvent,
   UpdateCardTypeEvent
-} from '@hcengineering/communication-sdk-types'
-import { CardPeer } from '@hcengineering/communication-types'
-import contact, { Employee, formatName, Person } from '@hcengineering/contact'
+} from '@velcode/communication-sdk-types'
+import { CardPeer } from '@velcode/communication-types'
+import contact, { Employee, formatName, Person } from '@velcode/contact'
 import core, {
   AccountUuid,
   AnyAttribute,
@@ -56,13 +56,13 @@ import core, {
   TxProcessor,
   TxRemoveDoc,
   TxUpdateDoc
-} from '@hcengineering/core'
-import { getMetadata, translate } from '@hcengineering/platform'
-import { getEmployee, getPersonSpaces } from '@hcengineering/server-contact'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
-import setting from '@hcengineering/setting'
-import view, { type BuildModelKey, type Viewlet } from '@hcengineering/view'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/core'
+import { getMetadata, translate } from '@velcode/platform'
+import { getEmployee, getPersonSpaces } from '@velcode/server-contact'
+import serverCore, { TriggerControl } from '@velcode/server-core'
+import setting from '@velcode/setting'
+import view, { type BuildModelKey, type Viewlet } from '@velcode/view'
+import { workbenchId } from '@velcode/workbench'
 
 type ViewletConfigItem = BuildModelKey | string
 interface IndexedViewletConfigItem {

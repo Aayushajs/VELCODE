@@ -14,8 +14,8 @@
 // limitations under the License.
 //
 
-import { loadMetadata } from '@hcengineering/platform'
-import telegram from '@hcengineering/telegram'
+import { loadMetadata } from '@velcode/platform'
+import telegram from '@velcode/telegram'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(telegram.icon, {

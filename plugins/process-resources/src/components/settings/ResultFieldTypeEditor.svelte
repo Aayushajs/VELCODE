@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import core, { AnyAttribute, Class, Ref, Type } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Process } from '@hcengineering/process'
-  import { DropdownLabelsIntl, Label, tooltip } from '@hcengineering/ui'
+  import { MasterTag } from '@velcode/card'
+  import core, { AnyAttribute, Class, Ref, Type } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Process } from '@velcode/process'
+  import { DropdownLabelsIntl, Label, tooltip } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
 

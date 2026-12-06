@@ -14,14 +14,14 @@
 -->
 
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import communication from '@hcengineering/communication'
-  import { NotificationContext } from '@hcengineering/communication-types'
-  import { AccountRole, getCurrentAccount, hasAccountRole, Ref } from '@hcengineering/core'
-  import { resizeObserver } from '@hcengineering/ui'
+  import { Card } from '@velcode/card'
+  import communication from '@velcode/communication'
+  import { NotificationContext } from '@velcode/communication-types'
+  import { AccountRole, getCurrentAccount, hasAccountRole, Ref } from '@velcode/core'
+  import { resizeObserver } from '@velcode/ui'
 
-  import { MessageInput } from '@hcengineering/communication-resources'
-  import { getMetadata } from '@hcengineering/platform'
+  import { MessageInput } from '@velcode/communication-resources'
+  import { getMetadata } from '@velcode/platform'
   import EditCardTableOfContents from './EditCardTableOfContents.svelte'
 
   export let _id: Ref<Card>

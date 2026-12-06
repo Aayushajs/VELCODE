@@ -13,18 +13,18 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { newMetrics, type Tx } from '@hcengineering/core'
-import { initStatisticsContext, type StorageConfiguration } from '@hcengineering/server-core'
+import { Analytics } from '@velcode/analytics'
+import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { newMetrics, type Tx } from '@velcode/core'
+import { initStatisticsContext, type StorageConfiguration } from '@velcode/server-core'
 import { join } from 'path'
 
-import { createElasticAdapter } from '@hcengineering/elastic'
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { setMetadata } from '@hcengineering/platform'
-import { createRekoniAdapter, type FulltextDBConfiguration } from '@hcengineering/server-indexer'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken from '@hcengineering/server-token'
+import { createElasticAdapter } from '@velcode/elastic'
+import { getPlatformQueue } from '@velcode/kafka'
+import { setMetadata } from '@velcode/platform'
+import { createRekoniAdapter, type FulltextDBConfiguration } from '@velcode/server-indexer'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken from '@velcode/server-token'
 import { readFileSync } from 'fs'
 import { startIndexer } from './server'
 

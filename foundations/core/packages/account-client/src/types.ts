@@ -12,9 +12,9 @@ import {
   WorkspaceInfo,
   AccountInfo,
   IntegrationKind
-} from '@hcengineering/core'
+} from '@velcode/core'
 
-export type { WorkspaceConfiguration } from '@hcengineering/core'
+export type { WorkspaceConfiguration } from '@velcode/core'
 
 export interface LoginInfo {
   account: AccountUuid

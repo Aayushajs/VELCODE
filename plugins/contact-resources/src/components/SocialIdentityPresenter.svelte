@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { onMount } from 'svelte'
-  import { Icon, Label, tooltip } from '@hcengineering/ui'
-  import contact, { type SocialIdentity, type SocialIdentityProvider } from '@hcengineering/contact'
-  import { getClient } from '@hcengineering/presentation'
-  import { AccountRole, getCurrentAccount, type SocialId } from '@hcengineering/core'
+  import { Icon, Label, tooltip } from '@velcode/ui'
+  import contact, { type SocialIdentity, type SocialIdentityProvider } from '@velcode/contact'
+  import { getClient } from '@velcode/presentation'
+  import { AccountRole, getCurrentAccount, type SocialId } from '@velcode/core'
   import { isSocialIdOwnedByCurrentUser } from '../utils'
 
   export let value: SocialIdentity | SocialId

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Card } from '@hcengineering/card'
-  import { type WithLookup } from '@hcengineering/core'
-  import { getClient, Image, remToPx } from '@hcengineering/presentation'
-  import { Button, IconMoreH } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { openDoc, PersonIdPresenter, showMenu, TimestampPresenter } from '@hcengineering/view-resources'
+  import { type Card } from '@velcode/card'
+  import { type WithLookup } from '@velcode/core'
+  import { getClient, Image, remToPx } from '@velcode/presentation'
+  import { Button, IconMoreH } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { openDoc, PersonIdPresenter, showMenu, TimestampPresenter } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   import card from '../plugin'

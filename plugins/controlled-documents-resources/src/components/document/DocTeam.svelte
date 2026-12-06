@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentEmployee, type Employee } from '@hcengineering/contact'
-  import { UserBoxItems, getPermittedPersons, permissionsStore } from '@hcengineering/contact-resources'
-  import documents, { type ControlledDocument } from '@hcengineering/controlled-documents'
-  import { TypedSpace, type Data, type Ref } from '@hcengineering/core'
-  import { Label } from '@hcengineering/ui'
+  import { getCurrentEmployee, type Employee } from '@velcode/contact'
+  import { UserBoxItems, getPermittedPersons, permissionsStore } from '@velcode/contact-resources'
+  import documents, { type ControlledDocument } from '@velcode/controlled-documents'
+  import { TypedSpace, type Data, type Ref } from '@velcode/core'
+  import { Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   export let controlledDoc: Data<ControlledDocument>

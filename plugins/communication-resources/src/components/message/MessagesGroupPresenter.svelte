@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { ActivityUpdateType, Message } from '@hcengineering/communication-types'
-  import { getCurrentAccount, isOtherHour, Timestamp } from '@hcengineering/core'
+  import { Card } from '@velcode/card'
+  import { ActivityUpdateType, Message } from '@velcode/communication-types'
+  import { getCurrentAccount, isOtherHour, Timestamp } from '@velcode/core'
 
   import { isActivityMessage } from '../../activity'
   import DateSeparator from '../DateSeparator.svelte'

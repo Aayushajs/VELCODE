@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { getClient, createQuery } from '@hcengineering/presentation'
-  import { Button, ButtonSize, Component, Icon, IconSize, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { IconPicker } from '@hcengineering/view-resources'
-  import { Ref } from '@hcengineering/core'
+  import { Card } from '@velcode/card'
+  import { getClient, createQuery } from '@velcode/presentation'
+  import { Button, ButtonSize, Component, Icon, IconSize, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { IconPicker } from '@velcode/view-resources'
+  import { Ref } from '@velcode/core'
 
   import card from '../plugin'
   import { getCardIconInfo } from '../utils'

@@ -62,7 +62,7 @@ import {
   type TypeAny,
   type Version,
   type VersionableClass
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   Hidden,
   Index,
@@ -78,8 +78,8 @@ import {
   TypeString,
   TypeTimestamp,
   UX
-} from '@hcengineering/model'
-import { getEmbeddedLabel, type IntlString, type Plugin } from '@hcengineering/platform'
+} from '@velcode/model'
+import { getEmbeddedLabel, type IntlString, type Plugin } from '@velcode/platform'
 import core from './component'
 
 // C O R E

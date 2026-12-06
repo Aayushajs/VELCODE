@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { ApproveRequest, EventButton, Execution, ExecutionStatus, ProcessToDo } from '@hcengineering/process'
-  import { Button } from '@hcengineering/ui'
+  import { Card } from '@velcode/card'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { ApproveRequest, EventButton, Execution, ExecutionStatus, ProcessToDo } from '@velcode/process'
+  import { Button } from '@velcode/ui'
   import process from '../plugin'
   import ApproveRequestButtons from './ApproveRequestButtons.svelte'
 

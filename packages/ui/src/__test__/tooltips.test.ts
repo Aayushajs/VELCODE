@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type IntlString } from '@hcengineering/platform'
+import { type IntlString } from '@velcode/platform'
 import { get } from 'svelte/store'
 import { closeTooltip, tooltip, tooltipstore } from '../tooltips'
 

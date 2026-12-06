@@ -14,11 +14,11 @@
 //
 
 import { UAParser } from 'ua-parser-js'
-import { getMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
-import { desktopPlatform, getCurrentLocation } from '@hcengineering/ui'
-import { generateId } from '@hcengineering/core'
-import { Analytics } from '@hcengineering/analytics'
+import { getMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
+import { desktopPlatform, getCurrentLocation } from '@velcode/ui'
+import { generateId } from '@velcode/core'
+import { Analytics } from '@velcode/analytics'
 
 let _isSignUp: boolean = false
 export const signupStore = {

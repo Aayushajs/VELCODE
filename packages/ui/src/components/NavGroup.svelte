@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Doc, Ref } from '@hcengineering/core'
+  import type { Doc, Ref } from '@velcode/core'
   import { createEventDispatcher } from 'svelte'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import { getEmbeddedLabel } from '@velcode/platform'
   import type { AnyComponent, IconSize, AnySvelteComponent } from '..'
   import {
     showPopup,

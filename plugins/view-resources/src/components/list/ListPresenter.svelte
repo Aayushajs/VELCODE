@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { PermissionsStore } from '@hcengineering/contact'
-  import core, { AnyAttribute, Doc, Ref, TypedSpace } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { AttributeModel } from '@hcengineering/view'
+  import contact, { PermissionsStore } from '@velcode/contact'
+  import core, { AnyAttribute, Doc, Ref, TypedSpace } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { AttributeModel } from '@velcode/view'
   import { createEventDispatcher, onMount } from 'svelte'
   import { Readable } from 'svelte/store'
   import { canChangeAttribute, FixedColumn, restrictionStore } from '../..'

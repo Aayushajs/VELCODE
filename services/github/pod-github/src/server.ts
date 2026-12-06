@@ -14,12 +14,12 @@ import bp from 'body-parser'
 import cors from 'cors'
 import express from 'express'
 
-import { Analytics } from '@hcengineering/analytics'
-import { PersonId, BrandingMap, MeasureContext } from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import serverClient from '@hcengineering/server-client'
-import serverCore from '@hcengineering/server-core'
-import { decodeToken } from '@hcengineering/server-token'
+import { Analytics } from '@velcode/analytics'
+import { PersonId, BrandingMap, MeasureContext } from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import serverClient from '@velcode/server-client'
+import serverCore from '@velcode/server-core'
+import { decodeToken } from '@velcode/server-token'
 
 /**
  * @public

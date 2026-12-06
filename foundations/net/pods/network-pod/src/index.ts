@@ -1,5 +1,5 @@
-import { NetworkImpl, TickManagerImpl } from '@hcengineering/network-core'
-import { NetworkServer } from '@hcengineering/network-server'
+import { NetworkImpl, TickManagerImpl } from '@velcode/network-core'
+import { NetworkServer } from '@velcode/network-server'
 
 /**
  * Main entry point for the network pod

@@ -20,8 +20,8 @@ import {
   type SearchQuery,
   type SearchResult,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import type { FullTextAdapter } from '@hcengineering/server-core'
+} from '@velcode/core'
+import type { FullTextAdapter } from '@velcode/server-core'
 import { getScoringConfig, mapSearchResultDoc } from './mapper'
 
 export async function searchFulltext (

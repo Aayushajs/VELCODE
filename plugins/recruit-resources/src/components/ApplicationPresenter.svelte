@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import recruit, { Applicant } from '@hcengineering/recruit'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import recruit, { Applicant } from '@velcode/recruit'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
 
   export let value: Applicant
   export let inline: boolean = false

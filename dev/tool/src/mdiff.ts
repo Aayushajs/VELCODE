@@ -8,7 +8,7 @@ import core, {
   type Ref,
   type Tx,
   type Type
-} from '@hcengineering/core'
+} from '@velcode/core'
 import { deepEqual } from 'fast-equals'
 
 /**

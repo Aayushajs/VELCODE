@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { Employee, Person } from '@hcengineering/contact'
+import { Employee, Person } from '@velcode/contact'
 import {
   AttachedDoc,
   Attribute,
@@ -32,12 +32,12 @@ import {
   Type,
   type Permission,
   type AccountUuid
-} from '@hcengineering/core'
-import { Asset, IntlString, Plugin, Resource, plugin } from '@hcengineering/platform'
-import { CommonInboxNotification } from '@hcengineering/notification'
-import { Preference } from '@hcengineering/preference'
-import { TagCategory, TagElement, TagReference } from '@hcengineering/tags'
-import { ToDo } from '@hcengineering/time'
+} from '@velcode/core'
+import { Asset, IntlString, Plugin, Resource, plugin } from '@velcode/platform'
+import { CommonInboxNotification } from '@velcode/notification'
+import { Preference } from '@velcode/preference'
+import { TagCategory, TagElement, TagReference } from '@velcode/tags'
+import { ToDo } from '@velcode/time'
 import {
   ProjectType,
   ProjectTypeDescriptor,
@@ -46,9 +46,9 @@ import {
   TaskStatusFactory,
   TaskType,
   TaskTypeDescriptor
-} from '@hcengineering/task'
-import { AnyComponent, ComponentExtensionId, Location, ResolvedLocation } from '@hcengineering/ui'
-import { Action, ActionCategory, IconProps } from '@hcengineering/view'
+} from '@velcode/task'
+import { AnyComponent, ComponentExtensionId, Location, ResolvedLocation } from '@velcode/ui'
+import { Action, ActionCategory, IconProps } from '@velcode/view'
 
 export * from './analytics'
 

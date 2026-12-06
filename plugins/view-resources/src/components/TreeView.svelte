@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, Ref } from '@hcengineering/core'
-  import { type Location } from '@hcengineering/ui'
-  import { type Resource } from '@hcengineering/platform'
-  import { IntlString, Asset } from '@hcengineering/platform'
+  import { Class, Doc, DocumentQuery, Ref } from '@velcode/core'
+  import { type Location } from '@velcode/ui'
+  import { type Resource } from '@velcode/platform'
+  import { IntlString, Asset } from '@velcode/platform'
 
   import FoldersBrowser from './folders/FoldersBrowser.svelte'
 

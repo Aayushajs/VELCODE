@@ -14,7 +14,7 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Button, IconClose, IconMoreH, TimeShiftPresenter } from '@hcengineering/ui'
+  import { Button, IconClose, IconMoreH, TimeShiftPresenter } from '@velcode/ui'
 
   export let reminder: number
   export let disabled: boolean = false

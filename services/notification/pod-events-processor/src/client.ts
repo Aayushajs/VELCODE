@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { getClient as getAccountClient, type AccountClient } from '@hcengineering/account-client'
-import { createRestTxOperations } from '@hcengineering/api-client'
-import core, { PersonId, systemAccountUuid, type TxOperations, type WorkspaceUuid } from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
+import { getClient as getAccountClient, type AccountClient } from '@velcode/account-client'
+import { createRestTxOperations } from '@velcode/api-client'
+import core, { PersonId, systemAccountUuid, type TxOperations, type WorkspaceUuid } from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
 import {
   clearInFlightClientCreation,
   getCacheKey,

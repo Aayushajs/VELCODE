@@ -1,4 +1,4 @@
-# Change Log - @hcengineering/account-client
+# Change Log - @velcode/account-client
 
 This log was last generated on Sun, 22 Feb 2026 06:34:18 GMT and should not be manually modified.
 

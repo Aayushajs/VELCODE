@@ -1,9 +1,9 @@
 <script lang="ts">
-  import core, { RateLimiter, concatLink, metricsAggregate, platformNow, type Metrics } from '@hcengineering/core'
-  import login from '@hcengineering/login'
-  import { getEmbeddedLabel, getMetadata } from '@hcengineering/platform'
-  import presentation, { getClient, isAdminUser, uiContext } from '@hcengineering/presentation'
-  import { Button, EditBox, IconArrowLeft, IconArrowRight, fetchMetadataLocalStorage, ticker } from '@hcengineering/ui'
+  import core, { RateLimiter, concatLink, metricsAggregate, platformNow, type Metrics } from '@velcode/core'
+  import login from '@velcode/login'
+  import { getEmbeddedLabel, getMetadata } from '@velcode/platform'
+  import presentation, { getClient, isAdminUser, uiContext } from '@velcode/presentation'
+  import { Button, EditBox, IconArrowLeft, IconArrowRight, fetchMetadataLocalStorage, ticker } from '@velcode/ui'
   import MetricsInfo from './statistics/MetricsInfo.svelte'
 
   const _endpoint: string = fetchMetadataLocalStorage(login.metadata.LoginEndpoint) ?? ''

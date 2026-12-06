@@ -23,16 +23,16 @@ import core, {
   type TxCUD,
   type TxRemoveDoc,
   type TxUpdateDoc
-} from '@hcengineering/core'
-import type { Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import rating, { ReactionKind, type DocReaction } from '@hcengineering/rating'
+} from '@velcode/core'
+import type { Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import rating, { ReactionKind, type DocReaction } from '@velcode/rating'
 import {
   BaseMiddleware,
   type Middleware,
   type PipelineContext,
   type TxMiddlewareResult
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 
 /**
  * @public

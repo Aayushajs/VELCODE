@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import achievement from '@hcengineering/achievement'
-import { type IntlString, type Asset } from '@hcengineering/platform'
+import achievement from '@velcode/achievement'
+import { type IntlString, type Asset } from '@velcode/platform'
 
 interface PersonAchievement {
   icon: Asset

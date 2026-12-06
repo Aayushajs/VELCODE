@@ -20,14 +20,14 @@
     DisplayDocUpdateMessage,
     DocUpdateMessage,
     DocUpdateMessageViewlet
-  } from '@hcengineering/activity'
-  import { getPersonByPersonIdCb } from '@hcengineering/contact-resources'
-  import { AttachedDoc, Class, Collection, Doc, Ref, Space } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Action, Component, ShowMore } from '@hcengineering/ui'
-  import { AttributeModel } from '@hcengineering/view'
-  import { buildRemovedDoc, checkIsObjectRemoved } from '@hcengineering/view-resources'
+  } from '@velcode/activity'
+  import { getPersonByPersonIdCb } from '@velcode/contact-resources'
+  import { AttachedDoc, Class, Collection, Doc, Ref, Space } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Action, Component, ShowMore } from '@velcode/ui'
+  import { AttributeModel } from '@velcode/view'
+  import { buildRemovedDoc, checkIsObjectRemoved } from '@velcode/view-resources'
 
   import ActivityMessageTemplate from '../activity-message/ActivityMessageTemplate.svelte'
   import DocUpdateMessageAttributes from './DocUpdateMessageAttributes.svelte'
@@ -36,7 +36,7 @@
 
   import { getAttributeModel, getCollectionAttribute } from '../../activityMessagesUtils'
   import { getIsTextType } from '../../utils'
-  import { Person } from '@hcengineering/contact'
+  import { Person } from '@velcode/contact'
 
   export let value: DisplayDocUpdateMessage
   export let doc: Doc | undefined = undefined

@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { getCurrentAccount, loginSocialTypes, notEmpty, SocialIdType } from '@hcengineering/core'
-  import { getClient, hasResource } from '@hcengineering/presentation'
-  import { Action, Button, createFocusManager, FocusHandler, Label, Menu, Scroller, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import contact from '@velcode/contact'
+  import { getCurrentAccount, loginSocialTypes, notEmpty, SocialIdType } from '@velcode/core'
+  import { getClient, hasResource } from '@velcode/presentation'
+  import { Action, Button, createFocusManager, FocusHandler, Label, Menu, Scroller, showPopup } from '@velcode/ui'
+  import view from '@velcode/view'
 
-  import type { PersonRating } from '@hcengineering/rating'
-  import ratingPlugin from '@hcengineering/rating'
+  import type { PersonRating } from '@velcode/rating'
+  import ratingPlugin from '@velcode/rating'
   import setting from '../../plugin'
   import SocialIdRow from './SocialIdRow.svelte'
 

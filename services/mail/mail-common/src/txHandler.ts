@@ -21,17 +21,17 @@ import core, {
   PersonId,
   SocialIdType,
   MeasureContext
-} from '@hcengineering/core'
-import { CreateMessageEvent, MessageEventType } from '@hcengineering/communication-sdk-types'
-import chat from '@hcengineering/chat'
+} from '@velcode/core'
+import { CreateMessageEvent, MessageEventType } from '@velcode/communication-sdk-types'
+import chat from '@velcode/chat'
 
-import { MessageType } from '@hcengineering/communication-types'
-import { Card } from '@hcengineering/card'
-import mail from '@hcengineering/mail'
+import { MessageType } from '@velcode/communication-types'
+import { Card } from '@velcode/card'
+import mail from '@velcode/mail'
 
 import { normalizeEmail } from './utils'
 import { COMMUNICATION_DOMAIN, MailRecipients } from './types'
-import { AccountClient } from '@hcengineering/account-client'
+import { AccountClient } from '@velcode/account-client'
 
 export function toMessageEvent (tx: Tx): CreateMessageEvent | undefined {
   if (tx._class !== core.class.TxDomainEvent) {

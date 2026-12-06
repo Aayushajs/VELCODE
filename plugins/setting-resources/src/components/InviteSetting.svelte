@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AccountRole, getCurrentAccount, type Ref } from '@hcengineering/core'
-  import login from '@hcengineering/login'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { type InviteSettings, type RoleCapabilitySettings, RoleCapability } from '@hcengineering/setting'
+  import core, { AccountRole, getCurrentAccount, type Ref } from '@velcode/core'
+  import login from '@velcode/login'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import setting, { type InviteSettings, type RoleCapabilitySettings, RoleCapability } from '@velcode/setting'
   import { hasRoleCapability } from '../roleCapability'
   import { getDefaultInviterRoles, getDefaultInviteRole, resolveInviteSettings } from '../inviteSettingsUtils'
-  import { translate } from '@hcengineering/platform'
+  import { translate } from '@velcode/platform'
   import {
     Breadcrumb,
     DropdownLabels,
@@ -31,7 +31,7 @@
     Scroller,
     themeStore,
     Toggle
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import settingRes from '../plugin'
   import UserRoleSelect from './UserRoleSelect.svelte'
 

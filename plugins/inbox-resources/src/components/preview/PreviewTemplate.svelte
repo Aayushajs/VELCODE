@@ -12,10 +12,10 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { IntlString } from '@hcengineering/platform'
-  import { PreviewTemplate } from '@hcengineering/communication-resources'
-  import { SocialID } from '@hcengineering/communication-types'
+  import { Person } from '@velcode/contact'
+  import { IntlString } from '@velcode/platform'
+  import { PreviewTemplate } from '@velcode/communication-resources'
+  import { SocialID } from '@velcode/communication-types'
 
   import { isViewSettingEnabled, hideUserNamesSettingId, viewSettingsStore } from '../../settings'
 

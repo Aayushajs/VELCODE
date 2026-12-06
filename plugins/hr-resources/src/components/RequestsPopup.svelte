@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, SortingOrder } from '@hcengineering/core'
-  import hr, { Request } from '@hcengineering/hr'
-  import { Table } from '@hcengineering/view-resources'
+  import { Ref, SortingOrder } from '@velcode/core'
+  import hr, { Request } from '@velcode/hr'
+  import { Table } from '@velcode/view-resources'
 
   export let requests: Ref<Request>[]
 </script>

@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { type Client, type Doc, type Ref } from '@hcengineering/core'
-import type { IntlString, Resource, StatusCode } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import { type ObjectSearchCategory, type ObjectSearchFactory } from '@hcengineering/presentation/src/types'
-import recruit, { recruitId } from '@hcengineering/recruit'
-import { type TagCategory } from '@hcengineering/tags'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type FilterFunction, type FilterMode, type Viewlet } from '@hcengineering/view'
+import { type Client, type Doc, type Ref } from '@velcode/core'
+import type { IntlString, Resource, StatusCode } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import { type ObjectSearchCategory, type ObjectSearchFactory } from '@velcode/presentation/src/types'
+import recruit, { recruitId } from '@velcode/recruit'
+import { type TagCategory } from '@velcode/tags'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type FilterFunction, type FilterMode, type Viewlet } from '@velcode/view'
 
 export default mergeIds(recruitId, recruit, {
   viewlet: {

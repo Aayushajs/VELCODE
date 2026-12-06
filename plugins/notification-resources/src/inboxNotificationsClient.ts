@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import activity from '@hcengineering/activity'
+import activity from '@velcode/activity'
 import core, {
   type Account,
   AccountRole,
@@ -25,14 +25,14 @@ import core, {
   toIdMap,
   type TxOperations,
   type WithLookup
-} from '@hcengineering/core'
+} from '@velcode/core'
 import notification, {
   type ActivityInboxNotification,
   type DocNotifyContext,
   type InboxNotification,
   type InboxNotificationsClient
-} from '@hcengineering/notification'
-import { createQuery, getClient, onClient } from '@hcengineering/presentation'
+} from '@velcode/notification'
+import { createQuery, getClient, onClient } from '@velcode/presentation'
 import { derived, get, writable } from 'svelte/store'
 
 import { isActivityNotification } from './utils'

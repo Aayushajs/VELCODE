@@ -14,9 +14,9 @@
 // limitations under the License.
 //
 
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import templates, { templatesId } from '@hcengineering/templates'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import templates, { templatesId } from '@velcode/templates'
 
 export default mergeIds(templatesId, templates, {
   string: {

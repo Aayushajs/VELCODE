@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { GRACE_PERIOD_MS } from '@hcengineering/billing'
-import { type UsageStatus } from '@hcengineering/core'
+import { GRACE_PERIOD_MS } from '@velcode/billing'
+import { type UsageStatus } from '@velcode/core'
 
 import { computeRestrictionState, isFeatureRestricted, OK_RESTRICTION_STATE } from '../stores/restrictionLogic'
 

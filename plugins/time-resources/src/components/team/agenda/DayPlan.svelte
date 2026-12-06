@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
-  import { IdMap, Ref, Timestamp } from '@hcengineering/core'
-  import { IntlString, getEmbeddedLabel } from '@hcengineering/platform'
-  import { ToDo, WorkSlot } from '@hcengineering/time'
-  import { Label, Scroller, areDatesEqual, ticker } from '@hcengineering/ui'
+  import { Event } from '@velcode/calendar'
+  import { IdMap, Ref, Timestamp } from '@velcode/core'
+  import { IntlString, getEmbeddedLabel } from '@velcode/platform'
+  import { ToDo, WorkSlot } from '@velcode/time'
+  import { Label, Scroller, areDatesEqual, ticker } from '@velcode/ui'
   import time from '../../../plugin'
   import PlanGroup from './PlanGroup.svelte'
 

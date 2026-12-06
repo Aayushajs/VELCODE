@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import contact from '@hcengineering/contact'
-import core, { type Class, type Doc } from '@hcengineering/core'
-import gmail from '@hcengineering/gmail'
-import notification from '@hcengineering/notification'
-import serverCore, { type ObjectDDParticipant } from '@hcengineering/server-core'
-import serverGmail from '@hcengineering/server-gmail'
-import serverNotification from '@hcengineering/server-notification'
-export { serverGmailId } from '@hcengineering/server-gmail'
+import contact from '@velcode/contact'
+import core, { type Class, type Doc } from '@velcode/core'
+import gmail from '@velcode/gmail'
+import notification from '@velcode/notification'
+import serverCore, { type ObjectDDParticipant } from '@velcode/server-core'
+import serverGmail from '@velcode/server-gmail'
+import serverNotification from '@velcode/server-notification'
+export { serverGmailId } from '@velcode/server-gmail'
 
 export function createModel (builder: Builder): void {
   builder.mixin<Class<Doc>, ObjectDDParticipant>(

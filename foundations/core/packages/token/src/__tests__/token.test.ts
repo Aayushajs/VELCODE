@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { setMetadata } from '@hcengineering/platform'
-import type { AccountUuid, PersonUuid, WorkspaceUuid } from '@hcengineering/core'
+import { setMetadata } from '@velcode/platform'
+import type { AccountUuid, PersonUuid, WorkspaceUuid } from '@velcode/core'
 import { decodeToken, generateToken, isTokenExpired, setApiTokenRevocationChecker, verifyToken } from '../token'
 import plugin from '../plugin'
 

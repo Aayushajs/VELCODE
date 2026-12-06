@@ -25,17 +25,17 @@
     Ref,
     TxOperations,
     Type
-  } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel, IntlString, translate } from '@hcengineering/platform'
-  import { getAttributePresenterClass, getClient, hasResource } from '@hcengineering/presentation'
-  import { Loading, resizeObserver } from '@hcengineering/ui'
-  import view, { BuildModelKey, Viewlet } from '@hcengineering/view'
+  } from '@velcode/core'
+  import { Asset, getEmbeddedLabel, IntlString, translate } from '@velcode/platform'
+  import { getAttributePresenterClass, getClient, hasResource } from '@velcode/presentation'
+  import { Loading, resizeObserver } from '@velcode/ui'
+  import view, { BuildModelKey, Viewlet } from '@velcode/view'
   import {
     buildConfigLookup,
     canResolveAttribute,
     getKeyLabel,
     ViewletClassSettings
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
 
   export let viewlet: Viewlet
 

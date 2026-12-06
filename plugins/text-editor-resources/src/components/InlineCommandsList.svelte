@@ -20,7 +20,7 @@
     deviceOptionsStore as deviceInfo,
     PopupResult,
     SelectPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onDestroy, onMount } from 'svelte'
   import DummyPopup from './DummyPopup.svelte'
 

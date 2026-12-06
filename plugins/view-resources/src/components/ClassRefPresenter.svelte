@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
+  import type { Class, Doc, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
 
   export let value: Ref<Class<Doc>>
   export let shrink: boolean = false

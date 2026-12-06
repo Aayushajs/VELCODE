@@ -23,9 +23,9 @@
     Scroller,
     formatDuration,
     Label
-  } from '@hcengineering/ui'
-  import { EventTimeEditor } from '@hcengineering/calendar-resources'
-  import { WorkSlot } from '@hcengineering/time'
+  } from '@velcode/ui'
+  import { EventTimeEditor } from '@velcode/calendar-resources'
+  import { WorkSlot } from '@velcode/time'
   import { createEventDispatcher } from 'svelte'
   import time from '../plugin'
   import { calculateEventsDuration } from '../utils'

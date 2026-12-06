@@ -14,12 +14,12 @@
 -->
 
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
+  import { getClient } from '@velcode/presentation'
   import plugin from '../plugin'
-  import { Execution, ExecutionStatus } from '@hcengineering/process'
+  import { Execution, ExecutionStatus } from '@velcode/process'
   import TransitionPresenter from './settings/TransitionPresenter.svelte'
   import TriggerPresenter from './settings/TriggerPresenter.svelte'
-  import { Label } from '@hcengineering/ui'
+  import { Label } from '@velcode/ui'
 
   export let execution: Execution
 

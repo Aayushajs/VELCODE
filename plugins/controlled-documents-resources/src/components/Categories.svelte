@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import documents, { DocumentCategory } from '@hcengineering/controlled-documents'
-  import { Class, DocumentQuery, Ref, TypedSpace } from '@hcengineering/core'
-  import { ActionContext } from '@hcengineering/presentation'
-  import { Button, IconAdd, Loading, showPopup } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference, ViewOptions } from '@hcengineering/view'
-  import { TableBrowser, ViewletPanelHeader } from '@hcengineering/view-resources'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
+  import documents, { DocumentCategory } from '@velcode/controlled-documents'
+  import { Class, DocumentQuery, Ref, TypedSpace } from '@velcode/core'
+  import { ActionContext } from '@velcode/presentation'
+  import { Button, IconAdd, Loading, showPopup } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference, ViewOptions } from '@velcode/view'
+  import { TableBrowser, ViewletPanelHeader } from '@velcode/view-resources'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
 
   import document from '../plugin'
   import CreateDocumentCategory from './CreateDocumentCategory.svelte'

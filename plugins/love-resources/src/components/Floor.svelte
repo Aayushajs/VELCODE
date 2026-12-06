@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole, getCurrentAccount, hasAccountRole, Ref, WithLookup } from '@hcengineering/core'
-  import { Floor, Room } from '@hcengineering/love'
-  import { Component, DropdownLabels, Header, IconEdit, ModernButton } from '@hcengineering/ui'
-  import { Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { ViewletSelector } from '@hcengineering/view-resources'
+  import { AccountRole, getCurrentAccount, hasAccountRole, Ref, WithLookup } from '@velcode/core'
+  import { Floor, Room } from '@velcode/love'
+  import { Component, DropdownLabels, Header, IconEdit, ModernButton } from '@velcode/ui'
+  import { Viewlet, ViewletPreference } from '@velcode/view'
+  import { ViewletSelector } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   import lovePlg from '../plugin'

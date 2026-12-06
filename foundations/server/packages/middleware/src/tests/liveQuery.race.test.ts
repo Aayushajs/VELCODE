@@ -43,13 +43,13 @@ import core, {
   type Tx,
   TxFactory,
   type TxUpdateDoc
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   BaseMiddleware,
   type Middleware,
   type PipelineContext,
   type TxMiddlewareResult
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import { TxOrderingMiddleware } from '../txOrdering'
 
 /**

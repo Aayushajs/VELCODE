@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
-  import { type IntlString } from '@hcengineering/platform'
+  import { Label } from '@velcode/ui'
+  import { type IntlString } from '@velcode/platform'
 
   export let label: IntlString
   export let text: string | Promise<string> = ''

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { type UpdateContentRequest, type UpdateContentResponse } from '@hcengineering/collaborator-client'
-import { MeasureContext } from '@hcengineering/core'
+import { type UpdateContentRequest, type UpdateContentResponse } from '@velcode/collaborator-client'
+import { MeasureContext } from '@velcode/core'
 import { applyUpdate, encodeStateAsUpdate } from 'yjs'
 import { Context } from '../../context'
 import { RpcMethodParams } from '../rpc'

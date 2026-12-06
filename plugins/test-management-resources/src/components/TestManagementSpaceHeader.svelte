@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole, Ref, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Button, ButtonWithDropdown, IconAdd, IconDropdown, Loading, SelectPopupValueType } from '@hcengineering/ui'
-  import { TestProject } from '@hcengineering/test-management'
+  import { AccountRole, Ref, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Button, ButtonWithDropdown, IconAdd, IconDropdown, Loading, SelectPopupValueType } from '@velcode/ui'
+  import { TestProject } from '@velcode/test-management'
 
   import { showCreateTestCasePopup, showCreateTestSuitePopup, showCreateProjectPopup } from '../utils'
   import { getTestSuiteIdFromLocation } from '../navigation'

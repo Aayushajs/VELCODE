@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { Card, CardEvents, MasterTag } from '@hcengineering/card'
-  import core, { Class, Data, Doc, fillDefaults, MarkupBlobRef, Ref } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import { ButtonIcon, getCurrentLocation, IconAdd, navigate, showPopup } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
+  import { Analytics } from '@velcode/analytics'
+  import { Card, CardEvents, MasterTag } from '@velcode/card'
+  import core, { Class, Data, Doc, fillDefaults, MarkupBlobRef, Ref } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import { ButtonIcon, getCurrentLocation, IconAdd, navigate, showPopup } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
   import card from '../plugin'
   import { isBaseTypeWithSubtypes } from '../utils'
   import CreateCardPopup from './CreateCardPopup.svelte'

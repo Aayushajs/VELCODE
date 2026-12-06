@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Ref } from '@hcengineering/core'
-  import drive, { type Drive } from '@hcengineering/drive'
-  import { createQuery } from '@hcengineering/presentation'
-  import { showMenu } from '@hcengineering/view-resources'
+  import { type Ref } from '@velcode/core'
+  import drive, { type Drive } from '@velcode/drive'
+  import { createQuery } from '@velcode/presentation'
+  import { showMenu } from '@velcode/view-resources'
 
   import FolderBrowser from './FolderBrowser.svelte'
 

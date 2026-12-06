@@ -4,8 +4,8 @@
 -->
 <script lang="ts">
   import { writable, type Writable } from 'svelte/store'
-  import type { Ref } from '@hcengineering/core'
-  import type { Issue, IssueRelation } from '@hcengineering/tracker'
+  import type { Ref } from '@velcode/core'
+  import type { Issue, IssueRelation } from '@velcode/tracker'
   import {
     type ArrowVisibility,
     type BarRect,

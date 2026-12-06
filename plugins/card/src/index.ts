@@ -27,11 +27,11 @@ import {
   SpaceType,
   TypedSpace,
   VersionableDoc
-} from '@hcengineering/core'
-import { Asset, IntlString, plugin, Plugin, Resource } from '@hcengineering/platform'
-import { Preference } from '@hcengineering/preference'
-import type { AnyComponent, ComponentExtensionId } from '@hcengineering/ui'
-import { IconProps } from '@hcengineering/view'
+} from '@velcode/core'
+import { Asset, IntlString, plugin, Plugin, Resource } from '@velcode/platform'
+import { Preference } from '@velcode/preference'
+import type { AnyComponent, ComponentExtensionId } from '@velcode/ui'
+import { IconProps } from '@velcode/view'
 
 export * from './analytics'
 

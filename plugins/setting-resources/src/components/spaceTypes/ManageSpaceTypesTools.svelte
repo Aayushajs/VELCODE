@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ButtonIcon, IconAdd, showPopup } from '@hcengineering/ui'
+  import { ButtonIcon, IconAdd, showPopup } from '@velcode/ui'
   import CreateSpaceType from './CreateSpaceType.svelte'
-  import { isOwnerOrMaintainer } from '@hcengineering/core'
+  import { isOwnerOrMaintainer } from '@velcode/core'
 
   function handleAdd (): void {
     showPopup(CreateSpaceType, {}, 'top')

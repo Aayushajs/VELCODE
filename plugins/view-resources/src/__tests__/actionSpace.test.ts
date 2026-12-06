@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type Ref, type Space } from '@hcengineering/core'
+import { type Ref, type Space } from '@velcode/core'
 import { withCurrentSpace } from '../actionSpace'
 
 const project = 'project-1' as Ref<Space>

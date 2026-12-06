@@ -12,10 +12,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { type OfficeSettings } from '@hcengineering/setting'
-  import { Breadcrumb, Header, Label, Scroller, Toggle } from '@hcengineering/ui'
+  import core from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import setting, { type OfficeSettings } from '@velcode/setting'
+  import { Breadcrumb, Header, Label, Scroller, Toggle } from '@velcode/ui'
   import settingsRes from '../plugin'
 
   let loading = true

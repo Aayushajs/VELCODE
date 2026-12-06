@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { IconSize } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
-  import { Doc } from '@hcengineering/core'
+  import { IconSize } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
+  import { Doc } from '@velcode/core'
   import ObjectIcon from './ObjectIcon.svelte'
 
   import { getDocLinkTitle } from '../utils'

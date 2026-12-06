@@ -14,8 +14,8 @@
 // limitations under the License.
 //
 
-import inventory from '@hcengineering/inventory'
-import { loadMetadata } from '@hcengineering/platform'
+import inventory from '@velcode/inventory'
+import { loadMetadata } from '@velcode/platform'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(inventory.icon, {

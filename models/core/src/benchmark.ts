@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import type { BenchmarkDoc } from '@hcengineering/core'
-import { DOMAIN_BENCHMARK } from '@hcengineering/core'
-import { Model, UX } from '@hcengineering/model'
-import { getEmbeddedLabel } from '@hcengineering/platform'
+import type { BenchmarkDoc } from '@velcode/core'
+import { DOMAIN_BENCHMARK } from '@velcode/core'
+import { Model, UX } from '@velcode/model'
+import { getEmbeddedLabel } from '@velcode/platform'
 import core from './component'
 import { TDoc } from './core'
 

@@ -22,8 +22,8 @@ import {
   Doc,
   Space,
   toFindResult
-} from '@hcengineering/core'
-import contact, { PersonSpace } from '@hcengineering/contact'
+} from '@velcode/core'
+import contact, { PersonSpace } from '@velcode/contact'
 import { PersonSpacesCache, PersonSpacesCacheFactory } from '../personSpaces'
 
 /* eslint-disable @typescript-eslint/unbound-method */

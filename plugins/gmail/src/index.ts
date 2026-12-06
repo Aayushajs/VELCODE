@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { ChannelItem } from '@hcengineering/contact'
-import type { PersonId, AttachedDoc, Class, Doc, Ref, Timestamp, IntegrationKind } from '@hcengineering/core'
-import { NotificationProvider, NotificationType } from '@hcengineering/notification'
-import type { IntlString, Metadata, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import type { Handler, IntegrationType } from '@hcengineering/setting'
-import type { AnyComponent } from '@hcengineering/ui'
+import { ChannelItem } from '@velcode/contact'
+import type { PersonId, AttachedDoc, Class, Doc, Ref, Timestamp, IntegrationKind } from '@velcode/core'
+import { NotificationProvider, NotificationType } from '@velcode/notification'
+import type { IntlString, Metadata, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import type { Handler, IntegrationType } from '@velcode/setting'
+import type { AnyComponent } from '@velcode/ui'
 
 /**
  * @public

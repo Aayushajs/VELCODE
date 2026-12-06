@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Component } from '@hcengineering/tracker'
+  import { Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Component } from '@velcode/tracker'
   import tracker from '../../plugin'
 
   export let value: Ref<Component>[]

@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment, SavedAttachments } from '@hcengineering/attachment'
-  import { AttachmentPreview, savedAttachmentsStore } from '@hcengineering/attachment-resources'
-  import { getName as getContactName } from '@hcengineering/contact'
-  import { getPersonByPersonId } from '@hcengineering/contact-resources'
-  import { getDisplayTime, Ref, WithLookup } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label, Scroller, Lazy } from '@hcengineering/ui'
-  import activity, { ActivityMessage, SavedMessage } from '@hcengineering/activity'
-  import { ActivityMessagePresenter, savedMessagesStore } from '@hcengineering/activity-resources'
+  import { Attachment, SavedAttachments } from '@velcode/attachment'
+  import { AttachmentPreview, savedAttachmentsStore } from '@velcode/attachment-resources'
+  import { getName as getContactName } from '@velcode/contact'
+  import { getPersonByPersonId } from '@velcode/contact-resources'
+  import { getDisplayTime, Ref, WithLookup } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Label, Scroller, Lazy } from '@velcode/ui'
+  import activity, { ActivityMessage, SavedMessage } from '@velcode/activity'
+  import { ActivityMessagePresenter, savedMessagesStore } from '@velcode/activity-resources'
 
   import chunter from '../../../plugin'
   import Header from '../../Header.svelte'

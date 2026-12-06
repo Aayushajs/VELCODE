@@ -1,8 +1,8 @@
 <script lang="ts">
-  import core, { Space } from '@hcengineering/core'
-  import document, { Document } from '@hcengineering/document'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Icon, Label } from '@hcengineering/ui'
+  import core, { Space } from '@velcode/core'
+  import document, { Document } from '@velcode/document'
+  import { createQuery } from '@velcode/presentation'
+  import { Icon, Label } from '@velcode/ui'
 
   export let value: Document
   export let withoutSpace: boolean

@@ -17,8 +17,8 @@ import {
   getClient as getAccountClient,
   type LoginInfoWithWorkspaces,
   type LoginInfoWorkspace
-} from '@hcengineering/account-client'
-import { Analytics } from '@hcengineering/analytics'
+} from '@velcode/account-client'
+import { Analytics } from '@velcode/analytics'
 import core, {
   AccountRole,
   type AccountUuid,
@@ -50,8 +50,8 @@ import core, {
   type WorkspaceIds,
   type WorkspaceInfoWithStatus,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import platform, { PlatformError, Severity, Status, UNAUTHORIZED, unknownError } from '@hcengineering/platform'
+} from '@velcode/core'
+import platform, { PlatformError, Severity, Status, UNAUTHORIZED, unknownError } from '@velcode/platform'
 import {
   type HelloRequest,
   type HelloResponse,
@@ -59,7 +59,7 @@ import {
   type Request,
   type Response,
   SlidingWindowRateLimitter
-} from '@hcengineering/rpc'
+} from '@velcode/rpc'
 import {
   type AddSessionResponse,
   type ClientSessionCtx,
@@ -84,8 +84,8 @@ import {
   type UserStatistics,
   workspaceEvents,
   type WorkspaceStatistics
-} from '@hcengineering/server-core'
-import { generateToken, type Token } from '@hcengineering/server-token'
+} from '@velcode/server-core'
+import { generateToken, type Token } from '@velcode/server-token'
 import { ClientSession } from './client'
 import { sendResponse } from './utils'
 import { Workspace } from './workspace'

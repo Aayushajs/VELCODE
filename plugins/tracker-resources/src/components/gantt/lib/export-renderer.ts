@@ -3,10 +3,10 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
+import type { Issue, IssueRelation } from '@velcode/tracker'
 import { anchorOf, arrowheadPoints, bezierPath, endpointPx, type BarRect } from './dependency-router'
 import { kindCode, signedLag } from './predecessor-format'
-import type { TimeScale } from '@hcengineering/gantt'
+import type { TimeScale } from '@velcode/gantt'
 import type { LayoutRow, SummaryRange } from './types'
 
 const SIDEBAR_WIDTH = 360

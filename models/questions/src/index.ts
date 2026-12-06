@@ -18,13 +18,13 @@ import type {
   SingleChoiceAssessmentAnswer,
   SingleChoiceQuestion,
   SingleChoiceQuestionAnswer
-} from '@hcengineering/questions'
-import { AccountRole, type Class, type MixinData, type Ref } from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import core from '@hcengineering/model-core'
-import tracker from '@hcengineering/model-tracker'
-import view, { createAction } from '@hcengineering/model-view'
-import print from '@hcengineering/model-print'
+} from '@velcode/questions'
+import { AccountRole, type Class, type MixinData, type Ref } from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import core from '@velcode/model-core'
+import tracker from '@velcode/model-tracker'
+import view, { createAction } from '@velcode/model-view'
+import print from '@velcode/model-print'
 import {
   TAnswer,
   TAssessment,
@@ -59,7 +59,7 @@ import questions from './plugin'
 
 export { questionsOperation } from './migration'
 export { default } from './plugin'
-export { questionsId } from '@hcengineering/questions/src/index'
+export { questionsId } from '@velcode/questions/src/index'
 export * from './doc-types'
 
 export function createModel (builder: Builder): void {

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { Card, createQuery } from '@hcengineering/presentation'
-  import { findTagCategory, TagCategory } from '@hcengineering/tags'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { Card, createQuery } from '@velcode/presentation'
+  import { findTagCategory, TagCategory } from '@velcode/tags'
   import {
     Button,
     DropdownLabels,
@@ -27,8 +27,8 @@
     IconFolder,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import { ColorsPopup } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { ColorsPopup } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import tags from '../plugin'
   import { createTagElement, getTagStyle } from '../utils'

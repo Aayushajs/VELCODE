@@ -14,8 +14,8 @@
 //
 
 import type { Express } from 'express'
-import type { MeasureContext, WorkspaceUuid } from '@hcengineering/core'
-import { type SubscriptionType, type SubscriptionData } from '@hcengineering/account-client'
+import type { MeasureContext, WorkspaceUuid } from '@velcode/core'
+import { type SubscriptionType, type SubscriptionData } from '@velcode/account-client'
 
 /**
  * Payment subscription plan configuration

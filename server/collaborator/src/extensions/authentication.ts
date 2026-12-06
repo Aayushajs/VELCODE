@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { decodeDocumentId } from '@hcengineering/collaborator-client'
-import { MeasureContext } from '@hcengineering/core'
-import { decodeToken } from '@hcengineering/server-token'
+import { decodeDocumentId } from '@velcode/collaborator-client'
+import { MeasureContext } from '@velcode/core'
+import { decodeToken } from '@velcode/server-token'
 import { Extension, onAuthenticatePayload } from '@hocuspocus/server'
-import { isReadOnlyOrGuest } from '@hcengineering/account'
+import { isReadOnlyOrGuest } from '@velcode/account'
 
 import { Context, buildContext } from '../context'
 import { getWorkspaceIds } from '../utils'

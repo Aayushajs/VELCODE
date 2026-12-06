@@ -14,14 +14,14 @@
 -->
 
 <script lang="ts">
-  import attachment from '@hcengineering/attachment'
-  import { Card, Tag } from '@hcengineering/card'
-  import core, { Blob, Class, Doc, Ref, toRank } from '@hcengineering/core'
-  import { getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
-  import { getClient, KeyedAttribute, updateAttribute } from '@hcengineering/presentation'
-  import { isEmptyMarkup } from '@hcengineering/text'
-  import { Label } from '@hcengineering/ui'
-  import { MarkupEditor } from '@hcengineering/view-resources'
+  import attachment from '@velcode/attachment'
+  import { Card, Tag } from '@velcode/card'
+  import core, { Blob, Class, Doc, Ref, toRank } from '@velcode/core'
+  import { getResource, setPlatformStatus, unknownError } from '@velcode/platform'
+  import { getClient, KeyedAttribute, updateAttribute } from '@velcode/presentation'
+  import { isEmptyMarkup } from '@velcode/text'
+  import { Label } from '@velcode/ui'
+  import { MarkupEditor } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   export let doc: Card

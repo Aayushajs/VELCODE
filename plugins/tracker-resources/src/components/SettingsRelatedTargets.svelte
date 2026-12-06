@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Space } from '@hcengineering/core'
-  import { Header, Breadcrumb } from '@hcengineering/ui'
+  import { Space } from '@velcode/core'
+  import { Header, Breadcrumb } from '@velcode/ui'
   import tracker from '../plugin'
   import EditRelatedTargets from './EditRelatedTargets.svelte'
 

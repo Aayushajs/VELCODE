@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { DocUpdateMessage } from '@hcengineering/activity'
+import { DocUpdateMessage } from '@velcode/activity'
 import core, {
   Doc,
   Tx,
@@ -26,12 +26,12 @@ import core, {
   PersonId,
   AccountUuid,
   combineAttributes
-} from '@hcengineering/core'
-import notification, { NotificationType } from '@hcengineering/notification'
-import { getResource, translate } from '@hcengineering/platform'
-import request, { Request, RequestStatus } from '@hcengineering/request'
-import { pushDocUpdateMessages } from '@hcengineering/server-activity-resources'
-import type { TriggerControl } from '@hcengineering/server-core'
+} from '@velcode/core'
+import notification, { NotificationType } from '@velcode/notification'
+import { getResource, translate } from '@velcode/platform'
+import request, { Request, RequestStatus } from '@velcode/request'
+import { pushDocUpdateMessages } from '@velcode/server-activity-resources'
+import type { TriggerControl } from '@velcode/server-core'
 import {
   getCollaborators,
   getNotificationProviderControl,
@@ -39,8 +39,8 @@ import {
   getReceiversInfo,
   getSenderInfo,
   getTextPresenter
-} from '@hcengineering/server-notification-resources'
-import { Person } from '@hcengineering/contact'
+} from '@velcode/server-notification-resources'
+import { Person } from '@velcode/contact'
 
 /**
  * @public

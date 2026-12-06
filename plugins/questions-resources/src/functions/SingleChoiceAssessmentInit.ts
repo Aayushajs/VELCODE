@@ -6,9 +6,9 @@ import {
   type QuestionInitFunction,
   type QuestionInitFunctionResult,
   type SingleChoiceAssessment
-} from '@hcengineering/questions'
-import { type Hierarchy } from '@hcengineering/core'
-import type { ThemeOptions } from '@hcengineering/theme'
+} from '@velcode/questions'
+import { type Hierarchy } from '@velcode/core'
+import type { ThemeOptions } from '@velcode/theme'
 import { SingleChoiceQuestionInit } from './SingleChoiceQuestionInit'
 
 export const SingleChoiceAssessmentInit: QuestionInitFunction<SingleChoiceAssessment> = async (

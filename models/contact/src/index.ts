@@ -14,8 +14,8 @@
 // limitations under the License.
 //
 
-import activity, { type ActivityMessageControl } from '@hcengineering/activity'
-import { type Role, type Card } from '@hcengineering/card'
+import activity, { type ActivityMessageControl } from '@velcode/activity'
+import { type Role, type Card } from '@velcode/card'
 import {
   AvatarType,
   type UserRole,
@@ -36,7 +36,7 @@ import {
   type SocialIdentityProvider,
   type Translation,
   type WorkspaceMemberStatus
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import {
   AccountRole,
   type ClassCollaborators,
@@ -55,8 +55,8 @@ import {
   type Ref,
   type Space,
   type Timestamp
-} from '@hcengineering/core'
-import { createSystemType } from '@hcengineering/model-card'
+} from '@velcode/core'
+import { createSystemType } from '@velcode/model-card'
 import {
   Collection as CollectionType,
   Hidden,
@@ -77,26 +77,26 @@ import {
   TypeAccountUuid,
   UX,
   type Builder
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import chunter from '@hcengineering/model-chunter'
-import core, { TAttachedDoc, TDoc, TSpace } from '@hcengineering/model-core'
-import { createPublicLinkAction } from '@hcengineering/model-guest'
-import { generateClassNotificationTypes } from '@hcengineering/model-notification'
-import presentation from '@hcengineering/model-presentation'
-import view, { createAction, createAttributePresenter, type Viewlet } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import notification from '@hcengineering/notification'
-import { getEmbeddedLabel, type Asset, type IntlString, type Resource } from '@hcengineering/platform'
-import setting from '@hcengineering/setting'
-import templates from '@hcengineering/templates'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action } from '@hcengineering/view'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import chunter from '@velcode/model-chunter'
+import core, { TAttachedDoc, TDoc, TSpace } from '@velcode/model-core'
+import { createPublicLinkAction } from '@velcode/model-guest'
+import { generateClassNotificationTypes } from '@velcode/model-notification'
+import presentation from '@velcode/model-presentation'
+import view, { createAction, createAttributePresenter, type Viewlet } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import notification from '@velcode/notification'
+import { getEmbeddedLabel, type Asset, type IntlString, type Resource } from '@velcode/platform'
+import setting from '@velcode/setting'
+import templates from '@velcode/templates'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type Action } from '@velcode/view'
 import contact from './plugin'
-import { PaletteColorIndexes } from '@hcengineering/ui/src/colors'
-import preference, { TPreference } from '@hcengineering/model-preference'
+import { PaletteColorIndexes } from '@velcode/ui/src/colors'
+import preference, { TPreference } from '@velcode/model-preference'
 
-export { contactId } from '@hcengineering/contact'
+export { contactId } from '@velcode/contact'
 export { contactOperation } from './migration'
 export { contact as default }
 

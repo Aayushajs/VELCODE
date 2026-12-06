@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Vacancy } from '@hcengineering/recruit'
-  import { Icon, getPlatformAvatarColorForTextDef, themeStore, tooltip } from '@hcengineering/ui'
-  import { ObjectPresenterType } from '@hcengineering/view'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Vacancy } from '@velcode/recruit'
+  import { Icon, getPlatformAvatarColorForTextDef, themeStore, tooltip } from '@velcode/ui'
+  import { ObjectPresenterType } from '@velcode/view'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
   import { createEventDispatcher, onMount } from 'svelte'
 
   import recruit from '../plugin'

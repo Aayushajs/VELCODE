@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import { type Issue } from '@hcengineering/tracker'
-  import { type Action as UiAction, Menu, showPopup } from '@hcengineering/ui'
+  import { type Issue } from '@velcode/tracker'
+  import { type Action as UiAction, Menu, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../../plugin'
   import CreateIssue from '../CreateIssue.svelte'

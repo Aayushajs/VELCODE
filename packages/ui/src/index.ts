@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { addLocation } from '@hcengineering/platform'
+import { addLocation } from '@velcode/platform'
 import { type SvelteComponent } from 'svelte'
 import { readable, writable } from 'svelte/store'
 import Root from './components/internal/Root.svelte'
@@ -49,7 +49,7 @@ export type {
   IPanelState
 } from './types'
 
-export { themeStore, languageStore } from '@hcengineering/theme'
+export { themeStore, languageStore } from '@velcode/theme'
 // export { applicationShortcutKey } from './utils'
 export { getCurrentLocation, locationToUrl, navigate, location, setLocationStorageKey } from './location'
 export { isAppFocusedStore, printModeStore } from './stores'

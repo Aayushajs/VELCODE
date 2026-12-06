@@ -15,16 +15,16 @@
 //
 -->
 <script lang="ts">
-  import core, { Data, Ref } from '@hcengineering/core'
-  import { type Drive, type Folder, createFolder, DriveEvents } from '@hcengineering/drive'
-  import { Card, SpaceSelector, getClient } from '@hcengineering/presentation'
-  import { EditBox, FocusHandler, createFocusManager } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  import core, { Data, Ref } from '@velcode/core'
+  import { type Drive, type Folder, createFolder, DriveEvents } from '@velcode/drive'
+  import { Card, SpaceSelector, getClient } from '@velcode/presentation'
+  import { EditBox, FocusHandler, createFocusManager } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { ObjectBox } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   import drive from '../plugin'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export function canClose (): boolean {
     return name === ''

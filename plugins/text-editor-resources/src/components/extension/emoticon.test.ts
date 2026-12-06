@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { emoticonBeforeSpaceRegex, emoticonRegex } from '@hcengineering/emoji'
+import { emoticonBeforeSpaceRegex, emoticonRegex } from '@velcode/emoji'
 import { isWordLikeEmoticon } from './emoticon'
 
 // Mirrors the two emoticon input rules of the emoji extension: returns the emoticon that would be converted

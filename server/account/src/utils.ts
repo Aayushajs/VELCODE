@@ -34,22 +34,22 @@ import {
   type WorkspaceInfoWithStatus as WorkspaceInfoWithStatusCore,
   type WorkspaceMode,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import { getMongoClient } from '@hcengineering/mongo' // TODO: get rid of this import later
-import platform, { getMetadata, PlatformError, Severity, Status, translate } from '@hcengineering/platform'
-import { getDBClient, setDBExtraOptions } from '@hcengineering/postgres'
+} from '@velcode/core'
+import { getMongoClient } from '@velcode/mongo' // TODO: get rid of this import later
+import platform, { getMetadata, PlatformError, Severity, Status, translate } from '@velcode/platform'
+import { getDBClient, setDBExtraOptions } from '@velcode/postgres'
 import { createHmac, pbkdf2Sync, randomBytes } from 'crypto'
 import otpGenerator from 'otp-generator'
 import { authenticator } from 'otplib'
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import serverToken, {
   decodeToken,
   decodeTokenVerbose,
   generateToken,
   type PermissionsGrant,
   TokenError
-} from '@hcengineering/server-token'
+} from '@velcode/server-token'
 import { MongoAccountDB } from './collections/mongo'
 import { PostgresAccountDB } from './collections/postgres/postgres'
 import { accountPlugin } from './plugin'
@@ -180,7 +180,7 @@ export function isGuest (account: AccountUuid, extra: Record<string, any> | unde
 
 /**
  * Exact messages a `TokenError` can carry today (jwt-simple plus the checks in
- * `@hcengineering/server-token`). Anything else is logged as `other`: decoder
+ * `@velcode/server-token`). Anything else is logged as `other`: decoder
  * messages may quote the malformed input, so they are never logged verbatim.
  */
 const KNOWN_TOKEN_ERROR_MESSAGES: ReadonlySet<string> = new Set([

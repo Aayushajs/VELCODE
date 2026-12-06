@@ -35,21 +35,21 @@ import core, {
   platformNow,
   platformNowDiff,
   type AccountUuid
-} from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
-import { connect } from '@hcengineering/server-tool'
+} from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
+import { connect } from '@velcode/server-tool'
 
-import client from '@hcengineering/client'
-import { setMetadata } from '@hcengineering/platform'
-import serverClientPlugin, { getTransactorEndpoint } from '@hcengineering/server-client'
+import client from '@velcode/client'
+import { setMetadata } from '@velcode/platform'
+import serverClientPlugin, { getTransactorEndpoint } from '@velcode/server-client'
 import os from 'os'
 import { Worker, isMainThread, parentPort } from 'worker_threads'
 import { CSVWriter } from './csv'
 
-import { AvatarType, getPersonBySocialKey } from '@hcengineering/contact'
-import contact from '@hcengineering/model-contact'
-import recruit from '@hcengineering/model-recruit'
-import { type Vacancy } from '@hcengineering/recruit'
+import { AvatarType, getPersonBySocialKey } from '@velcode/contact'
+import contact from '@velcode/model-contact'
+import recruit from '@velcode/model-recruit'
+import { type Vacancy } from '@velcode/recruit'
 import { WebSocket } from 'ws'
 
 interface StartMessage {

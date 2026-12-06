@@ -14,9 +14,9 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Data } from '@hcengineering/core'
-  import { Milestone } from '@hcengineering/tracker'
-  import { getClient } from '@hcengineering/presentation'
+  import { Data } from '@velcode/core'
+  import { Milestone } from '@velcode/tracker'
+  import { getClient } from '@velcode/presentation'
   import {
     Button,
     ButtonKind,
@@ -26,7 +26,7 @@
     eventToHTMLElement,
     showPopup,
     Label
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { defaultMilestoneStatuses, milestoneStatusAssets } from '../../utils'
   import tracker from '../../plugin'
 

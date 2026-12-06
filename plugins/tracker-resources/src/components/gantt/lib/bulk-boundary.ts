@@ -3,9 +3,9 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
-import { type WorkingCalendar, fsAnchor, ssAnchor, ffAnchor, sfAnchor } from '@hcengineering/gantt'
+import type { Issue, IssueRelation } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
+import { type WorkingCalendar, fsAnchor, ssAnchor, ffAnchor, sfAnchor } from '@velcode/gantt'
 import { detectCycle } from './scheduler'
 
 /**

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { ExecutionError } from '@hcengineering/process'
-import { ExecuteResult } from '@hcengineering/server-process'
+import { ExecutionError } from '@velcode/process'
+import { ExecuteResult } from '@velcode/server-process'
 
 export function isError (value: ExecuteResult | any): value is ExecutionError {
   return (value as ExecutionError)?.error !== undefined

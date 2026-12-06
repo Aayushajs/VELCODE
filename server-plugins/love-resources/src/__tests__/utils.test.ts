@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { RoomAccess } from '@hcengineering/love'
+import { RoomAccess } from '@velcode/love'
 import { getDefaultRoomAccess, getRoomAccessToRestore } from '../utils'
 
 describe('getDefaultRoomAccess', () => {

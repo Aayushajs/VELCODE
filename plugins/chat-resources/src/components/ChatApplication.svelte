@@ -14,7 +14,7 @@
 -->
 
 <script lang="ts">
-  import { Card, MasterTag } from '@hcengineering/card'
+  import { Card, MasterTag } from '@velcode/card'
   import {
     defineSeparators,
     Separator,
@@ -24,15 +24,15 @@
     restoreLocation,
     closePanel,
     Component
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onDestroy } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import chat, { chatId } from '@hcengineering/chat'
-  import { Ref } from '@hcengineering/core'
-  import view from '@hcengineering/view'
-  import { Favorites } from '@hcengineering/card-resources'
-  import workbench from '@hcengineering/workbench'
-  import cardPlugin from '@hcengineering/card-resources/src/plugin'
+  import { getClient } from '@velcode/presentation'
+  import chat, { chatId } from '@velcode/chat'
+  import { Ref } from '@velcode/core'
+  import view from '@velcode/view'
+  import { Favorites } from '@velcode/card-resources'
+  import workbench from '@velcode/workbench'
+  import cardPlugin from '@velcode/card-resources/src/plugin'
 
   import ChatNavigation from './ChatNavigation.svelte'
   import {

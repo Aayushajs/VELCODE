@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Issue, trackerId } from '@hcengineering/tracker'
+  import { Issue, trackerId } from '@velcode/tracker'
   import {
     Button,
     IconScaleFull,
@@ -22,8 +22,8 @@
     getCurrentResolvedLocation,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
-  import { createFilter, restrictionStore, setFilters } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { createFilter, restrictionStore, setFilters } from '@velcode/view-resources'
   import tracker from '../../../plugin'
   import LinkSubIssueActionPopup from '../../LinkSubIssueActionPopup.svelte'
   import HierarchyAddPopup from '../HierarchyAddPopup.svelte'

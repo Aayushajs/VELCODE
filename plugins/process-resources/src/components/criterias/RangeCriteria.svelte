@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { AnyAttribute } from '@hcengineering/core'
-  import { findAttributeEditorByAttribute, getAttributePresenterClass, getClient } from '@hcengineering/presentation'
-  import { Context, createContext, parseContext, Process, SelectedContext } from '@hcengineering/process'
-  import { Button, Component, eventToHTMLElement, IconAdd, IconClose, showPopup } from '@hcengineering/ui'
+  import { AnyAttribute } from '@velcode/core'
+  import { findAttributeEditorByAttribute, getAttributePresenterClass, getClient } from '@velcode/presentation'
+  import { Context, createContext, parseContext, Process, SelectedContext } from '@velcode/process'
+  import { Button, Component, eventToHTMLElement, IconAdd, IconClose, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import ContextSelectorPopup from '../attributeEditors/ContextSelectorPopup.svelte'
   import ContextValue from '../attributeEditors/ContextValue.svelte'

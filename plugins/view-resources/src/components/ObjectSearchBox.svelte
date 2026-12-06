@@ -14,15 +14,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, FindOptions, Hierarchy, Ref } from '@hcengineering/core'
-  import { Asset, IntlString } from '@hcengineering/platform'
+  import { Class, Doc, DocumentQuery, FindOptions, Hierarchy, Ref } from '@velcode/core'
+  import { Asset, IntlString } from '@velcode/platform'
   import presentation, {
     getClient,
     ObjectCreate,
     ObjectSearchCategory,
     ObjectSearchPopup,
     ObjectSearchResult
-  } from '@hcengineering/presentation'
+  } from '@velcode/presentation'
   import {
     ActionIcon,
     AnySvelteComponent,
@@ -36,8 +36,8 @@
     LabelAndProps,
     showPanel,
     showPopup
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import ObjectPresenter from './ObjectPresenter.svelte'
 

@@ -14,8 +14,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { SpaceTypeDescriptor } from '@hcengineering/core'
-  import { Label } from '@hcengineering/ui'
+  import { SpaceTypeDescriptor } from '@velcode/core'
+  import { Label } from '@velcode/ui'
 
   export let value: SpaceTypeDescriptor
   export let inline: boolean = false

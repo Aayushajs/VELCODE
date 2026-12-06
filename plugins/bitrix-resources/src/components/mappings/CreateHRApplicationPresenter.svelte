@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { BitrixEntityMapping, BitrixFieldMapping, CreateHRApplication } from '@hcengineering/bitrix'
-  import task from '@hcengineering/task'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
+  import { BitrixEntityMapping, BitrixFieldMapping, CreateHRApplication } from '@velcode/bitrix'
+  import task from '@velcode/task'
+  import { ObjectPresenter } from '@velcode/view-resources'
 
   export let mapping: BitrixEntityMapping
   export let value: BitrixFieldMapping

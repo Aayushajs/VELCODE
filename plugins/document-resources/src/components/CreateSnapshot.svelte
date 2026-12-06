@@ -15,9 +15,9 @@
 //
 -->
 <script lang="ts">
-  import { Document } from '@hcengineering/document'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { EditBox } from '@hcengineering/ui'
+  import { Document } from '@velcode/document'
+  import { Card, getClient } from '@velcode/presentation'
+  import { EditBox } from '@velcode/ui'
   import document from '../plugin'
 
   export let doc: Document

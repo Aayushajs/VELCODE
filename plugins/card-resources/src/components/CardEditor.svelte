@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { AnyAttribute, Ref, RefTo, Type } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import { Card } from '@velcode/card'
+  import { AnyAttribute, Ref, RefTo, Type } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { ButtonKind, ButtonSize } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import card from '../plugin'
   import CardSelector from './CardSelector.svelte'

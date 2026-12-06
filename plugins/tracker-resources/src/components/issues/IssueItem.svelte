@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import type { Issue } from '@hcengineering/tracker'
-  import { FixedColumn, statusStore } from '@hcengineering/view-resources'
+  import { WithLookup } from '@velcode/core'
+  import type { Issue } from '@velcode/tracker'
+  import { FixedColumn, statusStore } from '@velcode/view-resources'
   import IssueStatusIcon from './IssueStatusIcon.svelte'
 
   export let value: WithLookup<Issue>

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { concatLink } from '@hcengineering/core'
-  import { getMetadata } from '@hcengineering/platform'
-  import presentation, { NavLink } from '@hcengineering/presentation'
-  import { getCurrentLocation, locationToUrl } from '@hcengineering/ui'
-  import { cardId, Card, ParentInfo } from '@hcengineering/card'
+  import { concatLink } from '@velcode/core'
+  import { getMetadata } from '@velcode/platform'
+  import presentation, { NavLink } from '@velcode/presentation'
+  import { getCurrentLocation, locationToUrl } from '@velcode/ui'
+  import { cardId, Card, ParentInfo } from '@velcode/card'
 
   export let value: Card | undefined
 

@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Metadata, Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { TriggerFunc } from '@hcengineering/server-core'
+import type { Metadata, Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { TriggerFunc } from '@velcode/server-core'
 
 export * from './types'
 export const serverAiBotId = 'server-ai-bot' as Plugin

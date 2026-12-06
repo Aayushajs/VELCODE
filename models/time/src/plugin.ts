@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { type Client, type Doc, type Ref } from '@hcengineering/core'
-import { type Application } from '@hcengineering/model-workbench'
-import { type NotificationType } from '@hcengineering/notification'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { timeId } from '@hcengineering/time'
-import time from '@hcengineering/time-resources/src/plugin'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action, type ActionCategory } from '@hcengineering/view'
+import { type Client, type Doc, type Ref } from '@velcode/core'
+import { type Application } from '@velcode/model-workbench'
+import { type NotificationType } from '@velcode/notification'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { timeId } from '@velcode/time'
+import time from '@velcode/time-resources/src/plugin'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import { type Action, type ActionCategory } from '@velcode/view'
 
 export default mergeIds(timeId, time, {
   action: {

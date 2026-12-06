@@ -14,9 +14,9 @@
 // limitations under the License.
 //
 
-import { type Resources } from '@hcengineering/platform'
-import { getEventPopupPositionElement, type PopupAlignment } from '@hcengineering/ui'
-import { canCopyLink } from '@hcengineering/view'
+import { type Resources } from '@velcode/platform'
+import { getEventPopupPositionElement, type PopupAlignment } from '@velcode/ui'
+import { canCopyLink } from '@velcode/view'
 import { actionImpl } from './actionImpl'
 import ActionsPopup from './components/ActionsPopup.svelte'
 import ArrayEditor from './components/ArrayEditor.svelte'
@@ -234,7 +234,7 @@ export * from './viewletContextStore'
 export { getViewletSpecialActions } from './viewletUtils'
 export { copyMarkdown } from './actionImpl'
 export { default as SimpleNotification } from './components/SimpleNotification.svelte'
-export type { BuildMarkdownTableMetadata } from '@hcengineering/view'
+export type { BuildMarkdownTableMetadata } from '@velcode/view'
 export {
   ArrayEditor,
   BooleanEditor,

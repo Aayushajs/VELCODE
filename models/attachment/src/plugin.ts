@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import type { ActivityMessage, DocUpdateMessageViewlet } from '@hcengineering/activity'
-import { attachmentId } from '@hcengineering/attachment'
-import attachment from '@hcengineering/attachment-resources/src/plugin'
-import type { Ref, Doc } from '@hcengineering/core'
-import type { IntlString, Resource } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import type { ActionCategory } from '@hcengineering/view'
+import type { ActivityMessage, DocUpdateMessageViewlet } from '@velcode/activity'
+import { attachmentId } from '@velcode/attachment'
+import attachment from '@velcode/attachment-resources/src/plugin'
+import type { Ref, Doc } from '@velcode/core'
+import type { IntlString, Resource } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import type { ActionCategory } from '@velcode/view'
 
 export default mergeIds(attachmentId, attachment, {
   component: {

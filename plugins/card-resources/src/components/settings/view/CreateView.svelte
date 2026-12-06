@@ -15,14 +15,14 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
 
-  import { MasterTag, Tag } from '@hcengineering/card'
-  import core, { Data, generateId, Ref } from '@hcengineering/core'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { EditBox, Label } from '@hcengineering/ui'
-  import view, { MasterDetailConfig, Viewlet, ViewletDescriptor, ViewOptionsModel } from '@hcengineering/view'
+  import { MasterTag, Tag } from '@velcode/card'
+  import core, { Data, generateId, Ref } from '@velcode/core'
+  import { Card, getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { EditBox, Label } from '@velcode/ui'
+  import view, { MasterDetailConfig, Viewlet, ViewletDescriptor, ViewOptionsModel } from '@velcode/view'
 
-  import { AttributeConfig, Config } from '@hcengineering/view-resources'
+  import { AttributeConfig, Config } from '@velcode/view-resources'
   import card from '../../../plugin'
   import DescriptorBox from './DescriptorBox.svelte'
   import { updateViewletConfig } from './utils'

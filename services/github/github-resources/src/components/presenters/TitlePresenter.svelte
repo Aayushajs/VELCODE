@@ -4,9 +4,9 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { TitlePresenter } from '@hcengineering/tracker-resources'
-  import { GithubPullRequest } from '@hcengineering/github'
+  import { WithLookup } from '@velcode/core'
+  import { TitlePresenter } from '@velcode/tracker-resources'
+  import { GithubPullRequest } from '@velcode/github'
 
   export let value: WithLookup<GithubPullRequest>
   export let shouldUseMargin: boolean = false

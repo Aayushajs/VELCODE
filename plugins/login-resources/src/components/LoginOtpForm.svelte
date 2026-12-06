@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type IntlString, OK, Severity, Status } from '@hcengineering/platform'
-  import { LoginInfo } from '@hcengineering/account-client'
+  import { type IntlString, OK, Severity, Status } from '@velcode/platform'
+  import { LoginInfo } from '@velcode/account-client'
 
   import OtpForm from './OtpForm.svelte'
   import login from '../plugin'

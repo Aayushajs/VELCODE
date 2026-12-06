@@ -1,8 +1,8 @@
 <script lang="ts">
-  import contact, { Employee } from '@hcengineering/contact'
-  import { Ref } from '@hcengineering/core'
+  import contact, { Employee } from '@velcode/contact'
+  import { Ref } from '@velcode/core'
 
-  import { Component } from '@hcengineering/ui'
+  import { Component } from '@velcode/ui'
   import board from '../plugin'
 
   export let value: Ref<Employee>[]

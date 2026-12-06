@@ -13,14 +13,14 @@ import account, {
   getMethods,
   cleanExpiredOtp,
   isProviderSignUpDisabled
-} from '@hcengineering/account'
-import accountEn from '@hcengineering/account/lang/en.json'
-import accountRu from '@hcengineering/account/lang/ru.json'
-import { Analytics } from '@hcengineering/analytics'
-import { registerProviders } from '@hcengineering/auth-providers'
-import { metricsAggregate, type Branding, type BrandingMap, type MeasureContext } from '@hcengineering/core'
-import platform, { Severity, Status, addStringsLoader, setMetadata, unknownStatus } from '@hcengineering/platform'
-import serverToken, { decodeToken, decodeTokenVerbose, generateToken } from '@hcengineering/server-token'
+} from '@velcode/account'
+import accountEn from '@velcode/account/lang/en.json'
+import accountRu from '@velcode/account/lang/ru.json'
+import { Analytics } from '@velcode/analytics'
+import { registerProviders } from '@velcode/auth-providers'
+import { metricsAggregate, type Branding, type BrandingMap, type MeasureContext } from '@velcode/core'
+import platform, { Severity, Status, addStringsLoader, setMetadata, unknownStatus } from '@velcode/platform'
+import serverToken, { decodeToken, decodeTokenVerbose, generateToken } from '@velcode/server-token'
 import cors from '@koa/cors'
 import type Cookies from 'cookies'
 import { type IncomingHttpHeaders } from 'http'

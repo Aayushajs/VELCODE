@@ -3,12 +3,12 @@
 //
 //
 
-import { Ref } from '@hcengineering/core'
-import type { Metadata, Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { TriggerFunc } from '@hcengineering/server-core'
-import { TodoDoneTester } from '@hcengineering/time'
-import { GithubProject } from '@hcengineering/github'
+import { Ref } from '@velcode/core'
+import type { Metadata, Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { TriggerFunc } from '@velcode/server-core'
+import { TodoDoneTester } from '@velcode/time'
+import { GithubProject } from '@velcode/github'
 
 /**
  * @public

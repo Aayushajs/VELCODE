@@ -13,9 +13,9 @@
 // limitations under the License.
 */
 
-import onboard, { onboardId } from '@hcengineering/onboard'
-import type { IntlString, StatusCode } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
+import onboard, { onboardId } from '@velcode/onboard'
+import type { IntlString, StatusCode } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
 
 export default mergeIds(onboardId, onboard, {
   status: {

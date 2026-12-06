@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import cardPlugin, { cardId, DOMAIN_CARD, type Card, type Role } from '@hcengineering/card'
+import cardPlugin, { cardId, DOMAIN_CARD, type Card, type Role } from '@velcode/card'
 import core, {
   DOMAIN_MODEL,
   SortingOrder,
@@ -25,7 +25,7 @@ import core, {
   type Doc,
   type DocumentUpdate,
   type Ref
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   createOrUpdate,
   tryMigrate,
@@ -34,9 +34,9 @@ import {
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
-import tags from '@hcengineering/tags'
-import view, { type ViewOptionModel, type Viewlet } from '@hcengineering/view'
+} from '@velcode/model'
+import tags from '@velcode/tags'
+import view, { type ViewOptionModel, type Viewlet } from '@velcode/view'
 import card from '.'
 
 export const cardOperation: MigrateOperation = {

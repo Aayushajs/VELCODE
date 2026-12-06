@@ -1,11 +1,11 @@
 {
-  "name": "@hcengineering/server-indexer",
+  "name": "@velcode/server-indexer",
   "version": "0.7.0",
   "main": "lib/index.js",
   "svelte": "src/index.ts",
   "types": "types/index.d.ts",
   "author": "Anticrm Platform Contributors",
-  "template": "@hcengineering/node-package",
+  "template": "@velcode/node-package",
   "license": "EPL-2.0",
   "scripts": {
     "build": "compile",
@@ -18,7 +18,7 @@
     "_phase:validate": "compile validate"
   },
   "devDependencies": {
-    "@hcengineering/platform-rig": "workspace:^0.7.21",
+    "@velcode/platform-rig": "workspace:^0.7.21",
     "@types/node": "^22.18.1",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "eslint-plugin-import": "^2.26.0",
@@ -35,24 +35,24 @@
     "@types/uuid": "^8.3.1"
   },
   "dependencies": {
-    "@hcengineering/core": "workspace:^0.7.26",
-    "@hcengineering/platform": "workspace:^0.7.20",
-    "@hcengineering/server-core": "workspace:^0.7.19",
-    "@hcengineering/server-token": "workspace:^0.7.18",
-    "@hcengineering/text": "workspace:^0.7.19",
-    "@hcengineering/text-markdown": "workspace:^0.7.21",
-    "@hcengineering/analytics": "workspace:^0.7.19",
-    "@hcengineering/query": "workspace:^0.7.18",
-    "@hcengineering/contact": "workspace:^0.7.0",
-    "@hcengineering/attachment": "workspace:^0.7.0",
-    "@hcengineering/card": "workspace:^0.7.0",
-    "@hcengineering/drive": "workspace:^0.7.0",
+    "@velcode/core": "workspace:^0.7.26",
+    "@velcode/platform": "workspace:^0.7.20",
+    "@velcode/server-core": "workspace:^0.7.19",
+    "@velcode/server-token": "workspace:^0.7.18",
+    "@velcode/text": "workspace:^0.7.19",
+    "@velcode/text-markdown": "workspace:^0.7.21",
+    "@velcode/analytics": "workspace:^0.7.19",
+    "@velcode/query": "workspace:^0.7.18",
+    "@velcode/contact": "workspace:^0.7.0",
+    "@velcode/attachment": "workspace:^0.7.0",
+    "@velcode/card": "workspace:^0.7.0",
+    "@velcode/drive": "workspace:^0.7.0",
     "fast-equals": "^5.2.2",
-    "@hcengineering/storage": "workspace:^0.7.18",
-    "@hcengineering/communication-rest-client": "workspace:^0.7.12",
-    "@hcengineering/communication-sdk-types": "workspace:^0.7.12",
-    "@hcengineering/communication-shared": "workspace:^0.7.11",
-    "@hcengineering/communication-types": "workspace:^0.7.12",
-    "@hcengineering/hulylake-client": "workspace:^0.7.18"
+    "@velcode/storage": "workspace:^0.7.18",
+    "@velcode/communication-rest-client": "workspace:^0.7.12",
+    "@velcode/communication-sdk-types": "workspace:^0.7.12",
+    "@velcode/communication-shared": "workspace:^0.7.11",
+    "@velcode/communication-types": "workspace:^0.7.12",
+    "@velcode/hulylake-client": "workspace:^0.7.18"
   }
 }

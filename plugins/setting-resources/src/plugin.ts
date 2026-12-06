@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import { type Ref } from '@hcengineering/core'
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import setting, { settingId } from '@hcengineering/setting'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type Widget } from '@hcengineering/workbench'
+import { type Ref } from '@velcode/core'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import setting, { settingId } from '@velcode/setting'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type Widget } from '@velcode/workbench'
 
 export default mergeIds(settingId, setting, {
   ids: {

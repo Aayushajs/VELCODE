@@ -1,4 +1,4 @@
-import type { PluginConfiguration } from '@hcengineering/core'
+import type { PluginConfiguration } from '@velcode/core'
 import type { PersonRating } from '.'
 
 export interface LevelInfo {

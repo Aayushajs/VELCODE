@@ -27,10 +27,10 @@ import type {
   TxCreateDoc,
   TxCUD,
   AccountUuid
-} from '@hcengineering/core'
-import core, { AttachedDoc, ClassifierKind, DOMAIN_MODEL, DOMAIN_TX, TxFactory } from '@hcengineering/core'
-import type { IntlString, Plugin } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
+} from '@velcode/core'
+import core, { AttachedDoc, ClassifierKind, DOMAIN_MODEL, DOMAIN_TX, TxFactory } from '@velcode/core'
+import type { IntlString, Plugin } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
 
 const txFactory = new TxFactory(core.account.System)
 

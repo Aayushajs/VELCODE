@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import { getEmbeddedLabel } from '@velcode/platform'
   import {
     Icon,
     Label,

@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Contact } from '@hcengineering/contact'
-  import { Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
+  import { Contact } from '@velcode/contact'
+  import { Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
   import contact from '../plugin'
   import ContactPresenter from './ContactPresenter.svelte'
 

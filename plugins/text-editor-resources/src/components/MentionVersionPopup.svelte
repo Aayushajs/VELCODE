@@ -14,8 +14,8 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import type { ReferenceVersion } from '@hcengineering/view'
-  import { Label, Scroller, resizeObserver } from '@hcengineering/ui'
+  import type { ReferenceVersion } from '@velcode/view'
+  import { Label, Scroller, resizeObserver } from '@velcode/ui'
 
   import textEditor from '../plugin'
 

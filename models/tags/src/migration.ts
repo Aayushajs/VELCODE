@@ -1,12 +1,12 @@
-import core, { type Ref, type Space } from '@hcengineering/core'
+import core, { type Ref, type Space } from '@velcode/core'
 import {
   migrateSpace,
   tryMigrate,
   type MigrateOperation,
   type MigrationClient,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
-import { tagsId } from '@hcengineering/tags'
+} from '@velcode/model'
+import { tagsId } from '@velcode/tags'
 import { DOMAIN_TAGS } from '.'
 
 export const tagsOperation: MigrateOperation = {

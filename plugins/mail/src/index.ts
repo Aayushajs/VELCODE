@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Ref } from '@hcengineering/core'
-import { Asset, IntlString, type Plugin, plugin } from '@hcengineering/platform'
-import type { Tag } from '@hcengineering/card'
+import type { Ref } from '@velcode/core'
+import { Asset, IntlString, type Plugin, plugin } from '@velcode/platform'
+import type { Tag } from '@velcode/card'
 
 /**
  * @public

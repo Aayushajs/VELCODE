@@ -14,13 +14,13 @@
 // limitations under the License.
 //
 
-import { bitrixId } from '@hcengineering/bitrix'
-import bitrix from '@hcengineering/bitrix-resources/src/plugin'
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import { type Action } from '@hcengineering/view'
+import { bitrixId } from '@velcode/bitrix'
+import bitrix from '@velcode/bitrix-resources/src/plugin'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import { type Action } from '@velcode/view'
 
-import { type Doc, type Ref } from '@hcengineering/core'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
+import { type Doc, type Ref } from '@velcode/core'
+import type { AnyComponent } from '@velcode/ui/src/types'
 
 export default mergeIds(bitrixId, bitrix, {
   component: {

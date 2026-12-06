@@ -23,8 +23,8 @@
     Ref,
     SortingOrder,
     Space
-  } from '@hcengineering/core'
-  import presentation, { getClient } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import presentation, { getClient } from '@velcode/presentation'
   import ui, {
     deviceOptionsStore,
     EditWithIcon,
@@ -34,8 +34,8 @@
     Label,
     Loading,
     resizeObserver
-  } from '@hcengineering/ui'
-  import { Filter } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { Filter } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { FILTER_DEBOUNCE_MS } from '../../filter'
   import view from '../../plugin'

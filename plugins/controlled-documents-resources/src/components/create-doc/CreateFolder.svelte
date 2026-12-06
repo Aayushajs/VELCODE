@@ -21,11 +21,11 @@
     type DocumentSpace,
     type Project,
     type ProjectDocument
-  } from '@hcengineering/controlled-documents'
-  import core, { Ref } from '@hcengineering/core'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { EditBox, FocusHandler, createFocusManager } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/controlled-documents'
+  import core, { Ref } from '@velcode/core'
+  import { Card, getClient } from '@velcode/presentation'
+  import { EditBox, FocusHandler, createFocusManager } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
 
   export function canClose (): boolean {

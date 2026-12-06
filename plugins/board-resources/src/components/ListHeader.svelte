@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { State } from '@hcengineering/task'
-  import { Button, getPlatformColorDef, getPlatformColorForTextDef, IconMoreV, themeStore } from '@hcengineering/ui'
-  import { showMenu } from '@hcengineering/view-resources'
+  import { State } from '@velcode/task'
+  import { Button, getPlatformColorDef, getPlatformColorForTextDef, IconMoreV, themeStore } from '@velcode/ui'
+  import { showMenu } from '@velcode/view-resources'
   export let state: State
 </script>
 

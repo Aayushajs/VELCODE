@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Component, Issue, Project } from '@hcengineering/tracker'
-  import { Button, Grid, IconArrowRight, Label, eventToHTMLElement, showPopup } from '@hcengineering/ui'
+  import { Ref } from '@velcode/core'
+  import { Component, Issue, Project } from '@velcode/tracker'
+  import { Button, Grid, IconArrowRight, Label, eventToHTMLElement, showPopup } from '@velcode/ui'
 
   import tracker from '../../../plugin'
   import { ComponentToUpdate } from '../../../utils'

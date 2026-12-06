@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { inboxId } from '@hcengineering/inbox'
-import inbox from '@hcengineering/inbox-resources/src/plugin'
-import { type Ref } from '@hcengineering/core'
-import { type Application } from '@hcengineering/model-workbench'
-import { mergeIds } from '@hcengineering/platform'
+import { inboxId } from '@velcode/inbox'
+import inbox from '@velcode/inbox-resources/src/plugin'
+import { type Ref } from '@velcode/core'
+import { type Application } from '@velcode/model-workbench'
+import { mergeIds } from '@velcode/platform'
 
 export default mergeIds(inboxId, inbox, {
   app: {

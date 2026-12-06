@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole } from '@hcengineering/core'
-  import { DropdownLabelsIntl, type DropdownIntlItem } from '@hcengineering/ui'
+  import { AccountRole } from '@velcode/core'
+  import { DropdownLabelsIntl, type DropdownIntlItem } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
   import settingRes from '../plugin'

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Tag } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { MethodParams, Step } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  import { Tag } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { MethodParams, Step } from '@velcode/process'
+  import { Label } from '@velcode/ui'
   import plugin from '../../plugin'
 
   export let step: Step<Tag>

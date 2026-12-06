@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Person } from '@hcengineering/contact'
-  import { Class, Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { IconSize } from '@hcengineering/ui'
+  import contact, { Person } from '@velcode/contact'
+  import { Class, Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { IconSize } from '@velcode/ui'
   import { PersonLabelTooltip } from '..'
   import PersonPresenter from './PersonPresenter.svelte'
 

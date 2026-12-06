@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity from '@hcengineering/activity'
-  import { Analytics } from '@hcengineering/analytics'
-  import { Attachment } from '@hcengineering/attachment'
-  import { AttachmentPresenter, AttachmentStyledBox } from '@hcengineering/attachment-resources'
-  import { Employee } from '@hcengineering/contact'
+  import activity from '@velcode/activity'
+  import { Analytics } from '@velcode/analytics'
+  import { Attachment } from '@velcode/attachment'
+  import { AttachmentPresenter, AttachmentStyledBox } from '@velcode/attachment-resources'
+  import { Employee } from '@velcode/contact'
   import core, {
     AccountRole,
     Class,
@@ -32,9 +32,9 @@
     Ref,
     SortingOrder,
     toIdMap
-  } from '@hcengineering/core'
-  import { getResource, translate } from '@hcengineering/platform'
-  import preference, { SpacePreference } from '@hcengineering/preference'
+  } from '@velcode/core'
+  import { getResource, translate } from '@velcode/platform'
+  import preference, { SpacePreference } from '@velcode/preference'
   import {
     Card,
     createMarkup,
@@ -48,11 +48,11 @@
     MessageBox,
     MultipleDraftController,
     SpaceSelector
-  } from '@hcengineering/presentation'
-  import tags, { type TagElement, TagReference } from '@hcengineering/tags'
-  import { TaskType } from '@hcengineering/task'
-  import { TaskKindSelector } from '@hcengineering/task-resources'
-  import { EmptyMarkup, isEmptyMarkup } from '@hcengineering/text'
+  } from '@velcode/presentation'
+  import tags, { type TagElement, TagReference } from '@velcode/tags'
+  import { TaskType } from '@velcode/task'
+  import { TaskKindSelector } from '@velcode/task-resources'
+  import { EmptyMarkup, isEmptyMarkup } from '@velcode/text'
   import {
     Component as ComponentType,
     Issue,
@@ -65,7 +65,7 @@
     Project,
     ProjectTargetPreference,
     TrackerEvents
-  } from '@hcengineering/tracker'
+  } from '@velcode/tracker'
   import {
     addNotification,
     Button,
@@ -78,9 +78,9 @@
     Label,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { ObjectBox } from '@velcode/view-resources'
   import { createEventDispatcher, onDestroy } from 'svelte'
 
   import { activeComponent, activeMilestone, generateIssueShortLink, updateIssueRelation } from '../issues'

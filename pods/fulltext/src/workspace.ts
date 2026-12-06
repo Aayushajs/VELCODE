@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/unbound-method */
-import { Api as CommunicationApi } from '@hcengineering/communication-server'
+import { Api as CommunicationApi } from '@velcode/communication-server'
 import core, {
   type Class,
   type Doc,
@@ -15,8 +15,8 @@ import core, {
   type TxWorkspaceEvent,
   WorkspaceEvent,
   type WorkspaceIds
-} from '@hcengineering/core'
-import { type HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+} from '@velcode/core'
+import { type HulylakeWorkspaceClient } from '@velcode/hulylake-client'
 import {
   ContextNameMiddleware,
   DBAdapterInitMiddleware,
@@ -24,8 +24,8 @@ import {
   DomainFindMiddleware,
   LowLevelMiddleware,
   ModelMiddleware
-} from '@hcengineering/middleware'
-import { PlatformError, unknownError } from '@hcengineering/platform'
+} from '@velcode/middleware'
+import { PlatformError, unknownError } from '@velcode/platform'
 import {
   type ConsumerControl,
   type ContentTextAdapter,
@@ -36,10 +36,10 @@ import {
   type Pipeline,
   type PipelineContext,
   type StorageAdapter
-} from '@hcengineering/server-core'
-import { FullTextIndexPipeline } from '@hcengineering/server-indexer'
-import { getConfig } from '@hcengineering/server-pipeline'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/server-core'
+import { FullTextIndexPipeline } from '@velcode/server-indexer'
+import { getConfig } from '@velcode/server-pipeline'
+import { generateToken } from '@velcode/server-token'
 
 import { fulltextModelFilter } from './utils'
 

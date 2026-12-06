@@ -16,11 +16,11 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
 
-  import { Class, Doc, DocumentQuery, Ref, SortingOrder } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Action, IconEdit, navigate, type Location, Scroller, location, getLocation } from '@hcengineering/ui'
-  import { getResource, type Resource } from '@hcengineering/platform'
-  import { IntlString, Asset } from '@hcengineering/platform'
+  import { Class, Doc, DocumentQuery, Ref, SortingOrder } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Action, IconEdit, navigate, type Location, Scroller, location, getLocation } from '@velcode/ui'
+  import { getResource, type Resource } from '@velcode/platform'
+  import { IntlString, Asset } from '@velcode/platform'
 
   import { createFoldersStore, FoldersState, emptyFoldersState, getFoldersManager } from './store/folderStore'
   import FolderTreeLevel from './FolderTreeLevel.svelte'

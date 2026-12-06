@@ -1,19 +1,19 @@
 <script lang="ts">
-  import { Integration } from '@hcengineering/account-client'
+  import { Integration } from '@velcode/account-client'
   import presentation, {
     copyTextToClipboard,
     getCurrentWorkspaceUrl,
     getCurrentWorkspaceUuid
-  } from '@hcengineering/presentation'
-  import { Label, Modal, CheckBox, Spinner, Button, IconCopy, EditBox } from '@hcengineering/ui'
-  import calendar, { caldavIntegrationKind } from '@hcengineering/calendar'
+  } from '@velcode/presentation'
+  import { Label, Modal, CheckBox, Spinner, Button, IconCopy, EditBox } from '@velcode/ui'
+  import calendar, { caldavIntegrationKind } from '@velcode/calendar'
   import { createEventDispatcher, onMount } from 'svelte'
   import { slide } from 'svelte/transition'
   import { quintOut } from 'svelte/easing'
-  import { getMetadata } from '@hcengineering/platform'
-  import { getCurrentAccount, pickPrimarySocialId, SocialId, SocialIdType } from '@hcengineering/core'
+  import { getMetadata } from '@velcode/platform'
+  import { getCurrentAccount, pickPrimarySocialId, SocialId, SocialIdType } from '@velcode/core'
   import { getAccountClient } from '../utils'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   const workspaceUuid = getCurrentWorkspaceUuid()
 

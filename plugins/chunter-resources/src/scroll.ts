@@ -12,11 +12,11 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { getDay, type Ref, type Timestamp } from '@hcengineering/core'
+import { getDay, type Ref, type Timestamp } from '@velcode/core'
 import { get } from 'svelte/store'
-import { sortActivityMessages } from '@hcengineering/activity-resources'
-import { type ActivityMessage, type DisplayActivityMessage } from '@hcengineering/activity'
-import { type DocNotifyContext } from '@hcengineering/notification'
+import { sortActivityMessages } from '@velcode/activity-resources'
+import { type ActivityMessage, type DisplayActivityMessage } from '@velcode/activity'
+import { type DocNotifyContext } from '@velcode/notification'
 
 import { getClosestDate, readChannelMessages } from './utils'
 import { type ChannelDataProvider } from './channelDataProvider'

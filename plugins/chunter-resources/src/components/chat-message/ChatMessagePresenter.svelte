@@ -13,24 +13,24 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity, { ActivityMessage, ActivityMessageViewType, DisplayActivityMessage } from '@hcengineering/activity'
+  import activity, { ActivityMessage, ActivityMessageViewType, DisplayActivityMessage } from '@velcode/activity'
   import {
     ActivityDocLink,
     ActivityMessageTemplate,
     MessageInlineAction,
     editingMessageStore
-  } from '@hcengineering/activity-resources'
-  import { Attachment } from '@hcengineering/attachment'
-  import { AttachmentDocList, AttachmentImageSize } from '@hcengineering/attachment-resources'
-  import chunter, { ChatMessage, ChatMessageViewlet } from '@hcengineering/chunter'
-  import contact, { getCurrentEmployee, Person, SocialIdentity } from '@hcengineering/contact'
-  import { getPersonByPersonIdCb, getSocialIdByPersonIdCb } from '@hcengineering/contact-resources'
-  import { Class, Doc, Markup, Ref, Space, WithLookup } from '@hcengineering/core'
-  import { getClient, MessageViewer, pendingCreatedDocs } from '@hcengineering/presentation'
-  import { EmptyMarkup } from '@hcengineering/text'
-  import { Action, Button, IconEdit, ShowMore } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { getDocLinkTitle } from '@hcengineering/view-resources'
+  } from '@velcode/activity-resources'
+  import { Attachment } from '@velcode/attachment'
+  import { AttachmentDocList, AttachmentImageSize } from '@velcode/attachment-resources'
+  import chunter, { ChatMessage, ChatMessageViewlet } from '@velcode/chunter'
+  import contact, { getCurrentEmployee, Person, SocialIdentity } from '@velcode/contact'
+  import { getPersonByPersonIdCb, getSocialIdByPersonIdCb } from '@velcode/contact-resources'
+  import { Class, Doc, Markup, Ref, Space, WithLookup } from '@velcode/core'
+  import { getClient, MessageViewer, pendingCreatedDocs } from '@velcode/presentation'
+  import { EmptyMarkup } from '@velcode/text'
+  import { Action, Button, IconEdit, ShowMore } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { getDocLinkTitle } from '@velcode/view-resources'
 
   import { shownTranslatedMessagesStore, translatedMessagesStore, translatingMessagesStore } from '../../stores'
   import ChatMessageHeader from './ChatMessageHeader.svelte'

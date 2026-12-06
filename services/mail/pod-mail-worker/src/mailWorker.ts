@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { MeasureContext, WorkspaceUuid, Doc, TxCUD, Tx } from '@hcengineering/core'
+import { MeasureContext, WorkspaceUuid, Doc, TxCUD, Tx } from '@velcode/core'
 import {
   toMessageEvent,
   isNewChannelTx,
@@ -23,16 +23,16 @@ import {
   markdownToText,
   isSyncedMessage,
   getMailHeadersRecord
-} from '@hcengineering/mail-common'
-import { ConsumerHandle, PlatformQueue, QueueTopic } from '@hcengineering/server-core'
-import { getPlatformQueue } from '@hcengineering/kafka'
-import { CreateMessageEvent } from '@hcengineering/communication-sdk-types'
-import chat from '@hcengineering/chat'
-import { Card } from '@hcengineering/card'
+} from '@velcode/mail-common'
+import { ConsumerHandle, PlatformQueue, QueueTopic } from '@velcode/server-core'
+import { getPlatformQueue } from '@velcode/kafka'
+import { CreateMessageEvent } from '@velcode/communication-sdk-types'
+import chat from '@velcode/chat'
+import { Card } from '@velcode/card'
 import { LRUCache } from 'lru-cache'
 
 import config from './config'
-import { AccountClient, MailboxOptions } from '@hcengineering/account-client'
+import { AccountClient, MailboxOptions } from '@velcode/account-client'
 import { getAccountClient } from './client'
 import { getClient as getWorkspaceClient, releaseClient } from './workspaceClient'
 import { sendEmail } from './send'

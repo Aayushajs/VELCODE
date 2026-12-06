@@ -16,15 +16,15 @@
   import { createEventDispatcher, onMount } from 'svelte'
   import { fade } from 'svelte/transition'
 
-  import presentation, { Card, getCurrentWorkspaceUuid } from '@hcengineering/presentation'
-  import { Label, Loading } from '@hcengineering/ui'
-  import { type Integration } from '@hcengineering/account-client'
-  import { isWorkspaceIntegration } from '@hcengineering/integration-client'
-  import { Analytics } from '@hcengineering/analytics'
+  import presentation, { Card, getCurrentWorkspaceUuid } from '@velcode/presentation'
+  import { Label, Loading } from '@velcode/ui'
+  import { type Integration } from '@velcode/account-client'
+  import { isWorkspaceIntegration } from '@velcode/integration-client'
+  import { Analytics } from '@velcode/analytics'
 
   import { getIntegrationClient, getAccountClient } from '../utils'
   import aiAssistant from '../plugin'
-  import { buildSocialIdString, getCurrentAccount, SocialIdType, type PersonId } from '@hcengineering/core'
+  import { buildSocialIdString, getCurrentAccount, SocialIdType, type PersonId } from '@velcode/core'
   import HulyAssistant from './icons/HulyAssistant.svelte'
 
   export let integration: Integration | undefined = undefined

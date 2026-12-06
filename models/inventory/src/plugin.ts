@@ -14,13 +14,13 @@
 // limitations under the License.
 //
 
-import { type ChatMessageViewlet } from '@hcengineering/chunter'
-import type { Client, Doc, Ref } from '@hcengineering/core'
-import { inventoryId } from '@hcengineering/inventory'
-import inventory from '@hcengineering/inventory-resources/src/plugin'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
-import { type Action, type ActionCategory, type ViewAction, type Viewlet } from '@hcengineering/view'
+import { type ChatMessageViewlet } from '@velcode/chunter'
+import type { Client, Doc, Ref } from '@velcode/core'
+import { inventoryId } from '@velcode/inventory'
+import inventory from '@velcode/inventory-resources/src/plugin'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import type { AnyComponent } from '@velcode/ui/src/types'
+import { type Action, type ActionCategory, type ViewAction, type Viewlet } from '@velcode/view'
 export default mergeIds(inventoryId, inventory, {
   action: {
     CreateSubcategory: '' as Ref<Action>

@@ -21,9 +21,9 @@ import {
   type ServerConfig,
   type StorageClient,
   type WorkspaceToken
-} from '@hcengineering/api-client'
-import { systemAccountUuid, generateUuid, type Ref, type Blob } from '@hcengineering/core'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/api-client'
+import { systemAccountUuid, generateUuid, type Ref, type Blob } from '@velcode/core'
+import { generateToken } from '@velcode/server-token'
 
 describe('storage-api-server', () => {
   const frontUrl = 'http://huly.local:8083'

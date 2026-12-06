@@ -15,11 +15,11 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
 
-  import { getClient, Card } from '@hcengineering/presentation'
-  import { DirectMessage } from '@hcengineering/chunter'
-  import workbench from '@hcengineering/workbench'
-  import { getResource } from '@hcengineering/platform'
-  import { EditBox } from '@hcengineering/ui'
+  import { getClient, Card } from '@velcode/presentation'
+  import { DirectMessage } from '@velcode/chunter'
+  import workbench from '@velcode/workbench'
+  import { getResource } from '@velcode/platform'
+  import { EditBox } from '@velcode/ui'
 
   import chunter from '../plugin'
 

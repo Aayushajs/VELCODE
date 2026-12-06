@@ -22,8 +22,8 @@
     SortingOrder,
     Space,
     type WithLookup
-  } from '@hcengineering/core'
-  import presentation, { getClient } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import presentation, { getClient } from '@velcode/presentation'
   import ui, {
     deviceOptionsStore,
     EditWithIcon,
@@ -33,8 +33,8 @@
     Label,
     Loading,
     resizeObserver
-  } from '@hcengineering/ui'
-  import { Filter, ViewOptions } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { Filter, ViewOptions } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { FILTER_DEBOUNCE_MS, sortFilterValues } from '../../filter'
   import view from '../../plugin'

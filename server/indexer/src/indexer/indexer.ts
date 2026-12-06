@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import attachmentPlugin, { type Attachment } from '@hcengineering/attachment'
-import contactPlugin from '@hcengineering/contact'
+import { Analytics } from '@velcode/analytics'
+import attachmentPlugin, { type Attachment } from '@velcode/attachment'
+import contactPlugin from '@velcode/contact'
 import core, {
   type AnyAttribute,
   type AttachedDoc,
@@ -48,8 +48,8 @@ import core, {
   withContext,
   type WorkspaceIds,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import drivePlugin, { type FileVersion } from '@hcengineering/drive'
+} from '@velcode/core'
+import drivePlugin, { type FileVersion } from '@velcode/drive'
 import type {
   ConsumerControl,
   ContentTextAdapter,
@@ -58,10 +58,10 @@ import type {
   FulltextListener,
   IndexedDoc,
   StorageAdapter
-} from '@hcengineering/server-core'
-import { RateLimiter, SessionDataImpl } from '@hcengineering/server-core'
-import { jsonToText, markupToJSON, markupToText } from '@hcengineering/text'
-import card, { type Card } from '@hcengineering/card'
+} from '@velcode/server-core'
+import { RateLimiter, SessionDataImpl } from '@velcode/server-core'
+import { jsonToText, markupToJSON, markupToText } from '@velcode/text'
+import card, { type Card } from '@velcode/card'
 import { findSearchPresenter, updateDocWithPresenter } from '../mapper'
 import { type FullTextPipeline } from './types'
 import { blobPseudoClass, createIndexedDoc, createIndexedDocFromMessage, getContent, messagePseudoClass } from './utils'
@@ -78,7 +78,7 @@ import {
   type SessionData as CommunicationSession,
   type UpdateCardTypeEvent,
   type UpdatePatchEvent
-} from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-sdk-types'
 import {
   type AttachmentID,
   type BlobAttachment,
@@ -86,16 +86,16 @@ import {
   type CardID,
   type Message,
   type MessageID
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 import {
   isBlobAttachment,
   isBlobAttachmentType,
   isLinkPreviewAttachment,
   loadMessages,
   loadMessagesGroups
-} from '@hcengineering/communication-shared'
-import { markdownToMarkup } from '@hcengineering/text-markdown'
-import { type HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+} from '@velcode/communication-shared'
+import { markdownToMarkup } from '@velcode/text-markdown'
+import { type HulylakeWorkspaceClient } from '@velcode/hulylake-client'
 
 export * from './types'
 export * from './utils'

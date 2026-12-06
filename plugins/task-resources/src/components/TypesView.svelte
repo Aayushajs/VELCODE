@@ -13,19 +13,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, DocumentQuery, mergeQueries, Ref, Space, WithLookup } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Project, ProjectType, ProjectTypeDescriptor } from '@hcengineering/task'
-  import { AnyComponent, Button, Component, IconAdd, Loading, SearchInput, showPopup, Header } from '@hcengineering/ui'
-  import { Viewlet, ViewletDescriptor, ViewletPreference, ViewOptions } from '@hcengineering/view'
+  import { Class, Doc, DocumentQuery, mergeQueries, Ref, Space, WithLookup } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { Project, ProjectType, ProjectTypeDescriptor } from '@velcode/task'
+  import { AnyComponent, Button, Component, IconAdd, Loading, SearchInput, showPopup, Header } from '@velcode/ui'
+  import { Viewlet, ViewletDescriptor, ViewletPreference, ViewOptions } from '@velcode/view'
   import {
     FilterBar,
     FilterButton,
     getResultOptions,
     ViewletSelector,
     ViewletSettingButton
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import { selectedTaskTypeStore, selectedTypeStore, taskTypeStore } from '..'
   import task from '../plugin'
   import TypeSelector from './TypeSelector.svelte'

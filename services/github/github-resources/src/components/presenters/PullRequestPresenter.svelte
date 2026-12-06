@@ -4,9 +4,9 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import { IssuePresenter } from '@hcengineering/tracker-resources'
-  import github, { GithubPullRequest } from '@hcengineering/github'
+  import { WithLookup } from '@velcode/core'
+  import { IssuePresenter } from '@velcode/tracker-resources'
+  import github, { GithubPullRequest } from '@velcode/github'
 
   export let value: WithLookup<GithubPullRequest>
   export let disabled = false

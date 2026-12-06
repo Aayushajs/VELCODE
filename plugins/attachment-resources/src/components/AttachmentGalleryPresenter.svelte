@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Attachment } from '@hcengineering/attachment'
-  import type { WithLookup } from '@hcengineering/core'
-  import { getFileUrl } from '@hcengineering/presentation'
+  import type { Attachment } from '@velcode/attachment'
+  import type { WithLookup } from '@velcode/core'
+  import { getFileUrl } from '@velcode/presentation'
   import filesize from 'filesize'
   import { getType, showAttachmentPreviewPopup } from '../utils'
 

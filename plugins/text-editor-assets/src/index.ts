@@ -13,8 +13,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { loadMetadata } from '@hcengineering/platform'
-import textEditor from '@hcengineering/text-editor'
+import { loadMetadata } from '@velcode/platform'
+import textEditor from '@velcode/text-editor'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(textEditor.icon, {

@@ -10,15 +10,15 @@ import core, {
   Ref,
   TxOperations,
   withContext
-} from '@hcengineering/core'
+} from '@velcode/core'
 import github, {
   DocSyncInfo,
   GithubIntegrationRepository,
   GithubProject,
   GithubReviewThread
-} from '@hcengineering/github'
-import { LiveQuery } from '@hcengineering/query'
-import { EmptyMarkup } from '@hcengineering/text'
+} from '@velcode/github'
+import { LiveQuery } from '@velcode/query'
+import { EmptyMarkup } from '@velcode/text'
 import {
   ContainerFocus,
   DocSyncManager,
@@ -45,7 +45,7 @@ import {
   syncDerivedDocuments
 } from './utils'
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import { PullRequestReviewThreadEvent } from '@octokit/webhooks-types'
 import config from '../config'
 import { githubConfiguration } from './configuration'

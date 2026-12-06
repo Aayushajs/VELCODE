@@ -13,16 +13,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee } from '@hcengineering/contact'
-  import { EmployeeBox } from '@hcengineering/contact-resources'
-  import core, { Ref } from '@hcengineering/core'
-  import { Department, HrEvents } from '@hcengineering/hr'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { Button, EditBox, FocusHandler, createFocusManager } from '@hcengineering/ui'
+  import { Employee } from '@velcode/contact'
+  import { EmployeeBox } from '@velcode/contact-resources'
+  import core, { Ref } from '@velcode/core'
+  import { Department, HrEvents } from '@velcode/hr'
+  import { Card, getClient } from '@velcode/presentation'
+  import { Button, EditBox, FocusHandler, createFocusManager } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import hr from '../plugin'
   import DepartmentEditor from './DepartmentEditor.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let parent: Ref<Department> = hr.ids.Head
 

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Data, DocumentUpdate } from '@hcengineering/core'
-  import { Card, createQuery, getClient } from '@hcengineering/presentation'
-  import { TagElement, TagReference } from '@hcengineering/tags'
+  import core, { Data, DocumentUpdate } from '@velcode/core'
+  import { Card, createQuery, getClient } from '@velcode/presentation'
+  import { TagElement, TagReference } from '@velcode/tags'
   import {
     DropdownLabels,
     EditBox,
@@ -23,9 +23,9 @@
     getPlatformColorDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import { DropdownTextItem } from '@hcengineering/ui/src/types'
-  import { ColorsPopup } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { DropdownTextItem } from '@velcode/ui/src/types'
+  import { ColorsPopup } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import tags from '../plugin'
   import { getTagStyle } from '../utils'

@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import chunter from '@hcengineering/chunter'
-  import { type Doc, type PersonId, getCurrentAccount } from '@hcengineering/core'
-  import { getName } from '@hcengineering/contact'
-  import { getPersonsByPersonIds } from '@hcengineering/contact-resources'
-  import { IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
-  import { type TypingInfo, typing } from '@hcengineering/presence-resources'
+  import chunter from '@velcode/chunter'
+  import { type Doc, type PersonId, getCurrentAccount } from '@velcode/core'
+  import { getName } from '@velcode/contact'
+  import { getPersonsByPersonIds } from '@velcode/contact-resources'
+  import { IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
+  import { type TypingInfo, typing } from '@velcode/presence-resources'
 
   export let object: Doc
 

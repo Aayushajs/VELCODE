@@ -2,8 +2,8 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 -->
 <script lang="ts">
-  import { themeStore } from '@hcengineering/ui'
-  import { type TimeScale } from '@hcengineering/gantt'
+  import { themeStore } from '@velcode/ui'
+  import { type TimeScale } from '@velcode/gantt'
 
   export let timeScale: TimeScale
   export let canvasHeight: number

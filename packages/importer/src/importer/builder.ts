@@ -12,10 +12,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import documents, { type ControlledDocument, DocumentState } from '@hcengineering/controlled-documents'
-import { type DocumentQuery, type Ref, type Status, type TxOperations } from '@hcengineering/core'
-import document from '@hcengineering/document'
-import tracker, { IssuePriority, type IssueStatus } from '@hcengineering/tracker'
+import documents, { type ControlledDocument, DocumentState } from '@velcode/controlled-documents'
+import { type DocumentQuery, type Ref, type Status, type TxOperations } from '@velcode/core'
+import document from '@velcode/document'
+import tracker, { IssuePriority, type IssueStatus } from '@velcode/tracker'
 import {
   type ImportControlledDocument,
   type ImportControlledDocumentTemplate,

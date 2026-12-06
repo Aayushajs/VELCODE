@@ -8,11 +8,11 @@
     performSynchronization,
     StatusValue,
     toClassRef
-  } from '@hcengineering/bitrix'
-  import contact from '@hcengineering/contact'
-  import core, { Class, Doc, generateId, Ref, Space, WithLookup } from '@hcengineering/core'
-  import { getEmbeddedLabel, getMetadata } from '@hcengineering/platform'
-  import presentation, { getClient, SpaceSelect } from '@hcengineering/presentation'
+  } from '@velcode/bitrix'
+  import contact from '@velcode/contact'
+  import core, { Class, Doc, generateId, Ref, Space, WithLookup } from '@velcode/core'
+  import { getEmbeddedLabel, getMetadata } from '@velcode/platform'
+  import presentation, { getClient, SpaceSelect } from '@velcode/presentation'
   import {
     Button,
     CheckBox,
@@ -23,8 +23,8 @@
     Label,
     DropdownLabels,
     EditBox
-  } from '@hcengineering/ui'
-  import { NumberEditor } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { NumberEditor } from '@velcode/view-resources'
   import bitrix from '../plugin'
   import FieldMappingPresenter from './FieldMappingPresenter.svelte'
 

@@ -11,12 +11,12 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type Permission, type Ref } from '@hcengineering/core'
-import { mergeIds, type IntlString, type Resource } from '@hcengineering/platform'
-import { type PresentationMiddlewareCreator } from '@hcengineering/presentation'
-import process, { processId } from '@hcengineering/process'
-import { type AnyComponent } from '@hcengineering/ui'
-import { type ViewQueryAction, type Viewlet } from '@hcengineering/view'
+import { type Permission, type Ref } from '@velcode/core'
+import { mergeIds, type IntlString, type Resource } from '@velcode/platform'
+import { type PresentationMiddlewareCreator } from '@velcode/presentation'
+import process, { processId } from '@velcode/process'
+import { type AnyComponent } from '@velcode/ui'
+import { type ViewQueryAction, type Viewlet } from '@velcode/view'
 
 export default mergeIds(processId, process, {
   viewlet: {

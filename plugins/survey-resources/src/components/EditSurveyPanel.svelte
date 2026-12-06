@@ -15,10 +15,10 @@
 //
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Panel } from '@hcengineering/panel'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Survey } from '@hcengineering/survey'
+  import { Ref } from '@velcode/core'
+  import { Panel } from '@velcode/panel'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Survey } from '@velcode/survey'
   import {
     Breadcrumb,
     Button,
@@ -28,9 +28,9 @@
     Label,
     ThrottledCaller,
     tooltip
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { showMenu } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { showMenu } from '@velcode/view-resources'
   import { createEventDispatcher, onDestroy } from 'svelte'
   import survey from '../plugin'
   import { makePollData } from '../utils'

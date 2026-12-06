@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { isCustomEmoji, type ExtendedEmoji } from '@hcengineering/emoji'
-  import { getBlobRef } from '@hcengineering/presentation'
-  import { ListView, showPopup, resizeObserver, deviceOptionsStore as deviceInfo, PopupResult } from '@hcengineering/ui'
+  import { isCustomEmoji, type ExtendedEmoji } from '@velcode/emoji'
+  import { getBlobRef } from '@velcode/presentation'
+  import { ListView, showPopup, resizeObserver, deviceOptionsStore as deviceInfo, PopupResult } from '@velcode/ui'
   import { onDestroy } from 'svelte'
   import DummyPopup from './DummyPopup.svelte'
 

@@ -24,8 +24,8 @@ import {
   type Space,
   type TxOperations,
   type WorkspaceIds
-} from '@hcengineering/core'
-import { type Pipeline } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { type Pipeline } from '@velcode/server-core'
 
 export type PipelineFactory = (ctx: MeasureContext, workspace: WorkspaceIds) => Promise<Pipeline>
 

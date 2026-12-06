@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Class, Doc, Ref, RelatedDocument } from '@hcengineering/core'
-  import { getResource, IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient, ObjectSearchPopup, ObjectSearchResult } from '@hcengineering/presentation'
-  import { Issue } from '@hcengineering/tracker'
-  import { Action, closePopup, Menu, showPopup } from '@hcengineering/ui'
-  import activity from '@hcengineering/activity'
+  import { Class, Doc, Ref, RelatedDocument } from '@velcode/core'
+  import { getResource, IntlString } from '@velcode/platform'
+  import { createQuery, getClient, ObjectSearchPopup, ObjectSearchResult } from '@velcode/presentation'
+  import { Issue } from '@velcode/tracker'
+  import { Action, closePopup, Menu, showPopup } from '@velcode/ui'
+  import activity from '@velcode/activity'
 
   import { updateIssueRelation } from '../issues'
   import tracker from '../plugin'

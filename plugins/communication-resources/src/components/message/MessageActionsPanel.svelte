@@ -14,12 +14,12 @@
 -->
 
 <script lang="ts">
-  import { ButtonIcon, IconMoreV, showPopup, Action, getEventPositionElement, Menu } from '@hcengineering/ui'
-  import { MessageAction } from '@hcengineering/communication'
-  import { getResource } from '@hcengineering/platform'
-  import { Message } from '@hcengineering/communication-types'
-  import { Card } from '@hcengineering/card'
-  import view from '@hcengineering/view'
+  import { ButtonIcon, IconMoreV, showPopup, Action, getEventPositionElement, Menu } from '@velcode/ui'
+  import { MessageAction } from '@velcode/communication'
+  import { getResource } from '@velcode/platform'
+  import { Message } from '@velcode/communication-types'
+  import { Card } from '@velcode/card'
+  import view from '@velcode/view'
 
   export let message: Message
   export let card: Card

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Space } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { Section } from '@hcengineering/ui'
+  import type { Space } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { Section } from '@velcode/ui'
   import plugin from '../plugin'
   import IconMembersOutline from './icons/MembersOutline.svelte'
   import SpaceMembers from './SpaceMembers.svelte'

@@ -14,12 +14,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { AttachedData, Class, Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { ButtonKind, ButtonSize, closeTooltip, showPopup } from '@hcengineering/ui'
+  import type { AttachedData, Class, Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { ButtonKind, ButtonSize, closeTooltip, showPopup } from '@velcode/ui'
 
-  import { Channel, ChannelProvider, type Person } from '@hcengineering/contact'
-  import { restrictionStore } from '@hcengineering/view-resources'
+  import { Channel, ChannelProvider, type Person } from '@velcode/contact'
+  import { restrictionStore } from '@velcode/view-resources'
   import contact from '../plugin'
   import { canEditPersonContactDetails } from '../utils'
   import ChannelsDropdown from './ChannelsDropdown.svelte'

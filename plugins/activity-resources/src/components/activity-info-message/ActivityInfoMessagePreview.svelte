@@ -14,7 +14,7 @@
 -->
 
 <script lang="ts">
-  import { ActivityInfoMessage, ActivityMessagePreviewType } from '@hcengineering/activity'
+  import { ActivityInfoMessage, ActivityMessagePreviewType } from '@velcode/activity'
 
   import BaseMessagePreview from '../activity-message/BaseMessagePreview.svelte'
 

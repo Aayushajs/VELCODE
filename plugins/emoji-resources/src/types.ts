@@ -1,6 +1,6 @@
-import type { Asset, IntlString } from '@hcengineering/platform'
-import { type EmojiWithGroup } from '@hcengineering/emoji'
-import emojiPlugin from '@hcengineering/emoji'
+import type { Asset, IntlString } from '@velcode/platform'
+import { type EmojiWithGroup } from '@velcode/emoji'
+import emojiPlugin from '@velcode/emoji'
 
 export interface EmojiCategory {
   id: string

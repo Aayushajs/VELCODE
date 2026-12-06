@@ -13,23 +13,23 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { formatName, getCurrentEmployee, isWorkspaceMemberStatusVisible } from '@hcengineering/contact'
+  import contact, { formatName, getCurrentEmployee, isWorkspaceMemberStatusVisible } from '@velcode/contact'
   import {
     myEmployeeStore,
     loadWorkspaceMemberStatuses,
     workspaceMemberStatusByAccountStore
-  } from '@hcengineering/contact-resources'
-  import contactResources from '@hcengineering/contact-resources/src/plugin'
-  import core, { AccountRole, getCurrentAccount, hasAccountRole } from '@hcengineering/core'
-  import rating, { type PersonRating } from '@hcengineering/rating'
-  import login, { loginId } from '@hcengineering/login'
+  } from '@velcode/contact-resources'
+  import contactResources from '@velcode/contact-resources/src/plugin'
+  import core, { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
+  import rating, { type PersonRating } from '@velcode/rating'
+  import login, { loginId } from '@velcode/login'
   import presentation, {
     createQuery,
     getCurrentWorkspaceUrl,
     hasResource,
     isDisabled
-  } from '@hcengineering/presentation'
-  import setting, { RoleCapability, settingId, SettingsCategory } from '@hcengineering/setting'
+  } from '@velcode/presentation'
+  import setting, { RoleCapability, settingId, SettingsCategory } from '@velcode/setting'
   import {
     Action,
     closePopup,
@@ -40,14 +40,14 @@
     Menu,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
   import workbench from '../plugin'
   import { logOut } from '../utils'
   import HelpAndSupport from './HelpAndSupport.svelte'
-  import { Analytics } from '@hcengineering/analytics'
-  import { allowGuestSignUpStore } from '@hcengineering/view-resources'
-  import { getMetadata, getResource } from '@hcengineering/platform'
+  import { Analytics } from '@velcode/analytics'
+  import { allowGuestSignUpStore } from '@velcode/view-resources'
+  import { getMetadata, getResource } from '@velcode/platform'
   import { onMount } from 'svelte'
 
   let items: SettingsCategory[] = []

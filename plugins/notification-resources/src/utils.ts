@@ -17,15 +17,15 @@ import activity, {
   type ActivityMessage,
   type DisplayDocUpdateMessage,
   type DocUpdateMessage
-} from '@hcengineering/activity'
+} from '@velcode/activity'
 import {
   activityMessagesComparator,
   combineActivityMessages,
   isActivityMessageClass,
   messageInFocus
-} from '@hcengineering/activity-resources'
-import { Analytics } from '@hcengineering/analytics'
-import chunter, { type ThreadMessage } from '@hcengineering/chunter'
+} from '@velcode/activity-resources'
+import { Analytics } from '@velcode/analytics'
+import chunter, { type ThreadMessage } from '@velcode/chunter'
 import core, {
   type Class,
   type Doc,
@@ -35,7 +35,7 @@ import core, {
   type TxOperations,
   type WithLookup,
   getClassCollaborators
-} from '@hcengineering/core'
+} from '@velcode/core'
 import notification, {
   type ActivityInboxNotification,
   type DisplayInboxNotification,
@@ -48,9 +48,9 @@ import notification, {
   type NotificationType,
   type NotificationTypeSetting,
   type ReactionInboxNotification
-} from '@hcengineering/notification'
-import { getMetadata, getResource } from '@hcengineering/platform'
-import { createQuery, getClient, MessageBox } from '@hcengineering/presentation'
+} from '@velcode/notification'
+import { getMetadata, getResource } from '@velcode/platform'
+import { createQuery, getClient, MessageBox } from '@velcode/presentation'
 import {
   getCurrentLocation,
   getLocation,
@@ -60,10 +60,10 @@ import {
   parseLocation,
   type ResolvedLocation,
   showPopup
-} from '@hcengineering/ui'
-import view, { decodeObjectURI, encodeObjectURI, type LinkIdProvider } from '@hcengineering/view'
-import { getObjectLinkId, parseLinkId } from '@hcengineering/view-resources'
-import type { LocationData } from '@hcengineering/workbench'
+} from '@velcode/ui'
+import view, { decodeObjectURI, encodeObjectURI, type LinkIdProvider } from '@velcode/view'
+import { getObjectLinkId, parseLinkId } from '@velcode/view-resources'
+import type { LocationData } from '@velcode/workbench'
 import { get, writable } from 'svelte/store'
 
 import { isDesktopClient } from './desktop'

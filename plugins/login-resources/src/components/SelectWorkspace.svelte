@@ -20,10 +20,10 @@
     isArchivingMode,
     isRestoringMode,
     isUpgradingMode
-  } from '@hcengineering/core'
-  import { LoginInfo } from '@hcengineering/login'
-  import { OK, Severity, Status } from '@hcengineering/platform'
-  import presentation, { MessageBox, NavLink, isAdminUser, reduceCalls } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import { LoginInfo } from '@velcode/login'
+  import { OK, Severity, Status } from '@velcode/platform'
+  import presentation, { MessageBox, NavLink, isAdminUser, reduceCalls } from '@velcode/presentation'
   import {
     Button,
     Label,
@@ -33,8 +33,8 @@
     deviceOptionsStore as deviceInfo,
     showPopup,
     ticker
-  } from '@hcengineering/ui'
-  import { logOut } from '@hcengineering/workbench'
+  } from '@velcode/ui'
+  import { logOut } from '@velcode/workbench'
   import { onMount } from 'svelte'
 
   import login from '../plugin'

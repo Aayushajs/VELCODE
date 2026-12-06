@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
+  import type { IntlString } from '@velcode/platform'
   import {
     Label,
     showPopup,
@@ -22,11 +22,11 @@
     eventToHTMLElement,
     getFocusManager,
     TooltipAlignment
-  } from '@hcengineering/ui'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  } from '@velcode/ui'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
   import EnumPopup from './EnumPopup.svelte'
-  import core, { Ref, Class, DocumentQuery, Enum } from '@hcengineering/core'
-  import { ObjectCreate } from '@hcengineering/presentation'
+  import core, { Ref, Class, DocumentQuery, Enum } from '@velcode/core'
+  import { ObjectCreate } from '@velcode/presentation'
 
   export let label: IntlString
   export let value: Enum | undefined

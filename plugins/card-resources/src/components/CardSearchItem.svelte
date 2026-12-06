@@ -14,8 +14,8 @@
 //
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { WithLookup } from '@hcengineering/core'
+  import { Card } from '@velcode/card'
+  import { WithLookup } from '@velcode/core'
   import CardIcon from './CardIcon.svelte'
 
   export let value: WithLookup<Card>

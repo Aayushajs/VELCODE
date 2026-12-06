@@ -3,10 +3,10 @@
 -->
 
 <script lang="ts">
-  import { navigate } from '@hcengineering/ui'
-  import questions from '@hcengineering/questions'
-  import { getQuestionClasses, QuestionsCollectionEditor } from '@hcengineering/questions-resources'
-  import { type Training } from '@hcengineering/training'
+  import { navigate } from '@velcode/ui'
+  import questions from '@velcode/questions'
+  import { getQuestionClasses, QuestionsCollectionEditor } from '@velcode/questions-resources'
+  import { type Training } from '@velcode/training'
   import { trainingRoute, TrainingRouteTab } from '../routing/routes/trainingRoute'
   import { canViewTrainingQuestions } from '../utils'
   import TrainingPassingScoreSlider from './TrainingPassingScoreSlider.svelte'

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { Doc } from '@hcengineering/core'
-import type { CopyAsMarkdownTableProps } from '@hcengineering/converter'
+import type { Doc } from '@velcode/core'
+import type { CopyAsMarkdownTableProps } from '@velcode/converter'
 import { copyAsMarkdownTable } from './markdown'
 
 export async function copyAsMarkdownTableAction (

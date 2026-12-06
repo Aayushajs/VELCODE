@@ -15,11 +15,11 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
   import MD5 from 'crypto-js/md5'
-  import { AvatarType, checkHasGravatar, type AvatarInfo } from '@hcengineering/contact'
-  import type { Ref } from '@hcengineering/core'
-  import { Blob as PlatformBlob } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import presentation, { Card, getFileUrl, uiContext } from '@hcengineering/presentation'
+  import { AvatarType, checkHasGravatar, type AvatarInfo } from '@velcode/contact'
+  import type { Ref } from '@velcode/core'
+  import { Blob as PlatformBlob } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import presentation, { Card, getFileUrl, uiContext } from '@velcode/presentation'
   import ui, {
     AnySvelteComponent,
     Button,
@@ -32,8 +32,8 @@
     getPlatformAvatarColors,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import { ColorsPopup } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { ColorsPopup } from '@velcode/view-resources'
   import contact from '../plugin'
   import { getAvatarTypeDropdownItems } from '../utils'
   import AvatarComponent from './Avatar.svelte'

@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { type LoginInfo } from '@hcengineering/login'
+import { type LoginInfo } from '@velcode/login'
 import {
   getWorkspaces,
   navigateToWorkspace,
   selectWorkspace,
   type Pages as LoginPages
-} from '@hcengineering/login-resources'
-import { getMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
-import { type Location, getCurrentLocation, locationToUrl, navigate } from '@hcengineering/ui'
+} from '@velcode/login-resources'
+import { getMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
+import { type Location, getCurrentLocation, locationToUrl, navigate } from '@velcode/ui'
 
 import { type Pages } from './index'
 

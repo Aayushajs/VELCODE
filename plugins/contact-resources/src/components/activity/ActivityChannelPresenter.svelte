@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Channel, Contact, getName } from '@hcengineering/contact'
-  import { Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { CircleButton, tooltip } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import contact, { Channel, Contact, getName } from '@velcode/contact'
+  import { Ref } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { CircleButton, tooltip } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
   import { channelProviders } from '../../utils'
 
   export let value: Channel

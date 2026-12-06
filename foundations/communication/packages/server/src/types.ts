@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import type { Account, MeasureContext } from '@hcengineering/core'
+import type { Account, MeasureContext } from '@velcode/core'
 import type {
   EventResult,
   Event,
   SessionData, EventType
-} from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-sdk-types'
 import type {
   CardID,
   Collaborator,
@@ -32,7 +32,7 @@ import type {
   NotificationContext,
   Peer,
   WorkspaceUuid
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 
 import { LowLevelClient } from './client'
 

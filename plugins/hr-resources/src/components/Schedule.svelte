@@ -14,13 +14,13 @@
 -->
 <script lang="ts">
   import { onDestroy } from 'svelte'
-  import { CalendarMode } from '@hcengineering/calendar-resources'
-  import calendar from '@hcengineering/calendar-resources/src/plugin'
-  import { DocumentQuery, Ref } from '@hcengineering/core'
-  import { Department, Staff } from '@hcengineering/hr'
-  import { createQuery } from '@hcengineering/presentation'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import type { TabItem, DropdownIntlItem } from '@hcengineering/ui'
+  import { CalendarMode } from '@velcode/calendar-resources'
+  import calendar from '@velcode/calendar-resources/src/plugin'
+  import { DocumentQuery, Ref } from '@velcode/core'
+  import { Department, Staff } from '@velcode/hr'
+  import { createQuery } from '@velcode/presentation'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import type { TabItem, DropdownIntlItem } from '@velcode/ui'
   import {
     ModernButton,
     ButtonIcon,
@@ -36,10 +36,10 @@
     deviceOptionsStore as deviceInfo,
     tableToCSV,
     showPopup
-  } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference, type ViewOptions } from '@hcengineering/view'
-  import { ViewletSelector, ViewletSettingButton } from '@hcengineering/view-resources'
-  import { getCurrentEmployee } from '@hcengineering/contact'
+  } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference, type ViewOptions } from '@velcode/view'
+  import { ViewletSelector, ViewletSettingButton } from '@velcode/view-resources'
+  import { getCurrentEmployee } from '@velcode/contact'
 
   import hr from '../plugin'
 

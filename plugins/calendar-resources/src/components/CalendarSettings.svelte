@@ -1,10 +1,10 @@
 <script lang="ts">
-  import core, { getCurrentAccount, groupByArray, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Breadcrumb, Grid, Header, Label, Scroller, Toggle } from '@hcengineering/ui'
+  import core, { getCurrentAccount, groupByArray, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Breadcrumb, Grid, Header, Label, Scroller, Toggle } from '@velcode/ui'
   import calendar from '../plugin'
-  import setting from '@hcengineering/setting'
-  import { Calendar, ExternalCalendar, getPrimaryCalendar, PrimaryCalendar, Visibility } from '@hcengineering/calendar'
+  import setting from '@velcode/setting'
+  import { Calendar, ExternalCalendar, getPrimaryCalendar, PrimaryCalendar, Visibility } from '@velcode/calendar'
   import VisibilityEditor from './VisibilityEditor.svelte'
   import CalendarSelector from './CalendarSelector.svelte'
 

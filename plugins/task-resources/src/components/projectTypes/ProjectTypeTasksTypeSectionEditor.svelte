@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { SortingOrder } from '@hcengineering/core'
-  import { ButtonIcon, IconAdd, Label, getCurrentResolvedLocation, navigate } from '@hcengineering/ui'
-  import { createQuery } from '@hcengineering/presentation'
-  import { ProjectType, ProjectTypeDescriptor, TaskType } from '@hcengineering/task'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
+  import { SortingOrder } from '@velcode/core'
+  import { ButtonIcon, IconAdd, Label, getCurrentResolvedLocation, navigate } from '@velcode/ui'
+  import { createQuery } from '@velcode/presentation'
+  import { ProjectType, ProjectTypeDescriptor, TaskType } from '@velcode/task'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
 
   import IconLayers from '../icons/Layers.svelte'
   import TaskTypeIcon from '../taskTypes/TaskTypeIcon.svelte'

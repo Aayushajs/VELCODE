@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import {} from '@hcengineering/core'
-import { mergeIds } from '@hcengineering/platform'
-import rating, { ratingId } from '@hcengineering/rating'
-import type { AnyComponent } from '@hcengineering/ui/src/types'
+import {} from '@velcode/core'
+import { mergeIds } from '@velcode/platform'
+import rating, { ratingId } from '@velcode/rating'
+import type { AnyComponent } from '@velcode/ui/src/types'
 
 export default mergeIds(ratingId, rating, {
   component: {

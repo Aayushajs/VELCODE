@@ -24,7 +24,7 @@
     WithLookup,
     isOwnerOrMaintainer,
     toIdMap
-  } from '@hcengineering/core'
+  } from '@velcode/core'
   import {
     Location,
     resolvedLocationStore,
@@ -35,11 +35,11 @@
     navigate,
     getCurrentResolvedLocation,
     deviceOptionsStore as deviceInfo
-  } from '@hcengineering/ui'
-  import { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { SpaceTypeEditor } from '@hcengineering/setting'
-  import { Asset, getResource } from '@hcengineering/platform'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import setting, { SpaceTypeEditor } from '@velcode/setting'
+  import { Asset, getResource } from '@velcode/platform'
+  import view from '@velcode/view'
 
   import SpaceTypeEditorComponent from './editor/SpaceTypeEditor.svelte'
   import { clearSettingsStore } from '../../store'

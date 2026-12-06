@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { AccountArrayEditor } from '@hcengineering/contact-resources'
-  import core, { AccountUuid, reduceCalls, type SpaceType, type SpaceTypeDescriptor } from '@hcengineering/core'
-  import { createQuery, getClient, MessageBox } from '@hcengineering/presentation'
+  import contact from '@velcode/contact'
+  import { AccountArrayEditor } from '@velcode/contact-resources'
+  import core, { AccountUuid, reduceCalls, type SpaceType, type SpaceTypeDescriptor } from '@velcode/core'
+  import { createQuery, getClient, MessageBox } from '@velcode/presentation'
   import {
     ButtonIcon,
     IconDelete,
@@ -27,8 +27,8 @@
     showPopup,
     TextArea,
     Toggle
-  } from '@hcengineering/ui'
-  import { deleteObjects } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { deleteObjects } from '@velcode/view-resources'
 
   import settingRes from '../../../plugin'
 

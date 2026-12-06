@@ -13,19 +13,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import attachmentP, { Attachment } from '@hcengineering/attachment'
-  import { AttachmentPresenter } from '@hcengineering/attachment-resources'
-  import contact, { Channel, Contact, getName as getContactName } from '@hcengineering/contact'
-  import core, { generateId, getCurrentAccount, Markup, Ref, toIdMap } from '@hcengineering/core'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { getResource, setPlatformStatus, unknownError } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import setting, { Integration } from '@hcengineering/setting'
-  import templates, { TemplateDataProvider } from '@hcengineering/templates'
-  import { StyledTextEditor } from '@hcengineering/text-editor-resources'
-  import { EmptyMarkup, isEmptyMarkup, markupToJSON } from '@hcengineering/text'
-  import { markupToHtml } from '@hcengineering/text-html'
+  import { Analytics } from '@velcode/analytics'
+  import attachmentP, { Attachment } from '@velcode/attachment'
+  import { AttachmentPresenter } from '@velcode/attachment-resources'
+  import contact, { Channel, Contact, getName as getContactName } from '@velcode/contact'
+  import core, { generateId, getCurrentAccount, Markup, Ref, toIdMap } from '@velcode/core'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { getResource, setPlatformStatus, unknownError } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import setting, { Integration } from '@velcode/setting'
+  import templates, { TemplateDataProvider } from '@velcode/templates'
+  import { StyledTextEditor } from '@velcode/text-editor-resources'
+  import { EmptyMarkup, isEmptyMarkup, markupToJSON } from '@velcode/text'
+  import { markupToHtml } from '@velcode/text-html'
   import {
     Button,
     EditBox,
@@ -35,8 +35,8 @@
     Panel,
     Scroller,
     showPopup
-  } from '@hcengineering/ui'
-  import { GmailEvents } from '@hcengineering/gmail'
+  } from '@velcode/ui'
+  import { GmailEvents } from '@velcode/gmail'
   import { createEventDispatcher, onDestroy } from 'svelte'
   import plugin from '../plugin'
   import Connect from './Connect.svelte'

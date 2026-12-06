@@ -2,9 +2,9 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 -->
 <script lang="ts">
-  import { type TimeScale, type ZoomLevel } from '@hcengineering/gantt'
-  import { themeStore } from '@hcengineering/ui'
-  import { computeTickViewport } from '@hcengineering/gantt'
+  import { type TimeScale, type ZoomLevel } from '@velcode/gantt'
+  import { themeStore } from '@velcode/ui'
+  import { computeTickViewport } from '@velcode/gantt'
 
   export let timeScale: TimeScale
   export let zoom: ZoomLevel = 'week'

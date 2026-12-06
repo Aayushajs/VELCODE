@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import chunter from '@hcengineering/chunter'
-import { loadMetadata } from '@hcengineering/platform'
+import chunter from '@velcode/chunter'
+import { loadMetadata } from '@velcode/platform'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(chunter.icon, {

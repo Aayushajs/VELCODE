@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { ActivityMessage, ActivityMessageViewlet } from '@hcengineering/activity'
-import type { Class, Doc, Markup, Mixin, Ref, Space, Timestamp } from '@hcengineering/core'
-import { NotificationType } from '@hcengineering/notification'
-import type { Asset, Plugin, Resource } from '@hcengineering/platform'
-import { IntlString, plugin } from '@hcengineering/platform'
-import { AnyComponent } from '@hcengineering/ui'
-import { Action } from '@hcengineering/view'
-import { Person, ChannelProvider as SocialChannelProvider } from '@hcengineering/contact'
-import { Widget, WidgetTab } from '@hcengineering/workbench'
+import { ActivityMessage, ActivityMessageViewlet } from '@velcode/activity'
+import type { Class, Doc, Markup, Mixin, Ref, Space, Timestamp } from '@velcode/core'
+import { NotificationType } from '@velcode/notification'
+import type { Asset, Plugin, Resource } from '@velcode/platform'
+import { IntlString, plugin } from '@velcode/platform'
+import { AnyComponent } from '@velcode/ui'
+import { Action } from '@velcode/view'
+import { Person, ChannelProvider as SocialChannelProvider } from '@velcode/contact'
+import { Widget, WidgetTab } from '@velcode/workbench'
 
 /**
  * @public

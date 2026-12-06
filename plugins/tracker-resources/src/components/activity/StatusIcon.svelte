@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, TxUpdateDoc } from '@hcengineering/core'
-  import { Issue, Project } from '@hcengineering/tracker'
-  import { statusStore } from '@hcengineering/view-resources'
+  import { Ref, TxUpdateDoc } from '@velcode/core'
+  import { Issue, Project } from '@velcode/tracker'
+  import { statusStore } from '@velcode/view-resources'
   import IssueStatusIcon from '../issues/IssueStatusIcon.svelte'
 
   export let tx: TxUpdateDoc<Issue>

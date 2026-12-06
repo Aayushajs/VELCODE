@@ -33,7 +33,7 @@ import {
   MessageMeta,
   FindMessagesGroupParams,
   MessagesGroup
-} from '@hcengineering/communication-types'
+} from '@velcode/communication-types'
 import {
   type AddCollaboratorsEvent,
   AttachmentPatchEvent,
@@ -64,14 +64,14 @@ import {
   type UpdateNotificationContextEvent,
   type UpdateNotificationEvent,
   UpdatePatchEvent
-} from '@hcengineering/communication-sdk-types'
-import { MessageProcessor } from '@hcengineering/communication-shared'
+} from '@velcode/communication-sdk-types'
+import { MessageProcessor } from '@velcode/communication-shared'
 import {
   AddAttachmentsOperation,
   RemoveAttachmentsOperation,
   SetAttachmentsOperation,
   UpdateAttachmentsOperation
-} from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-sdk-types'
 
 import type { Enriched, Middleware, MiddlewareContext } from '../types'
 import { BaseMiddleware } from './base'

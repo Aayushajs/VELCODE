@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { TxUpdateDoc } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import { Issue } from '@hcengineering/tracker'
-  import { Icon } from '@hcengineering/ui'
+  import { TxUpdateDoc } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import { Issue } from '@velcode/tracker'
+  import { Icon } from '@velcode/ui'
   import { issuePriorities } from '../../utils'
 
   export let tx: TxUpdateDoc<Issue>

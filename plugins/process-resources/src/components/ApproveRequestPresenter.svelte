@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { ApproveRequest } from '@hcengineering/process'
-  import { getUserTimezone, tooltip } from '@hcengineering/ui'
-  import { BooleanPresenter } from '@hcengineering/view-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { ApproveRequest } from '@velcode/process'
+  import { getUserTimezone, tooltip } from '@velcode/ui'
+  import { BooleanPresenter } from '@velcode/view-resources'
 
   export let value: ApproveRequest
 

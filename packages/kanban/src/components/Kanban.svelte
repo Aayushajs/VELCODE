@@ -24,10 +24,10 @@
     RateLimiter,
     Ref,
     Space
-  } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { makeRank } from '@hcengineering/rank'
-  import { ScrollBox, Scroller } from '@hcengineering/ui'
+  } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { makeRank } from '@velcode/rank'
+  import { ScrollBox, Scroller } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { CardDragEvent, DocWithRank, Item } from '../types'
   import KanbanRow from './KanbanRow.svelte'

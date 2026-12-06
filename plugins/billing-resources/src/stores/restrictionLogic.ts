@@ -18,8 +18,8 @@ import {
   type RestrictedFeature,
   type RestrictionMode,
   type RestrictionState
-} from '@hcengineering/billing'
-import { type UsageStatus } from '@hcengineering/core'
+} from '@velcode/billing'
+import { type UsageStatus } from '@velcode/core'
 
 const EMPTY_FEATURES: ReadonlySet<RestrictedFeature> = new Set<RestrictedFeature>()
 const RESTRICTED_FEATURES: ReadonlySet<RestrictedFeature> = new Set<RestrictedFeature>(['fileUpload'])

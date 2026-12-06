@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Component } from '@hcengineering/ui'
-  import { AttributeModel } from '@hcengineering/view'
-  import { getClient } from '@hcengineering/presentation'
-  import { DocAttributeUpdates, DocUpdateMessage, DocUpdateMessageViewlet } from '@hcengineering/activity'
-  import { Doc, Ref, Space } from '@hcengineering/core'
+  import { Component } from '@velcode/ui'
+  import { AttributeModel } from '@velcode/view'
+  import { getClient } from '@velcode/presentation'
+  import { DocAttributeUpdates, DocUpdateMessage, DocUpdateMessageViewlet } from '@velcode/activity'
+  import { Doc, Ref, Space } from '@velcode/core'
 
   import activity from '../../plugin'
 

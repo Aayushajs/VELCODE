@@ -13,10 +13,10 @@
 -->
 
 <script lang="ts">
-  import cardPlugin, { Card, MasterTag } from '@hcengineering/card'
-  import { getClient } from '@hcengineering/presentation'
-  import { Component, getPlatformColorDef, themeStore, tooltip } from '@hcengineering/ui'
-  import communication from '@hcengineering/communication'
+  import cardPlugin, { Card, MasterTag } from '@velcode/card'
+  import { getClient } from '@velcode/presentation'
+  import { Component, getPlatformColorDef, themeStore, tooltip } from '@velcode/ui'
+  import communication from '@velcode/communication'
 
   import NotifyMarker from './NotifyMarker.svelte'
 

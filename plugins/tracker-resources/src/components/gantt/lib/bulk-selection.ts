@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Issue } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+import type { Issue } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 
 /**
  * Bulk-Select + Bulk-Drag.

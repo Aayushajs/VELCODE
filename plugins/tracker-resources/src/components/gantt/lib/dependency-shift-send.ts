@@ -35,8 +35,8 @@
  *    delta is never shown; the authentic new dates live on the issues.
  */
 
-import { type AccountUuid, type TxOperations } from '@hcengineering/core'
-import tracker, { type Issue, type ShiftedIssuePayload } from '@hcengineering/tracker'
+import { type AccountUuid, type TxOperations } from '@velcode/core'
+import tracker, { type Issue, type ShiftedIssuePayload } from '@velcode/tracker'
 import type { CascadeShift, PrimaryEdit } from './types'
 import { buildPayloadFromPrimary, buildPayloadFromShift } from './dependency-shift-notify'
 

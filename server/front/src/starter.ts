@@ -14,11 +14,11 @@
 // limitations under the License.
 //
 
-import { MeasureContext } from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import { StorageConfiguration } from '@hcengineering/server-core'
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken from '@hcengineering/server-token'
+import { MeasureContext } from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import { StorageConfiguration } from '@velcode/server-core'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken from '@velcode/server-token'
 import { start } from '.'
 
 export function startFront (ctx: MeasureContext, extraConfig?: Record<string, string | undefined>): void {

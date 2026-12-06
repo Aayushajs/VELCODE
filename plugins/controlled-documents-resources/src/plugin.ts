@@ -17,11 +17,11 @@ import documents, {
   type DocumentState,
   type DocumentSpace,
   documentsId
-} from '@hcengineering/controlled-documents'
-import { type Client, type Doc, type Ref, type Space } from '@hcengineering/core'
-import { type IntlString, mergeIds, type Resource } from '@hcengineering/platform'
-import { type AnyComponent, type Location } from '@hcengineering/ui/src/types'
-import type { KeyFilter, ReferenceVersion, SortFunc, ViewActionAvailabilityFunction } from '@hcengineering/view'
+} from '@velcode/controlled-documents'
+import { type Client, type Doc, type Ref, type Space } from '@velcode/core'
+import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
+import { type AnyComponent, type Location } from '@velcode/ui/src/types'
+import type { KeyFilter, ReferenceVersion, SortFunc, ViewActionAvailabilityFunction } from '@velcode/view'
 
 export default mergeIds(documentsId, documents, {
   component: {

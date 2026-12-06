@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/server-github-resources",
+  "name": "@velcode/server-github-resources",
   "version": "0.7.0",
   "main": "lib/index.js",
   "svelte": "src/index.ts",
@@ -21,7 +21,7 @@
     "_phase:validate": "compile validate"
   },
   "devDependencies": {
-    "@hcengineering/platform-rig": "workspace:^0.7.21",
+    "@velcode/platform-rig": "workspace:^0.7.21",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "eslint-plugin-import": "^2.26.0",
     "eslint-plugin-promise": "^6.1.1",
@@ -36,14 +36,14 @@
     "@types/jest": "^29.5.5"
   },
   "dependencies": {
-    "@hcengineering/chunter": "workspace:^0.7.0",
-    "@hcengineering/core": "workspace:^0.7.26",
-    "@hcengineering/platform": "workspace:^0.7.20",
-    "@hcengineering/server-core": "workspace:^0.7.19",
-    "@hcengineering/contact": "workspace:^0.7.0",
-    "@hcengineering/github": "workspace:^0.7.0",
-    "@hcengineering/tracker": "workspace:^0.7.0",
-    "@hcengineering/time": "workspace:^0.7.0",
-    "@hcengineering/server-github": "workspace:^0.7.0"
+    "@velcode/chunter": "workspace:^0.7.0",
+    "@velcode/core": "workspace:^0.7.26",
+    "@velcode/platform": "workspace:^0.7.20",
+    "@velcode/server-core": "workspace:^0.7.19",
+    "@velcode/contact": "workspace:^0.7.0",
+    "@velcode/github": "workspace:^0.7.0",
+    "@velcode/tracker": "workspace:^0.7.0",
+    "@velcode/time": "workspace:^0.7.0",
+    "@velcode/server-github": "workspace:^0.7.0"
   }
 }

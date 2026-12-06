@@ -11,10 +11,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { ArrOf, type Builder, Model, TypeAny, TypeNumber, TypeRef } from '@hcengineering/model'
-import core, { TAttachedDoc, TConfiguration, TDoc } from '@hcengineering/model-core'
-import { type Class, type Domain, DOMAIN_MODEL, type Ref } from '@hcengineering/core'
-import { type Asset, type IntlString } from '@hcengineering/platform'
+import { ArrOf, type Builder, Model, TypeAny, TypeNumber, TypeRef } from '@velcode/model'
+import core, { TAttachedDoc, TConfiguration, TDoc } from '@velcode/model-core'
+import { type Class, type Domain, DOMAIN_MODEL, type Ref } from '@velcode/core'
+import { type Asset, type IntlString } from '@velcode/platform'
 import {
   type Applet,
   type MessageAction,
@@ -26,15 +26,15 @@ import {
   type CustomActivityPresenter,
   type GuestCommunicationSettings,
   type AppletGetTitleFnResource
-} from '@hcengineering/communication'
-import { PaletteColorIndexes } from '@hcengineering/ui/src/colors'
-import { type AppletType } from '@hcengineering/communication-types'
-import card, { createSystemType } from '@hcengineering/model-card'
-import type { AnyComponent } from '@hcengineering/ui'
-import contact, { type PersonSpace } from '@hcengineering/contact'
-import { type Card, type MasterTag } from '@hcengineering/card'
-import { DOMAIN_SETTING } from '@hcengineering/setting'
-import view from '@hcengineering/model-view'
+} from '@velcode/communication'
+import { PaletteColorIndexes } from '@velcode/ui/src/colors'
+import { type AppletType } from '@velcode/communication-types'
+import card, { createSystemType } from '@velcode/model-card'
+import type { AnyComponent } from '@velcode/ui'
+import contact, { type PersonSpace } from '@velcode/contact'
+import { type Card, type MasterTag } from '@velcode/card'
+import { DOMAIN_SETTING } from '@velcode/setting'
+import view from '@velcode/model-view'
 
 import communication from './plugin'
 

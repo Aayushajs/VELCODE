@@ -1,7 +1,7 @@
-import { ChannelProvider } from '@hcengineering/contact'
-import { AnyAttribute, AttachedDoc, Class, Doc, IntegrationKind, Mixin, Ref } from '@hcengineering/core'
-import { ExpertKnowledge, InitialKnowledge, MeaningfullKnowledge } from '@hcengineering/tags'
-import { ProjectType } from '@hcengineering/task'
+import { ChannelProvider } from '@velcode/contact'
+import { AnyAttribute, AttachedDoc, Class, Doc, IntegrationKind, Mixin, Ref } from '@velcode/core'
+import { ExpertKnowledge, InitialKnowledge, MeaningfullKnowledge } from '@velcode/tags'
+import { ProjectType } from '@velcode/task'
 
 /**
  * @public

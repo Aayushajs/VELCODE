@@ -15,14 +15,14 @@
 //
 -->
 <script lang="ts">
-  import core, { Doc, Mixin, Ref } from '@hcengineering/core'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { DropdownLabelsIntl, Label, Toggle } from '@hcengineering/ui'
+  import core, { Doc, Mixin, Ref } from '@velcode/core'
+  import { Card, getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { DropdownLabelsIntl, Label, Toggle } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import card from '../plugin'
   import { duplicateCard } from '../utils'
-  import { Card as CardType } from '@hcengineering/card'
+  import { Card as CardType } from '@velcode/card'
 
   export let value: CardType
 

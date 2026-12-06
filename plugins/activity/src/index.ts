@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { Person } from '@hcengineering/contact'
+import { Person } from '@velcode/contact'
 import {
   PersonId,
   AttachedDoc,
@@ -28,12 +28,12 @@ import {
   TxCUD,
   Blob,
   Client
-} from '@hcengineering/core'
-import type { Asset, IntlString, Plugin, Resource } from '@hcengineering/platform'
-import { plugin } from '@hcengineering/platform'
-import { Preference } from '@hcengineering/preference'
-import type { AnyComponent, ComponentExtensionId, LabelAndProps } from '@hcengineering/ui'
-import type { Action } from '@hcengineering/view'
+} from '@velcode/core'
+import type { Asset, IntlString, Plugin, Resource } from '@velcode/platform'
+import { plugin } from '@velcode/platform'
+import { Preference } from '@velcode/preference'
+import type { AnyComponent, ComponentExtensionId, LabelAndProps } from '@velcode/ui'
+import type { Action } from '@velcode/view'
 
 /**
  * @public

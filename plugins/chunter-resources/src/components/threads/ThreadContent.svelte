@@ -1,10 +1,10 @@
 <script lang="ts">
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import { Label } from '@hcengineering/ui'
-  import core, { Doc, Ref, Space } from '@hcengineering/core'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import notification from '@hcengineering/notification'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import { Label } from '@velcode/ui'
+  import core, { Doc, Ref, Space } from '@velcode/core'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import notification from '@velcode/notification'
+  import { createQuery, getClient } from '@velcode/presentation'
 
   import ThreadParentMessage from './ThreadParentPresenter.svelte'
   import ReverseChannelScrollView from '../ReverseChannelScrollView.svelte'

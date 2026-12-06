@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import { createQuery } from '@hcengineering/presentation'
-  import type { Issue, IssueRelation } from '@hcengineering/tracker'
+  import { createQuery } from '@velcode/presentation'
+  import type { Issue, IssueRelation } from '@velcode/tracker'
   import tracker from '../plugin'
   import { kindCode } from './gantt/lib/predecessor-format'
 

@@ -2,8 +2,8 @@
 // Copyright © 2024 Hardcore Engineering Inc.
 //
 
-import core, { Doc, TxOperations } from '@hcengineering/core'
-import { type Location } from '@hcengineering/ui'
+import core, { Doc, TxOperations } from '@velcode/core'
+import { type Location } from '@velcode/ui'
 
 import guest from './index'
 

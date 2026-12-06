@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AvatarType } from '@hcengineering/contact'
-  import { EditableAvatar, getAccountClient } from '@hcengineering/contact-resources'
-  import core, { Configuration, WorkspaceAccountPermission } from '@hcengineering/core'
-  import { loginId } from '@hcengineering/login'
-  import { translateCB } from '@hcengineering/platform'
-  import { createQuery, getClient, MessageBox } from '@hcengineering/presentation'
-  import { WorkspaceSetting } from '@hcengineering/setting'
+  import { AvatarType } from '@velcode/contact'
+  import { EditableAvatar, getAccountClient } from '@velcode/contact-resources'
+  import core, { Configuration, WorkspaceAccountPermission } from '@velcode/core'
+  import { loginId } from '@velcode/login'
+  import { translateCB } from '@velcode/platform'
+  import { createQuery, getClient, MessageBox } from '@velcode/presentation'
+  import { WorkspaceSetting } from '@velcode/setting'
   import {
     Breadcrumb,
     Button,
@@ -41,7 +41,7 @@
     showPopup,
     themeStore,
     Toggle
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import settingsRes from '../plugin'
   import WorkspacePermissionEditor from './WorkspacePermissionEditor.svelte'
   import WorkspaceIdentityColor from './WorkspaceIdentityColor.svelte'

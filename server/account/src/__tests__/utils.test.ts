@@ -24,7 +24,7 @@ import {
   SocialIdType,
   systemAccountUuid,
   type WorkspaceUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   generateWorkspaceUrl,
   cleanEmail,
@@ -74,17 +74,17 @@ import {
   tokenFingerprint
 } from '../utils'
 // eslint-disable-next-line import/no-named-default
-import platform, { getMetadata, PlatformError, Severity, Status } from '@hcengineering/platform'
-import serverToken, { decodeTokenVerbose, generateToken, TokenError } from '@hcengineering/server-token'
-import { Analytics } from '@hcengineering/analytics'
+import platform, { getMetadata, PlatformError, Severity, Status } from '@velcode/platform'
+import serverToken, { decodeTokenVerbose, generateToken, TokenError } from '@velcode/server-token'
+import { Analytics } from '@velcode/analytics'
 import { randomBytes } from 'crypto'
 
 import { type AccountDB, type AccountEvent, AccountEventType, type Workspace } from '../types'
 import { accountPlugin } from '../plugin'
 
 // Mock platform with minimum required functionality
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
 
   return {
     ...actual,
@@ -96,16 +96,16 @@ jest.mock('@hcengineering/platform', () => {
 })
 
 // Mock server-token
-jest.mock('@hcengineering/server-token', () => ({
+jest.mock('@velcode/server-token', () => ({
   __esModule: true,
-  default: jest.requireActual('@hcengineering/server-token').default,
-  TokenError: jest.requireActual('@hcengineering/server-token').TokenError,
+  default: jest.requireActual('@velcode/server-token').default,
+  TokenError: jest.requireActual('@velcode/server-token').TokenError,
   decodeTokenVerbose: jest.fn(),
   generateToken: jest.fn()
 }))
 
 // Mock analytics
-jest.mock('@hcengineering/analytics', () => ({
+jest.mock('@velcode/analytics', () => ({
   Analytics: {
     handleError: jest.fn()
   }

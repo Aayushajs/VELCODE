@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Integration } from '@hcengineering/account-client'
-  import { BaseIntegrationState } from '@hcengineering/setting-resources'
-  import { CardPresenter } from '@hcengineering/card-resources'
-  import { OK } from '@hcengineering/platform'
+  import type { Integration } from '@velcode/account-client'
+  import { BaseIntegrationState } from '@velcode/setting-resources'
+  import { CardPresenter } from '@velcode/card-resources'
+  import { OK } from '@velcode/platform'
 
   export let integration: Integration
 </script>

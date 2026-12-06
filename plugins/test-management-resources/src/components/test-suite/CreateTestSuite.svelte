@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Data, Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { Card, SpaceSelector, getClient } from '@hcengineering/presentation'
-  import { StyledTextArea } from '@hcengineering/text-editor-resources'
-  import { TestSuite, TestProject } from '@hcengineering/test-management'
-  import { EditBox } from '@hcengineering/ui'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  import { Data, Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { Card, SpaceSelector, getClient } from '@velcode/presentation'
+  import { StyledTextArea } from '@velcode/text-editor-resources'
+  import { TestSuite, TestProject } from '@velcode/test-management'
+  import { EditBox } from '@velcode/ui'
+  import { ObjectBox } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import testManagement from '../../plugin'
   import ProjectPresenter from '../project/ProjectSpacePresenter.svelte'

@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IconSize } from '@hcengineering/ui'
-  import { ToDoPriority } from '@hcengineering/time'
+  import type { IconSize } from '@velcode/ui'
+  import { ToDoPriority } from '@velcode/time'
   import { todoPriorities } from '../../utils'
 
   export let size: IconSize = 'small'

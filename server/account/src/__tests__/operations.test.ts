@@ -23,10 +23,10 @@ import {
   type WorkspaceUuid,
   type AccountUuid,
   systemAccountUuid
-} from '@hcengineering/core'
-import platform, { PlatformError, Status, Severity, getMetadata } from '@hcengineering/platform'
-import serverToken, { decodeToken, decodeTokenVerbose, TokenError } from '@hcengineering/server-token'
-import { Analytics } from '@hcengineering/analytics'
+} from '@velcode/core'
+import platform, { PlatformError, Status, Severity, getMetadata } from '@velcode/platform'
+import serverToken, { decodeToken, decodeTokenVerbose, TokenError } from '@velcode/server-token'
+import { Analytics } from '@velcode/analytics'
 
 import * as utils from '../utils'
 import { type AccountDB, type SocialId } from '../types'
@@ -67,8 +67,8 @@ import {
 import { accountPlugin } from '../plugin'
 
 // Mock platform
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     ...actual.default,
@@ -78,10 +78,10 @@ jest.mock('@hcengineering/platform', () => {
 })
 
 // Mock server-token
-jest.mock('@hcengineering/server-token', () => ({
+jest.mock('@velcode/server-token', () => ({
   __esModule: true,
-  default: jest.requireActual('@hcengineering/server-token').default,
-  TokenError: jest.requireActual('@hcengineering/server-token').TokenError,
+  default: jest.requireActual('@velcode/server-token').default,
+  TokenError: jest.requireActual('@velcode/server-token').TokenError,
   decodeTokenVerbose: jest.fn(),
   decodeToken: jest.fn(),
   generateToken: jest.fn().mockImplementation((account, workspace, extra, _, options) => {
@@ -100,7 +100,7 @@ jest.mock('@hcengineering/server-token', () => ({
 }))
 
 // Mock analytics
-jest.mock('@hcengineering/analytics', () => ({
+jest.mock('@velcode/analytics', () => ({
   Analytics: {
     handleError: jest.fn()
   }

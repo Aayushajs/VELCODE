@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import type { Task } from '@hcengineering/task'
-  import { Icon } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import type { Task } from '@velcode/task'
+  import { Icon } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
   import task from '../plugin'
 
   export let value: Task

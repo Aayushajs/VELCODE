@@ -14,10 +14,10 @@
 -->
 
 <script lang="ts">
-  import { AccountUuid } from '@hcengineering/core'
-  import { employeeByAccountStore, PersonPresenter } from '@hcengineering/contact-resources'
-  import contact, { Person } from '@hcengineering/contact'
-  import { createQuery } from '@hcengineering/presentation'
+  import { AccountUuid } from '@velcode/core'
+  import { employeeByAccountStore, PersonPresenter } from '@velcode/contact-resources'
+  import contact, { Person } from '@velcode/contact'
+  import { createQuery } from '@velcode/presentation'
 
   export let collaborator: AccountUuid
 

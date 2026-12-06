@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Ref } from '@hcengineering/core'
-  import { Label, Scroller, PlainTextEditor } from '@hcengineering/ui'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import documents, { type DocumentSpace, type ChangeControl, DocumentState } from '@hcengineering/controlled-documents'
+  import { type Ref } from '@velcode/core'
+  import { Label, Scroller, PlainTextEditor } from '@velcode/ui'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import documents, { type DocumentSpace, type ChangeControl, DocumentState } from '@velcode/controlled-documents'
 
   import documentsRes from '../../plugin'
   import { $controlledDocument as controlledDocument, $isEditable as isEditable } from '../../stores/editors/document'

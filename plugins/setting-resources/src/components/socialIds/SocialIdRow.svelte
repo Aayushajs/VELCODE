@@ -13,21 +13,21 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { SocialIdentity, SocialIdentityProvider, SocialIdentityRef } from '@hcengineering/contact'
-  import { SocialIdentityPresenter } from '@hcengineering/contact-resources'
+  import contact, { SocialIdentity, SocialIdentityProvider, SocialIdentityRef } from '@velcode/contact'
+  import { SocialIdentityPresenter } from '@velcode/contact-resources'
   import {
     getCurrentAccount,
     loginSocialTypes,
     pickPrimarySocialId,
     setCurrentAccount,
     SocialId
-  } from '@hcengineering/core'
-  import { setPlatformStatus, unknownError } from '@hcengineering/platform'
-  import { getClient, MessageBox } from '@hcengineering/presentation'
-  import { getPlatformColorDef, Label, PaletteColorIndexes, showPopup, themeStore } from '@hcengineering/ui'
+  } from '@velcode/core'
+  import { setPlatformStatus, unknownError } from '@velcode/platform'
+  import { getClient, MessageBox } from '@velcode/presentation'
+  import { getPlatformColorDef, Label, PaletteColorIndexes, showPopup, themeStore } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
   import setting from '../../plugin'
   import { getAccountClient } from '../../utils'
 

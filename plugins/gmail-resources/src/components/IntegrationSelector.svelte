@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountBox } from '@hcengineering/contact-resources'
-  import { notEmpty, type PersonId } from '@hcengineering/core'
-  import { Integration } from '@hcengineering/setting'
-  import { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import { AccountBox } from '@velcode/contact-resources'
+  import { notEmpty, type PersonId } from '@velcode/core'
+  import { Integration } from '@velcode/setting'
+  import { ButtonKind, ButtonSize } from '@velcode/ui'
 
   export let integrations: Integration[]
   export let selected: Integration | undefined

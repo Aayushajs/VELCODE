@@ -14,9 +14,9 @@
 -->
 
 <script lang="ts">
-  import { NotificationProvider } from '@hcengineering/notification'
-  import { AnySvelteComponent, Icon, Label, ModernToggle } from '@hcengineering/ui'
-  import { getResource } from '@hcengineering/platform'
+  import { NotificationProvider } from '@velcode/notification'
+  import { AnySvelteComponent, Icon, Label, ModernToggle } from '@velcode/ui'
+  import { getResource } from '@velcode/platform'
   import { createEventDispatcher } from 'svelte'
 
   import { providersSettings } from '../../utils'

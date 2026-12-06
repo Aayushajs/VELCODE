@@ -14,15 +14,15 @@
 -->
 
 <script lang="ts">
-  import { Ref, SortingOrder } from '@hcengineering/core'
-  import { Process, State } from '@hcengineering/process'
-  import { Dropdown, DropdownLabels } from '@hcengineering/ui'
+  import { Ref, SortingOrder } from '@velcode/core'
+  import { Process, State } from '@velcode/process'
+  import { Dropdown, DropdownLabels } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
   import { buildResult, Modes, parseValue } from '../../query'
   import ModeSelector from './ModeSelector.svelte'
-  import { ObjectBox } from '@hcengineering/view-resources'
-  import { createQuery } from '@hcengineering/presentation'
+  import { ObjectBox } from '@velcode/view-resources'
+  import { createQuery } from '@velcode/presentation'
 
   export let readonly: boolean
   export let target: Ref<Process> | undefined

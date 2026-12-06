@@ -1,8 +1,8 @@
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { Card } from '@hcengineering/presentation'
-  import { Button } from '@hcengineering/ui'
-  import { ScreenSource } from '@hcengineering/love'
+  import { Card } from '@velcode/presentation'
+  import { Button } from '@velcode/ui'
+  import { ScreenSource } from '@velcode/love'
 
   import love from '../plugin'
 

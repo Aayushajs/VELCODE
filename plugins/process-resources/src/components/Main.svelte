@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Process } from '@hcengineering/process'
-  import { Separator, deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
-  import { SpecialView } from '@hcengineering/workbench-resources'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { createQuery } from '@velcode/presentation'
+  import { Process } from '@velcode/process'
+  import { Separator, deviceOptionsStore as deviceInfo } from '@velcode/ui'
+  import { SpecialView } from '@velcode/workbench-resources'
   import { onDestroy } from 'svelte'
   import plugin from '../plugin'
   import { Special } from '../types'

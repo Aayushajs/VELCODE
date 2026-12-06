@@ -14,7 +14,7 @@
     ButtonBase,
     closeTooltip,
     Icon
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { getEmojiByShortCode, getEmojiSkins, getUnicodeEmojiByShortCode } from '../utils'
   import {
     searchEmoji,
@@ -26,13 +26,13 @@
     getSkinTone,
     setSkinTone
   } from '../store'
-  import type { EmojiWithGroup } from '@hcengineering/emoji'
+  import type { EmojiWithGroup } from '@velcode/emoji'
   import ActionsPopup from './ActionsPopup.svelte'
   import SkinTonePopup from './SkinTonePopup.svelte'
   import EmojiGroup from './EmojiGroup.svelte'
-  import emojiPlugin, { isCustomEmoji } from '@hcengineering/emoji'
+  import emojiPlugin, { isCustomEmoji } from '@velcode/emoji'
   import { emojiCategories, EmojiCategory } from '../types'
-  import { Ref, Blob } from '@hcengineering/core'
+  import { Ref, Blob } from '@velcode/core'
 
   export let embedded = false
   export let selected: string | Ref<Blob> | undefined

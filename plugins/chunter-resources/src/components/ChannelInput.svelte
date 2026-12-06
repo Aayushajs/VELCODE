@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActivityExtension as ActivityExtensionComponent } from '@hcengineering/activity-resources'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import activity, { ActivityExtension } from '@hcengineering/activity'
-  import { getClient } from '@hcengineering/presentation'
-  import { AnySvelteComponent, Icon, Label } from '@hcengineering/ui'
-  import { Asset, getResource, IntlString } from '@hcengineering/platform'
-  import view from '@hcengineering/view'
+  import { ActivityExtension as ActivityExtensionComponent } from '@velcode/activity-resources'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import activity, { ActivityExtension } from '@velcode/activity'
+  import { getClient } from '@velcode/presentation'
+  import { AnySvelteComponent, Icon, Label } from '@velcode/ui'
+  import { Asset, getResource, IntlString } from '@velcode/platform'
+  import view from '@velcode/view'
 
   import { getChannelName, getObjectIcon } from '../utils'
   import chunter from '../plugin'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let object: Doc
   export let readonly = false

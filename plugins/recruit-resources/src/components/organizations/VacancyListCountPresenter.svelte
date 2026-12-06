@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Organization } from '@hcengineering/contact'
-  import { Doc, DocumentQuery, Ref } from '@hcengineering/core'
-  import { Asset, IntlString } from '@hcengineering/platform'
-  import { Vacancy, VacancyList } from '@hcengineering/recruit'
-  import { AnySvelteComponent, Icon, tooltip } from '@hcengineering/ui'
+  import { Organization } from '@velcode/contact'
+  import { Doc, DocumentQuery, Ref } from '@velcode/core'
+  import { Asset, IntlString } from '@velcode/platform'
+  import { Vacancy, VacancyList } from '@velcode/recruit'
+  import { AnySvelteComponent, Icon, tooltip } from '@velcode/ui'
 
   export let value: VacancyList
   export let values:

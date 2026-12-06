@@ -14,13 +14,13 @@
 -->
 
 <script lang="ts">
-  import documents, { Document } from '@hcengineering/controlled-documents'
-  import { Employee } from '@hcengineering/contact'
-  import { EmployeeBox, EmployeePresenter, employeeRefByAccountUuidStore } from '@hcengineering/contact-resources'
-  import core, { Ref, Space, notEmpty } from '@hcengineering/core'
-  import presentation, { createQuery, getClient } from '@hcengineering/presentation'
-  import { Button, Icon, Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import documents, { Document } from '@velcode/controlled-documents'
+  import { Employee } from '@velcode/contact'
+  import { EmployeeBox, EmployeePresenter, employeeRefByAccountUuidStore } from '@velcode/contact-resources'
+  import core, { Ref, Space, notEmpty } from '@velcode/core'
+  import presentation, { createQuery, getClient } from '@velcode/presentation'
+  import { Button, Icon, Label } from '@velcode/ui'
+  import view from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
 
   import { canChangeDocumentOwner, isDocOwner } from '../../../utils'

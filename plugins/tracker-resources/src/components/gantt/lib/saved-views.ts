@@ -16,8 +16,8 @@
 // dropdown-friendly array, preserving the bucket as `group` metadata so
 // the UI can insert a visual separator.
 
-import type { Ref } from '@hcengineering/core'
-import type { FilteredView, Viewlet } from '@hcengineering/view'
+import type { Ref } from '@velcode/core'
+import type { FilteredView, Viewlet } from '@velcode/view'
 
 export interface GanttViewBuckets {
   mine: FilteredView[]

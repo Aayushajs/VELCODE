@@ -14,15 +14,15 @@
 -->
 
 <script lang="ts">
-  import { ComponentExtensions, getClient, LiteMessageViewer } from '@hcengineering/presentation'
-  import { Person } from '@hcengineering/contact'
-  import { Avatar, getPersonByPersonIdCb, SystemAvatar } from '@hcengineering/contact-resources'
-  import core, { PersonId, Doc, Timestamp } from '@hcengineering/core'
-  import { Icon, Label, resizeObserver, TimeSince, tooltip } from '@hcengineering/ui'
-  import { Asset, getEmbeddedLabel, IntlString } from '@hcengineering/platform'
-  import activity, { ActivityMessage, ActivityMessagePreviewType } from '@hcengineering/activity'
-  import { classIcon, DocNavLink } from '@hcengineering/view-resources'
-  import { markupToText } from '@hcengineering/text'
+  import { ComponentExtensions, getClient, LiteMessageViewer } from '@velcode/presentation'
+  import { Person } from '@velcode/contact'
+  import { Avatar, getPersonByPersonIdCb, SystemAvatar } from '@velcode/contact-resources'
+  import core, { PersonId, Doc, Timestamp } from '@velcode/core'
+  import { Icon, Label, resizeObserver, TimeSince, tooltip } from '@velcode/ui'
+  import { Asset, getEmbeddedLabel, IntlString } from '@velcode/platform'
+  import activity, { ActivityMessage, ActivityMessagePreviewType } from '@velcode/activity'
+  import { classIcon, DocNavLink } from '@velcode/view-resources'
+  import { markupToText } from '@velcode/text'
 
   export let message: ActivityMessage | undefined = undefined
   export let text: string | undefined = undefined

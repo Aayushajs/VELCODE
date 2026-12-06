@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Card } from '@hcengineering/board'
-  import { getPanelURI, Icon } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import type { Card } from '@velcode/board'
+  import { getPanelURI, Icon } from '@velcode/ui'
+  import view from '@velcode/view'
   import board from '../plugin'
 
   export let value: Card

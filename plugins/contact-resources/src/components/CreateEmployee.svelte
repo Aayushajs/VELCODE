@@ -21,7 +21,7 @@
     Employee,
     Person,
     SocialIdentityRef
-  } from '@hcengineering/contact'
+  } from '@velcode/contact'
   import {
     AccountRole,
     AttachedData,
@@ -30,17 +30,17 @@
     generateId,
     Ref,
     SocialIdType
-  } from '@hcengineering/core'
-  import login from '@hcengineering/login'
-  import { getResource } from '@hcengineering/platform'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { createFocusManager, EditBox, FocusHandler, IconInfo, Label } from '@hcengineering/ui'
+  } from '@velcode/core'
+  import login from '@velcode/login'
+  import { getResource } from '@velcode/platform'
+  import { Card, getClient } from '@velcode/presentation'
+  import { createFocusManager, EditBox, FocusHandler, IconInfo, Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { ChannelsDropdown } from '..'
   import contact from '../plugin'
   import { employeeBySocialKeyStore, getAccountClient } from '../utils'
   import EditableAvatar from './EditableAvatar.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let canSave: boolean = true
   export let onCreate: ((id: Ref<Employee>) => Promise<void>) | undefined = undefined

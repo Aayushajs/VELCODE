@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type MeasureContext, type WorkspaceUuid } from '@hcengineering/core'
+import { type MeasureContext, type WorkspaceUuid } from '@velcode/core'
 import { type ContentTextAdapterConfiguration } from './configuration'
 import { type ContentTextAdapter } from './types'
 

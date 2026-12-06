@@ -6,10 +6,10 @@
 // obtain a copy of the License at https://www.eclipse.org/legal/epl-2.0
 //
 import { writable } from 'svelte/store'
-import type { DropdownIntlItem } from '@hcengineering/ui'
+import type { DropdownIntlItem } from '@velcode/ui'
 import type { GroupByKey } from './lib/group-by'
 import type { BarColorMode } from './lib/bar-colors'
-import type { ToolbarTier } from '@hcengineering/gantt'
+import type { ToolbarTier } from '@velcode/gantt'
 
 // Snapshot of every value the lifted Gantt-toolbar row needs to render.
 // GanttView writes this reactively; GanttToolbarBar (mounted in IssuesView's

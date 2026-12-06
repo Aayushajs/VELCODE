@@ -1,7 +1,7 @@
 <!-- Circular Level Display with Progress -->
 <script lang="ts">
-  import { translateCB } from '@hcengineering/platform'
-  import ratingPlugin, { getLevelInfo } from '@hcengineering/rating'
+  import { translateCB } from '@velcode/platform'
+  import ratingPlugin, { getLevelInfo } from '@velcode/rating'
 
   export let rating: number = 0
   export let showValues = false

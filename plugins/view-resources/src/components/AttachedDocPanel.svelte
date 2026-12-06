@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedDoc, Class, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Component } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { AttachedDoc, Class, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Component } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let _id: Ref<AttachedDoc>
   export let _class: Ref<Class<AttachedDoc>>

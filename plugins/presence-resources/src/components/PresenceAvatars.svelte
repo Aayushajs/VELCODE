@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import { type Doc, type Ref, notEmpty } from '@hcengineering/core'
-  import { type Person, formatName, getCurrentEmployee } from '@hcengineering/contact'
-  import { Avatar, getPersonsByPersonRefs } from '@hcengineering/contact-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { IconSize, tooltip, deviceOptionsStore as deviceInfo, checkAdaptiveMatching } from '@hcengineering/ui'
+  import { type Doc, type Ref, notEmpty } from '@velcode/core'
+  import { type Person, formatName, getCurrentEmployee } from '@velcode/contact'
+  import { Avatar, getPersonsByPersonRefs } from '@velcode/contact-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { IconSize, tooltip, deviceOptionsStore as deviceInfo, checkAdaptiveMatching } from '@velcode/ui'
 
   import PresenceList from './PresenceList.svelte'
   import { presence } from '../presence'

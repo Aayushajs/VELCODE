@@ -14,9 +14,9 @@
 // limitations under the License.
 //
 
-import contact, { getCurrentEmployee, type Person, type Employee } from '@hcengineering/contact'
-import { getCurrentAccount } from '@hcengineering/core'
-import { getClient } from '@hcengineering/presentation'
+import contact, { getCurrentEmployee, type Person, type Employee } from '@velcode/contact'
+import { getCurrentAccount } from '@velcode/core'
+import { getClient } from '@velcode/presentation'
 import { canKick } from './kickEmployee'
 
 export async function canResendInvitation (employee: Employee): Promise<boolean> {

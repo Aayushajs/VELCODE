@@ -14,10 +14,10 @@
 //
 import { Producer } from 'kafkajs'
 
-import { WorkspaceLoginInfo } from '@hcengineering/account-client'
-import { type Card } from '@hcengineering/card'
-import { MessageID, MessageType } from '@hcengineering/communication-types'
-import chat from '@hcengineering/chat'
+import { WorkspaceLoginInfo } from '@velcode/account-client'
+import { type Card } from '@velcode/card'
+import { MessageID, MessageType } from '@velcode/communication-types'
+import chat from '@velcode/chat'
 import core, {
   type Blob,
   type MeasureContext,
@@ -29,10 +29,10 @@ import core, {
   generateId,
   RateLimiter,
   Space
-} from '@hcengineering/core'
-import { type KeyValueClient } from '@hcengineering/kvs-client'
+} from '@velcode/core'
+import { type KeyValueClient } from '@velcode/kvs-client'
 
-import { buildStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
+import { buildStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
 import {
   AddCollaboratorsEvent,
   BlobPatchEvent,
@@ -40,8 +40,8 @@ import {
   MessageEventType,
   NotificationEventType,
   ThreadPatchEvent
-} from '@hcengineering/communication-sdk-types'
-import { generateMessageId } from '@hcengineering/communication-shared'
+} from '@velcode/communication-sdk-types'
+import { generateMessageId } from '@velcode/communication-shared'
 
 import { BaseConfig, SyncOptions, type Attachment } from './types'
 import { COMMUNICATION_DOMAIN, EmailMessage, MailRecipient, MessageData } from './types'

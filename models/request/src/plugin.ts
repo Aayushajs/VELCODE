@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { type Ref } from '@hcengineering/core'
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import { requestId } from '@hcengineering/request'
-import request from '@hcengineering/request-resources/src/plugin'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import type { NotificationGroup, NotificationType } from '@hcengineering/notification'
+import { type Ref } from '@velcode/core'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import { requestId } from '@velcode/request'
+import request from '@velcode/request-resources/src/plugin'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import type { NotificationGroup, NotificationType } from '@velcode/notification'
 
 export default mergeIds(requestId, request, {
   component: {

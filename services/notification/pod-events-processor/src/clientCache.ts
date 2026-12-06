@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type PersonId, type WorkspaceUuid } from '@hcengineering/core'
+import { type PersonId, type WorkspaceUuid } from '@velcode/core'
 import type { ClientBundle } from './client'
 import config from './config'
 

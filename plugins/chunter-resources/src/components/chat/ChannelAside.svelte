@@ -13,19 +13,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { getCurrentAccount, Ref, notEmpty, AccountUuid } from '@hcengineering/core'
-  import presentation from '@hcengineering/presentation'
-  import { Label, showPopup, tooltip } from '@hcengineering/ui'
+  import core, { getCurrentAccount, Ref, notEmpty, AccountUuid } from '@velcode/core'
+  import presentation from '@velcode/presentation'
+  import { Label, showPopup, tooltip } from '@velcode/ui'
 
-  import { Channel, ChunterSpace, ObjectChatPanel } from '@hcengineering/chunter'
-  import { Employee, Person } from '@hcengineering/contact'
+  import { Channel, ChunterSpace, ObjectChatPanel } from '@velcode/chunter'
+  import { Employee, Person } from '@velcode/contact'
   import {
     EmployeeBox,
     employeeRefByAccountUuidStore,
     SelectUsersPopup,
     employeeByIdStore,
     getPersonRefByPersonIdCb
-  } from '@hcengineering/contact-resources'
+  } from '@velcode/contact-resources'
 
   import ChannelMembers from '../ChannelMembers.svelte'
   import DocAside from './DocAside.svelte'

@@ -15,16 +15,16 @@
 //
 -->
 <script lang="ts">
-  import type { Class, Doc, Ref, Space } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Survey } from '@hcengineering/survey'
-  import { Button, IconAdd, Label, Section, navigate, showPopup, Scroller } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { Table, ViewletSelector, ViewletSettingButton, getObjectLinkFragment } from '@hcengineering/view-resources'
+  import type { Class, Doc, Ref, Space } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Survey } from '@velcode/survey'
+  import { Button, IconAdd, Label, Section, navigate, showPopup, Scroller } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference } from '@velcode/view'
+  import { Table, ViewletSelector, ViewletSettingButton, getObjectLinkFragment } from '@velcode/view-resources'
   import SurveyPopup from './SurveyPopup.svelte'
   import survey from '../plugin'
   import { makePollData } from '../utils'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let objectId: Ref<Doc>
   export let space: Ref<Space>

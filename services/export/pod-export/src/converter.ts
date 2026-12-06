@@ -31,11 +31,11 @@ import {
   WorkspaceIds,
   type IdMap,
   type Space
-} from '@hcengineering/core'
-import { type Attachment } from '@hcengineering/attachment'
-import attachment from '@hcengineering/model-attachment'
-import core from '@hcengineering/model-core'
-import { StorageAdapter } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { type Attachment } from '@velcode/attachment'
+import attachment from '@velcode/model-attachment'
+import core from '@velcode/model-core'
+import { StorageAdapter } from '@velcode/server-core'
 import { UnifiedAttachment, UnifiedDoc } from './types'
 
 interface DocCache {

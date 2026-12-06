@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttributeModel } from '@hcengineering/view'
-  import { ActivityAttributeUpdate } from '@hcengineering/communication-types'
-  import { IconEdit, Label } from '@hcengineering/ui'
+  import { AttributeModel } from '@velcode/view'
+  import { ActivityAttributeUpdate } from '@velcode/communication-types'
+  import { IconEdit, Label } from '@velcode/ui'
 
   import ActivityAttributeValue from './ActivityAttributeValue.svelte'
   import communication from '../../../plugin'

@@ -2,7 +2,7 @@
 // Copyright @ 2022-2023 Hardcore Engineering Inc.
 //
 
-import attachment, { type Attachment } from '@hcengineering/attachment'
+import attachment, { type Attachment } from '@velcode/attachment'
 import {
   loadCollabYdoc,
   saveCollabYdoc,
@@ -10,7 +10,7 @@ import {
   YXmlElement,
   yXmlElementClone,
   YXmlText
-} from '@hcengineering/collaboration'
+} from '@velcode/collaboration'
 import {
   type ChangeControl,
   type ControlledDocument,
@@ -23,7 +23,7 @@ import {
   documentsId,
   DocumentState,
   type ProjectMeta
-} from '@hcengineering/controlled-documents'
+} from '@velcode/controlled-documents'
 import {
   type Class,
   type Data,
@@ -36,7 +36,7 @@ import {
   SortingOrder,
   toIdMap,
   TxOperations
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   createDefaultSpace,
   createOrUpdate,
@@ -47,16 +47,16 @@ import {
   type MigrationUpgradeClient,
   tryMigrate,
   tryUpgrade
-} from '@hcengineering/model'
-import { DOMAIN_ATTACHMENT } from '@hcengineering/model-attachment'
-import core from '@hcengineering/model-core'
-import tags from '@hcengineering/tags'
+} from '@velcode/model'
+import { DOMAIN_ATTACHMENT } from '@velcode/model-attachment'
+import core from '@velcode/model-core'
+import tags from '@velcode/tags'
 
-import { compareDocumentVersions } from '@hcengineering/controlled-documents/src'
-import { makeRank } from '@hcengineering/rank'
+import { compareDocumentVersions } from '@velcode/controlled-documents/src'
+import { makeRank } from '@velcode/rank'
 import documents, { DOMAIN_DOCUMENTS } from './index'
-import { DOMAIN_REQUEST } from '@hcengineering/model-request'
-import { RequestStatus } from '@hcengineering/request'
+import { DOMAIN_REQUEST } from '@velcode/model-request'
+import { RequestStatus } from '@velcode/request'
 
 async function createTemplatesSpace (tx: TxOperations): Promise<void> {
   const existingSpace = await tx.findOne(documents.class.DocumentSpace, {

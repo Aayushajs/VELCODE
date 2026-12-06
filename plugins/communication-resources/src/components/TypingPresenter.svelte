@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type PersonId, getCurrentAccount } from '@hcengineering/core'
-  import { getName } from '@hcengineering/contact'
-  import { getPersonsByPersonIds } from '@hcengineering/contact-resources'
-  import { IntlString } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label } from '@hcengineering/ui'
-  import { type TypingInfo, typing } from '@hcengineering/presence-resources'
-  import { CardID } from '@hcengineering/communication-types'
+  import { type PersonId, getCurrentAccount } from '@velcode/core'
+  import { getName } from '@velcode/contact'
+  import { getPersonsByPersonIds } from '@velcode/contact-resources'
+  import { IntlString } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Label } from '@velcode/ui'
+  import { type TypingInfo, typing } from '@velcode/presence-resources'
+  import { CardID } from '@velcode/communication-types'
 
   import communication from '../plugin'
 

@@ -13,19 +13,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getCurrentEmployee, Person } from '@hcengineering/contact'
-  import { Avatar, myEmployeeStore, getPersonByPersonRef } from '@hcengineering/contact-resources'
-  import { ParticipantInfo, Room, RoomAccess, RoomType, MeetingStatus } from '@hcengineering/love'
-  import { Icon, Label, eventToHTMLElement, showPopup } from '@hcengineering/ui'
+  import { getCurrentEmployee, Person } from '@velcode/contact'
+  import { Avatar, myEmployeeStore, getPersonByPersonRef } from '@velcode/contact-resources'
+  import { ParticipantInfo, Room, RoomAccess, RoomType, MeetingStatus } from '@velcode/love'
+  import { Icon, Label, eventToHTMLElement, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import { openDoc } from '@hcengineering/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { openDoc } from '@velcode/view-resources'
 
   import love from '../plugin'
   import { myInfo, selectedRoomPlace, currentRoom, currentMeetingMinutes } from '../stores'
   import { getRoomLabel } from '../utils'
   import PersonActionPopup from './PersonActionPopup.svelte'
-  import { IntlString } from '@hcengineering/platform'
+  import { IntlString } from '@velcode/platform'
   import { lkSessionConnected } from '../liveKitClient'
 
   export let room: Room

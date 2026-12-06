@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccessLevel, Calendar, generateEventId } from '@hcengineering/calendar'
-  import { Employee, getCurrentEmployee } from '@hcengineering/contact'
-  import { UserBoxList } from '@hcengineering/contact-resources'
-  import { Class, DateRangeMode, Doc, Ref, getCurrentAccount } from '@hcengineering/core'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import ui, { DateRangePresenter, EditBox } from '@hcengineering/ui'
+  import { AccessLevel, Calendar, generateEventId } from '@velcode/calendar'
+  import { Employee, getCurrentEmployee } from '@velcode/contact'
+  import { UserBoxList } from '@velcode/contact-resources'
+  import { Class, DateRangeMode, Doc, Ref, getCurrentAccount } from '@velcode/core'
+  import { Card, getClient } from '@velcode/presentation'
+  import ui, { DateRangePresenter, EditBox } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import calendar from '../plugin'
 

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, FindResult, Ref } from '@hcengineering/core'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { TagCategory, TagElement } from '@hcengineering/tags'
+  import { Class, Doc, FindResult, Ref } from '@velcode/core'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { TagCategory, TagElement } from '@velcode/tags'
   import {
     Button,
     EditWithIcon,
@@ -30,9 +30,9 @@
     resizeObserver,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import { Filter } from '@hcengineering/view'
-  import { FILTER_DEBOUNCE_MS, FilterQuery, sortFilterValues } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { Filter } from '@velcode/view'
+  import { FILTER_DEBOUNCE_MS, FilterQuery, sortFilterValues } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import tags from '../plugin'
   import { tagLevel } from '../utils'

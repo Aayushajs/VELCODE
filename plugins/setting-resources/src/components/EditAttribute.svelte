@@ -22,9 +22,9 @@
     PropertyType,
     Ref,
     Type
-  } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel, getResource, translateCB } from '@hcengineering/platform'
-  import presentation, { getClient, MessageBox } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import { Asset, getEmbeddedLabel, getResource, translateCB } from '@velcode/platform'
+  import presentation, { getClient, MessageBox } from '@velcode/presentation'
   import {
     AnyComponent,
     ButtonIcon,
@@ -38,9 +38,9 @@
     showPopup,
     themeStore,
     Toggle
-  } from '@hcengineering/ui'
-  import { IconPicker } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view-resources/src/plugin'
+  } from '@velcode/ui'
+  import { IconPicker } from '@velcode/view-resources'
+  import view from '@velcode/view-resources/src/plugin'
   import setting from '../plugin'
   import { clearSettingsStore } from '../store'
 

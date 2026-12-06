@@ -14,11 +14,11 @@
 // limitations under the License.
 //
 
-import type { AccountRole, AccountUuid, Class, Doc, DocumentQuery, Obj, Ref, Space } from '@hcengineering/core'
-import { DocNotifyContext, InboxNotification } from '@hcengineering/notification'
-import type { Asset, IntlString, Resource } from '@hcengineering/platform'
-import type { Preference } from '@hcengineering/preference'
-import { AnyComponent, type AnySvelteComponent, Location, ResolvedLocation } from '@hcengineering/ui'
+import type { AccountRole, AccountUuid, Class, Doc, DocumentQuery, Obj, Ref, Space } from '@velcode/core'
+import { DocNotifyContext, InboxNotification } from '@velcode/notification'
+import type { Asset, IntlString, Resource } from '@velcode/platform'
+import type { Preference } from '@velcode/preference'
+import { AnyComponent, type AnySvelteComponent, Location, ResolvedLocation } from '@velcode/ui'
 
 /** @public */
 export interface LocationData {

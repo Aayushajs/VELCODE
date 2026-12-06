@@ -12,10 +12,10 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import card, { CardSpace, MasterTag } from '@hcengineering/card'
-  import { getClient } from '@hcengineering/presentation'
-  import { Ref, Markup } from '@hcengineering/core'
-  import { EmptyMarkup } from '@hcengineering/text'
+  import card, { CardSpace, MasterTag } from '@velcode/card'
+  import { getClient } from '@velcode/presentation'
+  import { Ref, Markup } from '@velcode/core'
+  import { EmptyMarkup } from '@velcode/text'
 
   import CreateCardPopupFull from './CreateCardPopupFull.svelte'
   import CreateCardPopupSimple from './CreateCardPopupSimple.svelte'

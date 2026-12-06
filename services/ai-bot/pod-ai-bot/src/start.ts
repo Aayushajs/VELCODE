@@ -12,14 +12,14 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { setMetadata } from '@hcengineering/platform'
-import serverClient, { withRetry } from '@hcengineering/server-client'
-import { initStatisticsContext } from '@hcengineering/server-core'
-import serverToken, { generateToken } from '@hcengineering/server-token'
+import { setMetadata } from '@velcode/platform'
+import serverClient, { withRetry } from '@velcode/server-client'
+import { initStatisticsContext } from '@velcode/server-core'
+import serverToken, { generateToken } from '@velcode/server-token'
 
-import { getClient as getAccountClient } from '@hcengineering/account-client'
-import { createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
-import { newMetrics, type SocialId } from '@hcengineering/core'
+import { getClient as getAccountClient } from '@velcode/account-client'
+import { createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
+import { newMetrics, type SocialId } from '@velcode/core'
 import { join } from 'path'
 import config from './config'
 import { AIControl } from './controller'

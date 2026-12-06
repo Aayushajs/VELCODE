@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Asset, Plugin, Resource } from '@hcengineering/platform'
+import type { Asset, Plugin, Resource } from '@velcode/platform'
 import {
   AttachedDoc,
   Class,
@@ -26,12 +26,12 @@ import {
   Space,
   Timestamp,
   Type
-} from '@hcengineering/core'
-import { IntlString, plugin } from '@hcengineering/platform'
-import { Event, Visibility } from '@hcengineering/calendar'
-import { AnyComponent } from '@hcengineering/ui'
-import { Employee } from '@hcengineering/contact'
-import type { Rank } from '@hcengineering/rank'
+} from '@velcode/core'
+import { IntlString, plugin } from '@velcode/platform'
+import { Event, Visibility } from '@velcode/calendar'
+import { AnyComponent } from '@velcode/ui'
+import { Employee } from '@velcode/contact'
+import type { Rank } from '@velcode/rank'
 
 export * from './analytics'
 

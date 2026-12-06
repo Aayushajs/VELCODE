@@ -14,15 +14,15 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { SpecialNavModel } from '@hcengineering/workbench'
-  import { getResource } from '@hcengineering/platform'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { DocNotifyContext, InboxNotification } from '@hcengineering/notification'
-  import { Ref } from '@hcengineering/core'
-  import { SavedAttachments } from '@hcengineering/attachment'
-  import { SavedMessage } from '@hcengineering/activity'
-  import { savedMessagesStore } from '@hcengineering/activity-resources'
-  import { savedAttachmentsStore } from '@hcengineering/attachment-resources'
+  import { SpecialNavModel } from '@velcode/workbench'
+  import { getResource } from '@velcode/platform'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { DocNotifyContext, InboxNotification } from '@velcode/notification'
+  import { Ref } from '@velcode/core'
+  import { SavedAttachments } from '@velcode/attachment'
+  import { SavedMessage } from '@velcode/activity'
+  import { savedMessagesStore } from '@velcode/activity-resources'
+  import { savedAttachmentsStore } from '@velcode/attachment-resources'
 
   import NavItem from './NavItem.svelte'
 

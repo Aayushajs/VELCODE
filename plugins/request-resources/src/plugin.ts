@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import request, { requestId } from '@hcengineering/request'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import request, { requestId } from '@velcode/request'
 
 export default mergeIds(requestId, request, {
   string: {

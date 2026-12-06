@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Asset, type IntlString, getMetadata } from '@hcengineering/platform'
+  import { type Asset, type IntlString, getMetadata } from '@velcode/platform'
   import {
     AnySvelteComponent,
     Breadcrumb,
@@ -28,9 +28,9 @@
     navigate,
     resolvedLocationStore,
     twoPanelsSeparators
-  } from '@hcengineering/ui'
-  import presentation from '@hcengineering/presentation'
-  import { getCurrentAccount } from '@hcengineering/core'
+  } from '@velcode/ui'
+  import presentation from '@velcode/presentation'
+  import { getCurrentAccount } from '@velcode/core'
   import { onDestroy } from 'svelte'
 
   // import ResourceUsage from './ResourceUsage.svelte'

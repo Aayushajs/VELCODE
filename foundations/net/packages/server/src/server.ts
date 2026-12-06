@@ -12,9 +12,9 @@ import {
   type NetworkAgent,
   type NetworkWithClients,
   type TickManager
-} from '@hcengineering/network-core'
-import { BackRPCServer, type BackRPCResponseSend, type BackRPCServerHandler } from '@hcengineering/network-backrpc'
-import { opNames } from '@hcengineering/network-client'
+} from '@velcode/network-core'
+import { BackRPCServer, type BackRPCResponseSend, type BackRPCServerHandler } from '@velcode/network-backrpc'
+import { opNames } from '@velcode/network-client'
 
 class AgentCallbackHandler implements NetworkAgent {
   constructor (

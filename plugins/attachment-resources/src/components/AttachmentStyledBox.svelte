@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachment } from '@hcengineering/attachment'
+  import { Attachment } from '@velcode/attachment'
   import {
     type Blob,
     BlobMetadata,
@@ -26,8 +26,8 @@
     Space,
     toIdMap,
     TxOperations
-  } from '@hcengineering/core'
-  import { IntlString, setPlatformStatus, unknownError } from '@hcengineering/platform'
+  } from '@velcode/core'
+  import { IntlString, setPlatformStatus, unknownError } from '@velcode/platform'
   import {
     createQuery,
     deleteFile,
@@ -36,12 +36,12 @@
     FileOrBlob,
     getClient,
     uploadFile
-  } from '@hcengineering/presentation'
-  import { EmptyMarkup } from '@hcengineering/text'
-  import textEditor, { type RefAction } from '@hcengineering/text-editor'
-  import { AttachIcon, EditorKitOptions, StyledTextBox } from '@hcengineering/text-editor-resources'
-  import { ButtonSize } from '@hcengineering/ui'
-  import { type FileUploadCallbackParams, uploadFiles } from '@hcengineering/uploader'
+  } from '@velcode/presentation'
+  import { EmptyMarkup } from '@velcode/text'
+  import textEditor, { type RefAction } from '@velcode/text-editor'
+  import { AttachIcon, EditorKitOptions, StyledTextBox } from '@velcode/text-editor-resources'
+  import { ButtonSize } from '@velcode/ui'
+  import { type FileUploadCallbackParams, uploadFiles } from '@velcode/uploader'
   import { createEventDispatcher, onDestroy } from 'svelte'
 
   import attachment from '../plugin'

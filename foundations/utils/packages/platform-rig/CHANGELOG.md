@@ -1,4 +1,4 @@
-# Change Log - @hcengineering/platform-rig
+# Change Log - @velcode/platform-rig
 
 This log was last generated on Sun, 22 Feb 2026 02:07:07 GMT and should not be manually modified.
 

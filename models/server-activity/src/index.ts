@@ -13,17 +13,17 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import serverCore from '@hcengineering/server-core'
-import core from '@hcengineering/core'
-import serverActivity from '@hcengineering/server-activity'
-import serverNotification from '@hcengineering/server-notification'
-import activity from '@hcengineering/activity'
-import notification from '@hcengineering/notification'
-import card from '@hcengineering/card'
+import { type Builder } from '@velcode/model'
+import serverCore from '@velcode/server-core'
+import core from '@velcode/core'
+import serverActivity from '@velcode/server-activity'
+import serverNotification from '@velcode/server-notification'
+import activity from '@velcode/activity'
+import notification from '@velcode/notification'
+import card from '@velcode/card'
 
 export { activityServerOperation } from './migration'
-export { serverActivityId } from '@hcengineering/server-activity'
+export { serverActivityId } from '@velcode/server-activity'
 
 export function createModel (builder: Builder): void {
   builder.mixin(activity.class.DocUpdateMessage, core.class.Class, serverNotification.mixin.TextPresenter, {

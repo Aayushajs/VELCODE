@@ -14,7 +14,7 @@
 //
 
 import postgres from 'postgres'
-import { WorkspaceUuid } from '@hcengineering/core'
+import { WorkspaceUuid } from '@velcode/core'
 
 export interface DelayedEventRecord {
   id: string

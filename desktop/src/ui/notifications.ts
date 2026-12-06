@@ -13,24 +13,24 @@
 // limitations under the License.
 //
 
-import { formatName, getPersonByPersonId } from '@hcengineering/contact'
-import { Ref, SortingOrder, TxOperations } from '@hcengineering/core'
+import { formatName, getPersonByPersonId } from '@velcode/contact'
+import { Ref, SortingOrder, TxOperations } from '@velcode/core'
 import notification, {
   notificationId,
   ActivityInboxNotification,
   CommonInboxNotification,
   DocNotifyContext,
   InboxNotification
-} from '@hcengineering/notification'
-import { addEventListener, getMetadata, IntlString, translate } from '@hcengineering/platform'
-import { createNotificationsQuery, getClient } from '@hcengineering/presentation'
-import { location } from '@hcengineering/ui'
-import workbench, { workbenchId } from '@hcengineering/workbench'
-import desktopPreferences, { defaultNotificationPreference } from '@hcengineering/desktop-preferences'
-import { activePreferences } from '@hcengineering/desktop-preferences-resources'
-import { getDisplayInboxData, InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-import { inboxId } from '@hcengineering/inbox'
-import communication from '@hcengineering/communication'
+} from '@velcode/notification'
+import { addEventListener, getMetadata, IntlString, translate } from '@velcode/platform'
+import { createNotificationsQuery, getClient } from '@velcode/presentation'
+import { location } from '@velcode/ui'
+import workbench, { workbenchId } from '@velcode/workbench'
+import desktopPreferences, { defaultNotificationPreference } from '@velcode/desktop-preferences'
+import { activePreferences } from '@velcode/desktop-preferences-resources'
+import { getDisplayInboxData, InboxNotificationsClientImpl } from '@velcode/notification-resources'
+import { inboxId } from '@velcode/inbox'
+import communication from '@velcode/communication'
 import { ipcMainExposed } from './typesUtils'
 
 let client: TxOperations

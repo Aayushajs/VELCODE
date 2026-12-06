@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Analytics } from '@hcengineering/analytics'
-  import { Employee } from '@hcengineering/contact'
+  import { Analytics } from '@velcode/analytics'
+  import { Employee } from '@velcode/contact'
   import {
     AccountArrayEditor,
     AssigneeBox,
     employeeRefByAccountUuidStore,
     getAnonymousRefs
-  } from '@hcengineering/contact-resources'
+  } from '@velcode/contact-resources'
   import core, {
     AccountRole,
     AccountUuid,
@@ -35,12 +35,12 @@
     getCurrentAccount,
     notEmpty,
     setWorkspaceGuestAutoJoinRoles
-  } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import presentation, { IconWithEmoji, Card, createQuery, getClient } from '@hcengineering/presentation'
-  import task, { ProjectType, TaskType } from '@hcengineering/task'
-  import { taskTypeStore, typeStore } from '@hcengineering/task-resources'
-  import { IssueStatus, Project, TimeReportDayType, TrackerEvents, WorkingDaysConfig } from '@hcengineering/tracker'
+  } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import presentation, { IconWithEmoji, Card, createQuery, getClient } from '@velcode/presentation'
+  import task, { ProjectType, TaskType } from '@velcode/task'
+  import { taskTypeStore, typeStore } from '@velcode/task-resources'
+  import { IssueStatus, Project, TimeReportDayType, TrackerEvents, WorkingDaysConfig } from '@velcode/tracker'
   import {
     Button,
     Component,
@@ -52,9 +52,9 @@
     getPlatformColorForTextDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { IconPicker } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { IconPicker } from '@velcode/view-resources'
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher } from 'svelte'
 

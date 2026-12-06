@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import type { Client, Doc, Mixin, Ref } from '@hcengineering/core'
-import { type Plugin, type Resource, plugin } from '@hcengineering/platform'
-import type { AnyComponent, ComponentExtensionId } from '@hcengineering/ui'
-import type { ComponentPointExtension } from '@hcengineering/presentation'
-import type { Action, BuildMarkdownTableMetadata, ViewAction } from '@hcengineering/view'
+import type { Client, Doc, Mixin, Ref } from '@velcode/core'
+import { type Plugin, type Resource, plugin } from '@velcode/platform'
+import type { AnyComponent, ComponentExtensionId } from '@velcode/ui'
+import type { ComponentPointExtension } from '@velcode/presentation'
+import type { Action, BuildMarkdownTableMetadata, ViewAction } from '@velcode/view'
 import type {
   CopyAsMarkdownTableFunction,
   CopyRelationshipTableAsMarkdownFunction,

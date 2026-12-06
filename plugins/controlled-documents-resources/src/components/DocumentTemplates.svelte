@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Mixin, DocumentQuery, Ref } from '@hcengineering/core'
-  import { type DocumentTemplate } from '@hcengineering/controlled-documents'
-  import { ActionContext } from '@hcengineering/presentation'
-  import { Button, IconAdd, Loading, showPopup } from '@hcengineering/ui'
-  import view, { ViewOptions, Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { TableBrowser, ViewletPanelHeader } from '@hcengineering/view-resources'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
+  import { Mixin, DocumentQuery, Ref } from '@velcode/core'
+  import { type DocumentTemplate } from '@velcode/controlled-documents'
+  import { ActionContext } from '@velcode/presentation'
+  import { Button, IconAdd, Loading, showPopup } from '@velcode/ui'
+  import view, { ViewOptions, Viewlet, ViewletPreference } from '@velcode/view'
+  import { TableBrowser, ViewletPanelHeader } from '@velcode/view-resources'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
 
   import documents from '../plugin'
 

@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import { Label } from '@hcengineering/ui'
-  import { IntlString } from '@hcengineering/platform'
-  import { AttributeModel } from '@hcengineering/view'
-  import activity, { DisplayDocUpdateMessage, DocUpdateMessageViewlet } from '@hcengineering/activity'
-  import { Person } from '@hcengineering/contact'
+  import { Doc } from '@velcode/core'
+  import { Label } from '@velcode/ui'
+  import { IntlString } from '@velcode/platform'
+  import { AttributeModel } from '@velcode/view'
+  import activity, { DisplayDocUpdateMessage, DocUpdateMessageViewlet } from '@velcode/activity'
+  import { Person } from '@velcode/contact'
 
   import { LinkData, getLinkData } from '../../activityMessagesUtils'
   import ActivityDocLink from '../ActivityDocLink.svelte'

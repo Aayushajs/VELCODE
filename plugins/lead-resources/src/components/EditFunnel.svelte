@@ -14,16 +14,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Attachments } from '@hcengineering/attachment-resources'
-  import type { Ref } from '@hcengineering/core'
-  import core from '@hcengineering/core'
-  import { Panel } from '@hcengineering/panel'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { MembersBox } from '@hcengineering/contact-resources'
-  import type { Funnel } from '@hcengineering/lead'
-  import { FullDescriptionBox } from '@hcengineering/text-editor-resources'
-  import { EditBox, Grid } from '@hcengineering/ui'
-  import { ClassAttributeBar } from '@hcengineering/view-resources'
+  import { Attachments } from '@velcode/attachment-resources'
+  import type { Ref } from '@velcode/core'
+  import core from '@velcode/core'
+  import { Panel } from '@velcode/panel'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { MembersBox } from '@velcode/contact-resources'
+  import type { Funnel } from '@velcode/lead'
+  import { FullDescriptionBox } from '@velcode/text-editor-resources'
+  import { EditBox, Grid } from '@velcode/ui'
+  import { ClassAttributeBar } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import lead from '../plugin'
 

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Association } from '@hcengineering/core'
-  import { getEmbeddedLabel, IntlString } from '@hcengineering/platform'
-  import presentation, { getClient, MessageBox } from '@hcengineering/presentation'
-  import { Button, DropdownIntlItem, EditBox, IconDelete, Label, Modal, showPopup, Toggle } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import core, { Association } from '@velcode/core'
+  import { getEmbeddedLabel, IntlString } from '@velcode/platform'
+  import presentation, { getClient, MessageBox } from '@velcode/presentation'
+  import { Button, DropdownIntlItem, EditBox, IconDelete, Label, Modal, showPopup, Toggle } from '@velcode/ui'
+  import view from '@velcode/view'
   import setting from '../plugin'
   import { clearSettingsStore } from '../store'
 

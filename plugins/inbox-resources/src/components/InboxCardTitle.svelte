@@ -12,15 +12,15 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { Component, Label, tooltip } from '@hcengineering/ui'
-  import notification from '@hcengineering/notification'
-  import { getDocIdentifier, getDocTitle } from '@hcengineering/view-resources'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Doc } from '@hcengineering/core'
+  import { getClient } from '@velcode/presentation'
+  import { Component, Label, tooltip } from '@velcode/ui'
+  import notification from '@velcode/notification'
+  import { getDocIdentifier, getDocTitle } from '@velcode/view-resources'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Doc } from '@velcode/core'
 
   import { NavigationItem } from '../type'
-  import cardPlugin, { Card } from '@hcengineering/card'
+  import cardPlugin, { Card } from '@velcode/card'
 
   export let doc: Doc | undefined
   export let navItem: NavigationItem

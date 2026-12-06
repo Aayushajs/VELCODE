@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import core, { AnyAttribute } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { createContext, parseContext, Process, SelectedContext } from '@hcengineering/process'
-  import { Button, Component, eventToHTMLElement, IconAdd, IconClose, showPopup } from '@hcengineering/ui'
-  import view from '@hcengineering/view-resources/src/plugin'
+  import core, { AnyAttribute } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { createContext, parseContext, Process, SelectedContext } from '@velcode/process'
+  import { Button, Component, eventToHTMLElement, IconAdd, IconClose, showPopup } from '@velcode/ui'
+  import view from '@velcode/view-resources/src/plugin'
   import { createEventDispatcher } from 'svelte'
   import { getContext } from '../../utils'
   import ContextSelectorPopup from '../attributeEditors/ContextSelectorPopup.svelte'

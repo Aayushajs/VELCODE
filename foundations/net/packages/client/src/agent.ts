@@ -4,7 +4,7 @@ import {
   type BackRPCResponseSend,
   type BackRPCServerHandler,
   type ClientId
-} from '@hcengineering/network-backrpc'
+} from '@velcode/network-backrpc'
 import {
   agentDirectRef,
   type ClientUuid,
@@ -14,7 +14,7 @@ import {
   type NetworkEvent,
   type TickManager,
   createProxy
-} from '@hcengineering/network-core'
+} from '@velcode/network-core'
 import { opNames } from './types'
 
 /**

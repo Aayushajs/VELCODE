@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import type { ActivityMessage } from '@hcengineering/activity'
-import { chunterId, type Channel } from '@hcengineering/chunter'
-import chunter from '@hcengineering/chunter-resources/src/plugin'
-import { type Client, type Doc, type Ref } from '@hcengineering/core'
-import { type NotificationGroup } from '@hcengineering/notification'
-import type { IntlString, Resource } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import type { AnyComponent, Location } from '@hcengineering/ui/src/types'
-import type { Action, ActionCategory, ViewAction, Viewlet, ViewletDescriptor } from '@hcengineering/view'
-import { type WidgetTab, type LocationData } from '@hcengineering/workbench'
+import type { ActivityMessage } from '@velcode/activity'
+import { chunterId, type Channel } from '@velcode/chunter'
+import chunter from '@velcode/chunter-resources/src/plugin'
+import { type Client, type Doc, type Ref } from '@velcode/core'
+import { type NotificationGroup } from '@velcode/notification'
+import type { IntlString, Resource } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import type { AnyComponent, Location } from '@velcode/ui/src/types'
+import type { Action, ActionCategory, ViewAction, Viewlet, ViewletDescriptor } from '@velcode/view'
+import { type WidgetTab, type LocationData } from '@velcode/workbench'
 
 export default mergeIds(chunterId, chunter, {
   component: {

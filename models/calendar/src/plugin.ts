@@ -13,22 +13,22 @@
 // limitations under the License.
 //
 
-import { type DocUpdateMessageViewlet } from '@hcengineering/activity'
-import { calendarId } from '@hcengineering/calendar'
-import calendar from '@hcengineering/calendar-resources/src/plugin'
-import { type Doc, type Ref } from '@hcengineering/core'
-import { type NotificationGroup } from '@hcengineering/notification'
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
+import { type DocUpdateMessageViewlet } from '@velcode/activity'
+import { calendarId } from '@velcode/calendar'
+import calendar from '@velcode/calendar-resources/src/plugin'
+import { type Doc, type Ref } from '@velcode/core'
+import { type NotificationGroup } from '@velcode/notification'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
 import {
   type Action,
   type ActionCategory,
   type ViewAction,
   type Viewlet,
   type ViewletDescriptor
-} from '@hcengineering/view'
-import { type Widget } from '@hcengineering/workbench'
+} from '@velcode/view'
+import { type Widget } from '@velcode/workbench'
 
 export default mergeIds(calendarId, calendar, {
   component: {

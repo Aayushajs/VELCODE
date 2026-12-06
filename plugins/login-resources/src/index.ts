@@ -14,7 +14,7 @@
 // limitations under the License.
 //
 
-import { type IntlString } from '@hcengineering/platform'
+import { type IntlString } from '@velcode/platform'
 import InviteLink from './components/InviteLink.svelte'
 import LoginApp from './components/LoginApp.svelte'
 import LoginOtpForm from './components/LoginOtpForm.svelte'
@@ -34,7 +34,7 @@ import {
   resendInvite
 } from './utils'
 
-import { type Pages, pages } from '@hcengineering/login'
+import { type Pages, pages } from '@velcode/login'
 export { pages, type Pages }
 /*!
  * Anticrm Platform™ Login Plugin

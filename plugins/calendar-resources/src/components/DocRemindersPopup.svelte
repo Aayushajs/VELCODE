@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
-  import { getCurrentEmployee } from '@hcengineering/contact'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Button, deviceOptionsStore as deviceInfo, IconAdd, Label, Scroller, showPopup } from '@hcengineering/ui'
+  import { Event } from '@velcode/calendar'
+  import { getCurrentEmployee } from '@velcode/contact'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Button, deviceOptionsStore as deviceInfo, IconAdd, Label, Scroller, showPopup } from '@velcode/ui'
   import calendar from '../plugin'
   import CreateReminder from './CreateReminder.svelte'
   import ReminderPresenter from './ReminderPresenter.svelte'

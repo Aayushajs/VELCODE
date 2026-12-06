@@ -3,11 +3,11 @@ import { createRemoteProvider } from './utils'
 const baseDestroy = jest.fn()
 let lastConfig: any
 
-jest.mock('@hcengineering/core', () => ({
+jest.mock('@velcode/core', () => ({
   generateId: () => 'guid-1'
 }))
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   __esModule: true,
   default: {
     metadata: {
@@ -18,7 +18,7 @@ jest.mock('@hcengineering/presentation', () => ({
   }
 }))
 
-jest.mock('@hcengineering/platform', () => {
+jest.mock('@velcode/platform', () => {
   const getMetadata = jest.fn()
   const setPlatformStatus = jest.fn()
 
@@ -43,7 +43,7 @@ jest.mock('@hcengineering/platform', () => {
   }
 })
 
-jest.mock('@hcengineering/collaborator-client', () => {
+jest.mock('@velcode/collaborator-client', () => {
   const encodeDocumentId = jest.fn()
   return { encodeDocumentId }
 })
@@ -70,8 +70,8 @@ jest.mock('./hocuspocus', () => ({
 
 describe('createRemoteProvider reconnect grace behavior', () => {
   const RECONNECT_GRACE_MS = 5000
-  const platformMock = jest.requireMock('@hcengineering/platform')
-  const collaboratorClientMock = jest.requireMock('@hcengineering/collaborator-client')
+  const platformMock = jest.requireMock('@velcode/platform')
+  const collaboratorClientMock = jest.requireMock('@velcode/collaborator-client')
 
   beforeEach(() => {
     jest.useFakeTimers()

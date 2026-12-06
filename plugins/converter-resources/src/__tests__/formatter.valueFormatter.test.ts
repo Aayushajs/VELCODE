@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import core, { type Doc } from '@hcengineering/core'
-import type { AttributeModel } from '@hcengineering/view'
+import core, { type Doc } from '@velcode/core'
+import type { AttributeModel } from '@velcode/view'
 import { formatValue } from '../formatter/valueFormatter'
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     translate: jest.fn(async (str: unknown) => String(str)),
@@ -26,7 +26,7 @@ jest.mock('@hcengineering/platform', () => {
   }
 })
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   getClient: jest.fn()
 }))
 

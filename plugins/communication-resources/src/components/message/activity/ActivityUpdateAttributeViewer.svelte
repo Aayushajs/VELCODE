@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttributeModel } from '@hcengineering/view'
-  import { ActivityAttributeUpdate } from '@hcengineering/communication-types'
-  import { getClient } from '@hcengineering/presentation'
-  import { Class, Ref } from '@hcengineering/core'
-  import { Card } from '@hcengineering/card'
-  import { Component } from '@hcengineering/ui'
+  import { AttributeModel } from '@velcode/view'
+  import { ActivityAttributeUpdate } from '@velcode/communication-types'
+  import { getClient } from '@velcode/presentation'
+  import { Class, Ref } from '@velcode/core'
+  import { Card } from '@velcode/card'
+  import { Component } from '@velcode/ui'
 
   import ActivitySetAttributesViewer from './ActivitySetAttributeViewer.svelte'
   import ActivityAddAttributeViewer from './ActivityAddAttributeViewer.svelte'

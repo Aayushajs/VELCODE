@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { IntlString } from '@hcengineering/platform'
+import { IntlString } from '@velcode/platform'
 import { ExecutionError, Transition } from '.'
-import { Ref } from '@hcengineering/core'
+import { Ref } from '@velcode/core'
 
 export class ProcessError extends Error {
   constructor (

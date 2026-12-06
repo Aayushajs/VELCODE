@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Card } from '@hcengineering/board'
-  import { Ref, Space } from '@hcengineering/core'
-  import { IntlString, translate } from '@hcengineering/platform'
-  import { createQuery } from '@hcengineering/presentation'
-  import { DropdownLabels, DropdownTextItem, themeStore } from '@hcengineering/ui'
+  import { Card } from '@velcode/board'
+  import { Ref, Space } from '@velcode/core'
+  import { IntlString, translate } from '@velcode/platform'
+  import { createQuery } from '@velcode/presentation'
+  import { DropdownLabels, DropdownTextItem, themeStore } from '@velcode/ui'
   import board from '../../plugin'
 
   export let object: Card

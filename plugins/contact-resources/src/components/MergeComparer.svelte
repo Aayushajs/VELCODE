@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Person } from '@hcengineering/contact'
-  import { Doc, Mixin, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Label, RadioButton } from '@hcengineering/ui'
-  import { FixedColumn } from '@hcengineering/view-resources'
+  import { Person } from '@velcode/contact'
+  import { Doc, Mixin, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Label, RadioButton } from '@velcode/ui'
+  import { FixedColumn } from '@velcode/view-resources'
 
   export let value: Person
   export let targetEmp: Person

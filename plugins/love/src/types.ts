@@ -1,7 +1,7 @@
-import { Event, Schedule } from '@hcengineering/calendar'
-import { Person } from '@hcengineering/contact'
-import { AccountUuid, AttachedDoc, Doc, MarkupBlobRef, Ref, Timestamp } from '@hcengineering/core'
-import { Preference } from '@hcengineering/preference'
+import { Event, Schedule } from '@velcode/calendar'
+import { Person } from '@velcode/contact'
+import { AccountUuid, AttachedDoc, Doc, MarkupBlobRef, Ref, Timestamp } from '@velcode/core'
+import { Preference } from '@velcode/preference'
 
 export enum RoomAccess {
   Open,

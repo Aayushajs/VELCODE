@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag, Role, Tag } from '@hcengineering/card'
-  import contact from '@hcengineering/contact'
-  import core from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { clearSettingsStore } from '@hcengineering/setting-resources'
-  import { ButtonIcon, getCurrentResolvedLocation, Icon, IconAdd, Label, navigate, showPopup } from '@hcengineering/ui'
+  import { MasterTag, Role, Tag } from '@velcode/card'
+  import contact from '@velcode/contact'
+  import core from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { clearSettingsStore } from '@velcode/setting-resources'
+  import { ButtonIcon, getCurrentResolvedLocation, Icon, IconAdd, Label, navigate, showPopup } from '@velcode/ui'
   import card from '../../plugin'
   import RolesPopup from './RolesPopup.svelte'
 

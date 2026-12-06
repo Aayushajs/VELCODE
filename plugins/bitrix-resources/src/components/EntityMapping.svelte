@@ -7,11 +7,11 @@
     mappingTypes,
     StatusValue,
     toClassRef
-  } from '@hcengineering/bitrix'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { ClassSetting } from '@hcengineering/setting-resources'
+  } from '@velcode/bitrix'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { ClassSetting } from '@velcode/setting-resources'
   import {
     Button,
     Expandable,
@@ -23,7 +23,7 @@
     showPopup,
     CheckBox,
     DropdownLabelsPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import bitrix from '../plugin'
 
   import AttributeMapper from './AttributeMapper.svelte'

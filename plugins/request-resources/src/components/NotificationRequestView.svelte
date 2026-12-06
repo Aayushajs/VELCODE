@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Request } from '@hcengineering/request'
-  import { Label } from '@hcengineering/ui'
-  import { DocNavLink, ObjectPresenter } from '@hcengineering/view-resources'
+  import { Doc } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Request } from '@velcode/request'
+  import { Label } from '@velcode/ui'
+  import { DocNavLink, ObjectPresenter } from '@velcode/view-resources'
   import requests from '../plugin'
   import RequestLabel from './RequestLabel.svelte'
 

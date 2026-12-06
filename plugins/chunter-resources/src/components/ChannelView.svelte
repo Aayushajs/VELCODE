@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Doc, getCurrentAccount, Ref, Space } from '@hcengineering/core'
+  import core, { Doc, getCurrentAccount, Ref, Space } from '@velcode/core'
   import {
     defineSeparators,
     getCurrentLocation,
@@ -23,14 +23,14 @@
     navigate,
     panelSeparators,
     Separator
-  } from '@hcengineering/ui'
-  import { DocNotifyContext } from '@hcengineering/notification'
-  import { ActivityMessage } from '@hcengineering/activity'
-  import { getClient } from '@hcengineering/presentation'
-  import { Channel, ObjectChatPanel } from '@hcengineering/chunter'
-  import view from '@hcengineering/view'
-  import { messageInFocus } from '@hcengineering/activity-resources'
-  import { Presence } from '@hcengineering/presence-resources'
+  } from '@velcode/ui'
+  import { DocNotifyContext } from '@velcode/notification'
+  import { ActivityMessage } from '@velcode/activity'
+  import { getClient } from '@velcode/presentation'
+  import { Channel, ObjectChatPanel } from '@velcode/chunter'
+  import view from '@velcode/view'
+  import { messageInFocus } from '@velcode/activity-resources'
+  import { Presence } from '@velcode/presence-resources'
 
   import ChannelComponent from './Channel.svelte'
   import ChannelHeader from './ChannelHeader.svelte'

@@ -21,11 +21,11 @@ import {
   PatchEvent,
   RemovePatchEvent,
   ThreadPatchEvent
-} from '@hcengineering/communication-sdk-types'
-import { CardPeer, MessageType, Peer } from '@hcengineering/communication-types'
-import { type AccountUuid, generateId } from '@hcengineering/core'
-import { extractReferences } from '@hcengineering/text-core'
-import { markdownToMarkup } from '@hcengineering/text-markdown'
+} from '@velcode/communication-sdk-types'
+import { CardPeer, MessageType, Peer } from '@velcode/communication-types'
+import { type AccountUuid, generateId } from '@velcode/core'
+import { extractReferences } from '@velcode/text-core'
+import { markdownToMarkup } from '@velcode/text-markdown'
 
 import type { Enriched, TriggerCtx, TriggerFn, Triggers } from '../types'
 import { generateMessageId } from '../messageId'

@@ -14,10 +14,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { IdMap, Ref, Status, StatusCategory } from '@hcengineering/core'
-  import { Asset } from '@hcengineering/platform'
-  import { IconWithEmoji, getClient, reduceCalls } from '@hcengineering/presentation'
-  import task, { Project, ProjectType, TaskType } from '@hcengineering/task'
+  import core, { IdMap, Ref, Status, StatusCategory } from '@velcode/core'
+  import { Asset } from '@velcode/platform'
+  import { IconWithEmoji, getClient, reduceCalls } from '@velcode/presentation'
+  import task, { Project, ProjectType, TaskType } from '@velcode/task'
   import {
     ColorDefinition,
     Icon,
@@ -25,9 +25,9 @@
     getColorNumberByText,
     getPlatformColorDef,
     themeStore
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { statusStore } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { statusStore } from '@velcode/view-resources'
   import { createEventDispatcher, onMount } from 'svelte'
   import { selectedTypeStore, typeStore } from '../..'
   import IconBacklog from '../icons/IconBacklog.svelte'

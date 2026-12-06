@@ -14,9 +14,9 @@
 -->
 <script lang="ts">
   import InlineCommentPresenter from './InlineCommentPresenter.svelte'
-  import textEditor from '@hcengineering/text-editor'
-  import { ReferenceInput } from '@hcengineering/text-editor-resources'
-  import { Action, Scroller, IconCheck, AnySvelteComponent } from '@hcengineering/ui'
+  import textEditor from '@velcode/text-editor'
+  import { ReferenceInput } from '@velcode/text-editor-resources'
+  import { Action, Scroller, IconCheck, AnySvelteComponent } from '@velcode/ui'
   import chunter from '../../plugin'
 
   export let thread: any

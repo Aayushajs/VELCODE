@@ -15,7 +15,7 @@
 <script lang="ts">
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher } from 'svelte'
-  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@hcengineering/contact-resources'
+  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@velcode/contact-resources'
   import core, {
     Data,
     RolesAssignment,
@@ -27,15 +27,15 @@
     WithLookup,
     notEmpty,
     AccountUuid
-  } from '@hcengineering/core'
-  import { Drive, DriveEvents } from '@hcengineering/drive'
-  import presentation, { Card, getClient, reduceCalls } from '@hcengineering/presentation'
-  import { EditBox, Label, Toggle } from '@hcengineering/ui'
-  import { SpaceTypeSelector } from '@hcengineering/view-resources'
+  } from '@velcode/core'
+  import { Drive, DriveEvents } from '@velcode/drive'
+  import presentation, { Card, getClient, reduceCalls } from '@velcode/presentation'
+  import { EditBox, Label, Toggle } from '@velcode/ui'
+  import { SpaceTypeSelector } from '@velcode/view-resources'
 
   import driveRes from '../plugin'
-  import { Analytics } from '@hcengineering/analytics'
-  import view from '@hcengineering/view'
+  import { Analytics } from '@velcode/analytics'
+  import view from '@velcode/view'
 
   export let drive: Drive | undefined = undefined
 

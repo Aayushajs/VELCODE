@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Ref, TxOperations } from '@hcengineering/core'
-import tracker, { type Issue } from '@hcengineering/tracker'
+import type { Ref, TxOperations } from '@velcode/core'
+import tracker, { type Issue } from '@velcode/tracker'
 import { sendDependencyShiftedNotifications, type DependencyShiftSendArgs } from '../dependency-shift-send'
 import type { CascadeShift, PrimaryEdit } from '../types'
 

@@ -16,10 +16,10 @@
 -->
 
 <script lang="ts">
-  import { Product } from '@hcengineering/products'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { tooltip } from '@hcengineering/ui'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
+  import { Product } from '@velcode/products'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { tooltip } from '@velcode/ui'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
 
   import products from '../../plugin'
 

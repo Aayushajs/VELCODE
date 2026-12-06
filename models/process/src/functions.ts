@@ -11,9 +11,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import contact from '@hcengineering/contact'
-import core from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
+import contact from '@velcode/contact'
+import core from '@velcode/core'
+import { type Builder } from '@velcode/model'
 import process from './plugin'
 
 export function defineFunctions (builder: Builder): void {

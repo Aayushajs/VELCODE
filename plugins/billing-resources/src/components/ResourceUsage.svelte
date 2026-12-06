@@ -13,14 +13,14 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Loading, Scroller, formatDuration, formatNumberCompact, themeStore } from '@hcengineering/ui'
-  import { getCurrentWorkspaceUuid } from '@hcengineering/presentation'
-  import billingPlugin from '@hcengineering/billing'
-  import love from '@hcengineering/love'
-  import view from '@hcengineering/view'
+  import { Loading, Scroller, formatDuration, formatNumberCompact, themeStore } from '@velcode/ui'
+  import { getCurrentWorkspaceUuid } from '@velcode/presentation'
+  import billingPlugin from '@velcode/billing'
+  import love from '@velcode/love'
+  import view from '@velcode/view'
   import filesize from 'filesize'
   import StatsCard from './StatsCard.svelte'
-  import drivePlugin from '@hcengineering/drive'
+  import drivePlugin from '@velcode/drive'
   import Category from './Category.svelte'
   import ChartCard from './ChartCard.svelte'
   import { getBillingClient } from '../utils'

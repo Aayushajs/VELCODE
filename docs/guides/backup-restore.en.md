@@ -122,7 +122,7 @@ Example — full migration in one command:
 ### Option B: run the admin tool manually
 
 For other deployments, restoring is done with the `backup-restore` command
-of the platform admin tool (`@hcengineering/tool`, `dev/tool` in this repo).
+of the platform admin tool (`@velcode/tool`, `dev/tool` in this repo).
 Create the destination workspace first if it doesn't exist yet. Exactly how
 you invoke the tool depends on how the destination platform is run:
 

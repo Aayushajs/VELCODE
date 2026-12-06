@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Class, Doc, DocumentQuery, Ref } from '@hcengineering/core'
-  import { ObjectCreate, ObjectPopup } from '@hcengineering/presentation'
-  import { Milestone, MilestoneStatus } from '@hcengineering/tracker'
-  import { Icon, Label } from '@hcengineering/ui'
+  import type { Class, Doc, DocumentQuery, Ref } from '@velcode/core'
+  import { ObjectCreate, ObjectPopup } from '@velcode/presentation'
+  import { Milestone, MilestoneStatus } from '@velcode/tracker'
+  import { Icon, Label } from '@velcode/ui'
   import { milestoneStatusAssets } from '../../utils'
   import MilestoneTitlePresenter from './MilestoneTitlePresenter.svelte'
   export let _class: Ref<Class<Milestone>>

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import contact, { type ChannelProvider } from '@hcengineering/contact'
-import { type Ref } from '@hcengineering/core'
+import contact, { type ChannelProvider } from '@velcode/contact'
+import { type Ref } from '@velcode/core'
 
 const nicknameProfileUrls = new Map<Ref<ChannelProvider>, string>([
   [contact.channelProvider.GitHub, 'https://github.com/'],

@@ -13,15 +13,15 @@
 // limitations under the License.
 //
 
-import { Mixin, type Builder } from '@hcengineering/model'
+import { Mixin, type Builder } from '@velcode/model'
 
-import core, { type Tx } from '@hcengineering/core'
-import { TClass } from '@hcengineering/model-core'
-import { type Resource } from '@hcengineering/platform'
-import serverCore, { type TriggerControl } from '@hcengineering/server-core'
-import tracker from '@hcengineering/tracker'
-import serverTime, { type ToDoFactory, type OnToDo } from '@hcengineering/server-time'
-import time, { type ToDo, type WorkSlot } from '@hcengineering/time'
+import core, { type Tx } from '@velcode/core'
+import { TClass } from '@velcode/model-core'
+import { type Resource } from '@velcode/platform'
+import serverCore, { type TriggerControl } from '@velcode/server-core'
+import tracker from '@velcode/tracker'
+import serverTime, { type ToDoFactory, type OnToDo } from '@velcode/server-time'
+import time, { type ToDo, type WorkSlot } from '@velcode/time'
 
 @Mixin(serverTime.mixin.ToDoFactory, core.class.Class)
 export class TToDoFactory extends TClass implements ToDoFactory {
@@ -95,4 +95,4 @@ export function createModel (builder: Builder): void {
   })
 }
 
-export * from '@hcengineering/server-time'
+export * from '@velcode/server-time'

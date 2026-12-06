@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import type { Issue } from '@hcengineering/tracker'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import type { Issue } from '@velcode/tracker'
+  import { DocNavLink } from '@velcode/view-resources'
   import tracker from '../../plugin'
   import { formatPredecessorEntry, type PredecessorEntry } from '../gantt/lib/predecessor-list-format'
   import { kindCode } from '../gantt/lib/predecessor-format'

@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { createQuery } from '@hcengineering/presentation'
-  import { Ref } from '@hcengineering/core'
-  import { SharedMessages } from '@hcengineering/gmail'
+  import { createQuery } from '@velcode/presentation'
+  import { Ref } from '@velcode/core'
+  import { SharedMessages } from '@velcode/gmail'
 
   import gmail from '../../plugin'
   import SharedMessagesView from '../SharedMessages.svelte'

@@ -1,5 +1,5 @@
-import { type Doc, type Ref } from '@hcengineering/core'
-import { panelstore } from '@hcengineering/ui'
+import { type Doc, type Ref } from '@velcode/core'
+import { panelstore } from '@velcode/ui'
 import { onDestroy } from 'svelte'
 import { type Unsubscriber, type Writable, writable } from 'svelte/store'
 

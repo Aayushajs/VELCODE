@@ -3,11 +3,11 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import type { DocUpdateMessage } from '@hcengineering/activity'
-  import type { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { getOrBuildObject } from '@hcengineering/view-resources'
-  import type { IssueRelation } from '@hcengineering/tracker'
+  import type { DocUpdateMessage } from '@velcode/activity'
+  import type { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { getOrBuildObject } from '@velcode/view-resources'
+  import type { IssueRelation } from '@velcode/tracker'
   import tracker from '../../plugin'
   import IssueRelationPresenter from '../IssueRelationPresenter.svelte'
 

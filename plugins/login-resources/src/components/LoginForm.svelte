@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type IntlString, Severity, Status } from '@hcengineering/platform'
-  import { signupStore } from '@hcengineering/analytics-providers'
-  import { deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
+  import { type IntlString, Severity, Status } from '@velcode/platform'
+  import { signupStore } from '@velcode/analytics-providers'
+  import { deviceOptionsStore as deviceInfo } from '@velcode/ui'
   import { onMount } from 'svelte'
 
   import { loginFormPaddingInline } from '../loginFormLayout'
@@ -26,7 +26,7 @@
   import LoginOtpForm from './LoginOtpForm.svelte'
   import BottomActionComponent from './BottomAction.svelte'
   import login from '../plugin'
-  import { LoginInfo } from '@hcengineering/account-client'
+  import { LoginInfo } from '@velcode/account-client'
   import { fetchLoginCapabilities } from '../utils'
 
   export let navigateUrl: string | undefined = undefined

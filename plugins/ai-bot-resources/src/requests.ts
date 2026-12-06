@@ -19,11 +19,11 @@ import {
   type SummarizeMessagesResponse,
   type TranslateRequest,
   type TranslateResponse
-} from '@hcengineering/ai-bot'
-import { type Class, concatLink, type Doc, type Markup, type Ref } from '@hcengineering/core'
-import { type Room, type RoomLanguage } from '@hcengineering/love'
-import { getMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
+} from '@velcode/ai-bot'
+import { type Class, concatLink, type Doc, type Markup, type Ref } from '@velcode/core'
+import { type Room, type RoomLanguage } from '@velcode/love'
+import { getMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
 
 import aiBot from './plugin'
 

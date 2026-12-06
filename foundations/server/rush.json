@@ -331,25 +331,25 @@
    */
   "projects": [
     {
-      "packageName": "@hcengineering/scripts",
+      "packageName": "@velcode/scripts",
       "projectFolder": "common/scripts",
       "shouldPublish": false
     },
-    { "packageName": "@hcengineering/server-client", "projectFolder": "packages/client", "shouldPublish": true },
-    { "packageName": "@hcengineering/collaboration", "projectFolder": "packages/collaboration", "shouldPublish": true },
-    { "packageName": "@hcengineering/server-core", "projectFolder": "packages/core", "shouldPublish": true },
-    { "packageName": "@hcengineering/datalake", "projectFolder": "packages/datalake", "shouldPublish": true },
-    { "packageName": "@hcengineering/hulylake", "projectFolder": "packages/hulylake", "shouldPublish": true },
-    { "packageName": "@hcengineering/elastic", "projectFolder": "packages/elastic", "shouldPublish": true },
-    { "packageName": "@hcengineering/kafka", "projectFolder": "packages/kafka", "shouldPublish": true },
-    { "packageName": "@hcengineering/middleware", "projectFolder": "packages/middleware", "shouldPublish": true },
-    { "packageName": "@hcengineering/minio", "projectFolder": "packages/minio", "shouldPublish": true },
-    { "packageName": "@hcengineering/mongo", "projectFolder": "packages/mongo", "shouldPublish": true },
-    { "packageName": "@hcengineering/postgres", "projectFolder": "packages/postgres", "shouldPublish": true },
-    { "packageName": "@hcengineering/s3", "projectFolder": "packages/s3", "shouldPublish": true },
-    { "packageName": "@hcengineering/server", "projectFolder": "packages/server", "shouldPublish": true },
+    { "packageName": "@velcode/server-client", "projectFolder": "packages/client", "shouldPublish": true },
+    { "packageName": "@velcode/collaboration", "projectFolder": "packages/collaboration", "shouldPublish": true },
+    { "packageName": "@velcode/server-core", "projectFolder": "packages/core", "shouldPublish": true },
+    { "packageName": "@velcode/datalake", "projectFolder": "packages/datalake", "shouldPublish": true },
+    { "packageName": "@velcode/hulylake", "projectFolder": "packages/hulylake", "shouldPublish": true },
+    { "packageName": "@velcode/elastic", "projectFolder": "packages/elastic", "shouldPublish": true },
+    { "packageName": "@velcode/kafka", "projectFolder": "packages/kafka", "shouldPublish": true },
+    { "packageName": "@velcode/middleware", "projectFolder": "packages/middleware", "shouldPublish": true },
+    { "packageName": "@velcode/minio", "projectFolder": "packages/minio", "shouldPublish": true },
+    { "packageName": "@velcode/mongo", "projectFolder": "packages/mongo", "shouldPublish": true },
+    { "packageName": "@velcode/postgres", "projectFolder": "packages/postgres", "shouldPublish": true },
+    { "packageName": "@velcode/s3", "projectFolder": "packages/s3", "shouldPublish": true },
+    { "packageName": "@velcode/server", "projectFolder": "packages/server", "shouldPublish": true },
     {
-      "packageName": "@hcengineering/server-storage",
+      "packageName": "@velcode/server-storage",
       "projectFolder": "packages/server-storage",
       "shouldPublish": true
     }

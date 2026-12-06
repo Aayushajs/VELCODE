@@ -15,11 +15,11 @@
 //
 -->
 <script lang="ts">
-  import { Folder } from '@hcengineering/drive'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { DocNavLink, ObjectMention } from '@hcengineering/view-resources'
-  import { ObjectPresenterType } from '@hcengineering/view'
+  import { Folder } from '@velcode/drive'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { DocNavLink, ObjectMention } from '@velcode/view-resources'
+  import { ObjectPresenterType } from '@velcode/view'
 
   import FolderIcon from './icons/Folder.svelte'
 

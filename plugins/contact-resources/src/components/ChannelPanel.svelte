@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Channel } from '@hcengineering/contact'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { AnyComponent, Component } from '@hcengineering/ui'
+  import contact, { Channel } from '@velcode/contact'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { AnyComponent, Component } from '@velcode/ui'
   import { channelProviders } from '../utils'
-  import { DocUpdateMessage } from '@hcengineering/activity'
+  import { DocUpdateMessage } from '@velcode/activity'
 
   export let _id: Ref<Channel>
   export let _class: Ref<Class<Channel>>

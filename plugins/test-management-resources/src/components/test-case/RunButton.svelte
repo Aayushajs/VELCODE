@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Doc, DocumentQuery, Ref, Space, mergeQueries } from '@hcengineering/core'
-  import { Button } from '@hcengineering/ui'
-  import { selectionStore } from '@hcengineering/view-resources'
-  import type { TestCase } from '@hcengineering/test-management'
-  import { createQuery } from '@hcengineering/presentation'
+  import { Doc, DocumentQuery, Ref, Space, mergeQueries } from '@velcode/core'
+  import { Button } from '@velcode/ui'
+  import { selectionStore } from '@velcode/view-resources'
+  import type { TestCase } from '@velcode/test-management'
+  import { createQuery } from '@velcode/presentation'
 
   import testManagement from '../../plugin'
   import { showCreateTestRunPanel } from '../../utils'

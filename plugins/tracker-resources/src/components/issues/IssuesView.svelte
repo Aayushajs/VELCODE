@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { DocumentQuery, Ref, Space, WithLookup } from '@hcengineering/core'
-  import { Asset, IntlString, translateCB } from '@hcengineering/platform'
-  import { ComponentExtensions } from '@hcengineering/presentation'
-  import { Issue, TrackerEvents } from '@hcengineering/tracker'
+  import { DocumentQuery, Ref, Space, WithLookup } from '@velcode/core'
+  import { Asset, IntlString, translateCB } from '@velcode/platform'
+  import { ComponentExtensions } from '@velcode/presentation'
+  import { Issue, TrackerEvents } from '@velcode/tracker'
   import {
     Button,
     IconAdd,
@@ -11,8 +11,8 @@
     SearchInputAdvanced,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import { ViewOptions, Viewlet } from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { ViewOptions, Viewlet } from '@velcode/view'
   import {
     FilterBar,
     FilterButton,
@@ -28,7 +28,7 @@
     searchHighlightEnabledStore,
     shouldShowSearchEmptyState,
     viewOptionStore
-  } from '@hcengineering/view-resources'
+  } from '@velcode/view-resources'
   import { onDestroy } from 'svelte'
   import tracker from '../../plugin'
   import CreateIssue from '../CreateIssue.svelte'

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import chunter, { ChatMessage } from '@hcengineering/chunter'
-import contact, { Employee, Person, PersonSpace } from '@hcengineering/contact'
+import chunter, { ChatMessage } from '@velcode/chunter'
+import contact, { Employee, Person, PersonSpace } from '@velcode/contact'
 import core, {
   AccountUuid,
   concatLink,
@@ -31,13 +31,13 @@ import core, {
   TxRemoveDoc,
   TxUpdateDoc,
   WithLookup
-} from '@hcengineering/core'
-import notification, { DocNotifyContext, NotificationContent } from '@hcengineering/notification'
-import { getMetadata, IntlString } from '@hcengineering/platform'
-import serverCore, { TriggerControl } from '@hcengineering/server-core'
-import { getAccountBySocialId } from '@hcengineering/server-contact'
-import { NOTIFICATION_BODY_SIZE } from '@hcengineering/server-notification'
-import { stripTags } from '@hcengineering/text-core'
+} from '@velcode/core'
+import notification, { DocNotifyContext, NotificationContent } from '@velcode/notification'
+import { getMetadata, IntlString } from '@velcode/platform'
+import serverCore, { TriggerControl } from '@velcode/server-core'
+import { getAccountBySocialId } from '@velcode/server-contact'
+import { NOTIFICATION_BODY_SIZE } from '@velcode/server-notification'
+import { stripTags } from '@velcode/text-core'
 import tracker, {
   Component,
   type DependencyShiftedNotification,
@@ -49,8 +49,8 @@ import tracker, {
   TimeSpendReport,
   trackerId,
   type Project
-} from '@hcengineering/tracker'
-import { workbenchId } from '@hcengineering/workbench'
+} from '@velcode/tracker'
+import { workbenchId } from '@velcode/workbench'
 
 async function updateSubIssues (
   updateTx: TxUpdateDoc<Issue>,

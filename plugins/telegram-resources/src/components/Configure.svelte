@@ -19,17 +19,17 @@
     showPopup,
     type FilterCategory,
     type ActiveFilter
-  } from '@hcengineering/ui'
-  import { getCurrentWorkspaceUuid, getClient, SpaceSelector } from '@hcengineering/presentation'
-  import { isWorkspaceIntegration } from '@hcengineering/integration-client'
-  import type { Integration } from '@hcengineering/account-client'
-  import contact from '@hcengineering/contact'
-  import card from '@hcengineering/card'
+  } from '@velcode/ui'
+  import { getCurrentWorkspaceUuid, getClient, SpaceSelector } from '@velcode/presentation'
+  import { isWorkspaceIntegration } from '@velcode/integration-client'
+  import type { Integration } from '@velcode/account-client'
+  import contact from '@velcode/contact'
+  import card from '@velcode/card'
 
   import TelegramIcon from './icons/TelegramColor.svelte'
   import telegram from '../plugin'
   import { type TelegramChannelConfig, getIntegrationClient, listChannels, restart } from '../api'
-  import core, { getCurrentAccount, Space } from '@hcengineering/core'
+  import core, { getCurrentAccount, Space } from '@velcode/core'
 
   export let readonly: boolean = false
 

@@ -15,12 +15,12 @@
 //
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Document } from '@hcengineering/document'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Label, Lazy, Scroller } from '@hcengineering/ui'
-  import activity, { ActivityReference } from '@hcengineering/activity'
-  import { ActivityReferencePresenter } from '@hcengineering/activity-resources'
+  import { Ref } from '@velcode/core'
+  import { Document } from '@velcode/document'
+  import { createQuery } from '@velcode/presentation'
+  import { Label, Lazy, Scroller } from '@velcode/ui'
+  import activity, { ActivityReference } from '@velcode/activity'
+  import { ActivityReferencePresenter } from '@velcode/activity-resources'
 
   import document from '../../plugin'
 

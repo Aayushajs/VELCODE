@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment from '@hcengineering/attachment'
-  import contact, { Channel, Organization } from '@hcengineering/contact'
-  import { ChannelsEditor } from '@hcengineering/contact-resources'
-  import { Ref, WithLookup } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Vacancy } from '@hcengineering/recruit'
-  import { Component, Label } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import attachment from '@velcode/attachment'
+  import contact, { Channel, Organization } from '@velcode/contact'
+  import { ChannelsEditor } from '@velcode/contact-resources'
+  import { Ref, WithLookup } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Vacancy } from '@velcode/recruit'
+  import { Component, Label } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
   import recruit from '../plugin'
   import VacancyIcon from './icons/Vacancy.svelte'
-  import chunter from '@hcengineering/chunter'
+  import chunter from '@velcode/chunter'
 
   export let vacancy: WithLookup<Vacancy> | undefined
   export let disabled: boolean = false

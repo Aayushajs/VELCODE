@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DirectMessage } from '@hcengineering/chunter'
-  import contact, { Person } from '@hcengineering/contact'
-  import { Avatar, CombineAvatars } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Icon, IconSize } from '@hcengineering/ui'
-  import { classIcon } from '@hcengineering/view-resources'
+  import { DirectMessage } from '@velcode/chunter'
+  import contact, { Person } from '@velcode/contact'
+  import { Avatar, CombineAvatars } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Icon, IconSize } from '@velcode/ui'
+  import { classIcon } from '@velcode/view-resources'
 
   import chunter from '../plugin'
   import { getDmPersons } from '../utils'

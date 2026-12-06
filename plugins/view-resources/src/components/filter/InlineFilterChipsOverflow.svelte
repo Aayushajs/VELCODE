@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import type { Ref, Space } from '@hcengineering/core'
-  import { Label } from '@hcengineering/ui'
+  import type { Ref, Space } from '@velcode/core'
+  import { Label } from '@velcode/ui'
   import { filterStore, removeFilter } from '../../filter'
   import view from '../../plugin'
   import FilterSection from './FilterSection.svelte'

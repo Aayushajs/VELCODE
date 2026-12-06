@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import core from '@hcengineering/core'
-import serverCore from '@hcengineering/server-core'
-import serverRequest from '@hcengineering/server-request'
-import serverNotification from '@hcengineering/server-notification'
-import request from '@hcengineering/model-request'
-import notification from '@hcengineering/notification'
+import core from '@velcode/core'
+import serverCore from '@velcode/server-core'
+import serverRequest from '@velcode/server-request'
+import serverNotification from '@velcode/server-notification'
+import request from '@velcode/model-request'
+import notification from '@velcode/notification'
 
-export { serverRequestId } from '@hcengineering/server-request'
+export { serverRequestId } from '@velcode/server-request'
 
 export function createModel (builder: Builder): void {
   builder.createDoc(serverCore.class.Trigger, core.space.Model, {

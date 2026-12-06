@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { WorkspaceIds, Blob, MeasureContext } from '@hcengineering/core'
-import type { BlobStorageIterator, BucketInfo, StorageAdapter, UploadedObjectInfo } from '@hcengineering/storage'
+import type { WorkspaceIds, Blob, MeasureContext } from '@velcode/core'
+import type { BlobStorageIterator, BucketInfo, StorageAdapter, UploadedObjectInfo } from '@velcode/storage'
 import { type Readable } from 'stream'
 
 class ReadonlyError extends Error {

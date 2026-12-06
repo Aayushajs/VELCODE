@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import core, { ClassifierKind } from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import chat from '@hcengineering/chat'
+import core, { ClassifierKind } from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import chat from '@velcode/chat'
 
-import card from '@hcengineering/card'
-import mail from '@hcengineering/mail'
+import card from '@velcode/card'
+import mail from '@velcode/mail'
 
-export { mailId } from '@hcengineering/mail'
+export { mailId } from '@velcode/mail'
 
 export function createModel (builder: Builder): void {
   // Create mail tags for Thread and Channel master tags

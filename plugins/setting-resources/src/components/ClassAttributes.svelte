@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AnyAttribute, Class, Doc, Ref, Space, toRank } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import core, { AnyAttribute, Class, Doc, Ref, Space, toRank } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
   import {
     ActionIcon,
     AnySvelteComponent,
@@ -29,8 +29,8 @@
     getEventPositionElement,
     resizeObserver,
     showPopup
-  } from '@hcengineering/ui'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { ObjectPresenter } from '@velcode/view-resources'
   import { onDestroy } from 'svelte'
   import settings from '../plugin'
   import { isAttributeUsed } from '../attributeUsage'

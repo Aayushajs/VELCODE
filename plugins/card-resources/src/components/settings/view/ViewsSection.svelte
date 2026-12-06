@@ -15,13 +15,13 @@
 <script lang="ts">
   import { onDestroy } from 'svelte'
 
-  import { MasterTag } from '@hcengineering/card'
-  import { WithLookup } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
-  import { ButtonIcon, Icon, IconAdd, Label, showPopup } from '@hcengineering/ui'
-  import view, { type Viewlet } from '@hcengineering/view'
+  import { MasterTag } from '@velcode/card'
+  import { WithLookup } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import setting from '@velcode/setting'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
+  import { ButtonIcon, Icon, IconAdd, Label, showPopup } from '@velcode/ui'
+  import view, { type Viewlet } from '@velcode/view'
 
   import CreateView from './CreateView.svelte'
   import card from '../../../plugin'

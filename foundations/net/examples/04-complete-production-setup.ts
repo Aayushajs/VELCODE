@@ -13,9 +13,9 @@
  * // cd examples && rushx run:production
  */
 
-import { NetworkImpl, TickManagerImpl, AgentImpl } from '@hcengineering/network-core'
-import { NetworkServer } from '@hcengineering/network-server'
-import { createNetworkClient, NetworkAgentServer } from '@hcengineering/network-client'
+import { NetworkImpl, TickManagerImpl, AgentImpl } from '@velcode/network-core'
+import { NetworkServer } from '@velcode/network-server'
+import { createNetworkClient, NetworkAgentServer } from '@velcode/network-client'
 import type { 
   Container, 
   ContainerUuid, 
@@ -23,7 +23,7 @@ import type {
   ContainerKind,
   GetOptions,
   NetworkEvent
-} from '@hcengineering/network-core'
+} from '@velcode/network-core'
 
 // Production container with proper lifecycle management
 class ProductionServiceContainer implements Container {

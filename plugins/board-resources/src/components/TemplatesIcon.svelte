@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { Icon, IconSize } from '@hcengineering/ui'
-  import board from '@hcengineering/board'
+  import { Icon, IconSize } from '@velcode/ui'
+  import board from '@velcode/board'
   export let size: IconSize = 'small'
 </script>
 

@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { AnyAttribute, Class, Doc, Ref } from '@hcengineering/core'
-  import { IntlString } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import tags, { TagReference, TagsEvents } from '@hcengineering/tags'
-  import { Icon, Label, getEventPopupPositionElement, showPopup } from '@hcengineering/ui'
-  import { getObjectId } from '@hcengineering/view-resources'
-  import { Analytics } from '@hcengineering/analytics'
+  import { AnyAttribute, Class, Doc, Ref } from '@velcode/core'
+  import { IntlString } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import tags, { TagReference, TagsEvents } from '@velcode/tags'
+  import { Icon, Label, getEventPopupPositionElement, showPopup } from '@velcode/ui'
+  import { getObjectId } from '@velcode/view-resources'
+  import { Analytics } from '@velcode/analytics'
 
   import TagReferencePresenter from './TagReferencePresenter.svelte'
   import TagsEditorPopup from './TagsEditorPopup.svelte'

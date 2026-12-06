@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import { Analytics } from '@hcengineering/analytics'
-  import { AttachmentRefInput } from '@hcengineering/attachment-resources'
-  import chunter, { ChatMessage, ChunterEvents, ThreadMessage } from '@hcengineering/chunter'
-  import { Class, Doc, generateId, getCurrentAccount, Ref, type CommitResult } from '@hcengineering/core'
-  import { createQuery, DraftController, draftsStore, getClient } from '@hcengineering/presentation'
-  import { EmptyMarkup, isEmptyMarkup } from '@hcengineering/text'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import { Analytics } from '@velcode/analytics'
+  import { AttachmentRefInput } from '@velcode/attachment-resources'
+  import chunter, { ChatMessage, ChunterEvents, ThreadMessage } from '@velcode/chunter'
+  import { Class, Doc, generateId, getCurrentAccount, Ref, type CommitResult } from '@velcode/core'
+  import { createQuery, DraftController, draftsStore, getClient } from '@velcode/presentation'
+  import { EmptyMarkup, isEmptyMarkup } from '@velcode/text'
   import { createEventDispatcher } from 'svelte'
-  import { getObjectId } from '@hcengineering/view-resources'
-  import { ThrottledCaller } from '@hcengineering/ui'
-  import { getSpace, editingMessageStore } from '@hcengineering/activity-resources'
+  import { getObjectId } from '@velcode/view-resources'
+  import { ThrottledCaller } from '@velcode/ui'
+  import { getSpace, editingMessageStore } from '@velcode/activity-resources'
 
   import { getChannelSpace } from '../../utils'
   import ChannelTypingInfo from '../ChannelTypingInfo.svelte'
@@ -39,7 +39,7 @@
   export let withTypingInfo = false
   export let onKeyDown: ((e: KeyboardEvent) => void) | undefined = undefined
 
-  import { setTyping, clearTyping } from '@hcengineering/presence-resources'
+  import { setTyping, clearTyping } from '@velcode/presence-resources'
 
   type MessageDraft = Pick<ChatMessage, '_id' | 'message' | 'attachments'>
 

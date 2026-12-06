@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Class, PropertyType, Ref, Type } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import setting from '@hcengineering/setting-resources/src/plugin'
-  import { AnyComponent, Component, DropdownIntlItem, DropdownLabelsIntl, Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import core, { Class, PropertyType, Ref, Type } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import setting from '@velcode/setting-resources/src/plugin'
+  import { AnyComponent, Component, DropdownIntlItem, DropdownLabelsIntl, Label } from '@velcode/ui'
+  import view from '@velcode/view'
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher } from 'svelte'
 

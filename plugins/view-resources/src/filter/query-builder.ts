@@ -2,10 +2,10 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { Doc, DocumentQuery, Hierarchy, Ref } from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import type { Resource } from '@hcengineering/platform'
-import type { Filter, FilterMode } from '@hcengineering/view'
+import type { Doc, DocumentQuery, Hierarchy, Ref } from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import type { Resource } from '@velcode/platform'
+import type { Filter, FilterMode } from '@velcode/view'
 
 /**
  * Pure (no Svelte) helper extracted from FilterBar.svelte:81-142. Composes

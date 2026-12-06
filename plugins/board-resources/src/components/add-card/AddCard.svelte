@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Card as BoardCard } from '@hcengineering/board'
+  import type { Card as BoardCard } from '@velcode/board'
   import board from '../../plugin'
-  import core, { AttachedData, generateId, Ref, Space } from '@hcengineering/core'
-  import { IconAdd, Button, showPopup } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
+  import core, { AttachedData, generateId, Ref, Space } from '@velcode/core'
+  import { IconAdd, Button, showPopup } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
   import AddCardEditor from './AddCardEditor.svelte'
   import AddMultipleCardsPopup from './AddMultipleCardsPopup.svelte'
 

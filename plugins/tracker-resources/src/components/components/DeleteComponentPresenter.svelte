@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import view from '@hcengineering/view'
-  import { Button, ButtonSize, ButtonKind, LabelAndProps, showPopup } from '@hcengineering/ui'
-  import { getClient, MessageBox } from '@hcengineering/presentation'
-  import type { Component } from '@hcengineering/tracker'
+  import view from '@velcode/view'
+  import { Button, ButtonSize, ButtonKind, LabelAndProps, showPopup } from '@velcode/ui'
+  import { getClient, MessageBox } from '@velcode/presentation'
+  import type { Component } from '@velcode/tracker'
   import { createEventDispatcher } from 'svelte'
   import tracker from '../../plugin'
 

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import attachment, { type Attachment } from '@hcengineering/attachment'
-import drive, { FileVersion } from '@hcengineering/drive'
+import attachment, { type Attachment } from '@velcode/attachment'
+import drive, { FileVersion } from '@velcode/drive'
 import core, {
   BlobMetadata,
   Class,
@@ -40,14 +40,14 @@ import core, {
   TxResult,
   WithLookup,
   WorkspaceUuid
-} from '@hcengineering/core'
-import { type RestClient, createRestClient } from '@hcengineering/api-client'
-import { getTransactorEndpoint } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
-import { AttachmentPatchEvent, MessageEventType } from '@hcengineering/communication-sdk-types'
+} from '@velcode/core'
+import { type RestClient, createRestClient } from '@velcode/api-client'
+import { getTransactorEndpoint } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
+import { AttachmentPatchEvent, MessageEventType } from '@velcode/communication-sdk-types'
 
 import { BlobSourceType, type VideoTranscodeResult } from './types'
-import { AttachmentID } from '@hcengineering/communication-types'
+import { AttachmentID } from '@velcode/communication-types'
 
 async function getClient (workspace: WorkspaceUuid, token: string): Promise<Client> {
   const endpoint = await getTransactorEndpoint(token)

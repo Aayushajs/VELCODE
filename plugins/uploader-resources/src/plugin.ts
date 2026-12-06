@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { type IntlString, mergeIds } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import uploader, { uploaderId } from '@hcengineering/uploader'
+import { type IntlString, mergeIds } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import uploader, { uploaderId } from '@velcode/uploader'
 
 export default mergeIds(uploaderId, uploader, {
   component: {

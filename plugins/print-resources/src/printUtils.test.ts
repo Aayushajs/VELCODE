@@ -1,21 +1,21 @@
-import type { Doc } from '@hcengineering/core'
+import type { Doc } from '@velcode/core'
 
-import { Analytics } from '@hcengineering/analytics'
-import { createPublicLink } from '@hcengineering/guest'
-import { getMetadata } from '@hcengineering/platform'
-import { printToPDF } from '@hcengineering/print'
-import { signPDF } from '@hcengineering/sign'
-import { getDocTitle } from '@hcengineering/view-resources'
+import { Analytics } from '@velcode/analytics'
+import { createPublicLink } from '@velcode/guest'
+import { getMetadata } from '@velcode/platform'
+import { printToPDF } from '@velcode/print'
+import { signPDF } from '@velcode/sign'
+import { getDocTitle } from '@velcode/view-resources'
 
 import { ensurePublicLink, printAll } from './printUtils'
 
-jest.mock('@hcengineering/analytics', () => ({
+jest.mock('@velcode/analytics', () => ({
   Analytics: {
     handleError: jest.fn()
   }
 }))
 
-jest.mock('@hcengineering/guest', () => ({
+jest.mock('@velcode/guest', () => ({
   __esModule: true,
   default: {
     class: {
@@ -25,20 +25,20 @@ jest.mock('@hcengineering/guest', () => ({
   createPublicLink: jest.fn()
 }))
 
-jest.mock('@hcengineering/view-resources', () => ({
+jest.mock('@velcode/view-resources', () => ({
   getDocTitle: jest.fn(),
   getObjectLinkFragment: jest.fn(async () => ({ path: [], fragment: 'x' }))
 }))
 
-jest.mock('@hcengineering/platform', () => {
-  const actual = jest.requireActual('@hcengineering/platform')
+jest.mock('@velcode/platform', () => {
+  const actual = jest.requireActual('@velcode/platform')
   return {
     ...actual,
     getMetadata: jest.fn()
   }
 })
 
-jest.mock('@hcengineering/presentation', () => ({
+jest.mock('@velcode/presentation', () => ({
   __esModule: true,
   default: {
     metadata: {
@@ -48,11 +48,11 @@ jest.mock('@hcengineering/presentation', () => ({
   getFileUrl: jest.fn()
 }))
 
-jest.mock('@hcengineering/print', () => ({
+jest.mock('@velcode/print', () => ({
   printToPDF: jest.fn()
 }))
 
-jest.mock('@hcengineering/sign', () => ({
+jest.mock('@velcode/sign', () => ({
   signPDF: jest.fn()
 }))
 

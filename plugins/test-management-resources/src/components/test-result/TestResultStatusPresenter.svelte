@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { TestResult, TestRunStatus } from '@hcengineering/test-management'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import { TestResult, TestRunStatus } from '@velcode/test-management'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
 
   import StatusEditor from './TestResultStatusEditor.svelte'
 

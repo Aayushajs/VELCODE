@@ -1,7 +1,7 @@
-import { type Class, type Doc, type Ref } from '@hcengineering/core'
-import { type Asset, getMetadata, getResource } from '@hcengineering/platform'
+import { type Class, type Doc, type Ref } from '@velcode/core'
+import { type Asset, getMetadata, getResource } from '@velcode/platform'
 import { getClient } from '.'
-import notification from '@hcengineering/notification'
+import notification from '@velcode/notification'
 
 const sounds = new Map<Asset, AudioBuffer>()
 const resumeTimeoutMs = 1000

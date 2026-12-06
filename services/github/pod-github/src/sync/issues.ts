@@ -6,7 +6,7 @@
   TODO:
   * Add since to synchronization
 */
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import core, {
   AttachedData,
   Doc,
@@ -23,16 +23,16 @@ import core, {
   makeDocCollabId,
   withContext,
   type MeasureContext
-} from '@hcengineering/core'
+} from '@velcode/core'
 import github, {
   DocSyncInfo,
   GithubIntegrationRepository,
   GithubIssueStateReason,
   GithubProject,
   GithubIssue as TGithubIssue
-} from '@hcengineering/github'
-import task, { TaskType, calcRank } from '@hcengineering/task'
-import tracker, { Issue, IssuePriority } from '@hcengineering/tracker'
+} from '@velcode/github'
+import task, { TaskType, calcRank } from '@velcode/task'
+import tracker, { Issue, IssuePriority } from '@velcode/tracker'
 import { Issue as GithubIssue, IssuesEvent, ProjectsV2ItemEvent } from '@octokit/webhooks-types'
 import { Octokit } from 'octokit'
 import config from '../config'

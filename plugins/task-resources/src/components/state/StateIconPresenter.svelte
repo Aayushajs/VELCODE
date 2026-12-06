@@ -13,16 +13,16 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { IdMap, Ref, Status, StatusCategory } from '@hcengineering/core'
-  import { getClient, reduceCalls } from '@hcengineering/presentation'
-  import task, { Project, ProjectType } from '@hcengineering/task'
+  import core, { IdMap, Ref, Status, StatusCategory } from '@velcode/core'
+  import { getClient, reduceCalls } from '@velcode/presentation'
+  import task, { Project, ProjectType } from '@velcode/task'
   import {
     ColorDefinition,
     defaultBackground,
     getColorNumberByText,
     getPlatformColorDef,
     themeStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
   import { typeStore } from '../..'
 

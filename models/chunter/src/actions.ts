@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { type Builder } from '@hcengineering/model'
-import view, { actionTemplates as viewTemplates, createAction, template } from '@hcengineering/model-view'
-import notification, { notificationActionTemplates } from '@hcengineering/model-notification'
-import activity from '@hcengineering/activity'
-import workbench from '@hcengineering/model-workbench'
-import core from '@hcengineering/model-core'
-import contact from '@hcengineering/contact'
+import { type Builder } from '@velcode/model'
+import view, { actionTemplates as viewTemplates, createAction, template } from '@velcode/model-view'
+import notification, { notificationActionTemplates } from '@velcode/model-notification'
+import activity from '@velcode/activity'
+import workbench from '@velcode/model-workbench'
+import core from '@velcode/model-core'
+import contact from '@velcode/contact'
 
 import chunter from './plugin'
 

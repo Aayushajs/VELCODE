@@ -13,18 +13,18 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee, getCurrentEmployee } from '@hcengineering/contact'
-  import { AttachedData, Class, DocumentUpdate, Ref, Space } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import presentation, { Card, getClient } from '@hcengineering/presentation'
-  import { UserBox } from '@hcengineering/contact-resources'
-  import { Issue, TimeReportDayType, TimeSpendReport, TrackerEvents } from '@hcengineering/tracker'
-  import { Button, DatePresenter, EditBox, Label } from '@hcengineering/ui'
+  import contact, { Employee, getCurrentEmployee } from '@velcode/contact'
+  import { AttachedData, Class, DocumentUpdate, Ref, Space } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import presentation, { Card, getClient } from '@velcode/presentation'
+  import { UserBox } from '@velcode/contact-resources'
+  import { Issue, TimeReportDayType, TimeSpendReport, TrackerEvents } from '@velcode/tracker'
+  import { Button, DatePresenter, EditBox, Label } from '@velcode/ui'
   import tracker from '../../../plugin'
   import { getTimeReportDate, getTimeReportDayType } from '../../../utils'
   import TitlePresenter from '../TitlePresenter.svelte'
   import TimeReportDayDropdown from './TimeReportDayDropdown.svelte'
-  import { Analytics } from '@hcengineering/analytics'
+  import { Analytics } from '@velcode/analytics'
 
   export let issue: Issue | undefined = undefined
   export let issueId: Ref<Issue> | undefined = issue?._id

@@ -22,14 +22,14 @@
     ModernPopup,
     eventToHTMLElement,
     showPopup
-  } from '@hcengineering/ui'
-  import setting from '@hcengineering/setting'
-  import { MailboxInfo } from '@hcengineering/account-client'
-  import { getClient, MessageBox } from '@hcengineering/presentation'
+  } from '@velcode/ui'
+  import setting from '@velcode/setting'
+  import { MailboxInfo } from '@velcode/account-client'
+  import { getClient, MessageBox } from '@velcode/presentation'
   import { getAccountClient } from '../utils'
-  import contact, { getCurrentEmployee } from '@hcengineering/contact'
-  import { buildSocialIdString, SocialIdType } from '@hcengineering/core'
-  import { Analytics } from '@hcengineering/analytics'
+  import contact, { getCurrentEmployee } from '@velcode/contact'
+  import { buildSocialIdString, SocialIdType } from '@velcode/core'
+  import { Analytics } from '@velcode/analytics'
 
   export let mailbox: MailboxInfo
   export let mailboxIdx: number

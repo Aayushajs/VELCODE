@@ -23,12 +23,12 @@
     type Ref,
     type Space,
     type Class
-  } from '@hcengineering/core'
-  import { Card, getClient, getCurrentWorkspaceUuid } from '@hcengineering/presentation'
-  import { DropdownLabels, DropdownLabelsIntl, Label, ToggleWithLabel } from '@hcengineering/ui'
-  import { getResource } from '@hcengineering/platform'
-  import login from '@hcengineering/login'
-  import { shouldSkipDocument, isEffectiveDocument } from '@hcengineering/export'
+  } from '@velcode/core'
+  import { Card, getClient, getCurrentWorkspaceUuid } from '@velcode/presentation'
+  import { DropdownLabels, DropdownLabelsIntl, Label, ToggleWithLabel } from '@velcode/ui'
+  import { getResource } from '@velcode/platform'
+  import login from '@velcode/login'
+  import { shouldSkipDocument, isEffectiveDocument } from '@velcode/export'
 
   import { createEventDispatcher } from 'svelte'
 

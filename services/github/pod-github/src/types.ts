@@ -1,4 +1,4 @@
-import { Person } from '@hcengineering/contact'
+import { Person } from '@velcode/contact'
 import {
   Branding,
   Class,
@@ -14,17 +14,17 @@ import {
   WorkspaceUuid,
   type Blob,
   type MeasureContext
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   DocSyncInfo,
   GithubIntegration,
   GithubIntegrationRepository,
   GithubProject,
   GithubUserInfo
-} from '@hcengineering/github'
-import { LiveQuery } from '@hcengineering/query'
-import { ProjectType, TaskType } from '@hcengineering/task'
-import { MarkupNode } from '@hcengineering/text'
+} from '@velcode/github'
+import { LiveQuery } from '@velcode/query'
+import { ProjectType, TaskType } from '@velcode/task'
+import { MarkupNode } from '@velcode/text'
 import { User } from '@octokit/webhooks-types'
 import { Octokit } from 'octokit'
 

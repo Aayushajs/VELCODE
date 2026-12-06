@@ -23,12 +23,12 @@ import core, {
   TxProcessor,
   TxUpdateDoc,
   UserStatus
-} from '@hcengineering/core'
-import { TriggerControl } from '@hcengineering/server-core'
-import { getAccountBySocialKey } from '@hcengineering/server-contact'
-import { aiBotEmailSocialKey, AIEventRequest } from '@hcengineering/ai-bot'
-import chunter, { ChatMessage, DirectMessage, ThreadMessage } from '@hcengineering/chunter'
-import contact from '@hcengineering/contact'
+} from '@velcode/core'
+import { TriggerControl } from '@velcode/server-core'
+import { getAccountBySocialKey } from '@velcode/server-contact'
+import { aiBotEmailSocialKey, AIEventRequest } from '@velcode/ai-bot'
+import chunter, { ChatMessage, DirectMessage, ThreadMessage } from '@velcode/chunter'
+import contact from '@velcode/contact'
 
 import { createAccountRequest, hasAiEndpoint, sendAIEvents } from './utils'
 

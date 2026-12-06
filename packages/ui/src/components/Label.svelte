@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { IntlString } from '@hcengineering/platform'
-  import { translateCB } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/theme'
+  import type { IntlString } from '@velcode/platform'
+  import { translateCB } from '@velcode/platform'
+  import { themeStore } from '@velcode/theme'
 
   export let label: IntlString
   export let params: Record<string, any> = {}

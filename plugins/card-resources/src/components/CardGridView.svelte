@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Card } from '@hcengineering/card'
-  import type { Class, Doc, DocumentQuery, FindOptions, Ref, WithLookup } from '@hcengineering/core'
-  import { ActionContext, createQuery, getClient } from '@hcengineering/presentation'
-  import { Scroller } from '@hcengineering/ui'
-  import { BuildModelKey, ViewOptions } from '@hcengineering/view'
-  import { ListSelectionProvider, SelectDirection, buildConfigLookup, focusStore } from '@hcengineering/view-resources'
+  import { type Card } from '@velcode/card'
+  import type { Class, Doc, DocumentQuery, FindOptions, Ref, WithLookup } from '@velcode/core'
+  import { ActionContext, createQuery, getClient } from '@velcode/presentation'
+  import { Scroller } from '@velcode/ui'
+  import { BuildModelKey, ViewOptions } from '@velcode/view'
+  import { ListSelectionProvider, SelectDirection, buildConfigLookup, focusStore } from '@velcode/view-resources'
   import CardGridItem from './CardGridItem.svelte'
 
   export let _class: Ref<Class<Card>>

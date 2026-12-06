@@ -12,11 +12,11 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Label, Modal, Scroller } from '@hcengineering/ui'
-  import { employeeByAccountStore, UserDetails } from '@hcengineering/contact-resources'
-  import { Poll } from '@hcengineering/communication'
-  import { AccountUuid, notEmpty } from '@hcengineering/core'
-  import { Employee } from '@hcengineering/contact'
+  import { Label, Modal, Scroller } from '@velcode/ui'
+  import { employeeByAccountStore, UserDetails } from '@velcode/contact-resources'
+  import { Poll } from '@velcode/communication'
+  import { AccountUuid, notEmpty } from '@velcode/core'
+  import { Employee } from '@velcode/contact'
 
   import { PollConfig } from '../../poll'
   import communication from '../../plugin'

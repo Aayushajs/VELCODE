@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedData, Class, Doc, Ref } from '@hcengineering/core'
-  import { TagElement, TagReference } from '@hcengineering/tags'
+  import { AttachedData, Class, Doc, Ref } from '@velcode/core'
+  import { TagElement, TagReference } from '@velcode/tags'
   import { createEventDispatcher } from 'svelte'
   import TagsPopup from './TagsPopup.svelte'
 

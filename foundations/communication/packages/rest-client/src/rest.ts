@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import core, { concatLink, generateId, OperationDomain, TxDomainEvent } from '@hcengineering/core'
+import core, { concatLink, generateId, OperationDomain, TxDomainEvent } from '@velcode/core'
 import {
   type EventResult,
   type Event,
@@ -21,7 +21,7 @@ import {
   type CreateMessageOptions,
   UpdatePatchOptions,
   MessageEventType
-} from '@hcengineering/communication-sdk-types'
+} from '@velcode/communication-sdk-types'
 import {
   type FindNotificationContextParams,
   type NotificationContext,
@@ -40,8 +40,8 @@ import {
   FindMessagesMetaParams,
   FindMessagesGroupParams,
   MessagesGroup
-} from '@hcengineering/communication-types'
-import { retry } from '@hcengineering/communication-shared'
+} from '@velcode/communication-types'
+import { retry } from '@velcode/communication-shared'
 
 import { extractJson } from './utils'
 import type { RestClient } from './types'

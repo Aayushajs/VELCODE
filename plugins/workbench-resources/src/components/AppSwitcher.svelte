@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { AccountRole, getCurrentAccount, type Ref } from '@hcengineering/core'
-  import type { Application } from '@hcengineering/workbench'
-  import { createQuery } from '@hcengineering/presentation'
-  import workbench from '@hcengineering/workbench'
+  import core, { AccountRole, getCurrentAccount, type Ref } from '@velcode/core'
+  import type { Application } from '@velcode/workbench'
+  import { createQuery } from '@velcode/presentation'
+  import workbench from '@velcode/workbench'
   import { hideApplication, isAllowedToRole, showApplication } from '../utils'
-  import { Loading, IconCheck, Label, Icon } from '@hcengineering/ui'
-  import { getMetadata } from '@hcengineering/platform'
+  import { Loading, IconCheck, Label, Icon } from '@velcode/ui'
+  import { getMetadata } from '@velcode/platform'
   // import Drag from './icons/Drag.svelte'
 
   export let apps: Application[] = []

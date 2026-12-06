@@ -11,7 +11,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import activity from '@hcengineering/activity'
+import activity from '@velcode/activity'
 import {
   type CanCreateCardResource,
   type Card,
@@ -32,10 +32,10 @@ import {
   type PermissionObjectClass,
   type Role,
   type Tag
-} from '@hcengineering/card'
-import chunter from '@hcengineering/chunter'
-import communication from '@hcengineering/communication'
-import converter from '@hcengineering/converter'
+} from '@velcode/card'
+import chunter from '@velcode/chunter'
+import communication from '@velcode/communication'
+import converter from '@velcode/converter'
 import core, {
   AccountRole,
   type Blobs,
@@ -53,7 +53,7 @@ import core, {
   type Rank,
   type Ref,
   SortingOrder
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   ArrOf,
   type Builder,
@@ -71,26 +71,26 @@ import {
   TypeRef,
   TypeString,
   UX
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import { TRole as TBaseRole, TClass, TDoc, TMixin, TTypedSpace } from '@hcengineering/model-core'
-import { createPublicLinkAction } from '@hcengineering/model-guest'
-import preference, { TPreference } from '@hcengineering/model-preference'
-import presentation from '@hcengineering/model-presentation'
-import setting from '@hcengineering/model-setting'
-import view, { type Viewlet } from '@hcengineering/model-view'
-import workbench, { WidgetType } from '@hcengineering/model-workbench'
-import notification from '@hcengineering/notification'
-import { type Asset, getEmbeddedLabel, type IntlString, type Resource } from '@hcengineering/platform'
-import time, { type ToDo } from '@hcengineering/time'
-import { PaletteColorIndexes } from '@hcengineering/ui/src/colors'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type BuildModelKey, type ViewOptionModel } from '@hcengineering/view'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import { TRole as TBaseRole, TClass, TDoc, TMixin, TTypedSpace } from '@velcode/model-core'
+import { createPublicLinkAction } from '@velcode/model-guest'
+import preference, { TPreference } from '@velcode/model-preference'
+import presentation from '@velcode/model-presentation'
+import setting from '@velcode/model-setting'
+import view, { type Viewlet } from '@velcode/model-view'
+import workbench, { WidgetType } from '@velcode/model-workbench'
+import notification from '@velcode/notification'
+import { type Asset, getEmbeddedLabel, type IntlString, type Resource } from '@velcode/platform'
+import time, { type ToDo } from '@velcode/time'
+import { PaletteColorIndexes } from '@velcode/ui/src/colors'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type BuildModelKey, type ViewOptionModel } from '@velcode/view'
 import { createActions } from './actions'
 import { defineActionPermissions, definePermissions } from './permissions'
 import card from './plugin'
 
-export { cardId } from '@hcengineering/card'
+export { cardId } from '@velcode/card'
 
 @Model(card.class.MasterTag, core.class.Class)
 export class TMasterTag extends TClass implements MasterTag {

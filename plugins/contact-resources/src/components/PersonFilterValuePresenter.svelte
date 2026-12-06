@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Person } from '@hcengineering/contact'
+  import { Ref } from '@velcode/core'
+  import { Person } from '@velcode/contact'
   import contact from '../plugin'
   import CombineAvatars from './CombineAvatars.svelte'
 

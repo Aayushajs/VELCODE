@@ -1,15 +1,15 @@
 //
 // Copyright @ 2022 Hardcore Engineering Inc.
 //
-import { type Builder } from '@hcengineering/model'
+import { type Builder } from '@velcode/model'
 
-import training from '@hcengineering/model-training'
-import serverTraining from '@hcengineering/server-training'
-import core from '@hcengineering/core'
-import notification from '@hcengineering/notification'
-import serverNotification from '@hcengineering/server-notification'
+import training from '@velcode/model-training'
+import serverTraining from '@velcode/server-training'
+import core from '@velcode/core'
+import notification from '@velcode/notification'
+import serverNotification from '@velcode/server-notification'
 
-export { serverTrainingId } from '@hcengineering/server-training/src/index'
+export { serverTrainingId } from '@velcode/server-training/src/index'
 
 export function createModel (builder: Builder): void {
   builder.mixin(

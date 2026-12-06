@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Contact, Person } from '@hcengineering/contact'
-  import { AssigneeBox } from '@hcengineering/contact-resources'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { ActionIcon, EditBox, Icon, IconDelete, resizeObserver } from '@hcengineering/ui'
-  import { Room, RoomAccess, RoomType, isOffice } from '@hcengineering/love'
+  import contact, { Contact, Person } from '@velcode/contact'
+  import { AssigneeBox } from '@velcode/contact-resources'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { ActionIcon, EditBox, Icon, IconDelete, resizeObserver } from '@velcode/ui'
+  import { Room, RoomAccess, RoomType, isOffice } from '@velcode/love'
   import { createEventDispatcher, onMount } from 'svelte'
   import { cubicOut } from 'svelte/easing'
   import { tweened } from 'svelte/motion'
@@ -26,7 +26,7 @@
   import { infos, lockedRoom } from '../stores'
   import { RoomSide, shadowNormal } from '../types'
   import { getRoomLabel } from '../utils'
-  import { IntlString } from '@hcengineering/platform'
+  import { IntlString } from '@velcode/platform'
 
   export let room: Room
   export let cellSize: number

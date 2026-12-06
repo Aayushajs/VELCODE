@@ -13,20 +13,20 @@
 // limitations under the License.
 //
 
-import { type Domain, IndexKind, type Ref } from '@hcengineering/core'
-import { type Category, type Product, type Variant, inventoryId } from '@hcengineering/inventory'
-import { type Builder, Collection, Index, Model, Prop, TypeRef, TypeString, UX } from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import core, { TAttachedDoc } from '@hcengineering/model-core'
-import { createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import setting from '@hcengineering/setting'
-import view, { type Viewlet } from '@hcengineering/view'
-import chunter from '@hcengineering/model-chunter'
-import activity from '@hcengineering/activity'
+import { type Domain, IndexKind, type Ref } from '@velcode/core'
+import { type Category, type Product, type Variant, inventoryId } from '@velcode/inventory'
+import { type Builder, Collection, Index, Model, Prop, TypeRef, TypeString, UX } from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import core, { TAttachedDoc } from '@velcode/model-core'
+import { createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import setting from '@velcode/setting'
+import view, { type Viewlet } from '@velcode/view'
+import chunter from '@velcode/model-chunter'
+import activity from '@velcode/activity'
 
 import inventory from './plugin'
-export { inventoryId } from '@hcengineering/inventory'
+export { inventoryId } from '@velcode/inventory'
 export { inventoryOperation } from './migration'
 export { default } from './plugin'
 

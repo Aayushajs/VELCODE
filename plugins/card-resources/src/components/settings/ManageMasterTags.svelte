@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import { clearSettingsStore } from '@hcengineering/setting-resources'
+  import { MasterTag } from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import { clearSettingsStore } from '@velcode/setting-resources'
   import {
     Icon,
     IconOpenedArrow,
@@ -25,10 +25,10 @@
     getCurrentResolvedLocation,
     navigate,
     resolvedLocationStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { onDestroy } from 'svelte'
   import card from '../../plugin'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
 
   export let categoryName: string
 

@@ -17,9 +17,9 @@
 
 <script lang="ts" context="module">
   import type { ComponentProps } from 'svelte'
-  import type { IntlString } from '@hcengineering/platform'
-  import { StateTag, StateType } from '@hcengineering/ui'
-  import { ProductVersionState } from '@hcengineering/products'
+  import type { IntlString } from '@velcode/platform'
+  import { StateTag, StateType } from '@velcode/ui'
+  import { ProductVersionState } from '@velcode/products'
 
   import products from '../../plugin'
 

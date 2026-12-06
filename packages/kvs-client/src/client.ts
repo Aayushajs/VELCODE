@@ -12,8 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { concatLink } from '@hcengineering/core'
-import { PlatformError } from '@hcengineering/platform'
+import { concatLink } from '@velcode/core'
+import { PlatformError } from '@velcode/platform'
 import { KeyValueClient, ListResult } from './types'
 
 /**

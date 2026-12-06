@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { themeStore } from '@hcengineering/theme'
+  import { themeStore } from '@velcode/theme'
   import { updateCustomEmojis, updateUnicodeEmojis } from '../utils'
-  import emojiPlugin from '@hcengineering/emoji'
-  import { createQuery } from '@hcengineering/presentation'
+  import emojiPlugin from '@velcode/emoji'
+  import { createQuery } from '@velcode/presentation'
   let parentElement: HTMLDivElement
 
   const customEmojisQuery = createQuery()

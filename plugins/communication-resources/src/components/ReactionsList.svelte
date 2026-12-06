@@ -13,10 +13,10 @@
 
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { showPopup } from '@hcengineering/ui'
-  import { getCurrentAccount } from '@hcengineering/core'
-  import { Emoji, EmojiData } from '@hcengineering/communication-types'
-  import emojiPlugin from '@hcengineering/emoji'
+  import { showPopup } from '@velcode/ui'
+  import { getCurrentAccount } from '@velcode/core'
+  import { Emoji, EmojiData } from '@velcode/communication-types'
+  import emojiPlugin from '@velcode/emoji'
 
   import ReactionPresenter from './ReactionPresenter.svelte'
 

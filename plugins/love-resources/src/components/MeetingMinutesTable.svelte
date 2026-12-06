@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Floor, Room } from '@hcengineering/love'
-  import { Component } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference, ViewOptions } from '@hcengineering/view'
-  import core, { WithLookup } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  import { Floor, Room } from '@velcode/love'
+  import { Component } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference, ViewOptions } from '@velcode/view'
+  import core, { WithLookup } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
 
   import lovePlg from '../plugin'
 

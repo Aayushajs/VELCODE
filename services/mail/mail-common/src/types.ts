@@ -12,9 +12,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { Card } from '@hcengineering/card'
-import { MessageExtra } from '@hcengineering/communication-types'
-import { OperationDomain, PersonId, PersonUuid, Ref, Space, WorkspaceUuid } from '@hcengineering/core'
+import { Card } from '@velcode/card'
+import { MessageExtra } from '@velcode/communication-types'
+import { OperationDomain, PersonId, PersonUuid, Ref, Space, WorkspaceUuid } from '@velcode/core'
 
 //
 export interface Attachment {

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import card from '@hcengineering/card'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Execution, ExecutionContext, parseContext, Process, Step } from '@hcengineering/process'
-  import { DropdownLabels, DropdownTextItem, Label, Toggle } from '@hcengineering/ui'
+  import card from '@velcode/card'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Execution, ExecutionContext, parseContext, Process, Step } from '@velcode/process'
+  import { DropdownLabels, DropdownTextItem, Label, Toggle } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../../plugin'
   import { getContextMasterTag } from '../../utils'

@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
-import { getClient as getAccountClientRaw, type AccountClient } from '@hcengineering/account-client'
-import contact, { getFirstName, getLastName } from '@hcengineering/contact'
-import { employeeByPersonIdStore } from '@hcengineering/contact-resources'
+import { getClient as getAccountClientRaw, type AccountClient } from '@velcode/account-client'
+import contact, { getFirstName, getLastName } from '@velcode/contact'
+import { employeeByPersonIdStore } from '@velcode/contact-resources'
 import {
   type Class,
   type Doc,
@@ -9,17 +9,17 @@ import {
   type IntegrationKind,
   type PluginConfiguration,
   type Ref
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   getIntegrationClient as getIntegrationClientRaw,
   type IntegrationClient
-} from '@hcengineering/integration-client'
-import login from '@hcengineering/login'
-import { getMetadata } from '@hcengineering/platform'
-import presentation, { getClient } from '@hcengineering/presentation'
-import type { PersonRating } from '@hcengineering/rating'
-import setting from '@hcengineering/setting'
-import { type TemplateDataProvider } from '@hcengineering/templates'
+} from '@velcode/integration-client'
+import login from '@velcode/login'
+import { getMetadata } from '@velcode/platform'
+import presentation, { getClient } from '@velcode/presentation'
+import type { PersonRating } from '@velcode/rating'
+import setting from '@velcode/setting'
+import { type TemplateDataProvider } from '@velcode/templates'
 import { get } from 'svelte/store'
 
 function isEditable (hierarchy: Hierarchy, p: Class<Doc>): boolean {

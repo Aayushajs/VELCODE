@@ -13,7 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
+  import { getClient } from '@velcode/presentation'
   import {
     Process,
     ProcessToDo,
@@ -21,8 +21,8 @@
     SelectedExecutionContext,
     Step,
     parseContext
-  } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  } from '@velcode/process'
+  import { Label } from '@velcode/ui'
   import plugin from '../../plugin'
   import ExecutionContextPresenter from '../attributeEditors/ExecutionContextPresenter.svelte'
 

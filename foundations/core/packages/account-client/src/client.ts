@@ -31,8 +31,8 @@ import {
   WorkspaceMode,
   type WorkspaceUserOperation,
   type WorkspaceUuid
-} from '@hcengineering/core'
-import platform, { PlatformError, Severity, Status, unknownStatus } from '@hcengineering/platform'
+} from '@velcode/core'
+import platform, { PlatformError, Severity, Status, unknownStatus } from '@velcode/platform'
 import type {
   AccountAggregatedInfo,
   ApiTokenInfo,

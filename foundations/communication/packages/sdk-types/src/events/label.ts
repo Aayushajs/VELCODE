@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { CardID, LabelID, CardType, AccountUuid } from '@hcengineering/communication-types'
+import type { CardID, LabelID, CardType, AccountUuid } from '@velcode/communication-types'
 import type { BaseEvent } from './common'
 
 export enum LabelEventType {

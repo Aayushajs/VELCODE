@@ -17,9 +17,9 @@ import {
   type CreateContentRequest,
   type CreateContentResponse,
   decodeDocumentId
-} from '@hcengineering/collaborator-client'
-import { saveCollabJson } from '@hcengineering/collaboration'
-import { type Blob, type Ref, MeasureContext } from '@hcengineering/core'
+} from '@velcode/collaborator-client'
+import { saveCollabJson } from '@velcode/collaboration'
+import { type Blob, type Ref, MeasureContext } from '@velcode/core'
 import { Context } from '../../context'
 import { RpcMethodParams } from '../rpc'
 

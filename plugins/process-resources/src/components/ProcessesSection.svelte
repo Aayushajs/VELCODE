@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { MasterTag } from '@hcengineering/card'
-  import core, { generateId, Ref } from '@hcengineering/core'
-  import { translate } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { Process, State } from '@hcengineering/process'
-  import { makeRank } from '@hcengineering/rank'
+  import { MasterTag } from '@velcode/card'
+  import core, { generateId, Ref } from '@velcode/core'
+  import { translate } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { Process, State } from '@velcode/process'
+  import { makeRank } from '@velcode/rank'
   import {
     ButtonIcon,
     getCurrentLocation,
@@ -28,7 +28,7 @@
     Label,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { getRequiredSlots, importProcess } from '../exporter'
   import process from '../plugin'
   import ImportSlotsPopup from './settings/ImportSlotsPopup.svelte'

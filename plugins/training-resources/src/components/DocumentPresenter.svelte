@@ -16,12 +16,12 @@
 -->
 
 <script lang="ts">
-  import presentation, { NavLink } from '@hcengineering/presentation'
-  import { locationToUrl } from '@hcengineering/ui'
-  import { Document } from '@hcengineering/controlled-documents'
+  import presentation, { NavLink } from '@velcode/presentation'
+  import { locationToUrl } from '@velcode/ui'
+  import { Document } from '@velcode/controlled-documents'
   import { documentRoute } from '../routing/routes/documentRoute'
-  import { getMetadata } from '@hcengineering/platform'
-  import { concatLink } from '@hcengineering/core'
+  import { getMetadata } from '@velcode/platform'
+  import { concatLink } from '@velcode/core'
 
   export let value: Document
 

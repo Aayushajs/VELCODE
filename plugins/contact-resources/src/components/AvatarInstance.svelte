@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Asset } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/theme'
-  import { AnySvelteComponent, ColorDefinition, Icon, IconSize, resizeObserver } from '@hcengineering/ui'
+  import { Asset } from '@velcode/platform'
+  import { themeStore } from '@velcode/theme'
+  import { AnySvelteComponent, ColorDefinition, Icon, IconSize, resizeObserver } from '@velcode/ui'
   import AvatarIcon from './icons/Avatar.svelte'
   import { createEventDispatcher } from 'svelte'
 

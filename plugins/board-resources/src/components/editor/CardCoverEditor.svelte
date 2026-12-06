@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { CardCover } from '@hcengineering/board'
-  import { Button, eventToHTMLElement, Icon, IconAdd, showPopup } from '@hcengineering/ui'
+  import { CardCover } from '@velcode/board'
+  import { Button, eventToHTMLElement, Icon, IconAdd, showPopup } from '@velcode/ui'
   import CardCoverPicker from '../popups/CardCoverPicker.svelte'
   import CardCoverPresenter from '../presenters/CardCoverPresenter.svelte'
 

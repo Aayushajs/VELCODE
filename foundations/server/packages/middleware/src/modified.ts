@@ -18,13 +18,13 @@ import core, {
   systemAccountUuid,
   type SessionData,
   type TxApplyIf
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   BaseMiddleware,
   type Middleware,
   type TxMiddlewareResult,
   type PipelineContext
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 
 /**
  * @public

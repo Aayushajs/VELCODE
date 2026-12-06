@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { MarkupNodeType, nodeDoc, nodeParagraph } from '@hcengineering/text-core'
+import { MarkupNodeType, nodeDoc, nodeParagraph } from '@velcode/text-core'
 import { ServerKit } from '../../kits/server-kit'
 import { jsonToHTML } from '../../markup/utils'
 

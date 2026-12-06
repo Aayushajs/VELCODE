@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { DocumentUpdate, Ref } from '@hcengineering/core'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { Opinion } from '@hcengineering/recruit'
-  import { StyledTextArea } from '@hcengineering/text-editor-resources'
-  import { EditBox } from '@hcengineering/ui'
+  import type { DocumentUpdate, Ref } from '@velcode/core'
+  import { Card, getClient } from '@velcode/presentation'
+  import { Opinion } from '@velcode/recruit'
+  import { StyledTextArea } from '@velcode/text-editor-resources'
+  import { EditBox } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import recruit from '../../plugin'
 

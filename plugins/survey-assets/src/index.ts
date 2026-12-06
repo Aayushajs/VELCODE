@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { addStringsLoader, loadMetadata } from '@hcengineering/platform'
-import survey, { surveyId } from '@hcengineering/survey'
+import { addStringsLoader, loadMetadata } from '@velcode/platform'
+import survey, { surveyId } from '@velcode/survey'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(survey.icon, {

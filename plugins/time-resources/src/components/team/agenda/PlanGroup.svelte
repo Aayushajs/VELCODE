@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
-  import { calendarByIdStore } from '@hcengineering/calendar-resources'
-  import { IdMap } from '@hcengineering/core'
-  import { ToDo, WorkSlot } from '@hcengineering/time'
-  import { getCurrentEmployee } from '@hcengineering/contact'
+  import { Event } from '@velcode/calendar'
+  import { calendarByIdStore } from '@velcode/calendar-resources'
+  import { IdMap } from '@velcode/core'
+  import { ToDo, WorkSlot } from '@velcode/time'
+  import { getCurrentEmployee } from '@velcode/contact'
   import { groupTeamData } from '../utils'
   import PlanPerson from './PlanPerson.svelte'
 

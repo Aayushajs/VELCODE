@@ -14,15 +14,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Board, Card as BoardCard } from '@hcengineering/board'
-  import core, { AttachedData, Ref, SortingOrder, Space, generateId } from '@hcengineering/core'
-  import { OK, Status } from '@hcengineering/platform'
-  import { Card, SpaceSelector, createQuery, getClient } from '@hcengineering/presentation'
-  import { TaskType } from '@hcengineering/task'
-  import { EditBox, Grid, Status as StatusControl } from '@hcengineering/ui'
+  import type { Board, Card as BoardCard } from '@velcode/board'
+  import core, { AttachedData, Ref, SortingOrder, Space, generateId } from '@velcode/core'
+  import { OK, Status } from '@velcode/platform'
+  import { Card, SpaceSelector, createQuery, getClient } from '@velcode/presentation'
+  import { TaskType } from '@velcode/task'
+  import { EditBox, Grid, Status as StatusControl } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import board from '../plugin'
-  import { TaskKindSelector } from '@hcengineering/task-resources'
+  import { TaskKindSelector } from '@velcode/task-resources'
 
   export let space: Ref<Space>
 

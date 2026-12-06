@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import activity, { ActivityMessage } from '@hcengineering/activity'
-  import chunter from '@hcengineering/chunter'
-  import { Class, Doc, getCurrentAccount, groupByArray, Ref, SortingOrder } from '@hcengineering/core'
-  import { DocNotifyContext, InboxNotification, notificationId } from '@hcengineering/notification'
-  import { ActionContext, createQuery, getClient } from '@hcengineering/presentation'
+  import activity, { ActivityMessage } from '@velcode/activity'
+  import chunter from '@velcode/chunter'
+  import { Class, Doc, getCurrentAccount, groupByArray, Ref, SortingOrder } from '@velcode/core'
+  import { DocNotifyContext, InboxNotification, notificationId } from '@velcode/notification'
+  import { ActionContext, createQuery, getClient } from '@velcode/presentation'
   import {
     AnyComponent,
     closePanel,
@@ -33,11 +33,11 @@
     Separator,
     TabItem,
     TabList
-  } from '@hcengineering/ui'
-  import view, { decodeObjectURI } from '@hcengineering/view'
-  import { parseLinkId } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import view, { decodeObjectURI } from '@velcode/view'
+  import { parseLinkId } from '@velcode/view-resources'
   import { get } from 'svelte/store'
-  import { getResource } from '@hcengineering/platform'
+  import { getResource } from '@velcode/platform'
 
   import { InboxNotificationsClientImpl } from '../../inboxNotificationsClient'
   import notification from '../../plugin'

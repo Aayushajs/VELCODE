@@ -16,8 +16,8 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import login from '@hcengineering/login'
-  import { getClient as getAccountClient } from '@hcengineering/account-client'
+  import login from '@velcode/login'
+  import { getClient as getAccountClient } from '@velcode/account-client'
   import {
     ERROR,
     IntlString,
@@ -27,11 +27,11 @@
     Status,
     getMetadata,
     translate
-  } from '@hcengineering/platform'
-  import { EditBox, StylishEdit, ModernDialog } from '@hcengineering/ui'
-  import { getCurrentAccount, SocialIdType } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import contact, { SocialIdentityRef } from '@hcengineering/contact'
+  } from '@velcode/platform'
+  import { EditBox, StylishEdit, ModernDialog } from '@velcode/ui'
+  import { getCurrentAccount, SocialIdType } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import contact, { SocialIdentityRef } from '@velcode/contact'
 
   import documents from '../plugin'
   import StatusControl from './requests/StatusControl.svelte'

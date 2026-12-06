@@ -14,7 +14,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@hcengineering/contact-resources'
+  import { AccountArrayEditor, employeeRefByAccountUuidStore, getAnonymousRefs } from '@velcode/contact-resources'
   import core, {
     getCurrentAccount,
     Ref,
@@ -24,17 +24,17 @@
     WithLookup,
     notEmpty,
     AccountUuid
-  } from '@hcengineering/core'
-  import lead, { Funnel, LeadEvents } from '@hcengineering/lead'
-  import presentation, { getClient, SpaceCreateCard } from '@hcengineering/presentation'
-  import task, { ProjectType } from '@hcengineering/task'
-  import ui, { Component, EditBox, Label, Toggle, ToggleWithLabel } from '@hcengineering/ui'
+  } from '@velcode/core'
+  import lead, { Funnel, LeadEvents } from '@velcode/lead'
+  import presentation, { getClient, SpaceCreateCard } from '@velcode/presentation'
+  import task, { ProjectType } from '@velcode/task'
+  import ui, { Component, EditBox, Label, Toggle, ToggleWithLabel } from '@velcode/ui'
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher } from 'svelte'
 
   import leadRes from '../plugin'
-  import { Analytics } from '@hcengineering/analytics'
-  import view from '@hcengineering/view'
+  import { Analytics } from '@velcode/analytics'
+  import view from '@velcode/view'
 
   export let funnel: Funnel | undefined = undefined
   const dispatch = createEventDispatcher()

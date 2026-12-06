@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import { documentsId } from '@hcengineering/controlled-documents'
-import documents from '@hcengineering/controlled-documents-resources/src/plugin'
-import type { Client, Doc, Ref } from '@hcengineering/core'
-import { type ObjectSearchCategory, type ObjectSearchFactory } from '@hcengineering/model-presentation'
-import { mergeIds, type Resource } from '@hcengineering/platform'
-import { type TagCategory } from '@hcengineering/tags'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import type { ActionCategory, ViewAction, Viewlet, ViewletViewAction } from '@hcengineering/view'
-import { type NotificationType, type NotificationGroup } from '@hcengineering/notification'
-import { type TextActionVisibleFunction, type TextActionFunction } from '@hcengineering/text-editor'
+import { documentsId } from '@velcode/controlled-documents'
+import documents from '@velcode/controlled-documents-resources/src/plugin'
+import type { Client, Doc, Ref } from '@velcode/core'
+import { type ObjectSearchCategory, type ObjectSearchFactory } from '@velcode/model-presentation'
+import { mergeIds, type Resource } from '@velcode/platform'
+import { type TagCategory } from '@velcode/tags'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import type { ActionCategory, ViewAction, Viewlet, ViewletViewAction } from '@velcode/view'
+import { type NotificationType, type NotificationGroup } from '@velcode/notification'
+import { type TextActionVisibleFunction, type TextActionFunction } from '@velcode/text-editor'
 
 export default mergeIds(documentsId, documents, {
   component: {

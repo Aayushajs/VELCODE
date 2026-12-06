@@ -14,10 +14,10 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import { ModernEditbox, ButtonMenu, Label, Modal, TextArea, Toggle } from '@hcengineering/ui'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import core, { AccountRole, getCurrentAccount, setWorkspaceGuestAutoJoinRoles } from '@hcengineering/core'
-  import contact, { getCurrentEmployee } from '@hcengineering/contact'
+  import { ModernEditbox, ButtonMenu, Label, Modal, TextArea, Toggle } from '@velcode/ui'
+  import presentation, { getClient } from '@velcode/presentation'
+  import core, { AccountRole, getCurrentAccount, setWorkspaceGuestAutoJoinRoles } from '@velcode/core'
+  import contact, { getCurrentEmployee } from '@velcode/contact'
 
   import Lock from '../../icons/Lock.svelte'
   import chunter from '../../../plugin'

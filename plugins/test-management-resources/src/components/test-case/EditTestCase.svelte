@@ -15,13 +15,13 @@
 <script lang="ts">
   import { createEventDispatcher, onMount } from 'svelte'
 
-  import { AttachmentStyleBoxCollabEditor } from '@hcengineering/attachment-resources'
-  import { ActionContext, createQuery, getClient } from '@hcengineering/presentation'
-  import { type Class, type Ref } from '@hcengineering/core'
-  import { TestCase } from '@hcengineering/test-management'
-  import { Panel } from '@hcengineering/panel'
-  import { EditBox, Breadcrumb } from '@hcengineering/ui'
-  import { DocAttributeBar } from '@hcengineering/view-resources'
+  import { AttachmentStyleBoxCollabEditor } from '@velcode/attachment-resources'
+  import { ActionContext, createQuery, getClient } from '@velcode/presentation'
+  import { type Class, type Ref } from '@velcode/core'
+  import { TestCase } from '@velcode/test-management'
+  import { Panel } from '@velcode/panel'
+  import { EditBox, Breadcrumb } from '@velcode/ui'
+  import { DocAttributeBar } from '@velcode/view-resources'
 
   import testManagement from '../../plugin'
 

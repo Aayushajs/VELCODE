@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import contact from '@hcengineering/contact'
+import activity from '@velcode/activity'
+import contact from '@velcode/contact'
 import documentsPlugin, {
   type ControlledDocument,
   documentsId,
@@ -25,27 +25,27 @@ import documentsPlugin, {
   type ProjectDocument,
   type ChangeControl,
   type DocumentRequest
-} from '@hcengineering/controlled-documents'
-import exportPlugin from '@hcengineering/export'
-import { type Builder } from '@hcengineering/model'
-import chunter from '@hcengineering/model-chunter'
-import core from '@hcengineering/model-core'
-import { generateClassNotificationTypes } from '@hcengineering/model-notification'
-import presentation from '@hcengineering/model-presentation'
-import print from '@hcengineering/model-print'
-import request from '@hcengineering/model-request'
-import tracker from '@hcengineering/model-tracker'
-import view, { classPresenter, createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import converter from '@hcengineering/converter'
-import notification from '@hcengineering/notification'
-import contacts from '@hcengineering/model-contact'
-import setting from '@hcengineering/setting'
-import tags from '@hcengineering/tags'
-import textEditor from '@hcengineering/text-editor'
+} from '@velcode/controlled-documents'
+import exportPlugin from '@velcode/export'
+import { type Builder } from '@velcode/model'
+import chunter from '@velcode/model-chunter'
+import core from '@velcode/model-core'
+import { generateClassNotificationTypes } from '@velcode/model-notification'
+import presentation from '@velcode/model-presentation'
+import print from '@velcode/model-print'
+import request from '@velcode/model-request'
+import tracker from '@velcode/model-tracker'
+import view, { classPresenter, createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import converter from '@velcode/converter'
+import notification from '@velcode/notification'
+import contacts from '@velcode/model-contact'
+import setting from '@velcode/setting'
+import tags from '@velcode/tags'
+import textEditor from '@velcode/text-editor'
 
-import { AccountRole, type ClassCollaborators, type Class, type Doc, type Lookup, type Ref } from '@hcengineering/core'
-import { type Action } from '@hcengineering/view'
+import { AccountRole, type ClassCollaborators, type Class, type Doc, type Lookup, type Ref } from '@velcode/core'
+import { type Action } from '@velcode/view'
 import { definePermissions } from './permissions'
 import documents from './plugin'
 import { defineSpaceType } from './spaceType'
@@ -76,7 +76,7 @@ import {
   TTypeDocumentState
 } from './types'
 
-export { documentsId } from '@hcengineering/controlled-documents/src/index'
+export { documentsId } from '@velcode/controlled-documents/src/index'
 export * from './types'
 
 function defineRelationMetadata (builder: Builder): void {

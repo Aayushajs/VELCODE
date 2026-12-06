@@ -13,14 +13,14 @@
 // limitations under the License.
 //
 
-import { newMetrics, type Tx } from '@hcengineering/core'
-import { setMetadata } from '@hcengineering/platform'
-import serverClient from '@hcengineering/server-client'
-import serverToken from '@hcengineering/server-token'
-import { storageConfigFromEnv } from '@hcengineering/server-storage'
-import builder, { getModelVersion } from '@hcengineering/model-all'
-import { initStatisticsContext } from '@hcengineering/server-core'
-import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
+import { newMetrics, type Tx } from '@velcode/core'
+import { setMetadata } from '@velcode/platform'
+import serverClient from '@velcode/server-client'
+import serverToken from '@velcode/server-token'
+import { storageConfigFromEnv } from '@velcode/server-storage'
+import builder, { getModelVersion } from '@velcode/model-all'
+import { initStatisticsContext } from '@velcode/server-core'
+import { configureAnalytics, createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
 import { join } from 'path'
 import {
   registerAdapterFactory,
@@ -29,8 +29,8 @@ import {
   registerStringLoaders,
   registerDestroyFactory,
   setAdapterSecurity
-} from '@hcengineering/server-pipeline'
-import { createPostgresAdapter, createPostgresTxAdapter, createPostgreeDestroyAdapter } from '@hcengineering/postgres'
+} from '@velcode/server-pipeline'
+import { createPostgresAdapter, createPostgresTxAdapter, createPostgreeDestroyAdapter } from '@velcode/postgres'
 
 import config from './config'
 import { createServer, listen } from './server'

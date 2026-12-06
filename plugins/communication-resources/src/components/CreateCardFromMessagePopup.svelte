@@ -14,14 +14,14 @@
 -->
 
 <script lang="ts">
-  import cardPlugin, { Card, MasterTag } from '@hcengineering/card'
-  import { Class, ClassifierKind, Doc, Ref } from '@hcengineering/core'
-  import presentation, { getClient } from '@hcengineering/presentation'
-  import { DropdownIntlItem, Label, Modal, ModernEditbox, NestedDropdown } from '@hcengineering/ui'
+  import cardPlugin, { Card, MasterTag } from '@velcode/card'
+  import { Class, ClassifierKind, Doc, Ref } from '@velcode/core'
+  import presentation, { getClient } from '@velcode/presentation'
+  import { DropdownIntlItem, Label, Modal, ModernEditbox, NestedDropdown } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
-  import { Message } from '@hcengineering/communication-types'
-  import { markupToText } from '@hcengineering/text'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
+  import { Message } from '@velcode/communication-types'
+  import { markupToText } from '@velcode/text'
+  import { getEmbeddedLabel } from '@velcode/platform'
 
   import { toMarkup } from '../utils'
   import { attachCardToMessage } from '../actions'

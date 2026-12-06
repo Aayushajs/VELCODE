@@ -1,8 +1,8 @@
 <script lang="ts">
-  import core, { Class, Doc, Ref, Space, getCurrentAccount } from '@hcengineering/core'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { Button, EditBox, ToggleWithLabel, getCurrentResolvedLocation } from '@hcengineering/ui'
-  import { ViewOptions } from '@hcengineering/view'
+  import core, { Class, Doc, Ref, Space, getCurrentAccount } from '@velcode/core'
+  import { Card, getClient } from '@velcode/presentation'
+  import { Button, EditBox, ToggleWithLabel, getCurrentResolvedLocation } from '@velcode/ui'
+  import { ViewOptions } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
   import { filterStore } from '../../filter'
   import view from '../../plugin'

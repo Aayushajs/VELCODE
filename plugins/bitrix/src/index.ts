@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import type { Class, Mixin, Ref, Space } from '@hcengineering/core'
-import type { Plugin, Resource } from '@hcengineering/platform'
-import { Asset, plugin } from '@hcengineering/platform'
+import type { Class, Mixin, Ref, Space } from '@velcode/core'
+import type { Plugin, Resource } from '@velcode/platform'
+import { Asset, plugin } from '@velcode/platform'
 import { BitrixEntityMapping, BitrixFieldMapping, BitrixSyncDoc } from './types'
 
 /**

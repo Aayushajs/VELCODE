@@ -1,0 +1,10 @@
+{
+  "changes": [
+    {
+      "packageName": "@velcode/account-client",
+      "comment": "Add permission methods",
+      "type": "patch"
+    }
+  ],
+  "packageName": "@velcode/account-client"
+}

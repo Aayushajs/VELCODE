@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import {
   type AccountInfo,
   AccountRole,
@@ -35,15 +35,15 @@ import {
   type WorkspaceMemberInfo,
   type WorkspaceUuid,
   type IntegrationKind
-} from '@hcengineering/core'
-import platform, { getMetadata, PlatformError, Severity, Status, translate } from '@hcengineering/platform'
+} from '@velcode/core'
+import platform, { getMetadata, PlatformError, Severity, Status, translate } from '@velcode/platform'
 import {
   decodeToken,
   decodeTokenVerbose,
   generateToken,
   type PermissionsGrant,
   type Token
-} from '@hcengineering/server-token'
+} from '@velcode/server-token'
 
 import { randomUUID } from 'crypto'
 import { isAdminEmail } from './admin'

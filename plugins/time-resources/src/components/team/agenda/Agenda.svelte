@@ -1,14 +1,14 @@
 <script lang="ts">
-  import { Event, getAllEvents } from '@hcengineering/calendar'
-  import { IdMap, Ref } from '@hcengineering/core'
-  import { Project } from '@hcengineering/task'
-  import { ToDo, WorkSlot } from '@hcengineering/time'
+  import { Event, getAllEvents } from '@velcode/calendar'
+  import { IdMap, Ref } from '@velcode/core'
+  import { Project } from '@velcode/task'
+  import { ToDo, WorkSlot } from '@velcode/time'
   import Border from '../../Border.svelte'
   import Header from '../../Header.svelte'
   import WithTeamData from '../WithTeamData.svelte'
   import { toSlots } from '../utils'
   import DayPlan from './DayPlan.svelte'
-  import { employeeRefByAccountUuidStore } from '@hcengineering/contact-resources'
+  import { employeeRefByAccountUuidStore } from '@velcode/contact-resources'
 
   export let space: Ref<Project>
   export let currentDate: Date

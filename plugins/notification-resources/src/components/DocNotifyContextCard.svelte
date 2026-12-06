@@ -13,20 +13,20 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ButtonIcon, CheckBox, Component, IconMoreV, Label, Loading, showPopup, Spinner } from '@hcengineering/ui'
+  import { ButtonIcon, CheckBox, Component, IconMoreV, Label, Loading, showPopup, Spinner } from '@velcode/ui'
   import notification, {
     ActivityNotificationViewlet,
     DisplayInboxNotification,
     DocNotifyContext,
     InboxNotification
-  } from '@hcengineering/notification'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { getDocTitle, getDocIdentifier, Menu } from '@hcengineering/view-resources'
+  } from '@velcode/notification'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { getDocTitle, getDocIdentifier, Menu } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
-  import { AccountRole, Class, Doc, getCurrentAccount, Ref, WithLookup } from '@hcengineering/core'
-  import chunter from '@hcengineering/chunter'
-  import { getPersonRefsByPersonIds } from '@hcengineering/contact-resources'
-  import { Person } from '@hcengineering/contact'
+  import { AccountRole, Class, Doc, getCurrentAccount, Ref, WithLookup } from '@velcode/core'
+  import chunter from '@velcode/chunter'
+  import { getPersonRefsByPersonIds } from '@velcode/contact-resources'
+  import { Person } from '@velcode/contact'
 
   import InboxNotificationPresenter from './inbox/InboxNotificationPresenter.svelte'
   import NotifyContextIcon from './NotifyContextIcon.svelte'

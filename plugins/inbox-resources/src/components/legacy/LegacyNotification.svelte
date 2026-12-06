@@ -19,9 +19,9 @@
     DisplayInboxNotification,
     MentionInboxNotification,
     ReactionInboxNotification
-  } from '@hcengineering/notification'
-  import { Doc } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
+  } from '@velcode/notification'
+  import { Doc } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
 
   import ActivityInboxNotificationPresenter from './ActivityInboxNotificationPresenter.svelte'
   import MentionInboxNotificationPresenter from './MentionInboxNotificationPresenter.svelte'

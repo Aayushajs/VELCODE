@@ -8,14 +8,14 @@ import {
   Space,
   Class,
   PersonId
-} from '@hcengineering/core'
-import { StorageAdapter } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { StorageAdapter } from '@velcode/server-core'
 import { gmail_v1 } from 'googleapis'
 import { AttachmentHandler } from '../message/attachments'
-import type { Attachment as AttachedFile } from '@hcengineering/mail-common'
-import attachment, { Attachment } from '@hcengineering/attachment'
+import type { Attachment as AttachedFile } from '@velcode/mail-common'
+import attachment, { Attachment } from '@velcode/attachment'
 import { decode64, encode64 } from '../base64'
-import { WorkspaceLoginInfo } from '@hcengineering/account-client'
+import { WorkspaceLoginInfo } from '@velcode/account-client'
 
 jest.mock('../config')
 

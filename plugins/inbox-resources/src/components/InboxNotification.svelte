@@ -14,8 +14,8 @@
 -->
 
 <script lang="ts">
-  import { Notification, NotificationType } from '@hcengineering/communication-types'
-  import { Card } from '@hcengineering/card'
+  import { Notification, NotificationType } from '@velcode/communication-types'
+  import { Card } from '@velcode/card'
 
   import MessageNotification from './MessageNotification.svelte'
   import ReactionNotification from './ReactionNotification.svelte'

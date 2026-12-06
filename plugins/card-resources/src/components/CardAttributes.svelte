@@ -13,19 +13,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { PermissionsStore } from '@hcengineering/contact'
-  import { permissionsStore } from '@hcengineering/contact-resources'
-  import core, { AnyAttribute, Class, Doc, Ref, toRank, TypedSpace } from '@hcengineering/core'
-  import notification from '@hcengineering/notification'
+  import { Card } from '@velcode/card'
+  import { PermissionsStore } from '@velcode/contact'
+  import { permissionsStore } from '@velcode/contact-resources'
+  import core, { AnyAttribute, Class, Doc, Ref, toRank, TypedSpace } from '@velcode/core'
+  import notification from '@velcode/notification'
   import {
     AttributeBarEditor,
     createQuery,
     getClient,
     isCollectionAttr,
     KeyedAttribute
-  } from '@hcengineering/presentation'
-  import { canChangeAttribute } from '@hcengineering/view-resources'
+  } from '@velcode/presentation'
+  import { canChangeAttribute } from '@velcode/view-resources'
 
   export let object: Card
   export let _class: Ref<Class<Doc>>

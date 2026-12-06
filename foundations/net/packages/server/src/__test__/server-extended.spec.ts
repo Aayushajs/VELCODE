@@ -1,4 +1,4 @@
-import { NetworkClientImpl } from '@hcengineering/network-client'
+import { NetworkClientImpl } from '@velcode/network-client'
 import {
   AgentImpl,
   containerUuid,
@@ -11,7 +11,7 @@ import {
   type GetOptions,
   type Container,
   type ClientUuid
-} from '@hcengineering/network-core'
+} from '@velcode/network-core'
 import { NetworkServer } from '../server'
 
 class MockContainer implements Container {

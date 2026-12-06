@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import chunter from '@hcengineering/chunter'
-import core, { type Markup, type Timestamp, type PersonId, generateId, getCurrentAccount } from '@hcengineering/core'
-import { getResource } from '@hcengineering/platform'
-import { type ActionContext } from '@hcengineering/presentation'
-import type { AnySvelteComponent } from '@hcengineering/ui'
+import chunter from '@velcode/chunter'
+import core, { type Markup, type Timestamp, type PersonId, generateId, getCurrentAccount } from '@velcode/core'
+import { getResource } from '@velcode/platform'
+import { type ActionContext } from '@velcode/presentation'
+import type { AnySvelteComponent } from '@velcode/ui'
 import { type Editor, Extension } from '@tiptap/core'
 import { type Node } from '@tiptap/pm/model'
 import {

@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Card, MasterTag, Tag } from '@hcengineering/card'
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Process } from '@hcengineering/process'
-  import { Label } from '@hcengineering/ui'
+  import { Card, MasterTag, Tag } from '@velcode/card'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Process } from '@velcode/process'
+  import { Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import process from '../plugin'
   import { createExecution } from '../utils'

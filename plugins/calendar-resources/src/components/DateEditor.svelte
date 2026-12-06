@@ -24,8 +24,8 @@
     eventToHTMLElement,
     getUserTimezone,
     showPopup
-  } from '@hcengineering/ui'
-  import { FixedColumn } from '@hcengineering/view-resources'
+  } from '@velcode/ui'
+  import { FixedColumn } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import DateLocalePresenter from './DateLocalePresenter.svelte'
 

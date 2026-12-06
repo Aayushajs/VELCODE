@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Photo } from '@hcengineering/attachment'
-  import { Class, Doc, Ref, Space, type WithLookup } from '@hcengineering/core'
-  import { setPlatformStatus, unknownError } from '@hcengineering/platform'
-  import { createQuery, getBlobRef, getClient, uploadFile } from '@hcengineering/presentation'
-  import { Button, IconAdd, Label, Spinner } from '@hcengineering/ui'
+  import { Photo } from '@velcode/attachment'
+  import { Class, Doc, Ref, Space, type WithLookup } from '@velcode/core'
+  import { setPlatformStatus, unknownError } from '@velcode/platform'
+  import { createQuery, getBlobRef, getClient, uploadFile } from '@velcode/presentation'
+  import { Button, IconAdd, Label, Spinner } from '@velcode/ui'
   import attachment from '../plugin'
   import { showAttachmentPreviewPopup } from '../utils'
   import UploadDuo from './icons/UploadDuo.svelte'

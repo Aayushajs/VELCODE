@@ -15,9 +15,9 @@
 //
 -->
 <script lang="ts">
-  import { Component } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import { CollaborationUser } from '@hcengineering/text-editor'
+  import { Component } from '@velcode/ui'
+  import view from '@velcode/view'
+  import { CollaborationUser } from '@velcode/text-editor'
 
   export let user: CollaborationUser
 </script>

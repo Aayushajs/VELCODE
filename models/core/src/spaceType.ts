@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { ArrOf, Prop, TypeString, type Builder } from '@hcengineering/model'
-import { type Asset } from '@hcengineering/platform'
-import { getRoleAttributeLabel } from '@hcengineering/core'
+import { ArrOf, Prop, TypeString, type Builder } from '@velcode/model'
+import { type Asset } from '@velcode/platform'
+import { getRoleAttributeLabel } from '@velcode/core'
 
 import { TSpacesTypeData, TTxAccessLevel } from './security'
 import core from './component'

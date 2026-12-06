@@ -6,10 +6,10 @@
     CopyValueOperation,
     Fields,
     MappingOperation
-  } from '@hcengineering/bitrix'
-  import core, { AnyAttribute } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Button, DropdownLabels, EditBox, IconActivity, IconAdd, IconClose, IconDelete } from '@hcengineering/ui'
+  } from '@velcode/bitrix'
+  import core, { AnyAttribute } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Button, DropdownLabels, EditBox, IconActivity, IconAdd, IconClose, IconDelete } from '@velcode/ui'
   import bitrix from '../../plugin'
 
   export let mapping: BitrixEntityMapping

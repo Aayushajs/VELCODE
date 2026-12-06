@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Icon, IconEdit, Component } from '@hcengineering/ui'
-  import { ObjectPresenter } from '@hcengineering/view-resources'
-  import { getClient } from '@hcengineering/presentation'
-  import { Doc, Ref, Space } from '@hcengineering/core'
-  import { AttributeModel } from '@hcengineering/view'
-  import { DocAttributeUpdates, DocUpdateMessageViewlet } from '@hcengineering/activity'
+  import { Icon, IconEdit, Component } from '@velcode/ui'
+  import { ObjectPresenter } from '@velcode/view-resources'
+  import { getClient } from '@velcode/presentation'
+  import { Doc, Ref, Space } from '@velcode/core'
+  import { AttributeModel } from '@velcode/view'
+  import { DocAttributeUpdates, DocUpdateMessageViewlet } from '@velcode/activity'
 
   import { getAttributeValues } from '../../../activityMessagesUtils'
 

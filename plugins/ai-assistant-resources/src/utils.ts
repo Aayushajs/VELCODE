@@ -12,15 +12,15 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { getMetadata } from '@hcengineering/platform'
-import presentation from '@hcengineering/presentation'
-import login from '@hcengineering/login'
-import { aiAssistantIntegrationKind } from '@hcengineering/ai-assistant'
+import { getMetadata } from '@velcode/platform'
+import presentation from '@velcode/presentation'
+import login from '@velcode/login'
+import { aiAssistantIntegrationKind } from '@velcode/ai-assistant'
 import {
   getIntegrationClient as getIntegrationClientRaw,
   type IntegrationClient
-} from '@hcengineering/integration-client'
-import { getClient as getAccountClientRaw, type AccountClient } from '@hcengineering/account-client'
+} from '@velcode/integration-client'
+import { getClient as getAccountClientRaw, type AccountClient } from '@velcode/account-client'
 
 export async function getIntegrationClient (): Promise<IntegrationClient> {
   const accountsUrl = getMetadata(login.metadata.AccountsUrl)

@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Class } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Task } from '@hcengineering/task'
-  import { Button, Icon, Label, showPanel } from '@hcengineering/ui'
-  import view, { ObjectPanel } from '@hcengineering/view'
-  import { ToDo } from '@hcengineering/time'
+  import { Class } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Task } from '@velcode/task'
+  import { Button, Icon, Label, showPanel } from '@velcode/ui'
+  import view, { ObjectPanel } from '@velcode/view'
+  import { ToDo } from '@velcode/time'
   import time from '../plugin'
   import WorkItemPresenter from './WorkItemPresenter.svelte'
 

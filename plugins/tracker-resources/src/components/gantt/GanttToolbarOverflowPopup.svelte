@@ -13,11 +13,11 @@
   current values — while the popup is open.
 -->
 <script lang="ts">
-  import { Label } from '@hcengineering/ui'
+  import { Label } from '@velcode/ui'
   import tracker from '../../plugin'
   import GanttToolbarTiers from './GanttToolbarTiers.svelte'
   import { ganttToolbarSnapshot } from './ganttToolbarStore'
-  import type { ToolbarTier } from '@hcengineering/gantt'
+  import type { ToolbarTier } from '@velcode/gantt'
 
   export let tiers: readonly ToolbarTier[] = []
 </script>

@@ -10,7 +10,7 @@ import {
   getFirstName,
   getLastName,
   formatName
-} from '@hcengineering/contact'
+} from '@velcode/contact'
 import {
   AccountRole,
   type AccountUuid,
@@ -29,7 +29,7 @@ import {
   SortingOrder,
   type Space,
   type TxCUD
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   createDefaultSpace,
   type MigrateOperation,
@@ -40,12 +40,12 @@ import {
   type ModelLogger,
   tryMigrate,
   tryUpgrade
-} from '@hcengineering/model'
-import { makeRank } from '@hcengineering/rank'
-import activity, { DOMAIN_ACTIVITY } from '@hcengineering/model-activity'
-import core, { getAccountsFromTxes, getSocialIdBySocialKey, getSocialKeyByOldEmail } from '@hcengineering/model-core'
-import { DOMAIN_VIEW } from '@hcengineering/model-view'
-import card, { type Card, DOMAIN_CARD } from '@hcengineering/card'
+} from '@velcode/model'
+import { makeRank } from '@velcode/rank'
+import activity, { DOMAIN_ACTIVITY } from '@velcode/model-activity'
+import core, { getAccountsFromTxes, getSocialIdBySocialKey, getSocialKeyByOldEmail } from '@velcode/model-core'
+import { DOMAIN_VIEW } from '@velcode/model-view'
+import card, { type Card, DOMAIN_CARD } from '@velcode/card'
 
 import contact, { contactId, DOMAIN_CHANNEL, DOMAIN_CONTACT } from './index'
 

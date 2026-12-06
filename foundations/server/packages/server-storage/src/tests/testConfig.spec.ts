@@ -1,6 +1,6 @@
-import type { MinioConfig } from '@hcengineering/minio'
-import type { S3Config } from '@hcengineering/s3'
-import type { StorageConfiguration } from '@hcengineering/server-core'
+import type { MinioConfig } from '@velcode/minio'
+import type { S3Config } from '@velcode/s3'
+import type { StorageConfiguration } from '@velcode/server-core'
 import { parseStorageEnv } from '../starter'
 
 describe('config-parse', () => {

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { FindLabelsParams, Label } from '@hcengineering/communication-types'
+import type { FindLabelsParams, Label } from '@velcode/communication-types'
 import {
   CardEventType,
   CreateLabelEvent,
@@ -25,8 +25,8 @@ import {
   RemoveCardEvent,
   RemoveLabelEvent,
   UpdateCardTypeEvent
-} from '@hcengineering/communication-sdk-types'
-import { type HulylakeWorkspaceClient } from '@hcengineering/hulylake-client'
+} from '@velcode/communication-sdk-types'
+import { type HulylakeWorkspaceClient } from '@velcode/hulylake-client'
 
 import { QueryResult } from '../result'
 import { type Query, type QueryId, QueryOptions } from '../types'

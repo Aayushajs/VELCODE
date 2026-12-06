@@ -1,11 +1,11 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // Licensed under the Eclipse Public License, Version 2.0
 
-import core, { type Class, type Doc, type Ref } from '@hcengineering/core'
-import { Builder } from '@hcengineering/model'
-import { createModel as createCoreModel } from '@hcengineering/model-core'
-import task, { TProject, TTask } from '@hcengineering/model-task'
-import tags from '@hcengineering/model-tags'
+import core, { type Class, type Doc, type Ref } from '@velcode/core'
+import { Builder } from '@velcode/model'
+import { createModel as createCoreModel } from '@velcode/model-core'
+import task, { TProject, TTask } from '@velcode/model-task'
+import tags from '@velcode/model-tags'
 
 import recruit from '../plugin'
 import { TApplicant, TVacancy } from '../types'

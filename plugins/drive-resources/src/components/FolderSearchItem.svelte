@@ -14,9 +14,9 @@
 //
 -->
 <script lang="ts">
-  import { WithLookup } from '@hcengineering/core'
-  import drive, { Folder } from '@hcengineering/drive'
-  import { Icon } from '@hcengineering/ui'
+  import { WithLookup } from '@velcode/core'
+  import drive, { Folder } from '@velcode/drive'
+  import { Icon } from '@velcode/ui'
 
   export let value: WithLookup<Folder>
 </script>

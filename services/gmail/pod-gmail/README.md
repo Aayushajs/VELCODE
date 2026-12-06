@@ -91,11 +91,11 @@ The service integrates with:
 ## Dependencies
 
 ### Core Dependencies
-- @hcengineering/core
-- @hcengineering/server-core
-- @hcengineering/server-client
-- @hcengineering/server-token
-- @hcengineering/gmail
+- @velcode/core
+- @velcode/server-core
+- @velcode/server-client
+- @velcode/server-token
+- @velcode/gmail
 
 ### External Dependencies
 - googleapis

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import contact, { Contact, Employee, formatName, getName, Person } from '@hcengineering/contact'
+import contact, { Contact, Employee, formatName, getName, Person } from '@velcode/contact'
 import core, {
   Doc,
   PersonId,
@@ -27,19 +27,19 @@ import core, {
   TxProcessor,
   TxRemoveDoc,
   TxUpdateDoc
-} from '@hcengineering/core'
-import gmail from '@hcengineering/gmail'
-import hr, { Department, fromTzDate, PublicHoliday, Request, Staff, tzDateEqual } from '@hcengineering/hr'
-import notification, { NotificationType } from '@hcengineering/notification'
-import { translate } from '@hcengineering/platform'
-import { TriggerControl } from '@hcengineering/server-core'
-import { getEmployee, getSocialStrings } from '@hcengineering/server-contact'
-import { sendEmailNotification } from '@hcengineering/server-gmail-resources'
+} from '@velcode/core'
+import gmail from '@velcode/gmail'
+import hr, { Department, fromTzDate, PublicHoliday, Request, Staff, tzDateEqual } from '@velcode/hr'
+import notification, { NotificationType } from '@velcode/notification'
+import { translate } from '@velcode/platform'
+import { TriggerControl } from '@velcode/server-core'
+import { getEmployee, getSocialStrings } from '@velcode/server-contact'
+import { sendEmailNotification } from '@velcode/server-gmail-resources'
 import {
   getContentByTemplate,
   getNotificationProviderControl,
   isAllowed
-} from '@hcengineering/server-notification-resources'
+} from '@velcode/server-notification-resources'
 
 async function getOldDepartment (
   currentTx: TxMixin<Employee, Staff>,

@@ -13,15 +13,15 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Ref, type WithLookup } from '@hcengineering/core'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import { createFileVersion, type File as DriveFile, type FileVersion } from '@hcengineering/drive'
-  import { Panel } from '@hcengineering/panel'
-  import { createQuery, getClient, getFileUrl } from '@hcengineering/presentation'
-  import { Button, IconMoreH } from '@hcengineering/ui'
-  import { FileUploadCallbackParams, showFilesUploadPopup } from '@hcengineering/uploader'
-  import view from '@hcengineering/view'
-  import { canChangeDoc, showMenu } from '@hcengineering/view-resources'
+  import { type Ref, type WithLookup } from '@velcode/core'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import { createFileVersion, type File as DriveFile, type FileVersion } from '@velcode/drive'
+  import { Panel } from '@velcode/panel'
+  import { createQuery, getClient, getFileUrl } from '@velcode/presentation'
+  import { Button, IconMoreH } from '@velcode/ui'
+  import { FileUploadCallbackParams, showFilesUploadPopup } from '@velcode/uploader'
+  import view from '@velcode/view'
+  import { canChangeDoc, showMenu } from '@velcode/view-resources'
 
   import EditFile from './EditFile.svelte'
   import FileAside from './FileAside.svelte'

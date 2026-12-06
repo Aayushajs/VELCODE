@@ -14,12 +14,12 @@
 -->
 
 <script lang="ts">
-  import { Card } from '@hcengineering/card'
-  import { Attachments } from '@hcengineering/attachment-resources'
+  import { Card } from '@velcode/card'
+  import { Attachments } from '@velcode/attachment-resources'
   import { createEventDispatcher, onMount } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import { canChangeDoc } from '@hcengineering/view-resources'
-  import { permissionsStore } from '@hcengineering/contact-resources'
+  import { getClient } from '@velcode/presentation'
+  import { canChangeDoc } from '@velcode/view-resources'
+  import { permissionsStore } from '@velcode/contact-resources'
 
   export let readonly: boolean = false
   export let doc: Card

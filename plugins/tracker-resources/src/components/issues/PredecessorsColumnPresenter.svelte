@@ -3,11 +3,11 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import type { Ref } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import type { Issue, IssueRelation } from '@hcengineering/tracker'
-  import { tooltip } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import type { Ref } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import type { Issue, IssueRelation } from '@velcode/tracker'
+  import { tooltip } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
   import tracker from '../../plugin'
   import { kindCode, signedLag } from '../gantt/lib/predecessor-format'
   import { sortPredecessorsByIdentifier, splitFirstAndRest } from '../gantt/lib/predecessor-list-format'

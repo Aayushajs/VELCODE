@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Timestamp, type WorkspaceUuid } from '@hcengineering/core'
-  import presentation, { copyTextToClipboard } from '@hcengineering/presentation'
-  import { type IntlString } from '@hcengineering/platform'
-  import view from '@hcengineering/view'
+  import { type Timestamp, type WorkspaceUuid } from '@velcode/core'
+  import presentation, { copyTextToClipboard } from '@velcode/presentation'
+  import { type IntlString } from '@velcode/platform'
+  import view from '@velcode/view'
   import {
     DropdownLabelsIntl,
     type DropdownIntlItem,
@@ -26,9 +26,9 @@
     ModernEditbox,
     Dropdown,
     ticker
-  } from '@hcengineering/ui'
-  import setting from '@hcengineering/setting'
-  import { Analytics } from '@hcengineering/analytics'
+  } from '@velcode/ui'
+  import setting from '@velcode/setting'
+  import { Analytics } from '@velcode/analytics'
   import { createEventDispatcher, onMount } from 'svelte'
   import { getAccountClient } from '../utils'
 

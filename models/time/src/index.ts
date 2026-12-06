@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import activity from '@hcengineering/activity'
-import board from '@hcengineering/board'
-import calendarPlugin, { type Visibility } from '@hcengineering/calendar'
-import contactPlugin, { type Employee } from '@hcengineering/contact'
+import activity from '@velcode/activity'
+import board from '@velcode/board'
+import calendarPlugin, { type Visibility } from '@velcode/calendar'
+import contactPlugin, { type Employee } from '@velcode/contact'
 import {
   AccountRole,
   DOMAIN_MODEL,
@@ -30,8 +30,8 @@ import {
   type Space,
   type Timestamp,
   type Type
-} from '@hcengineering/core'
-import lead from '@hcengineering/lead'
+} from '@velcode/core'
+import lead from '@velcode/lead'
 import {
   Collection,
   Hidden,
@@ -46,16 +46,16 @@ import {
   type Builder,
   TypeMarkup,
   TypeRank
-} from '@hcengineering/model'
-import { TEvent } from '@hcengineering/model-calendar'
-import core, { TAttachedDoc, TClass, TDoc, TType } from '@hcengineering/model-core'
-import document from '@hcengineering/model-document'
-import tracker from '@hcengineering/model-tracker'
-import view, { createAction } from '@hcengineering/model-view'
-import workbench from '@hcengineering/model-workbench'
-import notification, { type NotificationGroup } from '@hcengineering/notification'
-import recruit from '@hcengineering/recruit'
-import tags from '@hcengineering/tags'
+} from '@velcode/model'
+import { TEvent } from '@velcode/model-calendar'
+import core, { TAttachedDoc, TClass, TDoc, TType } from '@velcode/model-core'
+import document from '@velcode/model-document'
+import tracker from '@velcode/model-tracker'
+import view, { createAction } from '@velcode/model-view'
+import workbench from '@velcode/model-workbench'
+import notification, { type NotificationGroup } from '@velcode/notification'
+import recruit from '@velcode/recruit'
+import tags from '@velcode/tags'
 import {
   timeId,
   type ItemPresenter,
@@ -65,15 +65,15 @@ import {
   type TodoAutomationHelper,
   type TodoDoneTester,
   type WorkSlot
-} from '@hcengineering/time'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
+} from '@velcode/time'
+import { type AnyComponent } from '@velcode/ui/src/types'
 
-import type { Resource } from '@hcengineering/platform'
-import type { Rank } from '@hcengineering/task'
-import task from '@hcengineering/task'
+import type { Resource } from '@velcode/platform'
+import type { Rank } from '@velcode/task'
+import task from '@velcode/task'
 import time from './plugin'
 
-export { timeId } from '@hcengineering/time'
+export { timeId } from '@velcode/time'
 export { default } from './plugin'
 
 export const DOMAIN_TIME = 'time' as Domain

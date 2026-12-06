@@ -39,8 +39,8 @@ import {
   type Tx,
   type TxResult,
   type WithLookup
-} from '@hcengineering/core'
-import { PlatformError, type Status, unknownError } from '@hcengineering/platform'
+} from '@velcode/core'
+import { PlatformError, type Status, unknownError } from '@velcode/platform'
 
 import { AuthOptions } from '../types'
 import { getWorkspaceToken } from '../utils'

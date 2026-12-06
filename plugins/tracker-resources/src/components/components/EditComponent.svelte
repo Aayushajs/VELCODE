@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { AttachmentStyleBoxEditor } from '@hcengineering/attachment-resources'
-  import { getClient, getDocRules } from '@hcengineering/presentation'
-  import { Component } from '@hcengineering/tracker'
-  import { EditBox, getPlatformColor, getPlatformColors, Label, showPopup, themeStore } from '@hcengineering/ui'
+  import { AttachmentStyleBoxEditor } from '@velcode/attachment-resources'
+  import { getClient, getDocRules } from '@velcode/presentation'
+  import { Component } from '@velcode/tracker'
+  import { EditBox, getPlatformColor, getPlatformColors, Label, showPopup, themeStore } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
-  import { ColorsPopup } from '@hcengineering/view-resources'
+  import { ColorsPopup } from '@velcode/view-resources'
   import tracker from '../../plugin'
   import QueryIssuesList from '../issues/edit/QueryIssuesList.svelte'
 

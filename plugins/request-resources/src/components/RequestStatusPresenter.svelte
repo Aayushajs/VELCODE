@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { IntlString } from '@hcengineering/platform'
-  import { BooleanIcon, Label } from '@hcengineering/ui'
+  import { IntlString } from '@velcode/platform'
+  import { BooleanIcon, Label } from '@velcode/ui'
   import request from '../plugin'
-  import { RequestStatus } from '@hcengineering/request'
+  import { RequestStatus } from '@velcode/request'
 
   export let value: RequestStatus
 

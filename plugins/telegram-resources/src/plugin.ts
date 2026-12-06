@@ -14,10 +14,10 @@
 // limitations under the License.
 //
 
-import { type IntlString, mergeIds } from '@hcengineering/platform'
+import { type IntlString, mergeIds } from '@velcode/platform'
 
-import telegram, { telegramId } from '@hcengineering/telegram'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
+import telegram, { telegramId } from '@velcode/telegram'
+import { type AnyComponent } from '@velcode/ui/src/types'
 
 export default mergeIds(telegramId, telegram, {
   string: {

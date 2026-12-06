@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Doc, Ref } from '@hcengineering/core'
-  import type { Asset, IntlString } from '@hcengineering/platform'
-  import type { Action, AnySvelteComponent, IconSize } from '@hcengineering/ui'
+  import type { Doc, Ref } from '@velcode/core'
+  import type { Asset, IntlString } from '@velcode/platform'
+  import type { Action, AnySvelteComponent, IconSize } from '@velcode/ui'
   import {
     ActionIcon,
     IconMoreH,
@@ -26,8 +26,8 @@
     NavItem,
     NavGroup,
     ButtonIcon
-  } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let _id: Ref<Doc> | string | undefined = undefined
   export let icon: Asset | AnySvelteComponent | undefined = undefined

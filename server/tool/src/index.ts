@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { type AccountClient } from '@hcengineering/account-client'
+import { type AccountClient } from '@velcode/account-client'
 import core, {
   type Branding,
   type Client,
@@ -37,14 +37,14 @@ import core, {
   type WithLookup,
   type WorkspaceIds,
   type WorkspaceUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   consoleModelLogger,
   type MigrateMode,
   type MigrateOperation,
   type ModelLogger,
   tryMigrate
-} from '@hcengineering/model'
+} from '@velcode/model'
 import {
   type DbAdapter,
   DomainIndexHelperImpl,
@@ -52,12 +52,12 @@ import {
   type PlatformQueueProducer,
   type QueueWorkspaceMessage,
   type StorageAdapter
-} from '@hcengineering/server-core'
+} from '@velcode/server-core'
 import { type InitScript, WorkspaceInitializer } from './initializer'
 import toolPlugin from './plugin'
 import { MigrateClientImpl } from './upgrade'
 
-import { getMetadata, PlatformError, unknownError } from '@hcengineering/platform'
+import { getMetadata, PlatformError, unknownError } from '@velcode/platform'
 import fs from 'fs'
 import * as yaml from 'js-yaml'
 import path from 'path'

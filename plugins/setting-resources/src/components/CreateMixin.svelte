@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Class, ClassifierKind, Data, Doc, Mixin } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Card, getClient } from '@hcengineering/presentation'
-  import { EditBox, Icon, Label } from '@hcengineering/ui'
+  import core, { Class, ClassifierKind, Data, Doc, Mixin } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Card, getClient } from '@velcode/presentation'
+  import { EditBox, Icon, Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import setting from '../plugin'
 

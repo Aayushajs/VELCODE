@@ -13,16 +13,16 @@
 // limitations under the License.
 //
 
-import core from '@hcengineering/core'
-import { type Builder } from '@hcengineering/model'
-import tracker from '@hcengineering/model-tracker'
-import notification from '@hcengineering/notification'
-import serverCore from '@hcengineering/server-core'
-import serverNotification from '@hcengineering/server-notification'
-import serverTracker from '@hcengineering/server-tracker'
-import serverView from '@hcengineering/server-view'
+import core from '@velcode/core'
+import { type Builder } from '@velcode/model'
+import tracker from '@velcode/model-tracker'
+import notification from '@velcode/notification'
+import serverCore from '@velcode/server-core'
+import serverNotification from '@velcode/server-notification'
+import serverTracker from '@velcode/server-tracker'
+import serverView from '@velcode/server-view'
 
-export { serverTrackerId } from '@hcengineering/server-tracker'
+export { serverTrackerId } from '@velcode/server-tracker'
 
 export function createModel (builder: Builder): void {
   builder.mixin(tracker.class.Issue, core.class.Class, serverNotification.mixin.HTMLPresenter, {

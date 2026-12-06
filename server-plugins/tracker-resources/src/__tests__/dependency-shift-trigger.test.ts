@@ -20,22 +20,22 @@
 //  - duplicates collapse, oversized payloads are capped, and an empty result
 //    after filtering dispatches nothing at all.
 
-import core, { type AccountUuid, type Ref } from '@hcengineering/core'
-import contact from '@hcengineering/contact'
-import notification from '@hcengineering/notification'
+import core, { type AccountUuid, type Ref } from '@velcode/core'
+import contact from '@velcode/contact'
+import notification from '@velcode/notification'
 
 // server-contact is mocked so the trigger's modifiedBy→account resolution is
 // deterministic without a live account store.
 const getAccountBySocialId = jest.fn()
-jest.mock('@hcengineering/server-contact', () => ({
+jest.mock('@velcode/server-contact', () => ({
   getAccountBySocialId: (...a: unknown[]) => getAccountBySocialId(...a)
 }))
 
-// Augment @hcengineering/tracker with the dependency-shift symbols the compiled fixture may
+// Augment @velcode/tracker with the dependency-shift symbols the compiled fixture may
 // not yet expose in a partial build; the grouping impl is exercised in full by
 // plugins/tracker group-shifts.test.ts.
-jest.mock('@hcengineering/tracker', () => {
-  const actual = jest.requireActual('@hcengineering/tracker')
+jest.mock('@velcode/tracker', () => {
+  const actual = jest.requireActual('@velcode/tracker')
   function groupShiftsByRecipient (
     triggerUserId: AccountUuid | undefined,
     entries: any[],
@@ -74,7 +74,7 @@ jest.mock('@hcengineering/tracker', () => {
 // eslint-disable-next-line import/first
 import { OnDependencyShiftRequest } from '../index'
 // eslint-disable-next-line import/first
-import tracker from '@hcengineering/tracker'
+import tracker from '@velcode/tracker'
 
 const REAL = 'acc-real' as AccountUuid
 const MEMBER = 'acc-member' as AccountUuid

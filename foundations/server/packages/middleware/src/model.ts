@@ -30,16 +30,16 @@ import core, {
   DOMAIN_MODEL,
   DOMAIN_TX,
   withContext
-} from '@hcengineering/core'
-import { PlatformError, unknownError } from '@hcengineering/platform'
+} from '@velcode/core'
+import { PlatformError, unknownError } from '@velcode/platform'
 import type {
   Middleware,
   MiddlewareCreator,
   PipelineContext,
   TxAdapter,
   TxMiddlewareResult
-} from '@hcengineering/server-core'
-import { BaseMiddleware } from '@hcengineering/server-core'
+} from '@velcode/server-core'
+import { BaseMiddleware } from '@velcode/server-core'
 import crypto from 'node:crypto'
 
 const isAccountTx = (it: TxCUD<Doc>): boolean =>

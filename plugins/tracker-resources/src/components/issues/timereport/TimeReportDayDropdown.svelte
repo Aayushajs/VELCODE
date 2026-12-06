@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { TimeReportDayType } from '@hcengineering/tracker'
-  import { DropdownIntlItem, DropdownLabelsIntl } from '@hcengineering/ui'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
+  import { TimeReportDayType } from '@velcode/tracker'
+  import { DropdownIntlItem, DropdownLabelsIntl } from '@velcode/ui'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
   import tracker from '../../../plugin'
   import TimeReportDayIcon from './TimeReportDayIcon.svelte'
 

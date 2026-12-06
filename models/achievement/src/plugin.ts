@@ -12,11 +12,11 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { mergeIds } from '@hcengineering/platform'
-import { achievementId } from '@hcengineering/achievement'
-import achievement from '@hcengineering/achievement-resources/src/plugin'
-import { type Ref } from '@hcengineering/core'
-import { type ComponentPointExtension } from '@hcengineering/presentation'
+import { mergeIds } from '@velcode/platform'
+import { achievementId } from '@velcode/achievement'
+import achievement from '@velcode/achievement-resources/src/plugin'
+import { type Ref } from '@velcode/core'
+import { type ComponentPointExtension } from '@velcode/presentation'
 
 export default mergeIds(achievementId, achievement, {
   extensions: {

@@ -2,7 +2,7 @@
 // Copyright © 2026 Hardcore Engineering Inc.
 // SPDX-License-Identifier: EPL-2.0
 //
-import type { IntlString } from '@hcengineering/platform'
+import type { IntlString } from '@velcode/platform'
 
 // Labels of the existing SelectItemAll/SelectItemNone actions (declared in the view model and translated in view-assets)
 export const selectAllItemsLabel = 'view:string:SelectItemAll' as IntlString

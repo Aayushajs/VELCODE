@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
-  import { getResource } from '@hcengineering/platform'
-  import { DateTimeRangePresenter, showPanel, tooltip } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { Event } from '@velcode/calendar'
+  import { getResource } from '@velcode/platform'
+  import { DateTimeRangePresenter, showPanel, tooltip } from '@velcode/ui'
+  import view from '@velcode/view'
 
   export let value: Event
 

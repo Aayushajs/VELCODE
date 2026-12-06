@@ -14,11 +14,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { getName, Person } from '@hcengineering/contact'
-  import PersonPresenter from '@hcengineering/contact-resources/src/components/PersonPresenter.svelte'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import type { Applicant } from '@hcengineering/recruit'
+  import contact, { getName, Person } from '@velcode/contact'
+  import PersonPresenter from '@velcode/contact-resources/src/components/PersonPresenter.svelte'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import type { Applicant } from '@velcode/recruit'
 
   export let value: Applicant
 

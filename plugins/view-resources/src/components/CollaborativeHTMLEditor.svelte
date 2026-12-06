@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact from '@hcengineering/contact'
-  import { Doc } from '@hcengineering/core'
-  import { getResource } from '@hcengineering/platform'
-  import { KeyedAttribute } from '@hcengineering/presentation'
-  import { CollaborativeAttributeSectionBox } from '@hcengineering/text-editor-resources'
-  import { AnySvelteComponent } from '@hcengineering/ui'
+  import contact from '@velcode/contact'
+  import { Doc } from '@velcode/core'
+  import { getResource } from '@velcode/platform'
+  import { KeyedAttribute } from '@velcode/presentation'
+  import { CollaborativeAttributeSectionBox } from '@velcode/text-editor-resources'
+  import { AnySvelteComponent } from '@velcode/ui'
   import { getCollaborationUser } from '../utils'
 
   export let object: Doc

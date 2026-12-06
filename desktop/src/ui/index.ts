@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { loginId } from '@hcengineering/login'
-import { loveId } from '@hcengineering/love'
-import { timeId } from '@hcengineering/time'
+import { loginId } from '@velcode/login'
+import { loveId } from '@velcode/love'
+import { timeId } from '@velcode/time'
 
-import { getEmbeddedLabel, getMetadata, getResource, translate } from '@hcengineering/platform'
-import presentation, { MessageBox, setDownloadProgress, getClient } from '@hcengineering/presentation'
-import setting, { settingId } from '@hcengineering/setting'
+import { getEmbeddedLabel, getMetadata, getResource, translate } from '@velcode/platform'
+import presentation, { MessageBox, setDownloadProgress, getClient } from '@velcode/presentation'
+import setting, { settingId } from '@velcode/setting'
 import {
   closePanel,
   closePopup,
@@ -31,20 +31,20 @@ import {
   pushRootBarProgressComponent,
   removeRootBarComponent,
   showPopup
-} from '@hcengineering/ui'
-import { handleDownloadItem } from '@hcengineering/desktop-downloads'
-import notification, { notificationId } from '@hcengineering/notification'
-import { inboxId } from '@hcengineering/inbox'
-import workbench, { workbenchId, logOut } from '@hcengineering/workbench'
-import view, { Action, encodeObjectURI } from '@hcengineering/view'
-import { resolveLocation } from '@hcengineering/notification-resources'
-import { themeStore, ThemeVariant } from '@hcengineering/theme'
-import type { Application } from '@hcengineering/workbench'
-import { isAllowedToRole } from '@hcengineering/workbench-resources'
-import card from '@hcengineering/card'
-import communication from '@hcengineering/communication'
+} from '@velcode/ui'
+import { handleDownloadItem } from '@velcode/desktop-downloads'
+import notification, { notificationId } from '@velcode/notification'
+import { inboxId } from '@velcode/inbox'
+import workbench, { workbenchId, logOut } from '@velcode/workbench'
+import view, { Action, encodeObjectURI } from '@velcode/view'
+import { resolveLocation } from '@velcode/notification-resources'
+import { themeStore, ThemeVariant } from '@velcode/theme'
+import type { Application } from '@velcode/workbench'
+import { isAllowedToRole } from '@velcode/workbench-resources'
+import card from '@velcode/card'
+import communication from '@velcode/communication'
 
-import { isOwnerOrMaintainer, getCurrentAccount, Ref } from '@hcengineering/core'
+import { isOwnerOrMaintainer, getCurrentAccount, Ref } from '@velcode/core'
 import { configurePlatform } from './platform'
 import { setupTitleBarMenu } from './titleBarMenu'
 import { defineScreenShare, defineGetDisplayMedia } from './screenShare'

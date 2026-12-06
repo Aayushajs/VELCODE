@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/communication-rest-client",
+  "name": "@velcode/communication-rest-client",
   "version": "0.7.12",
   "main": "lib/index.js",
   "svelte": "src/index.ts",
@@ -20,7 +20,7 @@
     "clean": "node ../../../../common/scripts/bash.js --script clean"
   },
   "devDependencies": {
-    "@hcengineering/platform-rig": "workspace:^0.7.21",
+    "@velcode/platform-rig": "workspace:^0.7.21",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "@typescript-eslint/parser": "^6.21.0",
     "esbuild": "^0.25.10",
@@ -37,10 +37,10 @@
     "@types/snappyjs": "^0.7.1"
   },
   "dependencies": {
-    "@hcengineering/communication-types": "workspace:^0.7.12",
-    "@hcengineering/communication-sdk-types": "workspace:^0.7.12",
-    "@hcengineering/communication-shared": "workspace:^0.7.11",
-    "@hcengineering/core": "workspace:^0.7.26",
+    "@velcode/communication-types": "workspace:^0.7.12",
+    "@velcode/communication-sdk-types": "workspace:^0.7.12",
+    "@velcode/communication-shared": "workspace:^0.7.11",
+    "@velcode/core": "workspace:^0.7.26",
     "snappyjs": "^0.7.0"
   },
   "repository": {

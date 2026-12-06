@@ -3,9 +3,9 @@
 // SPDX-License-Identifier: EPL-2.0
 -->
 <script lang="ts">
-  import core, { type FindOptions, type Ref, SortingOrder } from '@hcengineering/core'
-  import { ObjectPopup } from '@hcengineering/presentation'
-  import type { Issue, IssueRelation } from '@hcengineering/tracker'
+  import core, { type FindOptions, type Ref, SortingOrder } from '@velcode/core'
+  import { ObjectPopup } from '@velcode/presentation'
+  import type { Issue, IssueRelation } from '@velcode/tracker'
   import tracker from '../../plugin'
   import IssueStatusIcon from './IssueStatusIcon.svelte'
 

@@ -1,9 +1,9 @@
 //
 // Copyright © 2023 Hardcore Engineering Inc.
 //
-import { ActivityMessage, ActivityMessageViewlet } from '@hcengineering/activity'
-import { Attachment } from '@hcengineering/attachment'
-import { Person } from '@hcengineering/contact'
+import { ActivityMessage, ActivityMessageViewlet } from '@velcode/activity'
+import { Attachment } from '@velcode/attachment'
+import { Person } from '@velcode/contact'
 import {
   AttachedDoc,
   Class,
@@ -16,14 +16,14 @@ import {
   PersonId,
   Ref,
   Timestamp
-} from '@hcengineering/core'
-import { Asset, IntlString, Metadata, Plugin, plugin } from '@hcengineering/platform'
-import { Preference } from '@hcengineering/preference'
-import task, { ProjectTypeDescriptor, TaskStatusFactory, TaskTypeDescriptor } from '@hcengineering/task'
-import { ToDo } from '@hcengineering/time'
-import { Component, Issue, Project } from '@hcengineering/tracker'
-import { AnyComponent } from '@hcengineering/ui'
-import { PaletteColorIndexes } from '@hcengineering/ui/src/colors'
+} from '@velcode/core'
+import { Asset, IntlString, Metadata, Plugin, plugin } from '@velcode/platform'
+import { Preference } from '@velcode/preference'
+import task, { ProjectTypeDescriptor, TaskStatusFactory, TaskTypeDescriptor } from '@velcode/task'
+import { ToDo } from '@velcode/time'
+import { Component, Issue, Project } from '@velcode/tracker'
+import { AnyComponent } from '@velcode/ui'
+import { PaletteColorIndexes } from '@velcode/ui/src/colors'
 
 /**
  * @public

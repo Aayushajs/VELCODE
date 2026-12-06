@@ -13,13 +13,13 @@
 // limitations under the License.
 //
 
-import { Mixin, Type, type Class, type Doc, type Ref } from '@hcengineering/core'
-import type { Asset, IntlString, Plugin } from '@hcengineering/platform'
+import { Mixin, Type, type Class, type Doc, type Ref } from '@velcode/core'
+import type { Asset, IntlString, Plugin } from '@velcode/platform'
 
-import { plugin } from '@hcengineering/platform'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { ActionCategory, Viewlet } from '@hcengineering/view'
-import type { DocumentSpaceType, DocumentSpaceTypeDescriptor } from '@hcengineering/controlled-documents'
+import { plugin } from '@velcode/platform'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { ActionCategory, Viewlet } from '@velcode/view'
+import type { DocumentSpaceType, DocumentSpaceTypeDescriptor } from '@velcode/controlled-documents'
 import { Product, ProductVersion, ProductVersionState } from './types'
 
 /** @public */

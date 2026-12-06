@@ -24,8 +24,8 @@ import {
   type Ref,
   type Space,
   type TxOperations
-} from '@hcengineering/core'
-import productsPlugin, { ProductVersionState, type Product, type ProductVersion } from '@hcengineering/products'
+} from '@velcode/core'
+import productsPlugin, { ProductVersionState, type Product, type ProductVersion } from '@velcode/products'
 
 import { createProductVersionHandler } from '../handlers/product-version-handler'
 import { DocumentExporter } from '../workspace/document-exporter'

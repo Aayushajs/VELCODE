@@ -13,12 +13,12 @@
 // limitations under the License.
 //
 
-import {} from '@hcengineering/notification'
-import type { IntlString } from '@hcengineering/platform'
-import { mergeIds } from '@hcengineering/platform'
-import task, { taskId } from '@hcengineering/task'
-import { type AnyComponent } from '@hcengineering/ui/src/types'
-import { type GetAllValuesFunc, type SortFunc } from '@hcengineering/view'
+import {} from '@velcode/notification'
+import type { IntlString } from '@velcode/platform'
+import { mergeIds } from '@velcode/platform'
+import task, { taskId } from '@velcode/task'
+import { type AnyComponent } from '@velcode/ui/src/types'
+import { type GetAllValuesFunc, type SortFunc } from '@velcode/view'
 
 export default mergeIds(taskId, task, {
   string: {

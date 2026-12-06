@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { clone, type Ref, type Space } from '@hcengineering/core'
-import { type Plugin } from '@hcengineering/platform'
+import { Analytics } from '@velcode/analytics'
+import { clone, type Ref, type Space } from '@velcode/core'
+import { type Plugin } from '@velcode/platform'
 import { derived, get, writable } from 'svelte/store'
 
 import { closePopup } from './popups'

@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { Class, Ref } from '@hcengineering/core'
-import type { Asset, IntlString, Plugin, Resource } from '@hcengineering/platform'
-import { plugin, Metadata } from '@hcengineering/platform'
+import { Class, Ref } from '@velcode/core'
+import type { Asset, IntlString, Plugin, Resource } from '@velcode/platform'
+import { plugin, Metadata } from '@velcode/platform'
 import { SupportClientFactory, SupportConversation, SupportSystem } from './types'
 
 export * from './types'

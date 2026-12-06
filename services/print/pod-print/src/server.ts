@@ -14,18 +14,18 @@
 // limitations under the License.
 //
 
-import { createRestTxOperations } from '@hcengineering/api-client'
-import { type Class, type Doc, generateId, newMetrics, type Ref, type WorkspaceIds } from '@hcengineering/core'
-import { StorageConfiguration, initStatisticsContext } from '@hcengineering/server-core'
-import { buildStorageFromConfig } from '@hcengineering/server-storage'
+import { createRestTxOperations } from '@velcode/api-client'
+import { type Class, type Doc, generateId, newMetrics, type Ref, type WorkspaceIds } from '@velcode/core'
+import { StorageConfiguration, initStatisticsContext } from '@velcode/server-core'
+import { buildStorageFromConfig } from '@velcode/server-storage'
 import {
   getClient as getAccountClientRaw,
   AccountClient,
   isWorkspaceLoginInfo,
   type WorkspaceLoginInfo
-} from '@hcengineering/account-client'
-import { getPublicLink } from '@hcengineering/server-guest-resources'
-import { createOpenTelemetryMetricsContext, SplitLogger } from '@hcengineering/analytics-service'
+} from '@velcode/account-client'
+import { getPublicLink } from '@velcode/server-guest-resources'
+import { createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
 import cors from 'cors'
 import express, { type Express, type NextFunction, type Request, type Response } from 'express'
 import { IncomingHttpHeaders, type Server } from 'http'

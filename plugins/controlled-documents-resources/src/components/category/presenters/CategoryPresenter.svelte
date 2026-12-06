@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { DocumentCategory } from '@hcengineering/controlled-documents'
+  import { DocumentCategory } from '@velcode/controlled-documents'
 
-  import { Ref, WithLookup } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import { Icon, tooltip } from '@hcengineering/ui'
-  import { DocNavLink } from '@hcengineering/view-resources'
+  import { Ref, WithLookup } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import { Icon, tooltip } from '@velcode/ui'
+  import { DocNavLink } from '@velcode/view-resources'
 
   import documents from '../../../plugin'
 

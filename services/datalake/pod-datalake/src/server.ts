@@ -13,11 +13,11 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import { getClient } from '@hcengineering/account-client'
-import { MeasureContext, Tx, metricsAggregate } from '@hcengineering/core'
-import { PlatformQueue, QueueTopic, getCPUInfo, getMemoryInfo } from '@hcengineering/server-core'
-import { decodeToken, TokenError } from '@hcengineering/server-token'
+import { Analytics } from '@velcode/analytics'
+import { getClient } from '@velcode/account-client'
+import { MeasureContext, Tx, metricsAggregate } from '@velcode/core'
+import { PlatformQueue, QueueTopic, getCPUInfo, getMemoryInfo } from '@velcode/server-core'
+import { decodeToken, TokenError } from '@velcode/server-token'
 
 import cors from 'cors'
 import express, { type Express, type NextFunction, type Response } from 'express'

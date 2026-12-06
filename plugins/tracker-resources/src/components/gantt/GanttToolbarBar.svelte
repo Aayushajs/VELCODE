@@ -64,14 +64,14 @@
     resizeObserver,
     showPopup,
     tooltip
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import tracker from '../../plugin'
-  import view from '@hcengineering/view'
+  import view from '@velcode/view'
   import GanttToolbarTiers from './GanttToolbarTiers.svelte'
   import GanttToolbarOverflowPopup from './GanttToolbarOverflowPopup.svelte'
   import GanttViewSettingsPopup from './GanttViewSettingsPopup.svelte'
   import { ganttToolbarHiddenTiers, ganttToolbarSnapshot } from './ganttToolbarStore'
-  import { TOOLBAR_TIERS, computeToolbarOverflow, type ToolbarTier } from '@hcengineering/gantt'
+  import { TOOLBAR_TIERS, computeToolbarOverflow, type ToolbarTier } from '@velcode/gantt'
 
   export let section: 'cluster' | 'settings' | 'trailing'
 

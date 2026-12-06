@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Ref, Status, StatusCategory } from '@hcengineering/core'
+import type { Ref, Status, StatusCategory } from '@velcode/core'
 import { groupStatusesByCategory, statusGroupingThreshold } from '../statusCategories'
 
 const categories = new Map<Ref<StatusCategory>, StatusCategory>(

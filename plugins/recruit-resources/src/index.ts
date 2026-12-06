@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import contact from '@hcengineering/contact'
+import contact from '@velcode/contact'
 import core, {
   toIdMap,
   type Client,
@@ -23,14 +23,14 @@ import core, {
   type ObjQueryType,
   type Ref,
   type RelatedDocument
-} from '@hcengineering/core'
-import { OK, Severity, Status, type Resources } from '@hcengineering/platform'
-import { getClient, type ObjectSearchResult } from '@hcengineering/presentation'
-import { type Applicant, type Candidate, type Vacancy } from '@hcengineering/recruit'
-import task from '@hcengineering/task'
-import { showPopup } from '@hcengineering/ui'
-import { type Filter } from '@hcengineering/view'
-import { FilterQuery, statusStore } from '@hcengineering/view-resources'
+} from '@velcode/core'
+import { OK, Severity, Status, type Resources } from '@velcode/platform'
+import { getClient, type ObjectSearchResult } from '@velcode/presentation'
+import { type Applicant, type Candidate, type Vacancy } from '@velcode/recruit'
+import task from '@velcode/task'
+import { showPopup } from '@velcode/ui'
+import { type Filter } from '@velcode/view'
+import { FilterQuery, statusStore } from '@velcode/view-resources'
 import ApplicantFilter from './components/ApplicantFilter.svelte'
 import ApplicantNamePresenter from './components/ApplicantNamePresenter.svelte'
 import ApplicationItem from './components/ApplicationItem.svelte'

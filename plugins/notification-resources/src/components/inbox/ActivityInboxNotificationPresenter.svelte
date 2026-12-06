@@ -13,22 +13,22 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { Ref, Space, matchQuery, Doc } from '@hcengineering/core'
+  import { getClient } from '@velcode/presentation'
+  import { Ref, Space, matchQuery, Doc } from '@velcode/core'
   import notification, {
     ActivityInboxNotification,
     ActivityNotificationViewlet,
     DisplayActivityInboxNotification
-  } from '@hcengineering/notification'
+  } from '@velcode/notification'
   import {
     ActivityMessagePreview,
     combineActivityMessages,
     sortActivityMessages
-  } from '@hcengineering/activity-resources'
-  import activity, { ActivityMessage, DisplayActivityMessage, DocUpdateMessage } from '@hcengineering/activity'
-  import { Action, Component } from '@hcengineering/ui'
-  import { getActions } from '@hcengineering/view-resources'
-  import { getResource } from '@hcengineering/platform'
+  } from '@velcode/activity-resources'
+  import activity, { ActivityMessage, DisplayActivityMessage, DocUpdateMessage } from '@velcode/activity'
+  import { Action, Component } from '@velcode/ui'
+  import { getActions } from '@velcode/view-resources'
+  import { getResource } from '@velcode/platform'
 
   export let object: Doc | undefined
   export let value: DisplayActivityInboxNotification

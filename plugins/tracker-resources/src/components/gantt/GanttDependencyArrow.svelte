@@ -4,8 +4,8 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import type { Ref } from '@hcengineering/core'
-  import type { Issue, IssueRelation } from '@hcengineering/tracker'
+  import type { Ref } from '@velcode/core'
+  import type { Issue, IssueRelation } from '@velcode/tracker'
   import {
     type ArrowVisibility,
     type BarRect,
@@ -19,8 +19,8 @@
     pathMidpoint
   } from './lib/dependency-router'
   import { kindCode, signedLag } from './lib/predecessor-format'
-  import { translate } from '@hcengineering/platform'
-  import { themeStore } from '@hcengineering/ui'
+  import { translate } from '@velcode/platform'
+  import { themeStore } from '@velcode/ui'
   import tracker from '../../plugin'
 
   /**

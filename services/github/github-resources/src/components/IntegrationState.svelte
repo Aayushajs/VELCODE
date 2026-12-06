@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachedDoc, WithLookup } from '@hcengineering/core'
-  import { GithubIntegration, GithubIntegrationRepository } from '@hcengineering/github'
-  import { getClient } from '@hcengineering/presentation'
-  import type { Integration } from '@hcengineering/account-client'
-  import { BaseIntegrationState } from '@hcengineering/setting-resources'
-  import { OK, ERROR, Status } from '@hcengineering/platform'
+  import { AttachedDoc, WithLookup } from '@velcode/core'
+  import { GithubIntegration, GithubIntegrationRepository } from '@velcode/github'
+  import { getClient } from '@velcode/presentation'
+  import type { Integration } from '@velcode/account-client'
+  import { BaseIntegrationState } from '@velcode/setting-resources'
+  import { OK, ERROR, Status } from '@velcode/platform'
 
   import github from '../plugin'
   import RepositoryPresenterRef from './RepositoryPresenterRef.svelte'

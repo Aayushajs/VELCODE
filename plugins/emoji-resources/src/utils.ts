@@ -1,4 +1,4 @@
-import { emojiGlobalRegex, shortcodeGlobalRegex, isCustomEmoji, fetchEmojis, fetchMessages } from '@hcengineering/emoji'
+import { emojiGlobalRegex, shortcodeGlobalRegex, isCustomEmoji, fetchEmojis, fetchMessages } from '@velcode/emoji'
 import type {
   EmojiWithGroup,
   ExtendedEmoji,
@@ -7,12 +7,12 @@ import type {
   CustomEmoji,
   TextOrEmoji,
   ParsedTextWithEmojis
-} from '@hcengineering/emoji'
+} from '@velcode/emoji'
 import { emojiCategories } from './types'
 import { unicodeEmojiStore, customEmojiStore, getSkinTone } from './store'
 import { searchEmojisForSuggestion } from './search'
 import { get } from 'svelte/store'
-import { deviceOptionsStore as deviceInfo } from '@hcengineering/ui'
+import { deviceOptionsStore as deviceInfo } from '@velcode/ui'
 
 export function updateCustomEmojis (customEmoji: CustomEmoji[]): void {
   const emoji = customEmoji.map((e) => {

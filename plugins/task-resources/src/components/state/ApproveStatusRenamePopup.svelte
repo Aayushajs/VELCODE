@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { IntlString } from '@hcengineering/platform'
-  import { Card } from '@hcengineering/presentation'
-  import { Button, Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view-resources/src/plugin'
+  import { IntlString } from '@velcode/platform'
+  import { Card } from '@velcode/presentation'
+  import { Button, Label } from '@velcode/ui'
+  import view from '@velcode/view-resources/src/plugin'
   import { createEventDispatcher } from 'svelte'
   import task from '../../plugin'
 

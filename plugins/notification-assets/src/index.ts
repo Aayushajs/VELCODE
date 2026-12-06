@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import notification from '@hcengineering/notification'
-import { loadMetadata } from '@hcengineering/platform'
+import notification from '@velcode/notification'
+import { loadMetadata } from '@velcode/platform'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(notification.icon, {

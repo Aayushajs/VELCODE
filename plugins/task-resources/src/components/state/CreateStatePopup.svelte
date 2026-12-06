@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { Attribute, Class, Ref, Status, StatusCategory } from '@hcengineering/core'
-  import { Asset, getEmbeddedLabel } from '@hcengineering/platform'
-  import presentation, { IconWithEmoji, createQuery, getClient } from '@hcengineering/presentation'
-  import { clearSettingsStore, settingsStore } from '@hcengineering/setting-resources'
-  import { ProjectType, TaskType, calculateStatuses, createState } from '@hcengineering/task'
+  import core, { Attribute, Class, Ref, Status, StatusCategory } from '@velcode/core'
+  import { Asset, getEmbeddedLabel } from '@velcode/platform'
+  import presentation, { IconWithEmoji, createQuery, getClient } from '@velcode/presentation'
+  import { clearSettingsStore, settingsStore } from '@velcode/setting-resources'
+  import { ProjectType, TaskType, calculateStatuses, createState } from '@velcode/task'
   import {
     Component,
     ButtonIcon,
@@ -34,10 +34,10 @@
     getPlatformColorDef,
     showPopup,
     themeStore
-  } from '@hcengineering/ui'
-  import { ColorsPopup, statusStore } from '@hcengineering/view-resources'
-  import view from '@hcengineering/view-resources/src/plugin'
-  import emojiPlugin from '@hcengineering/emoji'
+  } from '@velcode/ui'
+  import { ColorsPopup, statusStore } from '@velcode/view-resources'
+  import view from '@velcode/view-resources/src/plugin'
+  import emojiPlugin from '@velcode/emoji'
   import { taskTypeStore, typeStore } from '../..'
   import task from '../../plugin'
   import ApproveStatusRenamePopup from './ApproveStatusRenamePopup.svelte'

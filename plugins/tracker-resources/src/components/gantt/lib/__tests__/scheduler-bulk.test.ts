@@ -4,8 +4,8 @@
 //
 
 import { simulateCascade } from '../scheduler'
-import type { Issue, IssueRelation } from '@hcengineering/tracker'
-import type { Ref } from '@hcengineering/core'
+import type { Issue, IssueRelation } from '@velcode/tracker'
+import type { Ref } from '@velcode/core'
 import type { PrimaryEdit } from '../types'
 
 function issue (id: string, start?: number, due?: number, schedulingMode?: 'auto' | 'manual'): Issue {

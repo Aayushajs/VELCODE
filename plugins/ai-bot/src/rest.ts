@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { Class, Doc, Markup, PersonId, Ref, Space, Timestamp } from '@hcengineering/core'
-import { Room, RoomLanguage } from '@hcengineering/love'
-import { Contact, Person } from '@hcengineering/contact'
-import { ChatMessage } from '@hcengineering/chunter'
+import { Class, Doc, Markup, PersonId, Ref, Space, Timestamp } from '@velcode/core'
+import { Room, RoomLanguage } from '@velcode/love'
+import { Contact, Person } from '@velcode/contact'
+import { ChatMessage } from '@velcode/chunter'
 
 export interface AIEventRequest {
   message: string

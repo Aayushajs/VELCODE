@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee } from '@hcengineering/contact'
-  import { Doc, Ref } from '@hcengineering/core'
-  import { IntlString, translateCB } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
-  import type { ButtonKind, ButtonSize } from '@hcengineering/ui'
-  import { Button, eventToHTMLElement, showPopup, themeStore } from '@hcengineering/ui'
+  import contact, { Employee } from '@velcode/contact'
+  import { Doc, Ref } from '@velcode/core'
+  import { IntlString, translateCB } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
+  import type { ButtonKind, ButtonSize } from '@velcode/ui'
+  import { Button, eventToHTMLElement, showPopup, themeStore } from '@velcode/ui'
   import UsersPopup from './UsersPopup.svelte'
 
   export let value: Doc

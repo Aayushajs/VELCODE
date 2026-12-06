@@ -14,9 +14,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref, Space, Status } from '@hcengineering/core'
-  import { statusStore } from '@hcengineering/view-resources'
-  import { Project } from '@hcengineering/tracker'
+  import { Ref, Space, Status } from '@velcode/core'
+  import { statusStore } from '@velcode/view-resources'
+  import { Project } from '@velcode/tracker'
 
   import IssueStatusIcon from './IssueStatusIcon.svelte'
 

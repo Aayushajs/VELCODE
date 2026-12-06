@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { ActivityMessage } from '@hcengineering/activity'
-  import { Person } from '@hcengineering/contact'
-  import { Doc } from '@hcengineering/core'
-  import { Label } from '@hcengineering/ui'
-  import { IntlString } from '@hcengineering/platform'
+  import { ActivityMessage } from '@velcode/activity'
+  import { Person } from '@velcode/contact'
+  import { Doc } from '@velcode/core'
+  import { Label } from '@velcode/ui'
+  import { IntlString } from '@velcode/platform'
 
   import { LinkData, getLinkData } from '../../activityMessagesUtils'
   import ActivityDocLink from '../ActivityDocLink.svelte'

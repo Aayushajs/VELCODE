@@ -13,18 +13,18 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import { matchQuery, Doc } from '@hcengineering/core'
-  import { ActivityNotificationViewlet, DisplayActivityInboxNotification } from '@hcengineering/notification'
+  import { getClient } from '@velcode/presentation'
+  import { matchQuery, Doc } from '@velcode/core'
+  import { ActivityNotificationViewlet, DisplayActivityInboxNotification } from '@velcode/notification'
   import {
     ActivityMessagePreview,
     combineActivityMessages,
     sortActivityMessages
-  } from '@hcengineering/activity-resources'
-  import activity, { ActivityMessage, DisplayActivityMessage, DocUpdateMessage } from '@hcengineering/activity'
-  import { Component } from '@hcengineering/ui'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { Person } from '@hcengineering/contact'
+  } from '@velcode/activity-resources'
+  import activity, { ActivityMessage, DisplayActivityMessage, DocUpdateMessage } from '@velcode/activity'
+  import { Component } from '@velcode/ui'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { Person } from '@velcode/contact'
 
   import PreviewTemplate from '../preview/PreviewTemplate.svelte'
 

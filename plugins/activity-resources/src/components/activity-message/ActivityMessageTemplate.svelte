@@ -18,16 +18,16 @@
     ActivityMessageViewlet,
     ActivityMessageViewType,
     DisplayActivityMessage
-  } from '@hcengineering/activity'
-  import { Person } from '@hcengineering/contact'
-  import { Avatar, SystemAvatar } from '@hcengineering/contact-resources'
-  import core, { Ref, type SocialId } from '@hcengineering/core'
-  import notification from '@hcengineering/notification'
-  import { Asset } from '@hcengineering/platform'
-  import { ComponentExtensions, getClient } from '@hcengineering/presentation'
-  import { Action, Icon, Label } from '@hcengineering/ui'
-  import { Action as ViewAction } from '@hcengineering/view'
-  import { getActions, restrictionStore, showMenu } from '@hcengineering/view-resources'
+  } from '@velcode/activity'
+  import { Person } from '@velcode/contact'
+  import { Avatar, SystemAvatar } from '@velcode/contact-resources'
+  import core, { Ref, type SocialId } from '@velcode/core'
+  import notification from '@velcode/notification'
+  import { Asset } from '@velcode/platform'
+  import { ComponentExtensions, getClient } from '@velcode/presentation'
+  import { Action, Icon, Label } from '@velcode/ui'
+  import { Action as ViewAction } from '@velcode/view'
+  import { getActions, restrictionStore, showMenu } from '@velcode/view-resources'
 
   import { clearMessageInLocation, savedMessagesStore } from '../../activity'
   import { MessageInlineAction } from '../../types'

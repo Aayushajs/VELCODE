@@ -14,13 +14,13 @@
 -->
 
 <script lang="ts">
-  import view from '@hcengineering/view'
-  import { IconAdd, NavGroup, Action, NavItem, ButtonIcon, showPopup, languageStore } from '@hcengineering/ui'
-  import { Ref } from '@hcengineering/core'
+  import view from '@velcode/view'
+  import { IconAdd, NavGroup, Action, NavItem, ButtonIcon, showPopup, languageStore } from '@velcode/ui'
+  import { Ref } from '@velcode/core'
   import { createEventDispatcher } from 'svelte'
-  import { CardSpace, MasterTag } from '@hcengineering/card'
-  import presentation, { IconWithEmoji, getClient } from '@hcengineering/presentation'
-  import { translate, getEmbeddedLabel } from '@hcengineering/platform'
+  import { CardSpace, MasterTag } from '@velcode/card'
+  import presentation, { IconWithEmoji, getClient } from '@velcode/presentation'
+  import { translate, getEmbeddedLabel } from '@velcode/platform'
 
   import type { NavigatorConfig } from '../../types'
   import cardPlugin from '../../plugin'

@@ -1,9 +1,9 @@
 {
-  "name": "@hcengineering/account-client",
+  "name": "@velcode/account-client",
   "entries": [
     {
       "version": "0.7.22",
-      "tag": "@hcengineering/account-client_v0.7.22",
+      "tag": "@velcode/account-client_v0.7.22",
       "date": "Sun, 22 Feb 2026 06:34:18 GMT",
       "comments": {
         "patch": [
@@ -13,14 +13,14 @@
         ],
         "dependency": [
           {
-            "comment": "Updating dependency \"@hcengineering/core\" from `^0.7.24` to `0.7.26`"
+            "comment": "Updating dependency \"@velcode/core\" from `^0.7.24` to `0.7.26`"
           }
         ]
       }
     },
     {
       "version": "0.7.20",
-      "tag": "@hcengineering/account-client_v0.7.20",
+      "tag": "@velcode/account-client_v0.7.20",
       "date": "Wed, 26 Nov 2025 15:28:11 GMT",
       "comments": {
         "patch": [
@@ -30,17 +30,17 @@
         ],
         "dependency": [
           {
-            "comment": "Updating dependency \"@hcengineering/core\" from `^0.7.22` to `0.7.23`"
+            "comment": "Updating dependency \"@velcode/core\" from `^0.7.22` to `0.7.23`"
           },
           {
-            "comment": "Updating dependency \"@hcengineering/platform\" from `^0.7.18` to `0.7.19`"
+            "comment": "Updating dependency \"@velcode/platform\" from `^0.7.18` to `0.7.19`"
           }
         ]
       }
     },
     {
       "version": "0.7.19",
-      "tag": "@hcengineering/account-client_v0.7.19",
+      "tag": "@velcode/account-client_v0.7.19",
       "date": "Thu, 30 Oct 2025 08:41:42 GMT",
       "comments": {
         "none": [
@@ -55,14 +55,14 @@
         ],
         "dependency": [
           {
-            "comment": "Updating dependency \"@hcengineering/core\" from `^0.7.19` to `0.7.20`"
+            "comment": "Updating dependency \"@velcode/core\" from `^0.7.19` to `0.7.20`"
           }
         ]
       }
     },
     {
       "version": "0.7.18",
-      "tag": "@hcengineering/account-client_v0.7.18",
+      "tag": "@velcode/account-client_v0.7.18",
       "date": "Tue, 28 Oct 2025 21:50:57 GMT",
       "comments": {
         "patch": [
@@ -74,19 +74,19 @@
     },
     {
       "version": "0.7.17",
-      "tag": "@hcengineering/account-client_v0.7.17",
+      "tag": "@velcode/account-client_v0.7.17",
       "date": "Mon, 27 Oct 2025 13:27:12 GMT",
       "comments": {
         "dependency": [
           {
-            "comment": "Updating dependency \"@hcengineering/core\" from `^0.7.17` to `0.7.18`"
+            "comment": "Updating dependency \"@velcode/core\" from `^0.7.17` to `0.7.18`"
           }
         ]
       }
     },
     {
       "version": "0.7.7",
-      "tag": "@hcengineering/account-client_v0.7.7",
+      "tag": "@velcode/account-client_v0.7.7",
       "date": "Wed, 22 Oct 2025 12:46:09 GMT",
       "comments": {
         "patch": [
@@ -98,7 +98,7 @@
     },
     {
       "version": "0.7.6",
-      "tag": "@hcengineering/account-client_v0.7.6",
+      "tag": "@velcode/account-client_v0.7.6",
       "date": "Wed, 15 Oct 2025 18:01:30 GMT",
       "comments": {
         "patch": [
@@ -108,14 +108,14 @@
         ],
         "dependency": [
           {
-            "comment": "Updating dependency \"@hcengineering/core\" from `^0.7.7` to `0.7.8`"
+            "comment": "Updating dependency \"@velcode/core\" from `^0.7.7` to `0.7.8`"
           }
         ]
       }
     },
     {
       "version": "0.7.5",
-      "tag": "@hcengineering/account-client_v0.7.5",
+      "tag": "@velcode/account-client_v0.7.5",
       "date": "Tue, 14 Oct 2025 04:58:17 GMT",
       "comments": {
         "patch": [
@@ -125,17 +125,17 @@
         ],
         "dependency": [
           {
-            "comment": "Updating dependency \"@hcengineering/core\" from `^0.7.6` to `0.7.7`"
+            "comment": "Updating dependency \"@velcode/core\" from `^0.7.6` to `0.7.7`"
           },
           {
-            "comment": "Updating dependency \"@hcengineering/platform\" from `^0.7.4` to `0.7.5`"
+            "comment": "Updating dependency \"@velcode/platform\" from `^0.7.4` to `0.7.5`"
           }
         ]
       }
     },
     {
       "version": "0.7.4",
-      "tag": "@hcengineering/account-client_v0.7.4",
+      "tag": "@velcode/account-client_v0.7.4",
       "date": "Sat, 11 Oct 2025 18:20:33 GMT",
       "comments": {
         "patch": [
@@ -145,22 +145,22 @@
         ],
         "dependency": [
           {
-            "comment": "Updating dependency \"@hcengineering/core\" from `^0.7.5` to `0.7.6`"
+            "comment": "Updating dependency \"@velcode/core\" from `^0.7.5` to `0.7.6`"
           },
           {
-            "comment": "Updating dependency \"@hcengineering/platform\" from `^0.7.3` to `0.7.4`"
+            "comment": "Updating dependency \"@velcode/platform\" from `^0.7.3` to `0.7.4`"
           }
         ]
       }
     },
     {
       "version": "0.7.3",
-      "tag": "@hcengineering/account-client_v0.7.3",
+      "tag": "@velcode/account-client_v0.7.3",
       "date": "Wed, 08 Oct 2025 03:40:53 GMT",
       "comments": {
         "dependency": [
           {
-            "comment": "Updating dependency \"@hcengineering/core\" from `^0.7.3` to `0.7.4`"
+            "comment": "Updating dependency \"@velcode/core\" from `^0.7.3` to `0.7.4`"
           }
         ]
       }

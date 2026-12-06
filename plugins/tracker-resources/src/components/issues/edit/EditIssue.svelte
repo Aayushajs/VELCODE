@@ -13,19 +13,19 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AttachmentStyleBoxCollabEditor } from '@hcengineering/attachment-resources'
-  import { Class, Doc, Ref, SortingOrder, WithLookup } from '@hcengineering/core'
-  import { Panel } from '@hcengineering/panel'
+  import { AttachmentStyleBoxCollabEditor } from '@velcode/attachment-resources'
+  import { Class, Doc, Ref, SortingOrder, WithLookup } from '@velcode/core'
+  import { Panel } from '@velcode/panel'
   import presentation, {
     ActionContext,
     ComponentExtensions,
     contextStore,
     createQuery,
     getClient
-  } from '@hcengineering/presentation'
-  import setting, { settingId } from '@hcengineering/setting'
-  import { taskTypeStore, typeStore } from '@hcengineering/task-resources'
-  import { Issue, TrackerEvents } from '@hcengineering/tracker'
+  } from '@velcode/presentation'
+  import setting, { settingId } from '@velcode/setting'
+  import { taskTypeStore, typeStore } from '@velcode/task-resources'
+  import { Issue, TrackerEvents } from '@velcode/tracker'
   import {
     AnyComponent,
     Button,
@@ -39,15 +39,15 @@
     getCurrentResolvedLocation,
     navigate,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import SetParentIssueActionPopup from '../../SetParentIssueActionPopup.svelte'
   import HierarchyAddPopup from '../HierarchyAddPopup.svelte'
-  import { makeRank } from '@hcengineering/task'
-  import view from '@hcengineering/view'
-  import { DocNavLink, ParentsNavigator, showMenu, RelationsEditor } from '@hcengineering/view-resources'
+  import { makeRank } from '@velcode/task'
+  import view from '@velcode/view'
+  import { DocNavLink, ParentsNavigator, showMenu, RelationsEditor } from '@velcode/view-resources'
   import ProjectPresenter from '../../projects/ProjectPresenter.svelte'
-  import { InboxNotificationsClientImpl } from '@hcengineering/notification-resources'
-  import { Analytics } from '@hcengineering/analytics'
+  import { InboxNotificationsClientImpl } from '@velcode/notification-resources'
+  import { Analytics } from '@velcode/analytics'
 
   import { createEventDispatcher, onDestroy } from 'svelte'
   import { generateIssueShortLink, getIssueIdByIdentifier } from '../../../issues'

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { RetryOptions } from '@hcengineering/retry'
+import { RetryOptions } from '@velcode/retry'
 
 export interface HulylakeClient {
   head: (workspace: string, key: string, retryOptions?: RetryOptions) => Promise<HulyResponse<void>>

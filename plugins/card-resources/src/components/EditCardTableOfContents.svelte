@@ -14,17 +14,17 @@
 -->
 
 <script lang="ts">
-  import card, { Card, CardSection, CardViewDefaults } from '@hcengineering/card'
-  import communication from '@hcengineering/communication'
-  import { NotificationContext } from '@hcengineering/communication-types'
-  import { Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Heading } from '@hcengineering/text-editor'
-  import { TableOfContents } from '@hcengineering/text-editor-resources'
-  import { Component, Loading, ModernButton, Scroller } from '@hcengineering/ui'
+  import card, { Card, CardSection, CardViewDefaults } from '@velcode/card'
+  import communication from '@velcode/communication'
+  import { NotificationContext } from '@velcode/communication-types'
+  import { Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Heading } from '@velcode/text-editor'
+  import { TableOfContents } from '@velcode/text-editor-resources'
+  import { Component, Loading, ModernButton, Scroller } from '@velcode/ui'
   import { SvelteComponent, tick } from 'svelte'
 
-  import { getMetadata } from '@hcengineering/platform'
+  import { getMetadata } from '@velcode/platform'
   import { getCardSections, getCardToc } from '../card'
   import { CardSectionAction } from '../types'
 

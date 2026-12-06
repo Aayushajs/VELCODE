@@ -13,9 +13,9 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { formatName } from '@hcengineering/contact'
-  import { Icon, Label } from '@hcengineering/ui'
-  import activity, { DocAttributeUpdates } from '@hcengineering/activity'
+  import { formatName } from '@velcode/contact'
+  import { Icon, Label } from '@velcode/ui'
+  import activity, { DocAttributeUpdates } from '@velcode/activity'
 
   import contact from '../../plugin'
 

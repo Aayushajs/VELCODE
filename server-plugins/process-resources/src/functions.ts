@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import cardPlugin, { Card, MasterTag, Tag } from '@hcengineering/card'
+import cardPlugin, { Card, MasterTag, Tag } from '@velcode/card'
 import core, {
   Association,
   AnyAttribute,
@@ -36,7 +36,7 @@ import core, {
   TxProcessor,
   Type,
   TypeNumber
-} from '@hcengineering/core'
+} from '@velcode/core'
 import process, {
   ApproveRequest,
   Execution,
@@ -48,10 +48,10 @@ import process, {
   ProcessToDo,
   UserResult,
   ContextId
-} from '@hcengineering/process'
-import { ExecuteResult, ProcessControl, SuccessExecutionContext } from '@hcengineering/server-process'
-import { isEmptyMarkup } from '@hcengineering/text-core'
-import time, { ToDoPriority } from '@hcengineering/time'
+} from '@velcode/process'
+import { ExecuteResult, ProcessControl, SuccessExecutionContext } from '@velcode/server-process'
+import { isEmptyMarkup } from '@velcode/text-core'
+import time, { ToDoPriority } from '@velcode/time'
 import { resolveAttributeId } from './utils'
 
 function checkResult (execution: Execution, results: Record<string, any> | undefined): boolean {

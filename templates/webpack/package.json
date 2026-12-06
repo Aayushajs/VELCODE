@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/webpack-package",
+  "name": "@velcode/webpack-package",
   "version": "0.7.0",
   "scripts": {},
   "peerDependencies": {

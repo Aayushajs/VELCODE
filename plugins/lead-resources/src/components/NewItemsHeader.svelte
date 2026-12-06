@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { showPopup, HeaderButton } from '@hcengineering/ui'
+  import { showPopup, HeaderButton } from '@velcode/ui'
   import lead from '../plugin'
   import CreateCustomer from './CreateCustomer.svelte'
-  import { AccountRole } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
+  import { AccountRole } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
 
   const client = getClient()
 

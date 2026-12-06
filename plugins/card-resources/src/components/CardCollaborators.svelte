@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Employee, Person } from '@hcengineering/contact'
-  import { ButtonIcon, IconDelete, ModernButton, Scroller } from '@hcengineering/ui'
-  import { employeeByIdStore, IconAddMember, UserDetails } from '@hcengineering/contact-resources'
-  import { notEmpty, Ref } from '@hcengineering/core'
+  import { Employee, Person } from '@velcode/contact'
+  import { ButtonIcon, IconDelete, ModernButton, Scroller } from '@velcode/ui'
+  import { employeeByIdStore, IconAddMember, UserDetails } from '@velcode/contact-resources'
+  import { notEmpty, Ref } from '@velcode/core'
   import { createEventDispatcher } from 'svelte'
 
   import card from '../plugin'

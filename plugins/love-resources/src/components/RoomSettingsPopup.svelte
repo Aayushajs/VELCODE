@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Modal, NavItem } from '@hcengineering/ui'
-  import presentation from '@hcengineering/presentation'
-  import { Room } from '@hcengineering/love'
+  import { Modal, NavItem } from '@velcode/ui'
+  import presentation from '@velcode/presentation'
+  import { Room } from '@velcode/love'
   import { createEventDispatcher } from 'svelte'
-  import { IntlString } from '@hcengineering/platform'
+  import { IntlString } from '@velcode/platform'
 
   import RoomTranscriptionSettings from './RoomTranscriptionSettings.svelte'
   import love from '../plugin'

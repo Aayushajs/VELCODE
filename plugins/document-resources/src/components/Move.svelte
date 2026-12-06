@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Ref } from '@hcengineering/core'
-  import { Document, Teamspace } from '@hcengineering/document'
-  import presentation, { Card, getClient, SpaceSelector } from '@hcengineering/presentation'
-  import view from '@hcengineering/view'
-  import { ObjectBox } from '@hcengineering/view-resources'
+  import { Ref } from '@velcode/core'
+  import { Document, Teamspace } from '@velcode/document'
+  import presentation, { Card, getClient, SpaceSelector } from '@velcode/presentation'
+  import view from '@velcode/view'
+  import { ObjectBox } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import document from '../plugin'
   import TeamspacePresenter from './teamspace/TeamspacePresenter.svelte'

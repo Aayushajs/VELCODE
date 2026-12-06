@@ -14,9 +14,9 @@
 // limitations under the License.
 //
 
-import { type Client, type PersonUuid, systemAccountUuid, type Tx, type WorkspaceUuid } from '@hcengineering/core'
-import { createClient } from '@hcengineering/server-client'
-import { generateToken } from '@hcengineering/server-token'
+import { type Client, type PersonUuid, systemAccountUuid, type Tx, type WorkspaceUuid } from '@velcode/core'
+import { createClient } from '@velcode/server-client'
+import { generateToken } from '@velcode/server-token'
 
 /**
  * @public

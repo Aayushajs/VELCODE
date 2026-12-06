@@ -2,11 +2,11 @@
 // Copyright © 2023 Hardcore Engineering Inc.
 //
 
-import { Branding, generateUuid, PersonUuid, TxOperations, WorkspaceIds, WorkspaceUuid } from '@hcengineering/core'
-import { MarkupMarkType, MarkupNode, MarkupNodeType, traverseNode } from '@hcengineering/text'
-import { getPublicLink } from '@hcengineering/server-guest-resources'
-import { Task } from '@hcengineering/task'
-import { generateToken } from '@hcengineering/server-token'
+import { Branding, generateUuid, PersonUuid, TxOperations, WorkspaceIds, WorkspaceUuid } from '@velcode/core'
+import { MarkupMarkType, MarkupNode, MarkupNodeType, traverseNode } from '@velcode/text'
+import { getPublicLink } from '@velcode/server-guest-resources'
+import { Task } from '@velcode/task'
+import { generateToken } from '@velcode/server-token'
 
 const githubLinkText = process.env.LINK_TEXT ?? 'Huly&reg;:'
 

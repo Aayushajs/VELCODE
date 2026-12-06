@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: EPL-2.0
 //
 
-import type { Issue } from '@hcengineering/tracker'
+import type { Issue } from '@velcode/tracker'
 import { buildLayout, filterVisibleRows } from '../layout'
 import { type LayoutRow, type MilestoneMarker } from '../types'
 

@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import type { Attachment } from '@hcengineering/attachment'
-  import type { BlobType, WithLookup } from '@hcengineering/core'
-  import { getFileUrl } from '@hcengineering/presentation'
-  import { CircleButton, Progress } from '@hcengineering/ui'
+  import type { Attachment } from '@velcode/attachment'
+  import type { BlobType, WithLookup } from '@velcode/core'
+  import { getFileUrl } from '@velcode/presentation'
+  import { CircleButton, Progress } from '@velcode/ui'
   import Pause from './icons/Pause.svelte'
   import Play from './icons/Play.svelte'
 

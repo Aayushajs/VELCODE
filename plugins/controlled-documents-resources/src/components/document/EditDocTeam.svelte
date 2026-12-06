@@ -13,17 +13,17 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import contact, { Employee, Person } from '@hcengineering/contact'
+  import contact, { Employee, Person } from '@velcode/contact'
   import documents, {
     ControlledDocument,
     ControlledDocumentState,
     DocumentApprovalRequest,
     DocumentReviewRequest,
     DocumentState
-  } from '@hcengineering/controlled-documents'
-  import core, { AccountUuid, DocumentUpdate, notEmpty, PersonUuid, Ref } from '@hcengineering/core'
-  import { getClient } from '@hcengineering/presentation'
-  import { Scroller } from '@hcengineering/ui'
+  } from '@velcode/controlled-documents'
+  import core, { AccountUuid, DocumentUpdate, notEmpty, PersonUuid, Ref } from '@velcode/core'
+  import { getClient } from '@velcode/presentation'
+  import { Scroller } from '@velcode/ui'
 
   import DocTeam from './DocTeam.svelte'
   import { updateExternalApproversAccess } from '../../utils'

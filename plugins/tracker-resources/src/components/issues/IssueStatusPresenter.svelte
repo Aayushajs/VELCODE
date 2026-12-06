@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import { taskTypeStore } from '@hcengineering/task-resources'
-  import { Issue } from '@hcengineering/tracker'
-  import { IconSize } from '@hcengineering/ui'
-  import { getTaskTypeStates } from '@hcengineering/task'
-  import { statusStore } from '@hcengineering/view-resources'
+  import { taskTypeStore } from '@velcode/task-resources'
+  import { Issue } from '@velcode/tracker'
+  import { IconSize } from '@velcode/ui'
+  import { getTaskTypeStates } from '@velcode/task'
+  import { statusStore } from '@velcode/view-resources'
 
   import IssueStatusIcon from './IssueStatusIcon.svelte'
 

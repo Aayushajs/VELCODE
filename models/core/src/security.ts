@@ -36,7 +36,7 @@ import {
   type Tx,
   type TxAccessLevel,
   type TypedSpace
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   ArrOf,
   Collection,
@@ -51,8 +51,8 @@ import {
   TypeRef,
   TypeString,
   UX
-} from '@hcengineering/model'
-import { getEmbeddedLabel, type Asset, type IntlString } from '@hcengineering/platform'
+} from '@velcode/model'
+import { getEmbeddedLabel, type Asset, type IntlString } from '@velcode/platform'
 import core from './component'
 import { TAttachedDoc, TClass, TDoc } from './core'
 // S P A C E

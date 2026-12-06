@@ -14,8 +14,8 @@
     type Space,
     SortingOrder,
     type SortingQuery
-  } from '@hcengineering/core'
-  import { createQuery, getClient } from '@hcengineering/presentation'
+  } from '@velcode/core'
+  import { createQuery, getClient } from '@velcode/presentation'
   import {
     type Component,
     type Issue,
@@ -25,12 +25,12 @@
     type Project,
     type WorkingDaysConfig,
     IssuePriority
-  } from '@hcengineering/tracker'
-  import hr from '@hcengineering/hr'
-  import { type TagElement } from '@hcengineering/tags'
-  import { type Person } from '@hcengineering/contact'
-  import tags from '@hcengineering/tags'
-  import contact from '@hcengineering/contact'
+  } from '@velcode/tracker'
+  import hr from '@velcode/hr'
+  import { type TagElement } from '@velcode/tags'
+  import { type Person } from '@velcode/contact'
+  import tags from '@velcode/tags'
+  import contact from '@velcode/contact'
   import { issuePriorities } from '../../types'
   import { connectedIssueIds } from './lib/dependency-router'
   import {
@@ -90,7 +90,7 @@
     reducePinch,
     computePxPerDayFromRatio,
     type PinchState
-  } from '@hcengineering/gantt'
+  } from '@velcode/gantt'
   import { sendDependencyShiftedNotifications } from './lib/dependency-shift-send'
   import { toggleSelection, selectRange, selectAll, clearSelection } from './lib/bulk-selection'
   import { computeBulkDeltaBounds } from './lib/bulk-boundary'
@@ -133,10 +133,10 @@
     showPanel,
     showPopup,
     tooltip
-  } from '@hcengineering/ui'
-  import { translate, translateCB, type IntlString } from '@hcengineering/platform'
-  import { type FilteredView, type Viewlet, type ViewOptions } from '@hcengineering/view'
-  import view from '@hcengineering/view'
+  } from '@velcode/ui'
+  import { translate, translateCB, type IntlString } from '@velcode/platform'
+  import { type FilteredView, type Viewlet, type ViewOptions } from '@velcode/view'
+  import view from '@velcode/view'
   import {
     claimResultCountOwner,
     releaseResultCountOwner,
@@ -145,8 +145,8 @@
     setViewOptions,
     showMenu,
     statusStore
-  } from '@hcengineering/view-resources'
-  import core from '@hcengineering/core'
+  } from '@velcode/view-resources'
+  import core from '@velcode/core'
   import { onDestroy, onMount, setContext, tick } from 'svelte'
   import { writable } from 'svelte/store'
   import type { BarColorMode, BarColorContext } from './lib/bar-colors'
@@ -174,8 +174,8 @@
   import { UndoManager, type UndoEntry, type UndoResult } from './lib/undo-manager'
   import { buildLayout } from './lib/layout'
   // Mobile-Friendly Gantt.
-  import { detectLayoutMode, type LayoutMode } from '@hcengineering/gantt'
-  import type { DropdownIntlItem, SelectPopupValueType } from '@hcengineering/ui'
+  import { detectLayoutMode, type LayoutMode } from '@velcode/gantt'
+  import type { DropdownIntlItem, SelectPopupValueType } from '@velcode/ui'
   import CreateIssue from '../CreateIssue.svelte'
   import { ganttExtraActions } from './lib/menu-actions'
 
@@ -1055,7 +1055,7 @@
   // a stale ref falls back to the root as well (review #10992).
   //
   // Model-optional runtime integration: only the declaration package
-  // `@hcengineering/hr` is imported statically; whether the HR *model* is
+  // `@velcode/hr` is imported statically; whether the HR *model* is
   // installed is probed via hierarchy.hasClass at runtime. Without the
   // model the calendar is ready with an empty holiday list (no throw).
   // HR is subscribed only while a project opted in via `workingDaysConfig`

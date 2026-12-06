@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import attachment, { type Attachment } from '@hcengineering/attachment'
-import { type Class, type Client, type Ref, SortingOrder } from '@hcengineering/core'
-import drive, { type File as DriveFile, type FileVersion } from '@hcengineering/drive'
+import attachment, { type Attachment } from '@velcode/attachment'
+import { type Class, type Client, type Ref, SortingOrder } from '@velcode/core'
+import drive, { type File as DriveFile, type FileVersion } from '@velcode/drive'
 
 import { type LargestFileRow, type LargestFileRowRef, mergeBySizeDesc, topBySize } from './largestFilesLogic'
 

@@ -1,6 +1,6 @@
 // Copyright © 2022 Hardcore Engineering Inc.
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import core, {
   type Class,
   type Data,
@@ -8,13 +8,13 @@ import core, {
   type DocumentQuery,
   type FindResult,
   type Ref
-} from '@hcengineering/core'
-import { type Asset } from '@hcengineering/platform'
-import { getClient } from '@hcengineering/presentation'
-import { type TagCategory, type TagElement, type TagReference, TagsEvents } from '@hcengineering/tags'
-import { type ColorDefinition, getColorNumberByText } from '@hcengineering/ui'
-import { type Filter } from '@hcengineering/view'
-import { FilterQuery } from '@hcengineering/view-resources'
+} from '@velcode/core'
+import { type Asset } from '@velcode/platform'
+import { getClient } from '@velcode/presentation'
+import { type TagCategory, type TagElement, type TagReference, TagsEvents } from '@velcode/tags'
+import { type ColorDefinition, getColorNumberByText } from '@velcode/ui'
+import { type Filter } from '@velcode/view'
+import { FilterQuery } from '@velcode/view-resources'
 import { writable } from 'svelte/store'
 import tags from './plugin'
 

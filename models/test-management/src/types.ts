@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import type { Employee } from '@hcengineering/contact'
+import type { Employee } from '@velcode/contact'
 import type {
   TestCase,
   TestSuite,
@@ -26,11 +26,11 @@ import type {
   TestResult,
   TestPlan,
   TestPlanItem
-} from '@hcengineering/test-management'
-import { type Attachment } from '@hcengineering/attachment'
-import contact from '@hcengineering/contact'
-import chunter from '@hcengineering/chunter'
-import { getEmbeddedLabel } from '@hcengineering/platform'
+} from '@velcode/test-management'
+import { type Attachment } from '@velcode/attachment'
+import contact from '@velcode/contact'
+import chunter from '@velcode/chunter'
+import { getEmbeddedLabel } from '@velcode/platform'
 import {
   DateRangeMode,
   IndexKind,
@@ -44,7 +44,7 @@ import {
   type MarkupBlobRef,
   type Class,
   type AccountUuid
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   Mixin,
   Model,
@@ -59,13 +59,13 @@ import {
   ReadOnly,
   TypeDate,
   Hidden
-} from '@hcengineering/model'
-import attachment from '@hcengineering/model-attachment'
-import core, { TAttachedDoc, TDoc, TType, TTypedSpace } from '@hcengineering/model-core'
+} from '@velcode/model'
+import attachment from '@velcode/model-attachment'
+import core, { TAttachedDoc, TDoc, TType, TTypedSpace } from '@velcode/model-core'
 
 import testManagement from './plugin'
 
-export { testManagementId } from '@hcengineering/test-management/src/index'
+export { testManagementId } from '@velcode/test-management/src/index'
 
 export const DOMAIN_TEST_MANAGEMENT = 'test-management' as Domain
 

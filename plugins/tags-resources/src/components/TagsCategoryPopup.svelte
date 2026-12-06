@@ -13,11 +13,11 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Class, Doc, Ref } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { translateCB } from '@hcengineering/platform'
-  import presentation, { createQuery } from '@hcengineering/presentation'
-  import { TagCategory, TagElement } from '@hcengineering/tags'
+  import { Class, Doc, Ref } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { translateCB } from '@velcode/platform'
+  import presentation, { createQuery } from '@velcode/presentation'
+  import { TagCategory, TagElement } from '@velcode/tags'
   import {
     Button,
     CheckBox,
@@ -27,7 +27,7 @@
     getPlatformColorDef,
     resizeObserver,
     themeStore
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
   import { createEventDispatcher, onMount } from 'svelte'
   import tags from '../plugin'
 

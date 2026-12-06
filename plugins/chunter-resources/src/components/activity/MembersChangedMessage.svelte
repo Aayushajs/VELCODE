@@ -14,13 +14,13 @@
 -->
 
 <script lang="ts">
-  import { DocAttributeUpdates, DocUpdateMessage } from '@hcengineering/activity'
-  import { Employee, Person } from '@hcengineering/contact'
-  import { AccountUuid, notEmpty, PersonId } from '@hcengineering/core'
-  import { PersonPresenter, employeeByAccountStore, employeeByPersonIdStore } from '@hcengineering/contact-resources'
-  import { ChunterSpace } from '@hcengineering/chunter'
-  import { Label } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
+  import { DocAttributeUpdates, DocUpdateMessage } from '@velcode/activity'
+  import { Employee, Person } from '@velcode/contact'
+  import { AccountUuid, notEmpty, PersonId } from '@velcode/core'
+  import { PersonPresenter, employeeByAccountStore, employeeByPersonIdStore } from '@velcode/contact-resources'
+  import { ChunterSpace } from '@velcode/chunter'
+  import { Label } from '@velcode/ui'
+  import view from '@velcode/view'
 
   import chunter from '../../plugin'
   import ChannelIcon from '../ChannelIcon.svelte'

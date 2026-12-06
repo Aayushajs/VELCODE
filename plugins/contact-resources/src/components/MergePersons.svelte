@@ -14,8 +14,8 @@
 -->
 <script lang="ts">
   /* eslint-disable @typescript-eslint/no-unused-vars */
-  import { Analytics } from '@hcengineering/analytics'
-  import { Channel, Person, SocialIdentity, getName } from '@hcengineering/contact'
+  import { Analytics } from '@velcode/analytics'
+  import { Channel, Person, SocialIdentity, getName } from '@velcode/contact'
   import core, {
     ArrOf,
     Doc,
@@ -28,10 +28,10 @@
     Tx,
     TxOperations,
     TxProcessor
-  } from '@hcengineering/core'
-  import { Card, createQuery, getClient, updateAttribute } from '@hcengineering/presentation'
-  import { Label, Spinner, Toggle } from '@hcengineering/ui'
-  import { isCollectionAttr } from '@hcengineering/view-resources'
+  } from '@velcode/core'
+  import { Card, createQuery, getClient, updateAttribute } from '@velcode/presentation'
+  import { Label, Spinner, Toggle } from '@velcode/ui'
+  import { isCollectionAttr } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   import contact from '../plugin'

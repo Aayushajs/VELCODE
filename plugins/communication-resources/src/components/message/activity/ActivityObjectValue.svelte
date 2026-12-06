@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { getClient } from '@hcengineering/presentation'
-  import cardPlugin, { type Card } from '@hcengineering/card'
-  import { type ActivityMessage } from '@hcengineering/communication-types'
-  import view from '@hcengineering/view'
-  import { DocNavLink, ObjectIcon } from '@hcengineering/view-resources'
-  import { Icon, Label } from '@hcengineering/ui'
+  import { getClient } from '@velcode/presentation'
+  import cardPlugin, { type Card } from '@velcode/card'
+  import { type ActivityMessage } from '@velcode/communication-types'
+  import view from '@velcode/view'
+  import { DocNavLink, ObjectIcon } from '@velcode/view-resources'
+  import { Icon, Label } from '@velcode/ui'
 
   import communication from './../../../plugin'
 

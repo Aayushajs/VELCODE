@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Milestone } from '@hcengineering/tracker'
-  import { getMonthName, Icon } from '@hcengineering/ui'
+  import { Milestone } from '@velcode/tracker'
+  import { getMonthName, Icon } from '@velcode/ui'
   import tracker from '../../plugin'
   export let value: Milestone | undefined
 </script>

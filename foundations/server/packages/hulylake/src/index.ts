@@ -21,9 +21,9 @@ import core, {
   type WorkspaceIds,
   systemAccountUuid,
   withContext
-} from '@hcengineering/core'
-import { type HulylakeClient, type PutOptions, getClient } from '@hcengineering/hulylake-client'
-import { getMetadata } from '@hcengineering/platform'
+} from '@velcode/core'
+import { type HulylakeClient, type PutOptions, getClient } from '@velcode/hulylake-client'
+import { getMetadata } from '@velcode/platform'
 import {
   type BlobStorageIterator,
   type BucketInfo,
@@ -31,8 +31,8 @@ import {
   type StorageConfig,
   type StorageConfiguration,
   type UploadedObjectInfo
-} from '@hcengineering/server-core'
-import serverToken, { generateToken } from '@hcengineering/server-token'
+} from '@velcode/server-core'
+import serverToken, { generateToken } from '@velcode/server-token'
 import { Readable } from 'stream'
 import { NotFoundError } from './error'
 

@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
-import contact, { Employee, Person } from '@hcengineering/contact'
+import { Analytics } from '@velcode/analytics'
+import contact, { Employee, Person } from '@velcode/contact'
 
 import core, {
   AttachedData,
@@ -33,24 +33,24 @@ import core, {
   TxUpdateDoc,
   toIdMap,
   Space
-} from '@hcengineering/core'
-import notification, { CommonInboxNotification } from '@hcengineering/notification'
-import { getResource } from '@hcengineering/platform'
-import type { TriggerControl } from '@hcengineering/server-core'
-import { getSocialStrings } from '@hcengineering/server-contact'
-import { ReceiverInfo, SenderInfo } from '@hcengineering/server-notification'
+} from '@velcode/core'
+import notification, { CommonInboxNotification } from '@velcode/notification'
+import { getResource } from '@velcode/platform'
+import type { TriggerControl } from '@velcode/server-core'
+import { getSocialStrings } from '@velcode/server-contact'
+import { ReceiverInfo, SenderInfo } from '@velcode/server-notification'
 import {
   getCommonNotificationTxes,
   getNotificationContent,
   getNotificationProviderControl,
   isShouldNotifyTx,
   getSenderInfo
-} from '@hcengineering/server-notification-resources'
-import serverTime, { OnToDo, ToDoFactory } from '@hcengineering/server-time'
-import task, { makeRank } from '@hcengineering/task'
-import { jsonToMarkup, nodeDoc, nodeParagraph, nodeText } from '@hcengineering/text-core'
-import time, { ProjectToDo, ToDo, ToDoPriority, TodoAutomationHelper, WorkSlot } from '@hcengineering/time'
-import tracker, { Issue, IssueStatus, Project, TimeSpendReport } from '@hcengineering/tracker'
+} from '@velcode/server-notification-resources'
+import serverTime, { OnToDo, ToDoFactory } from '@velcode/server-time'
+import task, { makeRank } from '@velcode/task'
+import { jsonToMarkup, nodeDoc, nodeParagraph, nodeText } from '@velcode/text-core'
+import time, { ProjectToDo, ToDo, ToDoPriority, TodoAutomationHelper, WorkSlot } from '@velcode/time'
+import tracker, { Issue, IssueStatus, Project, TimeSpendReport } from '@velcode/tracker'
 
 /**
  * @public

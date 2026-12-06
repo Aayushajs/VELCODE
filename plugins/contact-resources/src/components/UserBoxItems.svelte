@@ -14,12 +14,12 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import contact, { Employee } from '@hcengineering/contact'
-  import type { Class, Doc, DocumentQuery, IdMap, Ref } from '@hcengineering/core'
-  import type { IntlString } from '@hcengineering/platform'
-  import { Label, showPopup, ActionIcon, IconClose, IconAdd, Icon } from '@hcengineering/ui'
-  import type { IconSize } from '@hcengineering/ui'
-  import { getClient } from '@hcengineering/presentation'
+  import contact, { Employee } from '@velcode/contact'
+  import type { Class, Doc, DocumentQuery, IdMap, Ref } from '@velcode/core'
+  import type { IntlString } from '@velcode/platform'
+  import { Label, showPopup, ActionIcon, IconClose, IconAdd, Icon } from '@velcode/ui'
+  import type { IconSize } from '@velcode/ui'
+  import { getClient } from '@velcode/presentation'
 
   import plugin from '../plugin'
   import { employeeByIdStore } from '../utils'

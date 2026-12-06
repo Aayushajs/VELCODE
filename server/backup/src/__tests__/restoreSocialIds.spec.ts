@@ -13,8 +13,8 @@
 // limitations under the License.
 //
 
-import type { AccountDB, SocialId } from '@hcengineering/account'
-import { MeasureMetricsContext } from '@hcengineering/core'
+import type { AccountDB, SocialId } from '@velcode/account'
+import { MeasureMetricsContext } from '@velcode/core'
 
 import { restoreSocialIds } from '../restore'
 

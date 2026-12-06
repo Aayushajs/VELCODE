@@ -4,11 +4,11 @@
 -->
 <script lang="ts">
   import { createEventDispatcher, tick } from 'svelte'
-  import { getClient } from '@hcengineering/presentation'
-  import { translate } from '@hcengineering/platform'
-  import { Button, Label, NumberInput, themeStore } from '@hcengineering/ui'
-  import view from '@hcengineering/view'
-  import type { IssueRelation } from '@hcengineering/tracker'
+  import { getClient } from '@velcode/presentation'
+  import { translate } from '@velcode/platform'
+  import { Button, Label, NumberInput, themeStore } from '@velcode/ui'
+  import view from '@velcode/view'
+  import type { IssueRelation } from '@velcode/tracker'
   import tracker from '../plugin'
   import { kindCode, kindFromCode } from './gantt/lib/predecessor-format'
   import MiniDependencyDiagram from './dependency/MiniDependencyDiagram.svelte'

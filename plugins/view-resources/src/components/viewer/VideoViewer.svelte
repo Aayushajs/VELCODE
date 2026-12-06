@@ -13,10 +13,10 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { type Blob, type BlobMetadata, type Ref } from '@hcengineering/core'
-  import { getFileUrl, getVideoMeta } from '@hcengineering/presentation'
-  import { HlsVideo } from '@hcengineering/hls'
-  import { Video } from '@hcengineering/ui'
+  import { type Blob, type BlobMetadata, type Ref } from '@velcode/core'
+  import { getFileUrl, getVideoMeta } from '@velcode/presentation'
+  import { HlsVideo } from '@velcode/hls'
+  import { Video } from '@velcode/ui'
 
   export let value: Ref<Blob>
   export let name: string

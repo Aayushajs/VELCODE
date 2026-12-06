@@ -24,7 +24,7 @@
     deviceOptionsStore as deviceInfo,
     checkAdaptiveMatching,
     showPopup
-  } from '@hcengineering/ui'
+  } from '@velcode/ui'
 
   export let popup: boolean = false
 

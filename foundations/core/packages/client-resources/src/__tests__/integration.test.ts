@@ -49,8 +49,8 @@ import core, {
   TxFactory,
   type Data,
   type Obj
-} from '@hcengineering/core'
-import type { IntlString } from '@hcengineering/platform'
+} from '@velcode/core'
+import type { IntlString } from '@velcode/platform'
 
 const txFactory = new TxFactory(core.account.System)
 

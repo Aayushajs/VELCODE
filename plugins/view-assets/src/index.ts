@@ -13,9 +13,9 @@
 // limitations under the License.
 //
 
-import { loadMetadata } from '@hcengineering/platform'
-import core from '@hcengineering/core'
-import view from '@hcengineering/view'
+import { loadMetadata } from '@velcode/platform'
+import core from '@velcode/core'
+import view from '@velcode/view'
 
 const icons = require('../assets/icons.svg') as string // eslint-disable-line
 loadMetadata(view.icon, {

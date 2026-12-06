@@ -13,12 +13,12 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, { FindOptions, SortingOrder } from '@hcengineering/core'
-  import { createQuery } from '@hcengineering/presentation'
-  import { Applicant, Vacancy } from '@hcengineering/recruit'
-  import { Button, Label, Loading } from '@hcengineering/ui'
-  import view, { Viewlet, ViewletPreference } from '@hcengineering/view'
-  import { DocNavLink, ObjectPresenter, Table } from '@hcengineering/view-resources'
+  import core, { FindOptions, SortingOrder } from '@velcode/core'
+  import { createQuery } from '@velcode/presentation'
+  import { Applicant, Vacancy } from '@velcode/recruit'
+  import { Button, Label, Loading } from '@velcode/ui'
+  import view, { Viewlet, ViewletPreference } from '@velcode/view'
+  import { DocNavLink, ObjectPresenter, Table } from '@velcode/view-resources'
   import recruit from '../plugin'
 
   export let value: Vacancy

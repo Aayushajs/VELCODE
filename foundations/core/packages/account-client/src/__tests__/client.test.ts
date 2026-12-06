@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import platform, { PlatformError, Severity, Status } from '@hcengineering/platform'
+import platform, { PlatformError, Severity, Status } from '@velcode/platform'
 import { getClient } from '../client'
 
 describe('AccountClient response handling', () => {

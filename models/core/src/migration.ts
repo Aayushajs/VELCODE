@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { saveCollabJson } from '@hcengineering/collaboration'
+import { saveCollabJson } from '@velcode/collaboration'
 import core, {
   buildSocialIdString,
   configUserAccountUuid,
@@ -51,7 +51,7 @@ import core, {
   type TxMixin,
   type TxUpdateDoc,
   type TypedSpace
-} from '@hcengineering/core'
+} from '@velcode/core'
 import {
   createDefaultSpace,
   tryMigrate,
@@ -63,8 +63,8 @@ import {
   type MigrationDocumentQuery,
   type MigrationIterator,
   type MigrationUpgradeClient
-} from '@hcengineering/model'
-import { type StorageAdapter } from '@hcengineering/storage'
+} from '@velcode/model'
+import { type StorageAdapter } from '@velcode/storage'
 
 async function migrateStatusesToModel (client: MigrationClient, mode: MigrateMode): Promise<void> {
   // Move statuses to model:

@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import {
   groupByArray,
   isActiveMode,
@@ -27,16 +27,16 @@ import {
   type MeasureContext,
   type WorkspaceIds,
   type WorkspaceInfoWithStatus
-} from '@hcengineering/core'
-import { getAccountDB, type AccountDB } from '@hcengineering/account'
-import { getAccountClient } from '@hcengineering/server-client'
+} from '@velcode/core'
+import { getAccountDB, type AccountDB } from '@velcode/account'
+import { getAccountClient } from '@velcode/server-client'
 import {
   type DbConfiguration,
   type Pipeline,
   type PipelineFactory,
   type StorageAdapter
-} from '@hcengineering/server-core'
-import { generateToken } from '@hcengineering/server-token'
+} from '@velcode/server-core'
+import { generateToken } from '@velcode/server-token'
 import { clearInterval } from 'node:timers'
 import { createStorageBackupStorage } from './storage'
 import { backup } from './backup'

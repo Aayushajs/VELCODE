@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import { isCustomEmoji, type EmojiWithGroup } from '@hcengineering/emoji'
+import { isCustomEmoji, type EmojiWithGroup } from '@velcode/emoji'
 
 /** Minimal number of characters after ':' before emoji suggestions are shown */
 export const minEmojiSuggestionQueryLength = 2

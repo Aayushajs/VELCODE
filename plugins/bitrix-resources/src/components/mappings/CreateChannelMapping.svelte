@@ -6,13 +6,13 @@
     CreateChannelOperation,
     Fields,
     MappingOperation
-  } from '@hcengineering/bitrix'
-  import { AnyAttribute } from '@hcengineering/core'
-  import { getEmbeddedLabel } from '@hcengineering/platform'
-  import { getClient } from '@hcengineering/presentation'
+  } from '@velcode/bitrix'
+  import { AnyAttribute } from '@velcode/core'
+  import { getEmbeddedLabel } from '@velcode/platform'
+  import { getClient } from '@velcode/presentation'
 
-  import contact, { ChannelProvider } from '@hcengineering/contact'
-  import { Button, DropdownLabels, DropdownLabelsIntl, EditBox, IconAdd, IconDelete } from '@hcengineering/ui'
+  import contact, { ChannelProvider } from '@velcode/contact'
+  import { Button, DropdownLabels, DropdownLabelsIntl, EditBox, IconAdd, IconDelete } from '@velcode/ui'
   import bitrix from '../../plugin'
 
   export let mapping: BitrixEntityMapping

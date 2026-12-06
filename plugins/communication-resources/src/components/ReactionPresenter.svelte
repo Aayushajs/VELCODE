@@ -12,9 +12,9 @@
 <!-- limitations under the License. -->
 
 <script lang="ts">
-  import { Icon, IconComponent, IconSize, tooltip } from '@hcengineering/ui'
-  import { PersonUuid } from '@hcengineering/core'
-  import { EmojiPresenter } from '@hcengineering/emoji-resources'
+  import { Icon, IconComponent, IconSize, tooltip } from '@velcode/ui'
+  import { PersonUuid } from '@velcode/core'
+  import { EmojiPresenter } from '@velcode/emoji-resources'
 
   import ReactionsTooltip from './ReactionsTooltip.svelte'
 

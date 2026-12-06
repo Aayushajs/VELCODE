@@ -11,10 +11,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type Ref, type Markup } from '@hcengineering/core'
-import { type CardSpace, type MasterTag } from '@hcengineering/card'
-import { EmptyMarkup } from '@hcengineering/text'
-import { getCurrentLocation, type Location } from '@hcengineering/ui'
+import { type Ref, type Markup } from '@velcode/core'
+import { type CardSpace, type MasterTag } from '@velcode/card'
+import { EmptyMarkup } from '@velcode/text'
+import { getCurrentLocation, type Location } from '@velcode/ui'
 
 /**
  * Card draft interface for DraftController

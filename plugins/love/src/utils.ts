@@ -1,5 +1,5 @@
-import { Employee, Person } from '@hcengineering/contact'
-import { Data, generateId, Ref } from '@hcengineering/core'
+import { Employee, Person } from '@velcode/contact'
+import { Data, generateId, Ref } from '@velcode/core'
 
 import love from './plugin'
 import { Office, ParticipantInfo, Room, RoomAccess, RoomType } from './types'

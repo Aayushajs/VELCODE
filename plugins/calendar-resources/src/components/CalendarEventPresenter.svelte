@@ -13,8 +13,8 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { Event } from '@hcengineering/calendar'
-  import { Label, addZero } from '@hcengineering/ui'
+  import { Event } from '@velcode/calendar'
+  import { Label, addZero } from '@velcode/ui'
   import calendar from '../plugin'
 
   export let event: Event

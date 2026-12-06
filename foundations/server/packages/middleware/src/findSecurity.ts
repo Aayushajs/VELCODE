@@ -21,8 +21,8 @@ import {
   type MeasureContext,
   type Ref,
   type SessionData
-} from '@hcengineering/core'
-import { BaseMiddleware, type Middleware, type PipelineContext } from '@hcengineering/server-core'
+} from '@velcode/core'
+import { BaseMiddleware, type Middleware, type PipelineContext } from '@velcode/server-core'
 
 /**
  * @public

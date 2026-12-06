@@ -20,8 +20,8 @@
  * flash-store.ts for the same rationale).
  */
 
-import type { Doc, Ref, Space, Timestamp } from '@hcengineering/core'
-import type { DependencyKind, Issue, IssueRelation } from '@hcengineering/tracker'
+import type { Doc, Ref, Space, Timestamp } from '@velcode/core'
+import type { DependencyKind, Issue, IssueRelation } from '@velcode/tracker'
 import { wouldCreateCycle } from './scheduler'
 
 // ---- Entry types -----------------------------------------------------------

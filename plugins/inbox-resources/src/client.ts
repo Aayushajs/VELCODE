@@ -11,17 +11,17 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-import { type InboxNotificationsClient } from '@hcengineering/notification'
+import { type InboxNotificationsClient } from '@velcode/notification'
 import { writable, derived, get } from 'svelte/store'
 import {
   createNotificationContextsQuery,
   getCommunicationClient,
   onCommunicationClient
-} from '@hcengineering/presentation'
-import { notEmpty, SortingOrder } from '@hcengineering/core'
-import cardPlugin from '@hcengineering/card'
-import { type NotificationContext, type Window } from '@hcengineering/communication-types'
-import { getDisplayInboxData, removeContextNotifications } from '@hcengineering/notification-resources'
+} from '@velcode/presentation'
+import { notEmpty, SortingOrder } from '@velcode/core'
+import cardPlugin from '@velcode/card'
+import { type NotificationContext, type Window } from '@velcode/communication-types'
+import { getDisplayInboxData, removeContextNotifications } from '@velcode/notification-resources'
 
 import { type NavigationItem } from './type'
 

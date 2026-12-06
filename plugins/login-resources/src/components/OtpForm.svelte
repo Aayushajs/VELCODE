@@ -14,11 +14,11 @@
 -->
 
 <script lang="ts">
-  import { deviceOptionsStore as deviceInfo, Label, TimeLeft, CodeInput } from '@hcengineering/ui'
-  import { OK, Severity, Status } from '@hcengineering/platform'
+  import { deviceOptionsStore as deviceInfo, Label, TimeLeft, CodeInput } from '@velcode/ui'
+  import { OK, Severity, Status } from '@velcode/platform'
   import { createEventDispatcher, onDestroy } from 'svelte'
-  import { Timestamp } from '@hcengineering/core'
-  import { LoginInfo } from '@hcengineering/account-client'
+  import { Timestamp } from '@velcode/core'
+  import { LoginInfo } from '@velcode/account-client'
 
   import Tabs from './Tabs.svelte'
   import { loginFormMinHeight, loginFormPadding } from '../loginFormLayout'

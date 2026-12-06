@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { PersonRefPresenter } from '@hcengineering/contact-resources'
-  import { DocumentValidationState } from '@hcengineering/controlled-documents'
-  import { Chevron, Label, tooltip } from '@hcengineering/ui'
+  import { PersonRefPresenter } from '@velcode/contact-resources'
+  import { DocumentValidationState } from '@velcode/controlled-documents'
+  import { Chevron, Label, tooltip } from '@velcode/ui'
   import { slide } from 'svelte/transition'
 
   import documentsRes from '../../../plugin'

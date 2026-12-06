@@ -1,5 +1,5 @@
 {
-  "name": "@hcengineering/pod-events-processor",
+  "name": "@velcode/pod-events-processor",
   "version": "0.7.0",
   "main": "lib/index.js",
   "svelte": "src/index.ts",
@@ -29,7 +29,7 @@
     "_phase:validate": "compile validate"
   },
   "devDependencies": {
-    "@hcengineering/platform-rig": "workspace:^0.7.21",
+    "@velcode/platform-rig": "workspace:^0.7.21",
     "@tsconfig/node16": "^1.0.4",
     "@types/node": "^22.18.1",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
@@ -50,21 +50,21 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@hcengineering/account-client": "workspace:^0.7.25",
-    "@hcengineering/analytics": "workspace:^0.7.19",
-    "@hcengineering/analytics-service": "workspace:^0.7.19",
-    "@hcengineering/api-client": "workspace:^0.7.25",
-    "@hcengineering/calendar": "workspace:^0.7.0",
-    "@hcengineering/contact": "workspace:^0.7.0",
-    "@hcengineering/core": "workspace:^0.7.26",
-    "@hcengineering/kafka": "workspace:^0.7.18",
-    "@hcengineering/notification": "workspace:^0.7.0",
-    "@hcengineering/platform": "workspace:^0.7.20",
-    "@hcengineering/server-client": "workspace:^0.7.16",
-    "@hcengineering/server-core": "workspace:^0.7.19",
-    "@hcengineering/server-token": "workspace:^0.7.18",
-    "@hcengineering/text-core": "workspace:^0.7.19",
-    "@hcengineering/time": "workspace:^0.7.0",
+    "@velcode/account-client": "workspace:^0.7.25",
+    "@velcode/analytics": "workspace:^0.7.19",
+    "@velcode/analytics-service": "workspace:^0.7.19",
+    "@velcode/api-client": "workspace:^0.7.25",
+    "@velcode/calendar": "workspace:^0.7.0",
+    "@velcode/contact": "workspace:^0.7.0",
+    "@velcode/core": "workspace:^0.7.26",
+    "@velcode/kafka": "workspace:^0.7.18",
+    "@velcode/notification": "workspace:^0.7.0",
+    "@velcode/platform": "workspace:^0.7.20",
+    "@velcode/server-client": "workspace:^0.7.16",
+    "@velcode/server-core": "workspace:^0.7.19",
+    "@velcode/server-token": "workspace:^0.7.18",
+    "@velcode/text-core": "workspace:^0.7.19",
+    "@velcode/time": "workspace:^0.7.0",
     "dotenv": "^16.4.5"
   }
 }

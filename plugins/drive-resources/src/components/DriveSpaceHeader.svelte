@@ -13,18 +13,18 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import { AccountRole, Ref, getCurrentAccount } from '@hcengineering/core'
-  import { checkMyPermission, permissionsStore } from '@hcengineering/contact-resources'
-  import { type Drive } from '@hcengineering/drive'
-  import { getResource } from '@hcengineering/platform'
-  import { createQuery, getClient } from '@hcengineering/presentation'
-  import { HeaderButton, HeaderButtonAction } from '@hcengineering/ui'
-  import { getUploadHandlers } from '@hcengineering/uploader'
+  import { AccountRole, Ref, getCurrentAccount } from '@velcode/core'
+  import { checkMyPermission, permissionsStore } from '@velcode/contact-resources'
+  import { type Drive } from '@velcode/drive'
+  import { getResource } from '@velcode/platform'
+  import { createQuery, getClient } from '@velcode/presentation'
+  import { HeaderButton, HeaderButtonAction } from '@velcode/ui'
+  import { getUploadHandlers } from '@velcode/uploader'
   import drive from '../plugin'
   import { getFolderIdFromFragment } from '../navigation'
   import { showCreateDrivePopup, showCreateFolderPopup, getUploadOptionsByFragment } from '../utils'
   import { onMount } from 'svelte'
-  import { canCreateObject } from '@hcengineering/view-resources'
+  import { canCreateObject } from '@velcode/view-resources'
 
   export let currentSpace: Ref<Drive> | undefined
   export let currentFragment: string | undefined

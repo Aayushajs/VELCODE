@@ -13,13 +13,13 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import attachment from '@hcengineering/attachment'
-  import { AvatarType, type AvatarInfo } from '@hcengineering/contact'
-  import { Asset, getResource } from '@hcengineering/platform'
-  import { AnySvelteComponent, IconSize, showPopup } from '@hcengineering/ui'
+  import attachment from '@velcode/attachment'
+  import { AvatarType, type AvatarInfo } from '@velcode/contact'
+  import { Asset, getResource } from '@velcode/platform'
+  import { AnySvelteComponent, IconSize, showPopup } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 
-  import type { Data, Blob as PlatformBlob, Ref, WithLookup } from '@hcengineering/core'
+  import type { Data, Blob as PlatformBlob, Ref, WithLookup } from '@velcode/core'
   import AvatarComponent from './Avatar.svelte'
   import SelectAvatarPopup from './SelectAvatarPopup.svelte'
 

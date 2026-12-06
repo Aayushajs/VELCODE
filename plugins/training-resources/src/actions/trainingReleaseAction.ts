@@ -2,9 +2,9 @@
 // Copyright © 2023 Hardcore Engineering Inc.
 //
 
-import { findQuestions, focusActionWithAvailability, releaseQuestion } from '@hcengineering/questions-resources'
-import { type Training, TrainingState } from '@hcengineering/training'
-import { getClient } from '@hcengineering/presentation'
+import { findQuestions, focusActionWithAvailability, releaseQuestion } from '@velcode/questions-resources'
+import { type Training, TrainingState } from '@velcode/training'
+import { getClient } from '@velcode/presentation'
 import { getCurrentEmployeeRef, canReleaseTraining } from '../utils'
 
 export const trainingReleaseAction = focusActionWithAvailability<Training>(

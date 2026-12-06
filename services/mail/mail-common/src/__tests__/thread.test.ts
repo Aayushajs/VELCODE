@@ -13,10 +13,10 @@
 // limitations under the License.
 //
 
-import { MeasureContext, Ref } from '@hcengineering/core'
-import { KeyValueClient } from '@hcengineering/kvs-client'
-import { Card } from '@hcengineering/card'
-import { PersonSpace } from '@hcengineering/contact'
+import { MeasureContext, Ref } from '@velcode/core'
+import { KeyValueClient } from '@velcode/kvs-client'
+import { Card } from '@velcode/card'
+import { PersonSpace } from '@velcode/contact'
 import { ThreadLookupService, ThreadInfo } from '../thread'
 
 describe('ThreadLookupService', () => {

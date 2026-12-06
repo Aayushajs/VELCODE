@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-import { Analytics } from '@hcengineering/analytics'
+import { Analytics } from '@velcode/analytics'
 import {
   versionToString,
   type BrandingMap,
@@ -21,15 +21,15 @@ import {
   type MeasureContext,
   type Tx,
   type Version
-} from '@hcengineering/core'
-import { type MigrateOperation } from '@hcengineering/model'
-import { setMetadata } from '@hcengineering/platform'
-import serverClientPlugin from '@hcengineering/server-client'
-import { QueueTopic, type PlatformQueue, type QueueWorkspaceMessage } from '@hcengineering/server-core'
-import serverNotification from '@hcengineering/server-notification'
-import { createStorageFromConfig, storageConfigFromEnv } from '@hcengineering/server-storage'
-import serverToken from '@hcengineering/server-token'
-import toolPlugin from '@hcengineering/server-tool'
+} from '@velcode/core'
+import { type MigrateOperation } from '@velcode/model'
+import { setMetadata } from '@velcode/platform'
+import serverClientPlugin from '@velcode/server-client'
+import { QueueTopic, type PlatformQueue, type QueueWorkspaceMessage } from '@velcode/server-core'
+import serverNotification from '@velcode/server-notification'
+import { createStorageFromConfig, storageConfigFromEnv } from '@velcode/server-storage'
+import serverToken from '@velcode/server-token'
+import toolPlugin from '@velcode/server-tool'
 import { WorkspaceWorker, type WorkspaceOperation } from './service'
 
 export * from './ws-operations'
