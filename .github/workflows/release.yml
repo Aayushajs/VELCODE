@@ -40,6 +40,7 @@ jobs:
       contents: write
     outputs:
       release: ${{ steps.version.outputs.release }}
+      existing: ${{ steps.version.outputs.existing }}
       tag: ${{ steps.version.outputs.tag }}
       number: ${{ steps.version.outputs.number }}
       sha: ${{ steps.version.outputs.sha }}
@@ -73,23 +74,31 @@ jobs:
           fi
           case "$tag" in v[0-9]*.[0-9]*.[0-9]*) ;; *) echo "invalid version: $tag"; exit 1 ;; esac
           release=true
+          existing=false
           if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
-            echo "Tag $tag already exists; nothing to release."
-            release=false
+            if [ -n "$INPUT_VERSION" ]; then
+              echo "Tag $tag exists; rebuilding its installers and images."
+              existing=true
+              sha=$(git rev-list -n 1 "$tag")
+            else
+              echo "Tag $tag already exists; nothing to release."
+              release=false
+            fi
           elif [ -n "$last" ] && [ -z "$(git-cliff --unreleased --strip all 2>/dev/null | grep '^- ')" ]; then
             echo "No releasable commits since $last."
             release=false
           fi
-          echo "Last tag: ${last:-none}, next: $tag, release: $release"
+          echo "Last tag: ${last:-none}, next: $tag, release: $release, existing: $existing"
           {
             echo "release=$release"
+            echo "existing=$existing"
             echo "tag=$tag"
             echo "number=${tag#v}"
             echo "sha=$sha"
           } >> "$GITHUB_OUTPUT"
 
       - name: Release notes
-        if: steps.version.outputs.release == 'true'
+        if: steps.version.outputs.release == 'true' && steps.version.outputs.existing != 'true'
         run: |
           git-cliff --unreleased --tag "${{ steps.version.outputs.tag }}" --strip all > notes.md
           cat >> notes.md <<'EOF'
@@ -111,7 +120,7 @@ jobs:
           cat notes.md
 
       - name: Create draft release
-        if: steps.version.outputs.release == 'true'
+        if: steps.version.outputs.release == 'true' && steps.version.outputs.existing != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
