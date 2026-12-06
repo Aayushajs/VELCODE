@@ -135,11 +135,9 @@ flowchart LR
         ES[("Elasticsearch")]
     end
 
-    WEB & TAURI & ELECTRON --> FRONT
-    WEB & TAURI & ELECTRON -- "HTTPS" --> ACC
-    WEB & TAURI & ELECTRON -- "WebSocket" --> TX
-    WEB & TAURI & ELECTRON -- "WebSocket" --> COL
-    WEB & TAURI & ELECTRON -.-> PULSE
+    C -- "HTTPS" --> E
+    C -- "HTTPS · WebSocket" --> S
+    C -. "presence" .-> PULSE
 
     ACC --> DB
     WSV --> DB
@@ -185,6 +183,7 @@ sequenceDiagram
 Counted from `rush.json` and tracked source files on the `dev` branch.
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7"}}}%%
 pie showData
     title Rush projects by area (481)
     "plugins" : 190
@@ -199,6 +198,7 @@ pie showData
 ```
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7"}}}%%
 pie showData
     title Source files by language
     "TypeScript (.ts)" : 2927
@@ -337,6 +337,7 @@ flowchart LR
 **Migration progress** (MVP items in [docs/tauri-parity-checklist.md](docs/tauri-parity-checklist.md)):
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7"}}}%%
 pie showData
     title Tauri MVP parity (17 items)
     "Implemented, awaiting Windows test" : 13
@@ -400,7 +401,7 @@ Database options (CockroachDB, Postgres, Neon) and their trade-offs:
 - **Updates.** Desktop auto-update stays off until a signing key, a feed and a code-signing
   certificate exist.
 
-Found a vulnerability? Please report it privately to the maintainers rather than in a public issue.
+Found a vulnerability? Report it privately as described in [SECURITY.md](SECURITY.md), not in a public issue.
 
 ## 🧪 Quality and CI
 

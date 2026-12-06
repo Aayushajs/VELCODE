@@ -17,7 +17,7 @@ disclosure timeline with you before any public disclosure.
 
 ## Supported Versions
 
-Security fixes are applied to the latest release on the `main`/`develop`
+Security fixes are applied to the latest release on the `main`/`dev`
 branch. Older versions are not guaranteed to receive patches.
 
 ## Scope
