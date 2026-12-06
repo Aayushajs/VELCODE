@@ -183,7 +183,7 @@ sequenceDiagram
 Counted from `rush.json` and tracked source files on the `dev` branch.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7", "pieTitleTextColor": "#A78BFA"}}}%%
 pie showData
     title Rush projects by area (481)
     "plugins" : 190
@@ -198,7 +198,7 @@ pie showData
 ```
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7", "pieTitleTextColor": "#A78BFA"}}}%%
 pie showData
     title Source files by language
     "TypeScript (.ts)" : 2927
@@ -337,7 +337,7 @@ flowchart LR
 **Migration progress** (MVP items in [docs/tauri-parity-checklist.md](docs/tauri-parity-checklist.md)):
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#7C5CFF", "pie2": "#22B8CF", "pie3": "#A78BFA", "pie4": "#34D399", "pie5": "#F472B6", "pie6": "#FBBF24", "pie7": "#60A5FA", "pie8": "#F97316", "pie9": "#94A3B8", "pieStrokeColor": "#0B0B14", "pieOuterStrokeColor": "#0B0B14", "pieTitleTextSize": "20px", "pieSectionTextColor": "#FFFFFF", "pieLegendTextColor": "#8B8BA7", "pieTitleTextColor": "#A78BFA"}}}%%
 pie showData
     title Tauri MVP parity (17 items)
     "Implemented, awaiting Windows test" : 13
