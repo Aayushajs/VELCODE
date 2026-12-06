@@ -1,171 +1,81 @@
-# Huly Platform
+# Velcode
 
-[![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/huly_io?style=for-the-badge)](https://x.com/huly_io)
-![GitHub License](https://img.shields.io/github/license/hcengineering/platform?style=for-the-badge)
+Velcode is a self-hostable collaboration platform: chat, project and task tracking,
+documents, CRM, HR and recruiting, video meetings and more, in one workspace. It ships
+as a web client, a desktop client and a set of Docker services you can run on your own
+machine for free.
 
-⭐️ Your star shines on us. Star us on GitHub!
+- **Web client:** Svelte + TypeScript, served by the `front` service.
+- **Backend:** Node.js services (transactor, account, collaborator, fulltext, workspace,
+  and more) plus small Rust and Go services, all run by Docker Compose.
+- **Desktop:** an Electron client today (`desktop/`, `desktop-package/`) and a Tauri v2
+  client in progress (`desktop-tauri/`, Windows first). See
+  [docs/tauri-parity-checklist.md](docs/tauri-parity-checklist.md).
 
-> [!IMPORTANT]
-> **This repository is frozen and is no longer actively maintained.**
+> Velcode contains modified components that originate from EPL-2.0 licensed source.
+> See [SOURCES_AND_LICENSES.md](SOURCES_AND_LICENSES.md) and [LICENSE](LICENSE).
 
-> [!IMPORTANT]
-> **Hosted Huly has shut down.**
->
-> The hosted platform is no longer available.
->
-> You can continue using Huly with a self-hosted setup or another hosted option. For backup and restoration instructions, see the [backup & restore guide](docs/guides/backup-restore.en.md).
->
-> Have questions or need help? Join the [Huly community](https://link.huly.io/slack) to discuss migration options and get support.
->
+## Documentation
 
-## About
-
-The Huly Platform is a robust framework designed to accelerate the development of business applications, such as CRM systems.
-This repository includes several applications, such as Chat, Project Management, CRM, HRM, and ATS.
-Various teams are building products on top of the Platform, including [Huly](https://huly.io) and [TraceX](https://tracex.co).
-
-![Huly](https://repository-images.githubusercontent.com/392073243/6d27d5cc-38cd-4d88-affe-bb88b393180c)
-
-## Self-Hosting
-
-If you're primarily interested in self-hosting Huly without the intention to modify or contribute to its development, please use [huly-selfhost](https://github.com/hcengineering/huly-selfhost).
-This project offers a convenient method to host Huly using `docker`, designed for ease of use and quick setup. Explore this option to effortlessly enjoy Huly on your own server.
-
-## Activity
-
-![Alt](https://repobeats.axiom.co/api/embed/c42c99e21691fa60ea61b5cdf11c2e0647621534.svg 'Repobeats analytics image')
-
-## API Client
-
-If you want to interact with Huly programmatically, check out our [API Client](https://github.com/hcengineering/huly.core/tree/main/packages/api-client) documentation. The API client provides a typed interface for all Huly operations and can be used to build integrations and custom applications.
-
-You can find API usage examples in the [Huly examples](https://github.com/hcengineering/huly-examples) repository.
-
-## Changelog
-
-For detailed information about changes, improvements, and bug fixes in each version, see our [Changelog](./changelog.md).
-
-## Versions
-
-The Huly Platform uses two types of version tags to distinguish between production-ready and development releases:
-
-- **Production Versions (`v*`)** - Stable releases for end users
-  - Example: `v0.7.310`, `v0.7.307`, `v0.6.501`
-  - These versions are recommended for production deployments
-  - Suitable for self-hosted installations
-  - Published with release notes on [GitHub Releases](https://github.com/hcengineering/platform/releases)
-
-- **Development Versions (`s*`)** - Pre-release builds for developers
-  - Example: `s0.7.313`, `s0.7.292`, `s0.7.288`
-  - Used for development and testing purposes
-  - May contain experimental features or bug fixes
-  - Not recommended for production use
-
-## Architecture
-
-For detailed information about the platform architecture, services, and their interactions, see our [Architecture Overview](./ARCHITECTURE_OVERVIEW.md).
+| Topic | Document |
+|---|---|
+| Architecture | [ARCHITECTURE_OVERVIEW.md](ARCHITECTURE_OVERVIEW.md) |
+| Branding and configuration (`VELCODE_*`) | [docs/branding.md](docs/branding.md) |
+| Package names | [docs/package-rename-map.md](docs/package-rename-map.md) |
+| Free local and free-tier cloud setup | [docs/free-tier-architecture.md](docs/free-tier-architecture.md) |
+| Database choice (CockroachDB, Postgres, Neon) | [docs/database-decision.md](docs/database-decision.md) |
+| Cloud costs and limits | [docs/cloud-costs-and-limits.md](docs/cloud-costs-and-limits.md) |
+| Deployment | [deploy/README.md](deploy/README.md) |
+| Electron to Tauri migration | [docs/electron-to-tauri-map.md](docs/electron-to-tauri-map.md), [docs/tauri-security-model.md](docs/tauri-security-model.md) |
+| Backup and restore | [docs/guides/backup-restore.en.md](docs/guides/backup-restore.en.md) |
+| Contributor and agent rules | [CLAUDE.md](CLAUDE.md) |
 
 ## Table of Contents
 
-- [Huly Platform](#huly-platform)
-  - [About](#about)
-  - [Self-Hosting](#self-hosting)
-  - [Activity](#activity)
-  - [API Client](#api-client)
-  - [Changelog](#changelog)
-  - [Versions](#versions)
-  - [Architecture](#architecture)
-  - [Table of Contents](#table-of-contents)
-  - [Pre-requisites](#pre-requisites)
-  - [Verification](#verification)
-  - [Branches \& Contributing](#branches--contributing)
-  - [Setup dev environment](#setup-dev-environment)
-  - [Fast start](#fast-start)
-  - [Installation](#installation)
-  - [Build and run](#build-and-run)
-  - [Run in development mode](#run-in-development-mode)
-  - [Update project structure and database](#update-project-structure-and-database)
-  - [Troubleshooting](#troubleshooting)
-  - [Build \& Watch](#build--watch)
-  - [Tests](#tests)
-    - [Unit tests](#unit-tests)
-    - [UI tests](#ui-tests)
-  - [Package publishing](#package-publishing)
-  - [Additional testing](#additional-testing)
-  - [Native Windows build](#native-windows-build)
-  - [WSL build guide](#wsl-build-guide)
+- [Pre-requisites](#pre-requisites)
+- [Configuration](#configuration)
+- [Fast start](#fast-start)
+- [Installation](#installation)
+- [Build and run](#build-and-run)
+- [Run in development mode](#run-in-development-mode)
+- [Desktop clients](#desktop-clients)
+- [Update project structure and database](#update-project-structure-and-database)
+- [Troubleshooting](#troubleshooting)
+- [Build & Watch](#build--watch)
+- [Tests](#tests)
+- [Repository checks](#repository-checks)
+- [Native Windows build](#native-windows-build)
+- [WSL build guide](#wsl-build-guide)
 
 ## Pre-requisites
 
-- Before proceeding, ensure that your system meets the following requirements:
-  - [Node.js](https://nodejs.org/en/download/) (v20.11.0 is required)
-  - [Docker](https://docs.docker.com/get-docker/)
-  - [Docker Compose](https://docs.docker.com/compose/install/)
+- [Node.js](https://nodejs.org/en/download/) 22 (see `.nvmrc`; run `nvm use` in the repo)
+- [Docker](https://docs.docker.com/get-docker/) with [Docker Compose](https://docs.docker.com/compose/install/)
+- [Rush](https://rushjs.io): `npm install -g @microsoft/rush`
+- For the Tauri desktop client only: the [Rust stable toolchain](https://rustup.rs) and the
+  [Tauri v2 prerequisites](https://v2.tauri.app/start/prerequisites/) (on Windows: WebView2
+  and the MSVC build tools)
 
-If you use `nvm`, run this after entering the repo to align your shell with the repository Node version:
-
-```bash
-nvm use
-```
-
-## Verification
-
-To verify the installation, perform the following checks in your terminal:
-
-- Ensure that the `docker` commands are available:
+Check Docker:
 
 ```bash
 docker --version
 docker compose version
 ```
 
-## Branches & Contributing
+## Configuration
 
-- The `main` branch is the default branch used for production deployments.
-  Changes to this branch are made from the `staging` branch once a version is ready for community use.
-
-- The `staging` branch is used for pre-release testing.
-  It is stable enough for testing but not yet ready for production deployment.
-
-- The `develop` branch is used for development and is the default branch for contributions.
-
-We periodically merge `develop` into `staging` to perform testing builds. Once we are satisfied with the build quality in our pre-release deployment, we merge changes into `main` and release a new version to the community.
-
-## Setup dev environment
-
-### To initialise the communication submodule
+Copy the example environment file and adjust it. It contains no secrets; never commit
+real values.
 
 ```bash
-git submodule init
-git submodule update
+cp .env.example .env
 ```
 
-### To update the communication submodule
-
-```bash
-git submodule update
-```
-
-### Authentication
-
-This project uses GitHub Packages for dependency management. To successfully download dependencies, you need to generate a GitHub personal access token and log in to npm using that token.
-
-Follow these steps:
-
-1. Generate a GitHub Token:
-- Log in to your GitHub account
-- Go to **Settings** > **Developer settings** > **Personal access tokens** (https://github.com/settings/personal-access-tokens)
-- Click **Generate new token**
-- Select the required scopes (at least `read:packages`)
-- Generate the token and copy it
-
-2. Authenticate with npm:
-```bash
-npm login --registry=https://npm.pkg.github.com
-```
-
-When prompted, enter your GitHub username, use the generated token as your password
-
+All product-level values (`VELCODE_PRODUCT_NAME`, `VELCODE_APP_ID`, `VELCODE_PUBLIC_URL`,
+`VELCODE_LOCAL_DOMAIN`, `VELCODE_UPDATE_URL`, `VELCODE_SUPPORT_EMAIL`) are described in
+[docs/branding.md](docs/branding.md). Payment, AI, email, analytics and other third-party
+integrations are disabled unless you configure them.
 
 ## Fast start
 
@@ -216,7 +126,15 @@ rush docker:up # Will set up all the containers
 
 Be aware `rush docker:build` will automatically execute all required phases like build, bundle, package.
 
-> **Note:** For resource-constrained machines, you can use the minified variants `rush docker:min` and `rush docker:up:min` to build and run only the required services (excludes hulypulse, redis, process, backup, rating, preview, link-preview, elastic, fulltext, payment, stats, print, sign, hulygun, hulykvs).
+The service images build `FROM velcode/base*` images. Build those once before the first `rush docker:build`:
+
+```bash
+sh ./dev/base-image/build.sh
+```
+
+`velcodelake`, `velcodepulse` and `stream` are built from their sources in `foundations/` by Docker Compose. The optional `velcodekvs` and `velcodegun` services use prebuilt third-party images; create their local tags with `sh ./pods/external/bin/build.sh`.
+
+> **Note:** For resource-constrained machines, you can use the minified variants `rush docker:min` and `rush docker:up:min` to build and run only the required services (excludes velcodepulse, redis, process, backup, rating, preview, link-preview, elastic, fulltext, payment, stats, print, sign, velcodegun, velcodekvs).
 
 Alternatively, you can just execute:
 
@@ -224,7 +142,7 @@ Alternatively, you can just execute:
 sh ./scripts/build.sh
 ```
 
-By default, Docker volumes named dev_db, dev_elastic, and dev_files will be created for the MongoDB, Elasticsearch, and MinIO instances.
+Docker volumes are created for CockroachDB, Elasticsearch and the MinIO-compatible object storage. CockroachDB is the default database; see [docs/database-decision.md](docs/database-decision.md) for plain Postgres.
 
 Add the following lines to your hosts file:
 
@@ -232,11 +150,11 @@ Add the following lines to your hosts file:
 - **Windows:** `C:\Windows\System32\drivers\etc\hosts`
 
 ```plain
-127.0.0.1 huly.local
-::1 huly.local
+127.0.0.1 velcode.local
+::1 velcode.local
 ```
 
-Accessing the URL <http://huly.local:8087> will lead you to the app in development mode.
+Accessing the URL <http://velcode.local:8087> will lead you to the app in development mode.
 
 Limitations:
 
@@ -255,6 +173,28 @@ rushx dev-server
 Then go to <http://localhost:8080>
 
 Select "Sign up" on the right panel and click the "Sign up with password" link at the bottom. Enter the new user's credentials, then proceed to create a workspace for them.
+
+## Desktop clients
+
+Electron (current):
+
+```bash
+cd desktop
+rushx dev        # run against http://velcode.local:8087
+cd ../desktop-package
+rushx dist-local # unsigned local installers in desktop-package/deploy
+```
+
+Tauri v2 (in progress, Windows first; needs Rust):
+
+```bash
+cd desktop-tauri
+npm install
+npm run tauri dev
+npm run tauri build   # MSI and NSIS installers
+```
+
+Auto-update is disabled until `VELCODE_UPDATE_URL` points to a signed Velcode update feed.
 
 ## Update project structure and database
 
@@ -313,15 +253,12 @@ rushx dev-uitest # To execute all tests against the development environment.
 rushx dev-debug -g 'pattern' # To execute tests in debug mode with only the matching test pattern.
 ```
 
-## Package publishing
+## Repository checks
 
 ```bash
-node ./common/scripts/bump.js -p projectName
+node common/scripts/check-workspace.js   # every @velcode/* dependency and import resolves
+node common/scripts/check-branding.js    # no leftover upstream branding outside legal notices
 ```
-
-## Additional testing
-
-This project is tested with BrowserStack.
 
 ## Native Windows build
 
@@ -414,4 +351,6 @@ When starting the application (`rush docker:up`), some network ports in Windows 
 1. Find what's using that port
 2. Update the new address in the corresponding service configuration
 
-<sub><sup>&copy; 2025 <a href="https://hardcoreeng.com">Hardcore Engineering Inc</a>.</sup></sub>
+## License
+
+Velcode is distributed under the Eclipse Public License 2.0 ([LICENSE](LICENSE)). It contains modified EPL-2.0-origin components whose original copyright notices are preserved in the source files; see [SOURCES_AND_LICENSES.md](SOURCES_AND_LICENSES.md).
