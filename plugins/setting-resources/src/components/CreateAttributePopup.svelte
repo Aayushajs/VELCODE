@@ -13,17 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, {
-    AnyAttribute,
-    Class,
-    Data,
-    Doc,
-    generateId,
-    IndexKind,
-    PropertyType,
-    Ref,
-    Type
-  } from '@velcode/core'
+  import core, { AnyAttribute, Class, Data, Doc, generateId, IndexKind, PropertyType, Ref, Type } from '@velcode/core'
   import { Asset, getEmbeddedLabel } from '@velcode/platform'
   import presentation, { getClient, Card } from '@velcode/presentation'
   import {

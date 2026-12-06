@@ -14,14 +14,7 @@
 //
 
 import activity from '@velcode/activity'
-import type {
-  Attachment,
-  AttachmentMetadata,
-  Drawing,
-  Embedding,
-  Photo,
-  SavedAttachments
-} from '@velcode/attachment'
+import type { Attachment, AttachmentMetadata, Drawing, Embedding, Photo, SavedAttachments } from '@velcode/attachment'
 import { AccountRole, IndexKind, type Blob, type Class, type Doc, type Domain, type Ref } from '@velcode/core'
 import {
   Hidden,

@@ -14,13 +14,7 @@
     type OrderingQuestionData,
     type OrderingPosition
   } from '@velcode/questions'
-  import {
-    Button,
-    DropdownLabelsPopup,
-    type DropdownTextItem,
-    type PopupPositionElement,
-    showPopup
-  } from '@velcode/ui'
+  import { Button, DropdownLabelsPopup, type DropdownTextItem, type PopupPositionElement, showPopup } from '@velcode/ui'
   import { moveItem } from '../utils'
   import LabelEditor from './LabelEditor.svelte'
   import OptionsList, { type OptionsListDropEvent } from './OptionsList.svelte'

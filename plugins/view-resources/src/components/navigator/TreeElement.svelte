@@ -17,16 +17,7 @@
   import type { Doc, Ref } from '@velcode/core'
   import type { Asset, IntlString } from '@velcode/platform'
   import type { Action, AnySvelteComponent, IconSize } from '@velcode/ui'
-  import {
-    ActionIcon,
-    IconMoreH,
-    Menu,
-    showPopup,
-    getTreeCollapsed,
-    NavItem,
-    NavGroup,
-    ButtonIcon
-  } from '@velcode/ui'
+  import { ActionIcon, IconMoreH, Menu, showPopup, getTreeCollapsed, NavItem, NavGroup, ButtonIcon } from '@velcode/ui'
   import view from '@velcode/view'
 
   export let _id: Ref<Doc> | string | undefined = undefined

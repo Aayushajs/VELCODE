@@ -19,13 +19,7 @@
   import { getClient } from '@velcode/presentation'
   import { Button, IconMoreH } from '@velcode/ui'
   import view from '@velcode/view'
-  import {
-    ObjectPresenter,
-    TimestampPresenter,
-    PersonIdPresenter,
-    openDoc,
-    showMenu
-  } from '@velcode/view-resources'
+  import { ObjectPresenter, TimestampPresenter, PersonIdPresenter, openDoc, showMenu } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
 
   import FileSizePresenter from './FileSizePresenter.svelte'

@@ -13,12 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  type MigrateOperation,
-  type MigrationClient,
-  type MigrationUpgradeClient,
-  tryMigrate
-} from '@velcode/model'
+import { type MigrateOperation, type MigrationClient, type MigrationUpgradeClient, tryMigrate } from '@velcode/model'
 import { analyticsCollectorId } from '@velcode/analytics-collector'
 import { DOMAIN_SPACE } from '@velcode/model-core'
 import { DOMAIN_DOC_NOTIFY, DOMAIN_NOTIFICATION } from '@velcode/model-notification'

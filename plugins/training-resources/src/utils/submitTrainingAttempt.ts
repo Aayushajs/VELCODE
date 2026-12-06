@@ -14,12 +14,7 @@
 //
 
 import { assessAnswers, findAnswers, findQuestions } from '@velcode/questions-resources'
-import {
-  type Training,
-  type TrainingAttempt,
-  TrainingAttemptState,
-  type TrainingRequest
-} from '@velcode/training'
+import { type Training, type TrainingAttempt, TrainingAttemptState, type TrainingRequest } from '@velcode/training'
 import { getClient } from '@velcode/presentation'
 import { canUpdateTrainingAttempt } from './canUpdateTrainingAttempt'
 import { getCurrentEmployeeRef } from './getCurrentEmployeeRef'

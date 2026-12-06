@@ -13,17 +13,7 @@
   import core, { Class, Doc, generateId, Ref, Space, WithLookup } from '@velcode/core'
   import { getEmbeddedLabel, getMetadata } from '@velcode/platform'
   import presentation, { getClient, SpaceSelect } from '@velcode/presentation'
-  import {
-    Button,
-    CheckBox,
-    Expandable,
-    Icon,
-    IconAdd,
-    IconClose,
-    Label,
-    DropdownLabels,
-    EditBox
-  } from '@velcode/ui'
+  import { Button, CheckBox, Expandable, Icon, IconAdd, IconClose, Label, DropdownLabels, EditBox } from '@velcode/ui'
   import { NumberEditor } from '@velcode/view-resources'
   import bitrix from '../plugin'
   import FieldMappingPresenter from './FieldMappingPresenter.svelte'

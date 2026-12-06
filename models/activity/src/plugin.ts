@@ -17,12 +17,7 @@ import activity from '@velcode/activity-resources/src/plugin'
 import { type IntlString, mergeIds, type Resource } from '@velcode/platform'
 import { type Doc, type Ref } from '@velcode/core'
 import type { Location } from '@velcode/ui/src/types'
-import {
-  type Action,
-  type ActionCategory,
-  type ViewAction,
-  type ViewActionAvailabilityFunction
-} from '@velcode/view'
+import { type Action, type ActionCategory, type ViewAction, type ViewActionAvailabilityFunction } from '@velcode/view'
 import { type NotificationGroup } from '@velcode/notification'
 
 export default mergeIds(activityId, activity, {

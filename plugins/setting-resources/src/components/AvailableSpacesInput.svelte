@@ -13,12 +13,7 @@
 -->
 <script lang="ts">
   import { Analytics } from '@velcode/analytics'
-  import {
-    AccountRole,
-    setWorkspaceGuestAutoJoinRoles,
-    type ModulePermissionGroup,
-    type Space
-  } from '@velcode/core'
+  import { AccountRole, setWorkspaceGuestAutoJoinRoles, type ModulePermissionGroup, type Space } from '@velcode/core'
   import { getClient } from '@velcode/presentation'
   import { DropdownLabels, type DropdownTextItem } from '@velcode/ui'
   import settingsRes from '../plugin'

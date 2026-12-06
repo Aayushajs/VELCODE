@@ -13,15 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  type Class,
-  type Doc,
-  type Markup,
-  type Ref,
-  WorkspaceUuid,
-  concatLink,
-  makeCollabId
-} from '@velcode/core'
+import { type Class, type Doc, type Markup, type Ref, WorkspaceUuid, concatLink, makeCollabId } from '@velcode/core'
 import { type CollaboratorClient, getClient } from '@velcode/collaborator-client'
 import { htmlToJSON, jsonToHTML, jsonToMarkup, markupToJSON } from '@velcode/text'
 import { markdownToMarkup, markupToMarkdown } from '@velcode/text-markdown'

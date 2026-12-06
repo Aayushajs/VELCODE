@@ -14,16 +14,7 @@
 //
 
 import contact from '@velcode/contact'
-import core, {
-  concatLink,
-  Doc,
-  Tx,
-  TxCreateDoc,
-  TxCUD,
-  TxProcessor,
-  TxRemoveDoc,
-  TxUpdateDoc
-} from '@velcode/core'
+import core, { concatLink, Doc, Tx, TxCreateDoc, TxCUD, TxProcessor, TxRemoveDoc, TxUpdateDoc } from '@velcode/core'
 import { getMetadata } from '@velcode/platform'
 import recruit, { Applicant, recruitId, Vacancy } from '@velcode/recruit'
 import serverCore, { TriggerControl } from '@velcode/server-core'

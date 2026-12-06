@@ -75,7 +75,9 @@ describe('PolarProvider', () => {
     expect(successUrl).toBe(
       'https://velcode.example/workbench/tup/setting/setting/billing/subscriptions?payment=success&checkout_id={CHECKOUT_ID}'
     )
-    expect(returnUrl).toBe('https://velcode.example/workbench/tup/setting/setting/billing/subscriptions?payment=canceled')
+    expect(returnUrl).toBe(
+      'https://velcode.example/workbench/tup/setting/setting/billing/subscriptions?payment=canceled'
+    )
     expect(successUrl).not.toContain('//workbench')
     expect(returnUrl).not.toContain('//workbench')
   })

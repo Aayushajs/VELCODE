@@ -19,16 +19,7 @@
   import { createQuery, getClient } from '@velcode/presentation'
   import { Process, State } from '@velcode/process'
   import { makeRank } from '@velcode/rank'
-  import {
-    ButtonIcon,
-    getCurrentLocation,
-    Icon,
-    IconAdd,
-    IconFile,
-    Label,
-    navigate,
-    showPopup
-  } from '@velcode/ui'
+  import { ButtonIcon, getCurrentLocation, Icon, IconAdd, IconFile, Label, navigate, showPopup } from '@velcode/ui'
   import { getRequiredSlots, importProcess } from '../exporter'
   import process from '../plugin'
   import ImportSlotsPopup from './settings/ImportSlotsPopup.svelte'

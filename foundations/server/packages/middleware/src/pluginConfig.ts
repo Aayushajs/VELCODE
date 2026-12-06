@@ -24,12 +24,7 @@ import core, {
   type TxCUD
 } from '@velcode/core'
 import platform, { PlatformError, Severity, Status } from '@velcode/platform'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type TxMiddlewareResult,
-  type PipelineContext
-} from '@velcode/server-core'
+import { BaseMiddleware, type Middleware, type TxMiddlewareResult, type PipelineContext } from '@velcode/server-core'
 import { aiBotAccountEmail } from './identity'
 
 /**

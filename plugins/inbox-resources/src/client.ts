@@ -13,11 +13,7 @@
 
 import { type InboxNotificationsClient } from '@velcode/notification'
 import { writable, derived, get } from 'svelte/store'
-import {
-  createNotificationContextsQuery,
-  getCommunicationClient,
-  onCommunicationClient
-} from '@velcode/presentation'
+import { createNotificationContextsQuery, getCommunicationClient, onCommunicationClient } from '@velcode/presentation'
 import { notEmpty, SortingOrder } from '@velcode/core'
 import cardPlugin from '@velcode/card'
 import { type NotificationContext, type Window } from '@velcode/communication-types'

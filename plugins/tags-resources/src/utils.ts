@@ -1,14 +1,7 @@
 // Copyright © 2022 Hardcore Engineering Inc.
 
 import { Analytics } from '@velcode/analytics'
-import core, {
-  type Class,
-  type Data,
-  type Doc,
-  type DocumentQuery,
-  type FindResult,
-  type Ref
-} from '@velcode/core'
+import core, { type Class, type Data, type Doc, type DocumentQuery, type FindResult, type Ref } from '@velcode/core'
 import { type Asset } from '@velcode/platform'
 import { getClient } from '@velcode/presentation'
 import { type TagCategory, type TagElement, type TagReference, TagsEvents } from '@velcode/tags'

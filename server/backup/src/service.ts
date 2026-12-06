@@ -30,12 +30,7 @@ import {
 } from '@velcode/core'
 import { getAccountDB, type AccountDB } from '@velcode/account'
 import { getAccountClient } from '@velcode/server-client'
-import {
-  type DbConfiguration,
-  type Pipeline,
-  type PipelineFactory,
-  type StorageAdapter
-} from '@velcode/server-core'
+import { type DbConfiguration, type Pipeline, type PipelineFactory, type StorageAdapter } from '@velcode/server-core'
 import { generateToken } from '@velcode/server-token'
 import { clearInterval } from 'node:timers'
 import { createStorageBackupStorage } from './storage'

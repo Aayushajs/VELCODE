@@ -15,13 +15,7 @@
 <script lang="ts">
   import contact, { SocialIdentity, SocialIdentityProvider, SocialIdentityRef } from '@velcode/contact'
   import { SocialIdentityPresenter } from '@velcode/contact-resources'
-  import {
-    getCurrentAccount,
-    loginSocialTypes,
-    pickPrimarySocialId,
-    setCurrentAccount,
-    SocialId
-  } from '@velcode/core'
+  import { getCurrentAccount, loginSocialTypes, pickPrimarySocialId, setCurrentAccount, SocialId } from '@velcode/core'
   import { setPlatformStatus, unknownError } from '@velcode/platform'
   import { getClient, MessageBox } from '@velcode/presentation'
   import { getPlatformColorDef, Label, PaletteColorIndexes, showPopup, themeStore } from '@velcode/ui'

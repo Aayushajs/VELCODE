@@ -13,15 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  DOMAIN_MODEL,
-  type Tx,
-  type Blob,
-  type Class,
-  type Doc,
-  type Ref,
-  type BlobMetadata
-} from '@velcode/core'
+import { DOMAIN_MODEL, type Tx, type Blob, type Class, type Doc, type Ref, type BlobMetadata } from '@velcode/core'
 import { Mixin, Model, Prop, TypeRef, TypeString, type Builder } from '@velcode/model'
 import core, { TClass, TDoc } from '@velcode/model-core'
 import { type Asset, type IntlString, type Resource } from '@velcode/platform'

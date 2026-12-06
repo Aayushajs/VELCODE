@@ -23,15 +23,7 @@ import {
   type MenuPage
 } from '@velcode/board'
 import type { Employee } from '@velcode/contact'
-import {
-  DOMAIN_MODEL,
-  IndexKind,
-  type Markup,
-  type Ref,
-  type Status,
-  type Timestamp,
-  type Type
-} from '@velcode/core'
+import { DOMAIN_MODEL, IndexKind, type Markup, type Ref, type Status, type Timestamp, type Type } from '@velcode/core'
 import {
   ArrOf,
   type Builder,

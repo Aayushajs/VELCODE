@@ -13,12 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  tryMigrate,
-  type MigrateOperation,
-  type MigrationClient,
-  type MigrationUpgradeClient
-} from '@velcode/model'
+import { tryMigrate, type MigrateOperation, type MigrationClient, type MigrationUpgradeClient } from '@velcode/model'
 import { aiBotId } from '@velcode/ai-bot'
 
 export const aiBotOperation: MigrateOperation = {

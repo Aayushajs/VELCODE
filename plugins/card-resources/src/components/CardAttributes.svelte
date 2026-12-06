@@ -18,13 +18,7 @@
   import { permissionsStore } from '@velcode/contact-resources'
   import core, { AnyAttribute, Class, Doc, Ref, toRank, TypedSpace } from '@velcode/core'
   import notification from '@velcode/notification'
-  import {
-    AttributeBarEditor,
-    createQuery,
-    getClient,
-    isCollectionAttr,
-    KeyedAttribute
-  } from '@velcode/presentation'
+  import { AttributeBarEditor, createQuery, getClient, isCollectionAttr, KeyedAttribute } from '@velcode/presentation'
   import { canChangeAttribute } from '@velcode/view-resources'
 
   export let object: Card

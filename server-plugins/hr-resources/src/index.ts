@@ -35,11 +35,7 @@ import { translate } from '@velcode/platform'
 import { TriggerControl } from '@velcode/server-core'
 import { getEmployee, getSocialStrings } from '@velcode/server-contact'
 import { sendEmailNotification } from '@velcode/server-gmail-resources'
-import {
-  getContentByTemplate,
-  getNotificationProviderControl,
-  isAllowed
-} from '@velcode/server-notification-resources'
+import { getContentByTemplate, getNotificationProviderControl, isAllowed } from '@velcode/server-notification-resources'
 
 async function getOldDepartment (
   currentTx: TxMixin<Employee, Staff>,

@@ -20,13 +20,7 @@
   import { createEventDispatcher, onMount } from 'svelte'
   import bitrix from '../plugin'
 
-  import {
-    BitrixClient,
-    BitrixEntityMapping,
-    BitrixFieldMapping,
-    BitrixProfile,
-    StatusValue
-  } from '@velcode/bitrix'
+  import { BitrixClient, BitrixEntityMapping, BitrixFieldMapping, BitrixProfile, StatusValue } from '@velcode/bitrix'
   import { Button, eventToHTMLElement, IconAdd, showPopup } from '@velcode/ui'
 
   import { Data, Doc, Ref } from '@velcode/core'

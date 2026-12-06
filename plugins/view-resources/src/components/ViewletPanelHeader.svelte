@@ -7,15 +7,7 @@
   import { Class, Doc, DocumentQuery, Ref, Space, WithLookup } from '@velcode/core'
   import type { Asset, IntlString } from '@velcode/platform'
   import { translateCB } from '@velcode/platform'
-  import {
-    Breadcrumb,
-    Header,
-    HeaderAdaptive,
-    IModeSelector,
-    ModeSelector,
-    SearchInput,
-    themeStore
-  } from '@velcode/ui'
+  import { Breadcrumb, Header, HeaderAdaptive, IModeSelector, ModeSelector, SearchInput, themeStore } from '@velcode/ui'
   import view, { ViewOptions, Viewlet, ViewletPreference, type ViewletViewAction } from '@velcode/view'
   import { ComponentExtensions, getClient } from '@velcode/presentation'
   import { getViewletSpecialActions } from '../viewletUtils'

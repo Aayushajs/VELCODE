@@ -29,12 +29,7 @@ import {
   type Timestamp,
   type Tx
 } from '@velcode/core'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type ServerFindOptions
-} from '@velcode/server-core'
+import { BaseMiddleware, type Middleware, type PipelineContext, type ServerFindOptions } from '@velcode/server-core'
 
 interface Query {
   key: string

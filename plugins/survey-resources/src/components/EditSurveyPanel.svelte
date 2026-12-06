@@ -19,16 +19,7 @@
   import { Panel } from '@velcode/panel'
   import { createQuery, getClient } from '@velcode/presentation'
   import { Survey } from '@velcode/survey'
-  import {
-    Breadcrumb,
-    Button,
-    DebouncedCaller,
-    Icon,
-    IconMoreH,
-    Label,
-    ThrottledCaller,
-    tooltip
-  } from '@velcode/ui'
+  import { Breadcrumb, Button, DebouncedCaller, Icon, IconMoreH, Label, ThrottledCaller, tooltip } from '@velcode/ui'
   import view from '@velcode/view'
   import { showMenu } from '@velcode/view-resources'
   import { createEventDispatcher, onDestroy } from 'svelte'

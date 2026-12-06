@@ -37,14 +37,7 @@ import {
   type Fields,
   bitrixIntegrationKind
 } from '@velcode/bitrix'
-import {
-  type AnyAttribute,
-  type Class,
-  type Mixin as CoreMixin,
-  type Doc,
-  type Domain,
-  type Ref
-} from '@velcode/core'
+import { type AnyAttribute, type Class, type Mixin as CoreMixin, type Doc, type Domain, type Ref } from '@velcode/core'
 
 import view, { createAction } from '@velcode/model-view'
 

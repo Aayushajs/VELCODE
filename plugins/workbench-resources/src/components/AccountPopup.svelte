@@ -23,12 +23,7 @@
   import core, { AccountRole, getCurrentAccount, hasAccountRole } from '@velcode/core'
   import rating, { type PersonRating } from '@velcode/rating'
   import login, { loginId } from '@velcode/login'
-  import presentation, {
-    createQuery,
-    getCurrentWorkspaceUrl,
-    hasResource,
-    isDisabled
-  } from '@velcode/presentation'
+  import presentation, { createQuery, getCurrentWorkspaceUrl, hasResource, isDisabled } from '@velcode/presentation'
   import setting, { RoleCapability, settingId, SettingsCategory } from '@velcode/setting'
   import {
     Action,

@@ -16,15 +16,7 @@
 <script lang="ts">
   import { Space } from '@velcode/core'
   import { Asset } from '@velcode/platform'
-  import {
-    AnySvelteComponent,
-    Icon,
-    IconFolder,
-    IconSize,
-    Label,
-    getPlatformColorDef,
-    themeStore
-  } from '@velcode/ui'
+  import { AnySvelteComponent, Icon, IconFolder, IconSize, Label, getPlatformColorDef, themeStore } from '@velcode/ui'
   import IconWithEmoji from './IconWithEmoji.svelte'
   import view, { IconProps } from '@velcode/view'
 

@@ -1,8 +1,4 @@
-import {
-  type AccountClient,
-  type WorkspaceLoginInfo,
-  getClient as getAccountClientRaw
-} from '@velcode/account-client'
+import { type AccountClient, type WorkspaceLoginInfo, getClient as getAccountClientRaw } from '@velcode/account-client'
 import client from '@velcode/client'
 import { type Doc, AccountRole } from '@velcode/core'
 import login from '@velcode/login'

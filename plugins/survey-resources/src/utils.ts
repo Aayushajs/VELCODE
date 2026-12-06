@@ -16,13 +16,7 @@
 import { clone, type Class, type Client, type Doc, type Ref } from '@velcode/core'
 import survey, { surveyId, type Poll, type PollData, type Survey } from '@velcode/survey'
 import { getClient, MessageBox } from '@velcode/presentation'
-import {
-  type Location,
-  type ResolvedLocation,
-  getCurrentResolvedLocation,
-  getPanelURI,
-  showPopup
-} from '@velcode/ui'
+import { type Location, type ResolvedLocation, getCurrentResolvedLocation, getPanelURI, showPopup } from '@velcode/ui'
 import { accessDeniedStore } from '@velcode/view-resources'
 import view from '@velcode/view'
 

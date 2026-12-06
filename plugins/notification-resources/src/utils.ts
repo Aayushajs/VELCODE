@@ -13,11 +13,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import activity, {
-  type ActivityMessage,
-  type DisplayDocUpdateMessage,
-  type DocUpdateMessage
-} from '@velcode/activity'
+import activity, { type ActivityMessage, type DisplayDocUpdateMessage, type DocUpdateMessage } from '@velcode/activity'
 import {
   activityMessagesComparator,
   combineActivityMessages,

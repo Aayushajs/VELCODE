@@ -13,12 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  type DocAttributeUpdates,
-  type ActivityMessage,
-  type DocUpdateMessage,
-  type Reaction
-} from '@velcode/activity'
+import { type DocAttributeUpdates, type ActivityMessage, type DocUpdateMessage, type Reaction } from '@velcode/activity'
 import contact from '@velcode/contact'
 import core, {
   type AccountUuid,
@@ -40,11 +35,7 @@ import {
   tryMigrate
 } from '@velcode/model'
 import { htmlToMarkup } from '@velcode/text'
-import {
-  getAccountUuidByOldAccount,
-  getSocialIdFromOldAccount,
-  getSocialKeyByOldAccount
-} from '@velcode/model-core'
+import { getAccountUuidByOldAccount, getSocialIdFromOldAccount, getSocialKeyByOldAccount } from '@velcode/model-core'
 
 import { activityId, DOMAIN_ACTIVITY, DOMAIN_REACTION, DOMAIN_USER_MENTION } from './index'
 import activity from './plugin'

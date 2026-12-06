@@ -26,16 +26,7 @@
   import { StyledTextEditor } from '@velcode/text-editor-resources'
   import { EmptyMarkup, isEmptyMarkup, markupToJSON } from '@velcode/text'
   import { markupToHtml } from '@velcode/text-html'
-  import {
-    Button,
-    EditBox,
-    eventToHTMLElement,
-    IconAttachment,
-    Label,
-    Panel,
-    Scroller,
-    showPopup
-  } from '@velcode/ui'
+  import { Button, EditBox, eventToHTMLElement, IconAttachment, Label, Panel, Scroller, showPopup } from '@velcode/ui'
   import { GmailEvents } from '@velcode/gmail'
   import { createEventDispatcher, onDestroy } from 'svelte'
   import plugin from '../plugin'

@@ -90,7 +90,9 @@ describe('StripeProvider', () => {
     expect(successUrl).toBe(
       'https://velcode.example/workbench/tup/setting/setting/billing/subscriptions?payment=success&checkout_id={CHECKOUT_SESSION_ID}'
     )
-    expect(cancelUrl).toBe('https://velcode.example/workbench/tup/setting/setting/billing/subscriptions?payment=canceled')
+    expect(cancelUrl).toBe(
+      'https://velcode.example/workbench/tup/setting/setting/billing/subscriptions?payment=canceled'
+    )
     expect(successUrl).not.toContain('//workbench')
     expect(cancelUrl).not.toContain('//workbench')
   })

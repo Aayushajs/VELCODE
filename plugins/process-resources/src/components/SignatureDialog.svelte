@@ -19,16 +19,7 @@
   import contact, { SocialIdentityRef } from '@velcode/contact'
   import { getCurrentAccount, SocialIdType } from '@velcode/core'
   import login from '@velcode/login'
-  import {
-    ERROR,
-    getMetadata,
-    IntlString,
-    OK,
-    PlatformError,
-    Severity,
-    Status,
-    translate
-  } from '@velcode/platform'
+  import { ERROR, getMetadata, IntlString, OK, PlatformError, Severity, Status, translate } from '@velcode/platform'
   import { getClient } from '@velcode/presentation'
   import { EditBox, ModernDialog, StylishEdit, Status as StatusControl } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'

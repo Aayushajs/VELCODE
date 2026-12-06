@@ -16,14 +16,7 @@
 import { AccountClient, IntegrationSecret } from '@velcode/account-client'
 import calendar, { calendarIntegrationKind } from '@velcode/calendar'
 import contact, { getPrimarySocialId } from '@velcode/contact'
-import core, {
-  AccountUuid,
-  MeasureContext,
-  PersonId,
-  SocialIdType,
-  TxOperations,
-  WorkspaceUuid
-} from '@velcode/core'
+import core, { AccountUuid, MeasureContext, PersonId, SocialIdType, TxOperations, WorkspaceUuid } from '@velcode/core'
 import type { IntegrationClient } from '@velcode/integration-client'
 import setting from '@velcode/setting'
 import { Credentials, OAuth2Client } from 'google-auth-library'

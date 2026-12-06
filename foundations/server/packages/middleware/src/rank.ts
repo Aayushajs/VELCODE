@@ -26,12 +26,7 @@ import core, {
   SortingOrder
 } from '@velcode/core'
 import { makeRank } from '@velcode/rank'
-import {
-  type Middleware,
-  type TxMiddlewareResult,
-  type PipelineContext,
-  BaseMiddleware
-} from '@velcode/server-core'
+import { type Middleware, type TxMiddlewareResult, type PipelineContext, BaseMiddleware } from '@velcode/server-core'
 
 /**
  * Special value to indicate that rank should be auto-generated

@@ -14,14 +14,7 @@
 -->
 <script lang="ts">
   import { Person } from '@velcode/contact'
-  import {
-    getObjectValue,
-    type Class,
-    type Doc,
-    type DocumentQuery,
-    type FindOptions,
-    type Ref
-  } from '@velcode/core'
+  import { getObjectValue, type Class, type Doc, type DocumentQuery, type FindOptions, type Ref } from '@velcode/core'
   import type { IntlString } from '@velcode/platform'
   import presentation, { getClient, ObjectCreate, ObjectPopup } from '@velcode/presentation'
   import { Component } from '@velcode/ui'

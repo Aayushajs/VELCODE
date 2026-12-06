@@ -19,12 +19,7 @@
   import { NotificationContext } from '@velcode/communication-types'
   import { Ref, WithLookup } from '@velcode/core'
   import presence from '@velcode/presence'
-  import {
-    ComponentExtensions,
-    createNotificationContextsQuery,
-    createQuery,
-    getClient
-  } from '@velcode/presentation'
+  import { ComponentExtensions, createNotificationContextsQuery, createQuery, getClient } from '@velcode/presentation'
   import {
     Button,
     Component,

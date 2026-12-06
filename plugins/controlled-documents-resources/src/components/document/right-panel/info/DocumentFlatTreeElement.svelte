@@ -14,12 +14,7 @@
 -->
 
 <script lang="ts">
-  import documents, {
-    DocumentBundle,
-    getDocumentName,
-    isFolder,
-    type Project
-  } from '@velcode/controlled-documents'
+  import documents, { DocumentBundle, getDocumentName, isFolder, type Project } from '@velcode/controlled-documents'
   import { type Ref } from '@velcode/core'
   import { Icon, navigate } from '@velcode/ui'
 

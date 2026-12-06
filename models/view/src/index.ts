@@ -34,12 +34,7 @@ import core, { TClass, TDoc } from '@velcode/model-core'
 import preference, { TPreference } from '@velcode/model-preference'
 import presentation from '@velcode/model-presentation'
 import { type Asset, getEmbeddedLabel, type IntlString, type Resource, type Status } from '@velcode/platform'
-import {
-  type AnyComponent,
-  type ComponentExtensionId,
-  type LabelAndProps,
-  type Location
-} from '@velcode/ui/src/types'
+import { type AnyComponent, type ComponentExtensionId, type LabelAndProps, type Location } from '@velcode/ui/src/types'
 import {
   type TypeEditor,
   type Action,

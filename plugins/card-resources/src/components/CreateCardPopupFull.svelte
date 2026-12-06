@@ -13,12 +13,7 @@
 
 <script lang="ts">
   import card, { Card, CardSpace, type CreateCardExtension, MasterTag } from '@velcode/card'
-  import presentation, {
-    createQuery,
-    getClient,
-    getCommunicationClient,
-    SpaceSelector
-  } from '@velcode/presentation'
+  import presentation, { createQuery, getClient, getCommunicationClient, SpaceSelector } from '@velcode/presentation'
   import { createEventDispatcher } from 'svelte'
   import core, { Data, generateId, Ref, Markup, notEmpty, getCurrentAccount } from '@velcode/core'
   import { getResource, translate, getEmbeddedLabel } from '@velcode/platform'

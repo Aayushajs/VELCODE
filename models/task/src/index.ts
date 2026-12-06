@@ -45,21 +45,9 @@ import {
 } from '@velcode/model'
 import attachment from '@velcode/model-attachment'
 import chunter from '@velcode/model-chunter'
-import core, {
-  TAttachedDoc,
-  TClass,
-  TDoc,
-  TSpaceType,
-  TSpaceTypeDescriptor,
-  TTypedSpace
-} from '@velcode/model-core'
+import core, { TAttachedDoc, TClass, TDoc, TSpaceType, TSpaceTypeDescriptor, TTypedSpace } from '@velcode/model-core'
 import { createPublicLinkAction } from '@velcode/model-guest'
-import view, {
-  classPresenter,
-  createAction,
-  template,
-  actionTemplates as viewTemplates
-} from '@velcode/model-view'
+import view, { classPresenter, createAction, template, actionTemplates as viewTemplates } from '@velcode/model-view'
 import { getEmbeddedLabel, type Asset, type IntlString, type Resource } from '@velcode/platform'
 import setting from '@velcode/setting'
 import tags from '@velcode/tags'

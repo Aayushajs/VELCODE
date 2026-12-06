@@ -12,22 +12,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import {
-  AIEventRequest,
-  ConnectMeetingRequest,
-  DisconnectMeetingRequest,
-  IdentityResponse
-} from '@velcode/ai-bot'
+import { AIEventRequest, ConnectMeetingRequest, DisconnectMeetingRequest, IdentityResponse } from '@velcode/ai-bot'
 import attachment, { Attachment } from '@velcode/attachment'
 import chunter, { ChatMessage, ThreadMessage } from '@velcode/chunter'
-import contact, {
-  AvatarType,
-  combineName,
-  ensureEmployee,
-  getFirstName,
-  getLastName,
-  Person
-} from '@velcode/contact'
+import contact, { AvatarType, combineName, ensureEmployee, getFirstName, getLastName, Person } from '@velcode/contact'
 import core, {
   type Account,
   AccountRole,

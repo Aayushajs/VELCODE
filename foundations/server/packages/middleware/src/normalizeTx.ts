@@ -35,12 +35,7 @@ import core, {
   type Mixin
 } from '@velcode/core'
 import platform, { PlatformError, Severity, Status } from '@velcode/platform'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type TxMiddlewareResult,
-  type PipelineContext
-} from '@velcode/server-core'
+import { BaseMiddleware, type Middleware, type TxMiddlewareResult, type PipelineContext } from '@velcode/server-core'
 
 // Helper types to require update in validation after Tx types are changed
 type ExplicitUndefined<T> = { [P in keyof Required<T>]: Exclude<T[P], undefined> | Extract<T[P], undefined> }

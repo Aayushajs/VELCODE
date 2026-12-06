@@ -13,14 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  type Client,
-  type Data,
-  type QuerySelector,
-  type Ref,
-  SortingOrder,
-  type TxOperations
-} from '@velcode/core'
+import { type Client, type Data, type QuerySelector, type Ref, SortingOrder, type TxOperations } from '@velcode/core'
 import { type Document, type Teamspace, documentId, getFirstRank } from '@velcode/document'
 import { getMetadata, translate } from '@velcode/platform'
 import presentation, { getClient } from '@velcode/presentation'

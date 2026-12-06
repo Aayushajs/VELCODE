@@ -30,12 +30,7 @@
   import { getAttributePresenterClass, getClient, hasResource } from '@velcode/presentation'
   import { Loading, resizeObserver } from '@velcode/ui'
   import view, { BuildModelKey, Viewlet } from '@velcode/view'
-  import {
-    buildConfigLookup,
-    canResolveAttribute,
-    getKeyLabel,
-    ViewletClassSettings
-  } from '@velcode/view-resources'
+  import { buildConfigLookup, canResolveAttribute, getKeyLabel, ViewletClassSettings } from '@velcode/view-resources'
 
   export let viewlet: Viewlet
 

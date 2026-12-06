@@ -16,14 +16,7 @@
   import core, { Data, DocumentUpdate } from '@velcode/core'
   import { Card, createQuery, getClient } from '@velcode/presentation'
   import { TagElement, TagReference } from '@velcode/tags'
-  import {
-    DropdownLabels,
-    EditBox,
-    eventToHTMLElement,
-    getPlatformColorDef,
-    showPopup,
-    themeStore
-  } from '@velcode/ui'
+  import { DropdownLabels, EditBox, eventToHTMLElement, getPlatformColorDef, showPopup, themeStore } from '@velcode/ui'
   import { DropdownTextItem } from '@velcode/ui/src/types'
   import { ColorsPopup } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'

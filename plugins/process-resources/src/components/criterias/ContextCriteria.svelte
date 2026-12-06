@@ -15,13 +15,7 @@
 
 <script lang="ts">
   import { getAttributePresenterClass, getClient } from '@velcode/presentation'
-  import {
-    Context,
-    ContextId,
-    Process,
-    SelectedExecutionContext,
-    UpdateCriteriaComponent
-  } from '@velcode/process'
+  import { Context, ContextId, Process, SelectedExecutionContext, UpdateCriteriaComponent } from '@velcode/process'
   import { AnyComponent, Component } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
   import { getContext, getCriteriaEditor, getMockAttribute } from '../../utils'

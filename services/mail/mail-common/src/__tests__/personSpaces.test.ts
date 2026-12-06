@@ -13,16 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  MeasureContext,
-  PersonUuid,
-  TxOperations,
-  WorkspaceUuid,
-  Ref,
-  Doc,
-  Space,
-  toFindResult
-} from '@velcode/core'
+import { MeasureContext, PersonUuid, TxOperations, WorkspaceUuid, Ref, Doc, Space, toFindResult } from '@velcode/core'
 import contact, { PersonSpace } from '@velcode/contact'
 import { PersonSpacesCache, PersonSpacesCacheFactory } from '../personSpaces'
 

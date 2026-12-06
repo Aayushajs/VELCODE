@@ -30,12 +30,7 @@
     themeStore
   } from '@velcode/ui'
   import { Filter } from '@velcode/view'
-  import {
-    FILTER_DEBOUNCE_MS,
-    FilterRemovedNotification,
-    sortFilterValues,
-    statusStore
-  } from '@velcode/view-resources'
+  import { FILTER_DEBOUNCE_MS, FilterRemovedNotification, sortFilterValues, statusStore } from '@velcode/view-resources'
   import view from '@velcode/view-resources/src/plugin'
   import { buildConfigLookup, getPresenter } from '@velcode/view-resources/src/utils'
   import { createEventDispatcher } from 'svelte'

@@ -13,12 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  tryMigrate,
-  type MigrateOperation,
-  type MigrationClient,
-  type MigrationUpgradeClient
-} from '@velcode/model'
+import { tryMigrate, type MigrateOperation, type MigrationClient, type MigrationUpgradeClient } from '@velcode/model'
 import attachment, { attachmentId, DOMAIN_ATTACHMENT } from '.'
 
 export const attachmentOperation: MigrateOperation = {

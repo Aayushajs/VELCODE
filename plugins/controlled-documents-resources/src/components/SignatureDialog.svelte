@@ -18,16 +18,7 @@
   import { createEventDispatcher } from 'svelte'
   import login from '@velcode/login'
   import { getClient as getAccountClient } from '@velcode/account-client'
-  import {
-    ERROR,
-    IntlString,
-    OK,
-    PlatformError,
-    Severity,
-    Status,
-    getMetadata,
-    translate
-  } from '@velcode/platform'
+  import { ERROR, IntlString, OK, PlatformError, Severity, Status, getMetadata, translate } from '@velcode/platform'
   import { EditBox, StylishEdit, ModernDialog } from '@velcode/ui'
   import { getCurrentAccount, SocialIdType } from '@velcode/core'
   import { getClient } from '@velcode/presentation'

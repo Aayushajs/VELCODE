@@ -12,11 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import {
-  getClient as getAccountClientRaw,
-  isWorkspaceLoginInfo,
-  type AccountClient
-} from '@velcode/account-client'
+import { getClient as getAccountClientRaw, isWorkspaceLoginInfo, type AccountClient } from '@velcode/account-client'
 import { createOpenTelemetryMetricsContext, SplitLogger } from '@velcode/analytics-service'
 import { MeasureContext, newMetrics, Ref, WorkspaceIds } from '@velcode/core'
 import { MeetingMinutes, RoomMetadata, TranscriptionStatus } from '@velcode/love'

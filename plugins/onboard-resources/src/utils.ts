@@ -14,12 +14,7 @@
 //
 
 import { type LoginInfo } from '@velcode/login'
-import {
-  getWorkspaces,
-  navigateToWorkspace,
-  selectWorkspace,
-  type Pages as LoginPages
-} from '@velcode/login-resources'
+import { getWorkspaces, navigateToWorkspace, selectWorkspace, type Pages as LoginPages } from '@velcode/login-resources'
 import { getMetadata } from '@velcode/platform'
 import presentation from '@velcode/presentation'
 import { type Location, getCurrentLocation, locationToUrl, navigate } from '@velcode/ui'

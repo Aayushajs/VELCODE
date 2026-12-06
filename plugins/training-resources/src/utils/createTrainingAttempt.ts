@@ -2,12 +2,7 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import {
-  type Training,
-  type TrainingAttempt,
-  TrainingAttemptState,
-  type TrainingRequest
-} from '@velcode/training'
+import { type Training, type TrainingAttempt, TrainingAttemptState, type TrainingRequest } from '@velcode/training'
 import { type Ref } from '@velcode/core'
 import { getClient } from '@velcode/presentation'
 import { navigate } from '@velcode/ui'

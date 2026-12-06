@@ -1,9 +1,4 @@
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type TxMiddlewareResult
-} from '@velcode/server-core'
+import { BaseMiddleware, type Middleware, type PipelineContext, type TxMiddlewareResult } from '@velcode/server-core'
 import core, {
   type Account,
   AccountRole,

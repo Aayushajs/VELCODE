@@ -29,13 +29,7 @@
     Header
   } from '@velcode/ui'
   import { Viewlet, ViewletDescriptor, ViewletPreference, ViewOptions } from '@velcode/view'
-  import {
-    FilterBar,
-    FilterButton,
-    statusStore,
-    ViewletSelector,
-    ViewletSettingButton
-  } from '@velcode/view-resources'
+  import { FilterBar, FilterButton, statusStore, ViewletSelector, ViewletSettingButton } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import task from '../plugin'
 

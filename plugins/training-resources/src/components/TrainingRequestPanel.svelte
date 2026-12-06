@@ -22,12 +22,7 @@
   import { Button, IconMoreH, type IModeSelector, navigate, rawLocation } from '@velcode/ui'
   import view from '@velcode/view'
   import { showMenu } from '@velcode/view-resources'
-  import {
-    type Training,
-    type TrainingAttempt,
-    TrainingAttemptState,
-    type TrainingRequest
-  } from '@velcode/training'
+  import { type Training, type TrainingAttempt, TrainingAttemptState, type TrainingRequest } from '@velcode/training'
   import training from '../plugin'
   import { sentRequestRoute } from '../routing/routes/sentRequestsRoute'
   import { trainingAttemptRoute, TrainingAttemptRouteTab } from '../routing/routes/trainingAttemptRoute'

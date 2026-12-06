@@ -16,11 +16,7 @@
 import core, { DOMAIN_MODEL, type Domain, IndexKind } from '@velcode/core'
 import { type Builder, Index, Model } from '@velcode/model'
 import preference, { TPreference } from '@velcode/model-preference'
-import support, {
-  type SupportConversation,
-  type SupportSystem,
-  type SupportWidgetFactory
-} from '@velcode/support'
+import support, { type SupportConversation, type SupportSystem, type SupportWidgetFactory } from '@velcode/support'
 
 import { TDoc } from '@velcode/model-core'
 import { type Resource } from '@velcode/platform'

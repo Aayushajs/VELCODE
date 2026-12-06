@@ -13,13 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import {
-    DraftController,
-    draftsStore,
-    getClient,
-    getCommunicationClient,
-    SpaceSelector
-  } from '@velcode/presentation'
+  import { DraftController, draftsStore, getClient, getCommunicationClient, SpaceSelector } from '@velcode/presentation'
   import { ButtonIcon, IconMinimize, IconSend, ModernButton, ModernEditbox } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'
 

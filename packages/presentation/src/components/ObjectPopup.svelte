@@ -13,14 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import {
-    getObjectValue,
-    type Class,
-    type Doc,
-    type DocumentQuery,
-    type FindOptions,
-    type Ref
-  } from '@velcode/core'
+  import { getObjectValue, type Class, type Doc, type DocumentQuery, type FindOptions, type Ref } from '@velcode/core'
   import type { IntlString } from '@velcode/platform'
   import { Label } from '@velcode/ui'
   import { createEventDispatcher } from 'svelte'

@@ -35,14 +35,7 @@ import presentation, {
   getClient,
   setPresentationCookie
 } from '@velcode/presentation'
-import {
-  closePanel,
-  getCurrentLocation,
-  type Location,
-  location,
-  navigate,
-  setMetadataLocalStorage
-} from '@velcode/ui'
+import { closePanel, getCurrentLocation, type Location, location, navigate, setMetadataLocalStorage } from '@velcode/ui'
 import view from '@velcode/view'
 import workbench, { type Application, type NavigatorModel } from '@velcode/workbench'
 import { derived, writable } from 'svelte/store'

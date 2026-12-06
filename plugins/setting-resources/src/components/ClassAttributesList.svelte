@@ -14,18 +14,7 @@
 -->
 <script lang="ts">
   import { createEventDispatcher } from 'svelte'
-  import core, {
-    AnyAttribute,
-    ArrOf,
-    AttachedDoc,
-    Class,
-    Collection,
-    Doc,
-    Rank,
-    Ref,
-    RefTo,
-    Type
-  } from '@velcode/core'
+  import core, { AnyAttribute, ArrOf, AttachedDoc, Class, Collection, Doc, Rank, Ref, RefTo, Type } from '@velcode/core'
   import { IntlString, getResource } from '@velcode/platform'
   import presentation, { MessageBox, createQuery, getClient } from '@velcode/presentation'
   import {

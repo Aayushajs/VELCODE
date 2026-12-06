@@ -25,14 +25,7 @@
 
   import { getIntegrationClient, getAccountClient } from '../utils'
   import velcodeMail from '../plugin'
-  import core, {
-    buildSocialIdString,
-    getCurrentAccount,
-    Ref,
-    SocialIdType,
-    Space,
-    type PersonId
-  } from '@velcode/core'
+  import core, { buildSocialIdString, getCurrentAccount, Ref, SocialIdType, Space, type PersonId } from '@velcode/core'
   import VelcodeMail from './icons/VelcodeMail.svelte'
   import { Analytics } from '@velcode/analytics'
 

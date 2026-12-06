@@ -14,14 +14,7 @@
 //
 
 import card, { type Card, cardId, type CardSpace, DOMAIN_CARD, type MasterTag } from '@velcode/card'
-import core, {
-  type Doc,
-  type Ref,
-  type Class,
-  DOMAIN_MODEL_TX,
-  type TxCreateDoc,
-  DOMAIN_SPACE
-} from '@velcode/core'
+import core, { type Doc, type Ref, type Class, DOMAIN_MODEL_TX, type TxCreateDoc, DOMAIN_SPACE } from '@velcode/core'
 import {
   type MigrateOperation,
   type MigrationClient,

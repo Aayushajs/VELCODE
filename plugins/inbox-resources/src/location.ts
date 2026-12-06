@@ -26,11 +26,7 @@ import { inboxId } from '@velcode/inbox'
 import { type MessageID, type Notification } from '@velcode/communication-types'
 import { decodeObjectURI, encodeObjectURI } from '@velcode/view'
 import activity, { type ActivityMessage } from '@velcode/activity'
-import {
-  type ActivityInboxNotification,
-  type DocNotifyContext,
-  type InboxNotification
-} from '@velcode/notification'
+import { type ActivityInboxNotification, type DocNotifyContext, type InboxNotification } from '@velcode/notification'
 import { getResource } from '@velcode/platform'
 import chunter, { type ThreadMessage } from '@velcode/chunter'
 import { isActivityMessageClass, messageInFocus } from '@velcode/activity-resources'

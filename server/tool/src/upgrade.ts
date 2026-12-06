@@ -12,12 +12,7 @@ import {
   type WorkspaceIds,
   type Class
 } from '@velcode/core'
-import {
-  type MigrateUpdate,
-  type MigrationClient,
-  type MigrationIterator,
-  type ModelLogger
-} from '@velcode/model'
+import { type MigrateUpdate, type MigrationClient, type MigrationIterator, type ModelLogger } from '@velcode/model'
 import {
   type Pipeline,
   type StorageAdapter,

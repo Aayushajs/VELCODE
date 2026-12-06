@@ -13,15 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import {
-    Breadcrumbs,
-    Header,
-    BreadcrumbItem,
-    IconMaximize,
-    ButtonIcon,
-    showPopup,
-    PopupResult
-  } from '@velcode/ui'
+  import { Breadcrumbs, Header, BreadcrumbItem, IconMaximize, ButtonIcon, showPopup, PopupResult } from '@velcode/ui'
   import { MeetingMinutes, Room } from '@velcode/love'
   import { onDestroy } from 'svelte'
 

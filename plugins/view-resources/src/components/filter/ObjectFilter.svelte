@@ -13,16 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import {
-    Doc,
-    FindResult,
-    getObjectValue,
-    Ref,
-    RefTo,
-    SortingOrder,
-    Space,
-    type WithLookup
-  } from '@velcode/core'
+  import { Doc, FindResult, getObjectValue, Ref, RefTo, SortingOrder, Space, type WithLookup } from '@velcode/core'
   import { getResourceC, translate } from '@velcode/platform'
   import presentation, { getClient } from '@velcode/presentation'
   import ui, {

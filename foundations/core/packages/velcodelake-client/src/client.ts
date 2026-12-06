@@ -29,7 +29,11 @@ import {
   Body
 } from './types'
 
-export function getWorkspaceClient (baseUrl: string, workspace: WorkspaceUuid, token: string): VelcodelakeWorkspaceClient {
+export function getWorkspaceClient (
+  baseUrl: string,
+  workspace: WorkspaceUuid,
+  token: string
+): VelcodelakeWorkspaceClient {
   const client = new Client(baseUrl, token)
   return new WorkspaceClient(client, workspace)
 }

@@ -22,14 +22,7 @@ import documents, {
   type DocumentMeta,
   DocumentState
 } from '@velcode/controlled-documents'
-import {
-  type AccountUuid,
-  generateId,
-  type PersonId,
-  type Ref,
-  SocialIdType,
-  type TxOperations
-} from '@velcode/core'
+import { type AccountUuid, generateId, type PersonId, type Ref, SocialIdType, type TxOperations } from '@velcode/core'
 import document, { type Document } from '@velcode/document'
 import core from '@velcode/model-core'
 import tracker, { type Issue, type Project } from '@velcode/tracker'
@@ -612,7 +605,9 @@ export class VelcodeFormatImporter {
 
     for (const docFile of docFiles) {
       const docPath = path.join(currentPath, docFile)
-      const docHeader = this.parser.readYamlHeader(docPath) as VelcodeControlledDocumentHeader | VelcodeDocumentTemplateHeader
+      const docHeader = this.parser.readYamlHeader(docPath) as
+        | VelcodeControlledDocumentHeader
+        | VelcodeDocumentTemplateHeader
 
       if (docHeader.class === undefined) {
         this.logger.error(`Skipping ${docFile}: not a document`)

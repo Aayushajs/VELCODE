@@ -27,12 +27,7 @@ import core, {
 import type { Plugin } from '@velcode/platform'
 import { plugin } from '@velcode/platform'
 import rating, { ReactionKind, type DocReaction } from '@velcode/rating'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type TxMiddlewareResult
-} from '@velcode/server-core'
+import { BaseMiddleware, type Middleware, type PipelineContext, type TxMiddlewareResult } from '@velcode/server-core'
 
 /**
  * @public

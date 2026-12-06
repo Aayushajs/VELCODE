@@ -14,14 +14,7 @@
 -->
 <script lang="ts">
   import { getClient } from '@velcode/presentation'
-  import {
-    Process,
-    ProcessToDo,
-    SelectedContext,
-    SelectedExecutionContext,
-    Step,
-    parseContext
-  } from '@velcode/process'
+  import { Process, ProcessToDo, SelectedContext, SelectedExecutionContext, Step, parseContext } from '@velcode/process'
   import { Label } from '@velcode/ui'
   import plugin from '../../plugin'
   import ExecutionContextPresenter from '../attributeEditors/ExecutionContextPresenter.svelte'

@@ -17,24 +17,9 @@
   import core, { WithLookup } from '@velcode/core'
   import { IntlString, Asset } from '@velcode/platform'
   import presentation, { createQuery, getClient } from '@velcode/presentation'
-  import {
-    AnyComponent,
-    Button,
-    IconAdd,
-    SearchInput,
-    showPopup,
-    Header,
-    LinkWrapper,
-    Breadcrumbs
-  } from '@velcode/ui'
+  import { AnyComponent, Button, IconAdd, SearchInput, showPopup, Header, LinkWrapper, Breadcrumbs } from '@velcode/ui'
   import view, { ViewOptions, Viewlet } from '@velcode/view'
-  import {
-    FilterButton,
-    ViewletSelector,
-    ViewletSettingButton,
-    DocNavLink,
-    classIcon
-  } from '@velcode/view-resources'
+  import { FilterButton, ViewletSelector, ViewletSettingButton, DocNavLink, classIcon } from '@velcode/view-resources'
   import { createEventDispatcher } from 'svelte'
   import plugin from '../plugin'
 

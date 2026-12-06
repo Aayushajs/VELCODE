@@ -18,14 +18,7 @@
   import { Asset } from '@velcode/platform'
   import { IconWithEmoji, getClient, reduceCalls } from '@velcode/presentation'
   import task, { Project, ProjectType, TaskType } from '@velcode/task'
-  import {
-    ColorDefinition,
-    Icon,
-    IconSize,
-    getColorNumberByText,
-    getPlatformColorDef,
-    themeStore
-  } from '@velcode/ui'
+  import { ColorDefinition, Icon, IconSize, getColorNumberByText, getPlatformColorDef, themeStore } from '@velcode/ui'
   import view from '@velcode/view'
   import { statusStore } from '@velcode/view-resources'
   import { createEventDispatcher, onMount } from 'svelte'

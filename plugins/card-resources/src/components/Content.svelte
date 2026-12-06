@@ -15,13 +15,7 @@
 <script lang="ts">
   import card, { Card } from '@velcode/card'
   import { BlobType } from '@velcode/core'
-  import presentation, {
-    deleteFile,
-    FilePreview,
-    getClient,
-    getFileUrl,
-    IconDownload
-  } from '@velcode/presentation'
+  import presentation, { deleteFile, FilePreview, getClient, getFileUrl, IconDownload } from '@velcode/presentation'
   import { getEventPositionElement, IconDelete, Menu, showPopup, type Action } from '@velcode/ui'
   import Description from './Description.svelte'
   import FilePlaceholder from './FilePlaceholder.svelte'

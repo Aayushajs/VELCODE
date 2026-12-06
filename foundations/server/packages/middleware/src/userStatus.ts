@@ -25,12 +25,7 @@ import core, {
   type TxUpdateDoc,
   type Ref
 } from '@velcode/core'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type TxMiddlewareResult,
-  type PipelineContext
-} from '@velcode/server-core'
+import { BaseMiddleware, type Middleware, type TxMiddlewareResult, type PipelineContext } from '@velcode/server-core'
 
 /**
  * @public

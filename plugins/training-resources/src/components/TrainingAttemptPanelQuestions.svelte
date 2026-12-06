@@ -18,12 +18,7 @@
 <script lang="ts">
   import questions from '@velcode/questions'
   import { AnswersCollectionEditor } from '@velcode/questions-resources'
-  import {
-    type Training,
-    type TrainingAttempt,
-    TrainingAttemptState,
-    type TrainingRequest
-  } from '@velcode/training'
+  import { type Training, type TrainingAttempt, TrainingAttemptState, type TrainingRequest } from '@velcode/training'
   import { Button, Label } from '@velcode/ui'
   import training from '../plugin'
   import { canUpdateTrainingAttempt, getCurrentEmployeeRef, submitTrainingAttempt } from '../utils'

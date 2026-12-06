@@ -14,15 +14,7 @@
 -->
 <script lang="ts">
   import { AvatarType, Channel, combineName, ContactEvents, Person, SocialIdentityRef } from '@velcode/contact'
-  import {
-    AccountRole,
-    AttachedData,
-    buildSocialIdString,
-    Data,
-    generateId,
-    Ref,
-    SocialIdType
-  } from '@velcode/core'
+  import { AccountRole, AttachedData, buildSocialIdString, Data, generateId, Ref, SocialIdType } from '@velcode/core'
   import login from '@velcode/login'
   import { getResource } from '@velcode/platform'
   import { Card, getClient } from '@velcode/presentation'

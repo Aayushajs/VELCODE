@@ -9,13 +9,7 @@ import {
 } from '@velcode/ui'
 import { type Ref, type Doc, type Class, generateId, concatLink } from '@velcode/core'
 import activity, { type ActivityMessage } from '@velcode/activity'
-import {
-  type Channel,
-  type ChatWidgetTab,
-  chunterId,
-  type ChunterSpace,
-  type ThreadMessage
-} from '@velcode/chunter'
+import { type Channel, type ChatWidgetTab, chunterId, type ChunterSpace, type ThreadMessage } from '@velcode/chunter'
 import { type DocNotifyContext, notificationId } from '@velcode/notification'
 import workbench, { type Widget, workbenchId, type LocationData } from '@velcode/workbench'
 import { classIcon, getObjectLinkId, parseLinkId } from '@velcode/view-resources'

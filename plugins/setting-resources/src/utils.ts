@@ -10,10 +10,7 @@ import {
   type PluginConfiguration,
   type Ref
 } from '@velcode/core'
-import {
-  getIntegrationClient as getIntegrationClientRaw,
-  type IntegrationClient
-} from '@velcode/integration-client'
+import { getIntegrationClient as getIntegrationClientRaw, type IntegrationClient } from '@velcode/integration-client'
 import login from '@velcode/login'
 import { getMetadata } from '@velcode/platform'
 import presentation, { getClient } from '@velcode/presentation'

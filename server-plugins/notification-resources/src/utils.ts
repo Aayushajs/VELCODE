@@ -15,14 +15,7 @@
 import activity, { ActivityMessage, DocUpdateMessage } from '@velcode/activity'
 import { Analytics } from '@velcode/analytics'
 import chunter, { ChatMessage } from '@velcode/chunter'
-import contact, {
-  Employee,
-  formatName,
-  includesAny,
-  Person,
-  SocialIdentity,
-  SocialIdentityRef
-} from '@velcode/contact'
+import contact, { Employee, formatName, includesAny, Person, SocialIdentity, SocialIdentityRef } from '@velcode/contact'
 import core, {
   AccountUuid,
   Class,

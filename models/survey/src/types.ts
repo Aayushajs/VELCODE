@@ -14,18 +14,7 @@
 //
 
 import { IndexKind, type Domain, type Ref } from '@velcode/core'
-import {
-  ArrOf,
-  Hidden,
-  Index,
-  Model,
-  Prop,
-  TypeBoolean,
-  TypeRecord,
-  TypeRef,
-  TypeString,
-  UX
-} from '@velcode/model'
+import { ArrOf, Hidden, Index, Model, Prop, TypeBoolean, TypeRecord, TypeRef, TypeString, UX } from '@velcode/model'
 import core, { TAttachedDoc, TDoc } from '@velcode/model-core'
 import { getEmbeddedLabel } from '@velcode/platform'
 import { type Poll, type Question, type Survey } from '@velcode/survey'

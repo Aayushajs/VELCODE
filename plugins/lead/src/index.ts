@@ -15,17 +15,7 @@
 //
 
 import type { Contact } from '@velcode/contact'
-import type {
-  Attribute,
-  Class,
-  MarkupBlobRef,
-  Doc,
-  Markup,
-  Ref,
-  Status,
-  Timestamp,
-  Permission
-} from '@velcode/core'
+import type { Attribute, Class, MarkupBlobRef, Doc, Markup, Ref, Status, Timestamp, Permission } from '@velcode/core'
 import { Mixin } from '@velcode/core'
 import type { Asset, IntlString, Plugin } from '@velcode/platform'
 import { plugin } from '@velcode/platform'

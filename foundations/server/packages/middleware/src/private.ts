@@ -33,12 +33,7 @@ import core, {
   systemAccountUuid
 } from '@velcode/core'
 import platform, { PlatformError, Severity, Status } from '@velcode/platform'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type TxMiddlewareResult
-} from '@velcode/server-core'
+import { BaseMiddleware, type Middleware, type PipelineContext, type TxMiddlewareResult } from '@velcode/server-core'
 export const DOMAIN_PREFERENCE = 'preference' as Domain
 
 /**

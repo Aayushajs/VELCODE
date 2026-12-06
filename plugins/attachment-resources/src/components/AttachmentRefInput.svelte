@@ -46,11 +46,7 @@
   import textEditor, { type RefAction } from '@velcode/text-editor'
   import { AttachIcon, ReferenceInput } from '@velcode/text-editor-resources'
   import { Loading, type AnySvelteComponent } from '@velcode/ui'
-  import {
-    type FileUploadCallbackParams,
-    type UploadHandlerDefinition,
-    getUploadHandlers
-  } from '@velcode/uploader'
+  import { type FileUploadCallbackParams, type UploadHandlerDefinition, getUploadHandlers } from '@velcode/uploader'
   import { createEventDispatcher, onDestroy, tick } from 'svelte'
   import attachment from '../plugin'
   import AttachmentPresenter from './AttachmentPresenter.svelte'

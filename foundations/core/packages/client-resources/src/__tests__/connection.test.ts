@@ -14,14 +14,7 @@
 //
 
 import { ClientSocket, ClientSocketReadyState, pongConst, pingConst } from '@velcode/client'
-import core, {
-  type Tx,
-  generateId,
-  type WorkspaceUuid,
-  type PersonUuid,
-  TxCreateDoc,
-  type Doc
-} from '@velcode/core'
+import core, { type Tx, generateId, type WorkspaceUuid, type PersonUuid, TxCreateDoc, type Doc } from '@velcode/core'
 import { connect } from '../connection'
 
 // Mock CloseEvent for Node.js environment (used in MockWebSocket)

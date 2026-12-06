@@ -17,12 +17,7 @@ import type { MeasureContext, WorkspaceUuid } from '@velcode/core'
 import type { Express, Request, Response } from 'express'
 import type Stripe from 'stripe'
 
-import {
-  AccountClient,
-  SubscriptionType,
-  type Subscription,
-  type SubscriptionData
-} from '@velcode/account-client'
+import { AccountClient, SubscriptionType, type Subscription, type SubscriptionData } from '@velcode/account-client'
 import type { PaymentProvider, SubscribeRequest, CheckoutResponse } from '../index'
 import { StripeClient } from './client'
 import { handleStripeWebhook } from './webhook'

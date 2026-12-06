@@ -13,16 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, {
-    Class,
-    Doc,
-    DocumentQuery,
-    FindOptions,
-    RateLimiter,
-    Ref,
-    Space,
-    mergeQueries
-  } from '@velcode/core'
+  import core, { Class, Doc, DocumentQuery, FindOptions, RateLimiter, Ref, Space, mergeQueries } from '@velcode/core'
   import { IntlString } from '@velcode/platform'
   import { createQuery, getClient, reduceCalls } from '@velcode/presentation'
   import { AnyComponent, AnySvelteComponent } from '@velcode/ui'

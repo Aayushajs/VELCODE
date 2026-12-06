@@ -18,11 +18,7 @@ import login from '@velcode/login'
 import { getMetadata } from '@velcode/platform'
 import presentation, { getClient } from '@velcode/presentation'
 import billing from '@velcode/billing'
-import {
-  getClient as getAccountClientRaw,
-  type AccountClient,
-  type SubscriptionData
-} from '@velcode/account-client'
+import { getClient as getAccountClientRaw, type AccountClient, type SubscriptionData } from '@velcode/account-client'
 import { getClient as getBillingClientRaw, type BillingClient } from '@velcode/billing-client'
 import { getClient as getPaymentClientRaw, type PaymentClient } from '@velcode/payment-client'
 import drive, { type File as DriveFile } from '@velcode/drive'

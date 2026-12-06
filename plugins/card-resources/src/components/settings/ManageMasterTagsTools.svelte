@@ -14,14 +14,7 @@
 -->
 <script lang="ts">
   import { clearSettingsStore } from '@velcode/setting-resources'
-  import {
-    ButtonIcon,
-    getCurrentResolvedLocation,
-    IconAdd,
-    IconAttachment,
-    navigate,
-    showPopup
-  } from '@velcode/ui'
+  import { ButtonIcon, getCurrentResolvedLocation, IconAdd, IconAttachment, navigate, showPopup } from '@velcode/ui'
   import card from '../../plugin'
   import CreateTag from '../CreateTag.svelte'
 

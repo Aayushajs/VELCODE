@@ -27,17 +27,7 @@
   import type { NewTelegramMessage, SharedTelegramMessage, TelegramMessage } from '@velcode/telegram'
   import templates, { TemplateDataProvider } from '@velcode/templates'
   import { jsonToHTML, markupToJSON } from '@velcode/text'
-  import {
-    Button,
-    Icon,
-    IconShare,
-    Label,
-    Dialog,
-    Scroller,
-    eventToHTMLElement,
-    showPopup,
-    tooltip
-  } from '@velcode/ui'
+  import { Button, Icon, IconShare, Label, Dialog, Scroller, eventToHTMLElement, showPopup, tooltip } from '@velcode/ui'
   import { createEventDispatcher, onDestroy } from 'svelte'
   import telegram from '../plugin'
   import Connect from './Connect.svelte'

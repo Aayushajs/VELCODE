@@ -18,13 +18,7 @@
   import { ActionContext } from '@velcode/presentation'
   import { Button, Label, Loading, SearchEdit, showPopup } from '@velcode/ui'
   import view, { Viewlet, ViewletPreference, ViewOptions } from '@velcode/view'
-  import {
-    FilterBar,
-    FilterButton,
-    TableBrowser,
-    ViewletSelector,
-    ViewletSettingButton
-  } from '@velcode/view-resources'
+  import { FilterBar, FilterButton, TableBrowser, ViewletSelector, ViewletSettingButton } from '@velcode/view-resources'
   import contact from '../plugin'
   import CreateContact from './CreateContact.svelte'
   // import { deviceOptionsStore as deviceInfo } from '@velcode/ui'

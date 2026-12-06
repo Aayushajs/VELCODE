@@ -13,12 +13,7 @@
 // limitations under the License.
 //
 import { requestId } from '@velcode/request'
-import {
-  tryMigrate,
-  type MigrateOperation,
-  type MigrationClient,
-  type MigrationUpgradeClient
-} from '@velcode/model'
+import { tryMigrate, type MigrateOperation, type MigrationClient, type MigrationUpgradeClient } from '@velcode/model'
 
 export const requestOperation: MigrateOperation = {
   async migrate (client: MigrationClient, mode): Promise<void> {

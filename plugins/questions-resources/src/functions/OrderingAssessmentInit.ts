@@ -2,11 +2,7 @@
 // Copyright @ 2024 Hardcore Engineering Inc.
 //
 
-import {
-  type QuestionInitFunction,
-  type QuestionInitFunctionResult,
-  type OrderingAssessment
-} from '@velcode/questions'
+import { type QuestionInitFunction, type QuestionInitFunctionResult, type OrderingAssessment } from '@velcode/questions'
 import { type Hierarchy } from '@velcode/core'
 import type { ThemeOptions } from '@velcode/theme'
 import { OrderingQuestionInit } from './OrderingQuestionInit'

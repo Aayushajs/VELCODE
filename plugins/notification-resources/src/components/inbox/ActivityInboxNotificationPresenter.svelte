@@ -20,11 +20,7 @@
     ActivityNotificationViewlet,
     DisplayActivityInboxNotification
   } from '@velcode/notification'
-  import {
-    ActivityMessagePreview,
-    combineActivityMessages,
-    sortActivityMessages
-  } from '@velcode/activity-resources'
+  import { ActivityMessagePreview, combineActivityMessages, sortActivityMessages } from '@velcode/activity-resources'
   import activity, { ActivityMessage, DisplayActivityMessage, DocUpdateMessage } from '@velcode/activity'
   import { Action, Component } from '@velcode/ui'
   import { getActions } from '@velcode/view-resources'

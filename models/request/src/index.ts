@@ -17,29 +17,13 @@ import activity from '@velcode/activity'
 import type { Person } from '@velcode/contact'
 import contact from '@velcode/contact'
 import { type Timestamp, type Domain, type Ref, type Tx, type ClassCollaborators } from '@velcode/core'
-import {
-  ArrOf,
-  type Builder,
-  Collection,
-  Mixin,
-  Model,
-  Prop,
-  ReadOnly,
-  TypeRef,
-  TypeString,
-  UX
-} from '@velcode/model'
+import { ArrOf, type Builder, Collection, Mixin, Model, Prop, ReadOnly, TypeRef, TypeString, UX } from '@velcode/model'
 import chunter, { TChatMessage } from '@velcode/model-chunter'
 import core, { TAttachedDoc, TClass } from '@velcode/model-core'
 import { generateClassNotificationTypes } from '@velcode/model-notification'
 import view from '@velcode/model-view'
 import notification from '@velcode/notification'
-import {
-  type Request,
-  type RequestDecisionComment,
-  type RequestPresenter,
-  type RequestStatus
-} from '@velcode/request'
+import { type Request, type RequestDecisionComment, type RequestPresenter, type RequestStatus } from '@velcode/request'
 import { type AnyComponent } from '@velcode/ui/src/types'
 import request from './plugin'
 

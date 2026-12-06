@@ -13,17 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import core, {
-    ArrOf,
-    Class,
-    Doc,
-    EnumOf,
-    FindResult,
-    getObjectValue,
-    Ref,
-    SortingOrder,
-    Space
-  } from '@velcode/core'
+  import core, { ArrOf, Class, Doc, EnumOf, FindResult, getObjectValue, Ref, SortingOrder, Space } from '@velcode/core'
   import presentation, { getClient } from '@velcode/presentation'
   import ui, {
     deviceOptionsStore,

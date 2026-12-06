@@ -27,12 +27,7 @@ import core, {
 } from '@velcode/core'
 import view, { type AttributeModel } from '@velcode/view'
 import { getClient, getFiltredKeys } from '@velcode/presentation'
-import {
-  buildRemovedDoc,
-  getAttributePresenter,
-  getDocLinkTitle,
-  hasAttributePresenter
-} from '@velcode/view-resources'
+import { buildRemovedDoc, getAttributePresenter, getDocLinkTitle, hasAttributePresenter } from '@velcode/view-resources'
 import contact, { type Person } from '@velcode/contact'
 import { type IntlString } from '@velcode/platform'
 import { type AnyComponent } from '@velcode/ui'

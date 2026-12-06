@@ -44,12 +44,7 @@ import core, {
   TxFactory,
   type TxUpdateDoc
 } from '@velcode/core'
-import {
-  BaseMiddleware,
-  type Middleware,
-  type PipelineContext,
-  type TxMiddlewareResult
-} from '@velcode/server-core'
+import { BaseMiddleware, type Middleware, type PipelineContext, type TxMiddlewareResult } from '@velcode/server-core'
 import { TxOrderingMiddleware } from '../txOrdering'
 
 /**

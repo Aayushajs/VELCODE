@@ -1,5 +1,9 @@
 import { CONFIG_KIND as DATALAKE_CONFIG_KIND, DatalakeService, type DatalakeConfig } from '@velcode/datalake'
-import { CONFIG_KIND as VELCODELAKE_CONFIG_KIND, VelcodelakeService, type VelcodelakeConfig } from '@velcode/velcodelake'
+import {
+  CONFIG_KIND as VELCODELAKE_CONFIG_KIND,
+  VelcodelakeService,
+  type VelcodelakeConfig
+} from '@velcode/velcodelake'
 import { CONFIG_KIND as MINIO_CONFIG_KIND, MinioConfig, MinioService, addMinioFallback } from '@velcode/minio'
 import { CONFIG_KIND as S3_CONFIG_KIND, S3Service, type S3Config } from '@velcode/s3'
 import { StorageAdapter, StorageConfiguration, type StorageConfig } from '@velcode/server-core'

@@ -13,15 +13,7 @@
 // limitations under the License.
 -->
 <script lang="ts">
-  import {
-    toIdMap,
-    type AttachedDoc,
-    type Class,
-    type Collection,
-    type Doc,
-    type IdMap,
-    type Ref
-  } from '@velcode/core'
+  import { toIdMap, type AttachedDoc, type Class, type Collection, type Doc, type IdMap, type Ref } from '@velcode/core'
   import { translateCB } from '@velcode/platform'
   import { createQuery, KeyedAttribute } from '@velcode/presentation'
   import { TagElement, TagReference } from '@velcode/tags'

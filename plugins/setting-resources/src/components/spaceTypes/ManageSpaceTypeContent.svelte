@@ -15,16 +15,7 @@
 -->
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte'
-  import core, {
-    Class,
-    Doc,
-    IdMap,
-    Ref,
-    SpaceType,
-    WithLookup,
-    isOwnerOrMaintainer,
-    toIdMap
-  } from '@velcode/core'
+  import core, { Class, Doc, IdMap, Ref, SpaceType, WithLookup, isOwnerOrMaintainer, toIdMap } from '@velcode/core'
   import {
     Location,
     resolvedLocationStore,

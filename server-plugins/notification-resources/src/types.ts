@@ -12,12 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 //
-import {
-  NotificationType,
-  DocNotifyContext,
-  InboxNotification,
-  NotificationProvider
-} from '@velcode/notification'
+import { NotificationType, DocNotifyContext, InboxNotification, NotificationProvider } from '@velcode/notification'
 import { Ref } from '@velcode/core'
 
 /**

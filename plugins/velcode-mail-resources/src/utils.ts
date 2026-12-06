@@ -16,10 +16,7 @@ import { getMetadata } from '@velcode/platform'
 import presentation from '@velcode/presentation'
 import login from '@velcode/login'
 import { velcodeMailIntegrationKind } from '@velcode/velcode-mail'
-import {
-  getIntegrationClient as getIntegrationClientRaw,
-  type IntegrationClient
-} from '@velcode/integration-client'
+import { getIntegrationClient as getIntegrationClientRaw, type IntegrationClient } from '@velcode/integration-client'
 import { getClient as getAccountClientRaw, type AccountClient } from '@velcode/account-client'
 
 export async function getIntegrationClient (): Promise<IntegrationClient> {

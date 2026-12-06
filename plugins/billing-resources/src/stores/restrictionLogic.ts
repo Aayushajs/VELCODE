@@ -13,12 +13,7 @@
 // limitations under the License.
 //
 
-import {
-  GRACE_PERIOD_MS,
-  type RestrictedFeature,
-  type RestrictionMode,
-  type RestrictionState
-} from '@velcode/billing'
+import { GRACE_PERIOD_MS, type RestrictedFeature, type RestrictionMode, type RestrictionState } from '@velcode/billing'
 import { type UsageStatus } from '@velcode/core'
 
 const EMPTY_FEATURES: ReadonlySet<RestrictedFeature> = new Set<RestrictedFeature>()

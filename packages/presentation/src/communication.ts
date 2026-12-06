@@ -453,7 +453,9 @@ class Client {
 
   private getSocialId (): SocialID {
     const me = getCurrentAccount()
-    const velcodeSocialId = me.fullSocialIds.find((it) => it.type === SocialIdType.VELCODE && it.verifiedOn !== undefined)
+    const velcodeSocialId = me.fullSocialIds.find(
+      (it) => it.type === SocialIdType.VELCODE && it.verifiedOn !== undefined
+    )
     const id = velcodeSocialId?._id ?? me.primarySocialId
     if (id == null || id === '') {
       throw new Error('Social id not found')

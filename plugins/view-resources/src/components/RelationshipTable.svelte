@@ -33,15 +33,7 @@
   } from '@velcode/core'
   import { getResource } from '@velcode/platform'
   import { createQuery, getClient, reduceCalls, updateAttribute } from '@velcode/presentation'
-  import ui, {
-    Button,
-    Label,
-    Loading,
-    eventToHTMLElement,
-    lazyObserver,
-    resizeObserver,
-    showPopup
-  } from '@velcode/ui'
+  import ui, { Button, Label, Loading, eventToHTMLElement, lazyObserver, resizeObserver, showPopup } from '@velcode/ui'
   import { AttributeModel, BuildModelKey, BuildModelOptions, ViewOptionModel, ViewOptions } from '@velcode/view'
   import { deepEqual } from 'fast-equals'
   import { createEventDispatcher, onDestroy, onMount } from 'svelte'

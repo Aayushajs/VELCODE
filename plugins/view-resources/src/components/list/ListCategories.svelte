@@ -28,14 +28,7 @@
   import { getResource, IntlString } from '@velcode/platform'
   import { getClient, reduceCalls } from '@velcode/presentation'
   import { AnyComponent, AnySvelteComponent } from '@velcode/ui'
-  import {
-    AttributeModel,
-    BuildModelKey,
-    CategoryOption,
-    Viewlet,
-    ViewOptionModel,
-    ViewOptions
-  } from '@velcode/view'
+  import { AttributeModel, BuildModelKey, CategoryOption, Viewlet, ViewOptionModel, ViewOptions } from '@velcode/view'
   import { createEventDispatcher, onDestroy, SvelteComponentTyped } from 'svelte'
   import { SelectionFocusProvider } from '../../selection'
   import {

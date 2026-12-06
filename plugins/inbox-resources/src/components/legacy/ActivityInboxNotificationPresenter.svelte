@@ -16,11 +16,7 @@
   import { getClient } from '@velcode/presentation'
   import { matchQuery, Doc } from '@velcode/core'
   import { ActivityNotificationViewlet, DisplayActivityInboxNotification } from '@velcode/notification'
-  import {
-    ActivityMessagePreview,
-    combineActivityMessages,
-    sortActivityMessages
-  } from '@velcode/activity-resources'
+  import { ActivityMessagePreview, combineActivityMessages, sortActivityMessages } from '@velcode/activity-resources'
   import activity, { ActivityMessage, DisplayActivityMessage, DocUpdateMessage } from '@velcode/activity'
   import { Component } from '@velcode/ui'
   import { getEmbeddedLabel } from '@velcode/platform'

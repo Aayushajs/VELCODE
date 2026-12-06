@@ -100,12 +100,7 @@ import view, {
   type ViewletDescriptor
 } from '@velcode/view'
 
-import contact, {
-  getAllSocialStringsByPersonRef,
-  getCurrentEmployee,
-  getName,
-  type Contact
-} from '@velcode/contact'
+import contact, { getAllSocialStringsByPersonRef, getCurrentEmployee, getName, type Contact } from '@velcode/contact'
 import { get, writable } from 'svelte/store'
 import plugin from './plugin'
 import { noCategory } from './viewOptions'

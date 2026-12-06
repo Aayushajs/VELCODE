@@ -17,13 +17,7 @@
   import contact from '@velcode/contact'
   import core, { Class, Doc, Ref, SearchResultDoc, SortingOrder, type VersionableDoc } from '@velcode/core'
   import { getResource, translate } from '@velcode/platform'
-  import presentation, {
-    getClient,
-    reduceCalls,
-    searchFor,
-    SearchResult,
-    type SearchItem
-  } from '@velcode/presentation'
+  import presentation, { getClient, reduceCalls, searchFor, SearchResult, type SearchItem } from '@velcode/presentation'
   import { Label, ListView, resizeObserver, Submenu } from '@velcode/ui'
   import view, { type ReferenceVersion, type ReferenceVersionsProvider } from '@velcode/view'
   import { createEventDispatcher } from 'svelte'
