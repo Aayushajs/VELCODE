@@ -18,7 +18,24 @@ Security: [docs/tauri-security-model.md](../docs/tauri-security-model.md).
 - Node.js 22
 - Rust stable (`rustup default stable`)
 - Windows: Microsoft C++ Build Tools and WebView2 (preinstalled on Windows 11), see
-  <https://v2.tauri.app/start/prerequisites/>
+  <https://v2.tauri.app/start/prerequisites/>. CI uses this MSVC setup.
+
+### Windows without Visual Studio Build Tools
+
+The app also builds with the LLVM-based GNU toolchain, which needs no Visual Studio:
+
+1. Download [llvm-mingw](https://github.com/mstorsjo/llvm-mingw/releases) (`ucrt-x86_64`),
+   extract it and put its `bin` folder first on `PATH`.
+2. `rustup toolchain install stable-x86_64-pc-windows-gnullvm --profile minimal -c clippy -c rustfmt`
+3. Build with that toolchain and linker:
+   ```bash
+   export RUSTUP_TOOLCHAIN=stable-x86_64-pc-windows-gnullvm
+   export CARGO_TARGET_X86_64_PC_WINDOWS_GNULLVM_LINKER=x86_64-w64-mingw32-clang
+   npm run tauri build
+   ```
+
+Do not mix the plain `x86_64-pc-windows-gnu` toolchain with llvm-mingw tools: build
+scripts crash with `STATUS_ACCESS_VIOLATION`.
 
 ## Commands
 

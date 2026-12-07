@@ -17,8 +17,8 @@ Legend: ✅ verified on Windows · 🟡 implemented, awaiting Windows acceptance
 | Every command registered and allowlisted; capability strict | `npm test` | ✅ |
 | Bridge helpers (config merge, link rules, shortcut) | `npm test` (protocol.test.ts) | ✅ |
 | TypeScript | `npm run typecheck` | ✅ |
-| Rust format, lint, unit tests | `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test` | CI (`desktop-tauri.yml`) |
-| Windows MSI + NSIS build | `npm run tauri build` | CI (`desktop-tauri.yml`) |
+| Rust format, lint, unit tests (13) | `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`, `cargo test` | ✅ locally (Windows, gnullvm toolchain); CI (`desktop-tauri.yml`) |
+| Windows MSI + NSIS build | `npm run tauri build` | ✅ locally (MSI 2.1 MB, NSIS 1.4 MB; app starts); CI (`desktop-tauri.yml`) |
 
 ## MVP (in implementation order)
 
