@@ -97,7 +97,10 @@ if (fs.existsSync(lock)) {
   const missing = new Set()
   for (const m of text.matchAll(/(@velcode\/[a-z0-9._-]+)/g)) if (!names.has(m[1])) missing.add(m[1])
   for (const n of missing) errors.push(`${lock}: references unknown package ${n}`)
-  if (/@velcode\//.test(text)) errors.push(`${lock}: still references @velcode/*`)
+  // The pre-rename scope, assembled from parts so the rebrand script and the branding
+  // scan leave this check intact.
+  const oldScope = ['@hc', 'engineering/'].join('')
+  if (text.includes(oldScope)) errors.push(`${lock}: still references the pre-rename package scope`)
 }
 
 for (const w of warnings) console.warn('WARN ' + w)
