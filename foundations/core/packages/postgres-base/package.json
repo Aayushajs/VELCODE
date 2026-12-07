@@ -14,8 +14,7 @@
     "!types/**/__test__/**",
     "src/**/*",
     "!src/**/__test__/**",
-    "README.md",
-    "CHANGELOG.md"
+    "README.md"
   ],
   "scripts": {
     "build": "compile",

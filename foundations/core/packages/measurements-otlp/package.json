@@ -11,8 +11,7 @@
     "!types/**/__test__/**",
     "src/**/*",
     "!src/**/__test__/**",
-    "README.md",
-    "CHANGELOG.md"
+    "README.md"
   ],
   "author": "Anticrm Platform Contributors",
   "license": "EPL-2.0",

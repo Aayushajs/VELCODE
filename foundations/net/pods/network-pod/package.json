@@ -9,8 +9,7 @@
   "files": [
     "lib/**/*",
     "types/**/*",
-    "README.md",
-    "CHANGELOG.md"
+    "README.md"
   ],
   "scripts": {
     "start": "node ../../../../common/scripts/bash.js --script start",
