@@ -566,6 +566,7 @@ release can also be started by hand from the Actions tab (**Release → Run work
 optionally with an explicit version.
 
 Downloads: [github.com/Aayushajs/VELCODE/releases](https://github.com/Aayushajs/VELCODE/releases).
+Full details, manual releases and the changelog: [docs/release-process.md](docs/release-process.md).
 
 ## Container packages
 
@@ -823,6 +824,7 @@ Code signing is planned once a certificate is available.
 
 | Topic | Document |
 |---|---|
+| Documentation index | [docs/README.md](docs/README.md) |
 | Architecture | [ARCHITECTURE_OVERVIEW.md](ARCHITECTURE_OVERVIEW.md) |
 | Architecture decisions | [docs/adr/](docs/adr/README.md) |
 | Branding and configuration (`VELCODE_*`) | [docs/branding.md](docs/branding.md) |
@@ -833,7 +835,8 @@ Code signing is planned once a certificate is available.
 | Deployment | [deploy/README.md](deploy/README.md) |
 | Electron to Tauri | [docs/electron-to-tauri-map.md](docs/electron-to-tauri-map.md) · [docs/tauri-security-model.md](docs/tauri-security-model.md) · [docs/tauri-parity-checklist.md](docs/tauri-parity-checklist.md) |
 | Backup and restore | [docs/guides/backup-restore.en.md](docs/guides/backup-restore.en.md) |
-| Changelog | [GitHub Releases](https://github.com/Aayushajs/VELCODE/releases) |
+| Release process | [docs/release-process.md](docs/release-process.md) |
+| Changelog | [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Aayushajs/VELCODE/releases) |
 | Contributor and agent rules | [CLAUDE.md](CLAUDE.md) |
 
 ## Contributing

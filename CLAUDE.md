@@ -73,4 +73,9 @@ Project skills in `.claude/skills/`:
 `docs/audit-baseline.md`, `docs/package-rename-map.md`, `docs/branding.md`,
 `docs/electron-to-tauri-map.md`, `docs/tauri-security-model.md`,
 `docs/tauri-parity-checklist.md`, `docs/free-tier-architecture.md`,
-`docs/database-decision.md`, `docs/cloud-costs-and-limits.md`, `deploy/README.md`.
+`docs/database-decision.md`, `docs/cloud-costs-and-limits.md`, `docs/release-process.md`,
+`deploy/README.md`. Index: `docs/README.md`.
+
+Keep these documents true to the code: when a change affects behavior, configuration,
+workflows or deployment, update the matching document in the same pull request.
+`docs/index.html` and `docs/assets/` are the GitHub Pages website.

@@ -39,7 +39,7 @@ Out of scope: backend, pods, services, data model, mobile targets.
 `desktop-tauri/src-tauri/src/*.rs`, `desktop-tauri/src-tauri/Cargo.toml`,
 `desktop-tauri/src-tauri/tauri.conf.json`, `desktop-tauri/src-tauri/capabilities/*.json`,
 `desktop-tauri/src/*.ts`, `docs/electron-to-tauri-map.md`, `docs/tauri-parity-checklist.md`,
-`docs/tauri-security-model.md`, `.github/workflows/tauri-windows.yml`.
+`docs/tauri-security-model.md`, `.github/workflows/desktop-tauri.yml`.
 
 ## Validation checklist
 
@@ -49,7 +49,7 @@ Out of scope: backend, pods, services, data model, mobile targets.
 - [ ] No new capability grants `shell:allow-execute`, unscoped `fs:*`, or remote-domain IPC.
 - [ ] `withGlobalTauri` stays `false`; CSP is not loosened without a documented reason.
 - [ ] The map, checklist and security model are updated.
-- [ ] The Windows CI build (`tauri-windows.yml`) is green.
+- [ ] The Windows CI build (`desktop-tauri.yml`) is green.
 
 ## Stop conditions
 
