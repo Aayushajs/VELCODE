@@ -2,7 +2,7 @@
 
 All notable changes to Velcode. Generated from conventional commits.
 
-## [unreleased]
+## [0.2.0] - 2026-12-07
 
 ### Features
 
@@ -13,15 +13,22 @@ All notable changes to Velcode. Generated from conventional commits.
 - **dev:** Build pinned base image tags and run from any directory
 - Serve the website from docs/ so GitHub Pages deploys from main
 - **stream:** Add the missing service entry point
+- **ci:** Make the leftover-scope lockfile check test the old scope
+- **desktop-tauri:** Build as a desktop-only library and satisfy clippy
 
 ### Documentation
 
 - Update README hero image
 - Link the website and list published service images
+- Generate CHANGELOG.md from the commit history
+- Add documentation index, release process and deployment requirements
+- **desktop-tauri:** Record local verification and the no-Visual-Studio build
 
 ### Maintenance
 
 - Publish all platform service images and record release deployments
+- Remove unused upstream leftovers
+- **desktop-tauri:** Ignore build-generated command permissions
 
 ## [0.1.0] - 2026-12-06
 
