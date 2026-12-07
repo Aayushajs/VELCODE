@@ -10,7 +10,10 @@ publish = false
 
 [lib]
 name = "velcode_desktop_lib"
-crate-type = ["staticlib", "cdylib", "rlib"]
+# Desktop only: the staticlib/cdylib types in the Tauri template exist for Android and
+# iOS builds, which are out of scope. A Windows GNU cdylib would also exceed the 65535
+# exported-symbol limit.
+crate-type = ["rlib"]
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }

@@ -116,7 +116,7 @@ pub fn perform(app: &AppHandle, action: &str) {
             } else {
                 action
             };
-            let _ = window.eval(&format!("document.execCommand('{command}')"));
+            let _ = window.eval(format!("document.execCommand('{command}')"));
         }
         "find" => emit(app, "open-find-bar"),
         "reload" | "force-reload" => {
