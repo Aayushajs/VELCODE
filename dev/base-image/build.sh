@@ -1,19 +1,32 @@
 #!/usr/bin/env bash
 # Builds the local base images that the service Dockerfiles start FROM.
 # Run from anywhere: sh ./dev/base-image/build.sh
-set -e
+# One failing image does not stop the others; failures are listed at the end.
 
-cd "$(dirname "$0")"
+cd "$(dirname "$0")" || exit 1
 
 # Default version if not set
 VERSION=${VERSION:-"latest"}
 
-docker build -t velcode/base:${VERSION} -f base.Dockerfile ${DOCKER_EXTRA} .
-docker build -t velcode/base-slim:${VERSION} -f slim.Dockerfile ${DOCKER_EXTRA} .
-docker build -t velcode/rekoni-base:${VERSION} -f rekoni.Dockerfile ${DOCKER_EXTRA} .
-docker build -t velcode/print-base:${VERSION} -f print.Dockerfile ${DOCKER_EXTRA} .
-docker build -t velcode/front-base:${VERSION} -f front.Dockerfile ${DOCKER_EXTRA} .
-docker build -t velcode/preview-base:${VERSION} -f preview.Dockerfile ${DOCKER_EXTRA} .
+FAILED=""
+build () {
+  name=$1
+  file=$2
+  if docker build -t "velcode/${name}:${VERSION}" -f "$file" ${DOCKER_EXTRA} .; then
+    echo "built velcode/${name}:${VERSION}"
+  else
+    echo "FAILED velcode/${name}:${VERSION}"
+    FAILED="$FAILED $name"
+  fi
+}
+
+# base and base-slim first: the others start FROM them.
+build base base.Dockerfile
+build base-slim slim.Dockerfile
+build front-base front.Dockerfile
+build preview-base preview.Dockerfile
+build rekoni-base rekoni.Dockerfile
+build print-base print.Dockerfile
 
 # Service Dockerfiles pin dated tags (FROM velcode/base-slim:v20250916, ...).
 # Tag the freshly built images with every pinned version found in the repository.
@@ -29,6 +42,13 @@ done
 # Plain `FROM velcode/base` uses :latest
 if [ "$VERSION" != "latest" ]; then
   for image in base base-slim rekoni-base print-base front-base preview-base; do
-    docker tag "velcode/${image}:${VERSION}" "velcode/${image}:latest"
+    if docker image inspect "velcode/${image}:${VERSION}" >/dev/null 2>&1; then
+      docker tag "velcode/${image}:${VERSION}" "velcode/${image}:latest"
+    fi
   done
+fi
+
+if [ -n "$FAILED" ]; then
+  echo "Base images that failed to build:$FAILED"
+  exit 1
 fi
